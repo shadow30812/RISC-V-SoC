@@ -1,0 +1,39 @@
+{
+ "name": "soc_gdb",
+ "fw": "tests/gen/fft_impulse_n256",
+ "core": "v2m_sdram_dbg",
+ "checks_pass": 10,
+ "checks_fail": 0,
+ "checks": [
+  "PASS gdb_break_function",
+  "PASS gdb_finish_returns_to_caller",
+  "PASS gdb_stepi",
+  "PASS gdb_hw_watchpoint value 3647 -> 3645",
+  "PASS gdb_hbreak",
+  "PASS gdb_register_write",
+  "PASS gdb_memory_write",
+  "PASS gdb_reset_halt_at_0",
+  "PASS gdb_load_restored_text",
+  "PASS gdb_reloaded_program_reaches_exit"
+ ],
+ "bench_result": "PASS",
+ "rbb_commands": 1156045,
+ "tck_cycles": 396045,
+ "halt_latency_clk": {
+  "halts": 3,
+  "min": 3,
+  "max": 496,
+  "mean": 331.66
+ },
+ "metrics": {},
+ "gdb_returncode": 1,
+ "openocd_errors": [],
+ "wall_s": 24.2,
+ "symbols": {
+  "EXP_TEXT0": "0x12197",
+  "EXP_DATA0": "0x33323130",
+  "BP_HW": "0x48c",
+  "BP_SW": "0x4ec",
+  "EXP_SW_WORD": "0x800407b7"
+ }
+}

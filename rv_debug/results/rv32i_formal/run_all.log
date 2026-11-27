@@ -1,0 +1,31 @@
+=== zicsr nodebug 2026-11-15 05:52:12
+FAIL    pc_fwd_ch0                     2867.4 s
+PASS    reg_ch0                          26.4 s
+PASS    unique_ch0                        5.2 s
+formal zicsr: PASS 43, FAIL 1
+=== zicsr_m nodebug 2026-11-15 06:42:34
+TIMEOUT pc_fwd_ch0                     3600.1 s
+PASS    reg_ch0                          41.7 s
+PASS    unique_ch0                        8.5 s
+formal zicsr_m: PASS 51, TIMEOUT 1
+=== zicsr_mc nodebug 2026-11-15 07:48:48
+ERROR   pc_fwd_ch0                     7363.4 s
+PASS    reg_ch0                          52.2 s
+PASS    unique_ch0                        5.9 s
+formal zicsr_mc: PASS 76, ERROR 1
+=== zicsr --debug 2026-11-15 09:59:24
+TIMEOUT pc_fwd_ch0                     3600.1 s
+PASS    reg_ch0                          56.2 s
+PASS    unique_ch0                        9.6 s
+formal zicsr: PASS 41, ERROR 2, TIMEOUT 1
+=== zicsr_m --debug 2026-11-15 11:03:50
+FAIL    pc_fwd_ch0                     3388.1 s
+PASS    reg_ch0                          29.8 s
+PASS    unique_ch0                        4.8 s
+formal zicsr_m: PASS 51, FAIL 1
+=== zicsr_mc --debug 2026-11-15 12:04:10
+TIMEOUT pc_fwd_ch0                    11250.8 s
+PASS    reg_ch0                          37.3 s
+PASS    unique_ch0                        5.2 s
+formal zicsr_mc: PASS 75, TIMEOUT 2
+=== done 2026-11-15 15:17:47

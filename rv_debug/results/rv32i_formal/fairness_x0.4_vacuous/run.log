@@ -1,0 +1,28 @@
+=== --config zicsr --fair-runs --only ^liveness --depth-scale 0.4 --jobs 1 2026-11-15 17:08:15
+ERROR   liveness_ch0                      3.0 s
+formal zicsr: ERROR 1
+=== --config zicsr --only ^liveness --depth-scale 0.4 --jobs 1 2026-11-15 17:08:19
+ERROR   liveness_ch0                      2.9 s
+formal zicsr: ERROR 1
+=== --config zicsr --debug --fair-runs --only ^liveness --depth-scale 0.4 --jobs 1 2026-11-15 17:08:23
+ERROR   liveness_ch0                      4.3 s
+formal zicsr: ERROR 1
+=== --config zicsr_m --fair-runs --only ^liveness --depth-scale 0.45 --jobs 1 2026-11-15 17:08:27
+ERROR   liveness_ch0                      5.6 s
+formal zicsr_m: ERROR 1
+=== --config zicsr_m --only ^liveness --depth-scale 0.45 --jobs 1 2026-11-15 17:08:34
+ERROR   liveness_ch0                      5.7 s
+formal zicsr_m: ERROR 1
+=== --config zicsr_m --debug --fair-runs --only ^liveness --depth-scale 0.45 --jobs 1 2026-11-15 17:08:40
+ERROR   liveness_ch0                      7.4 s
+formal zicsr_m: ERROR 1
+=== --config zicsr_mc --fair-runs --only ^liveness --depth-scale 0.4 --jobs 1 2026-11-15 17:08:48
+ERROR   liveness_ch0                      6.8 s
+formal zicsr_mc: ERROR 1
+=== --config zicsr_mc --only ^liveness --depth-scale 0.4 --jobs 1 2026-11-15 17:08:55
+ERROR   liveness_ch0                      7.2 s
+formal zicsr_mc: ERROR 1
+=== --config zicsr_mc --debug --fair-runs --only ^liveness --depth-scale 0.4 --jobs 1 2026-11-15 17:09:03
+ERROR   liveness_ch0                      7.5 s
+formal zicsr_mc: ERROR 1
+=== done 2026-11-15 17:09:11

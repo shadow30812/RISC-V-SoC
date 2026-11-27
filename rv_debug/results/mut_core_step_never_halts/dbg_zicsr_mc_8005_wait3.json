@@ -1,0 +1,71 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv32i",
+ "bench": "tb_core",
+ "test": "debug_lockstep",
+ "seed": 8005,
+ "config": {
+  "mmio_mode": "wait3",
+  "mmio_wait": 3,
+  "dbg_gap": 200,
+  "dbg_seed": 8005,
+  "dbg_irqsync": 1,
+  "irq_rand": 60,
+  "ram_addr_width": 12,
+  "core": "zicsr_mc"
+ },
+ "counts": {
+  "instret": 606,
+  "branches": 87,
+  "mispredicts": 55,
+  "target_mispredicts": 4,
+  "checks": 1,
+  "halt_assertions": 0,
+  "mmio_reads": 21,
+  "mmio_writes": 18,
+  "mmio_wait_cycles": 117,
+  "mmio_back_to_back": 5,
+  "mismatches": 1,
+  "assert_failures": 0,
+  "check_failures": 1,
+  "traps": 12,
+  "interrupts": 5,
+  "irq_raised": 6,
+  "mmio_errors": 5,
+  "trace_reg_events": 445,
+  "trace_store_events": 64,
+  "trace_trap_events": 12,
+  "trace_nondet_values": 3,
+  "trace_mismatches": 0,
+  "iss_instret": 606,
+  "debug_halts": 2,
+  "debug_steps": 0,
+  "debug_state_mismatches": 0,
+  "debug_irq_collisions": 3
+ },
+ "cycle_causes": {
+  "icache": 1148,
+  "dcache": 183,
+  "mmio": 117,
+  "hazard": 18,
+  "mispredict": 56,
+  "div": 144,
+  "trap": 340,
+  "wfi": 0,
+  "other": 3
+ },
+ "timing": {
+  "cycles": 2624
+ },
+ "halt": {
+  "halted": 0,
+  "cause": 0,
+  "pc": 0,
+  "tohost": 0
+ },
+ "first_failure": "[FAIL] debug: single step did not halt (533 instructions retired since the step)",
+ "result": "FAIL",
+ "run_id": "dbg_zicsr_mc_8005_wait3",
+ "wall_s": 0.214,
+ "returncode": 0
+}

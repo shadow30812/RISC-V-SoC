@@ -1,0 +1,24 @@
+RBB listening on 35557
+RBB client connected
+impulse: frame 0 push 3647 pop 3702
+trap: mcause 0x00000003 mepc 0x000004ec mtval 0x000004ec
+[110233] end of program (signature); waiting for OpenOCD to quit
+RBB_STATS commands=29298393 tck_cycles=10119568
+[FAIL] t=3375621300000: firmware reported FAIL: code 227, index 1260 (0xfae304ec)
+STATS cycles=42195244 t_cpu_ps=8000 t_dsp_ps=7000 mmio_loads=270 mmio_stores=611 back_to_back=0 error_responses=0 watchdog=0 orphan=0 max_mmio_stall=59 max_stall_pc=0x00000504 fft_samples_in=512 fft_samples_out=512 fft_frames_out=2 signature=0xfae304ec end=signature fw_detect=1 fw_cycle=110183 sb_mismatches=0 sb_cycle=-1 sva_cycle=-1 check_failures=1 assert_failures=0
+MMIOLAT slave=1 dir=r latency=14 count=3
+MMIOLAT slave=1 dir=r latency=15 count=4
+MMIOLAT slave=1 dir=w latency=14 count=2
+MMIOLAT slave=1 dir=w latency=15 count=3
+MMIOLAT slave=2 dir=w latency=8 count=512
+MMIOLAT slave=3 dir=r latency=8 count=255
+MMIOLAT slave=3 dir=r latency=36 count=1
+MMIOLAT slave=3 dir=r latency=59 count=1
+MMIOLAT slave=4 dir=r latency=8 count=6
+MMIOLAT slave=4 dir=w latency=8 count=94
+RESULT: FAIL (1 check failures, 0 assertion failures)
+- tb/tb_soc.sv:504: Verilog $finish
+DBG_HALT_STATS halts=2 lat_min=6 lat_max=9 lat_mean_x100=750
+- S i m u l a t i o n   R e p o r t: Verilator 5.030 2024-10-27
+- Verilator: $finish at 338ms; walltime 601.853 s; speed 580.049 us/s
+- Verilator: cpu 581.954 s on 1 threads; alloced 122 MB

@@ -1,0 +1,26 @@
+=== start 2026-11-15 21:08:41
+=== --config zicsr 2026-11-15 21:08:51
+FAIL    liveness_ch0                      9.1 s
+formal zicsr: FAIL 1
+=== --config zicsr_m 2026-11-15 21:09:09
+PASS    liveness_ch0                     27.5 s
+formal zicsr_m: PASS 1
+=== --config zicsr_mc 2026-11-15 21:10:59
+PASS    liveness_ch0                    137.3 s
+formal zicsr_mc: PASS 1
+=== --config zicsr --live-window 13 2026-11-15 21:11:06
+PASS    liveness_ch0                      5.8 s
+formal zicsr: PASS 1
+=== --config zicsr --debug 2026-11-15 21:11:16
+FAIL    liveness_ch0                      9.9 s
+formal zicsr: FAIL 1
+=== --config zicsr_m --debug 2026-11-15 21:12:08
+FAIL    liveness_ch0                     61.8 s
+formal zicsr_m: FAIL 1
+=== --config zicsr_mc --debug 2026-11-15 21:27:53
+FAIL    liveness_ch0                   1006.6 s
+formal zicsr_mc: FAIL 1
+=== --config zicsr --debug --live-window 13 2026-11-15 21:28:00
+FAIL    liveness_ch0                      6.5 s
+formal zicsr: FAIL 1
+=== done 2026-11-15 21:28:00

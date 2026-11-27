@@ -1,0 +1,25 @@
+regress_all 2026-11-15 01:37:02 JOBS=4 steps: lint legacy directed riscv random c rvfi
+ok   lint (verilator)               1s  zicsr_mc  errors 0, warnings 40 {'DECLFILENAME': 2, 'PINCONNECTEMPTY': 1, 'WIDTHTRUNC': 13, 'WIDTHEXPAND': 4, 'UNUSEDSIGNAL': 19, 'UNUSEDPARAM': 1}
+ok   legacy tb_regress              1s  6 passed, 0 failed
+ok   directed rv32i                 1s  directed: 72/72 passed
+ok   directed rv32im                1s  directed_rv32im: 75/75 passed
+ok   directed zicsr                 1s  directed_zicsr: 40/40 passed
+ok   directed zicsr_m               1s  directed_zicsr_m: 50/50 passed
+ok   directed zicsr_mc              1s  directed_zicsr_mc: 46/46 passed
+ok   riscv-tests rv32i              4s  rv32i: 40/40 tests (rv32ui 40/40), 240/240 runs passed; 0 trace mismatches; asm.py reproduced 9408/9408 gas words; out of scope: rv32ui-fence_i, rv32ui-ma_data
+ok   riscv-tests rv32im             5s  rv32im: 48/48 tests (rv32ui 40/40, rv32um 8/8), 288/288 runs passed; 0 trace mismatches; asm.py reproduced 10957/10957 gas words; out of scope: rv32ui-fence_i, rv32ui-ma_data
+ok   riscv-tests zicsr              7s  zicsr: 54/54 tests (rv32ui 40/40, rv32mi 14/14), 324/324 runs passed; 0 trace mismatches; asm.py reproduced 15092/15092 gas words; out of scope: rv32ui-fence_i, rv32ui-ma_data, rv32mi-breakpoint, rv32mi-pmpaddr
+ok   riscv-tests zicsr_m            9s  zicsr_m: 62/62 tests (rv32ui 40/40, rv32um 8/8, rv32mi 14/14), 372/372 runs passed; 0 trace mismatches; asm.py reproduced 17340/17340 gas words; out of scope: rv32ui-fence_i, rv32ui-ma_data, rv32mi-breakpoint, rv32mi-pmpaddr
+ok   riscv-tests zicsr_mc           9s  zicsr_mc: 63/63 tests (rv32ui 40/40, rv32um 8/8, rv32uc 1/1, rv32mi 14/14), 378/378 runs passed; 0 trace mismatches; asm.py reproduced 19587/19587 gas words; out of scope: rv32ui-fence_i, rv32ui-ma_data, rv32mi-breakpoint, rv32mi-pmpaddr
+ok   random rv32i                   6s  random: 200/200 passed, 87353 instructions, 64638 register writes and 10383 stores compared, 784 JALR target mispredicts, 1683 back-to-back MMIO
+ok   random_v2 rv32im               7s  random rv32im: 200/200 passed, 92771 instructions, 72205 register writes, 9201 stores, 0 traps (0 interrupts) compared; 0 replayed values
+ok   random_v2 zicsr               10s  random zicsr: 200/200 passed, 112459 instructions, 74297 register writes, 12753 stores, 5100 traps (1983 interrupts) compared; 2410 replayed values
+ok   random_v2 zicsr_m             11s  random zicsr_m: 200/200 passed, 118104 instructions, 80913 register writes, 12828 stores, 4939 traps (1985 interrupts) compared; 999 replayed values
+ok   random_v2 zicsr_mc            12s  random zicsr_mc: 200/200 passed, 113178 instructions, 79423 register writes, 11337 stores, 4175 traps (2023 interrupts) compared; 628 replayed values
+ok   c_tests rv32i                243s  c_tests: 3/3 programs, 18/18 runs passed, 0 trace mismatches
+ok   c_tests rv32im                33s  c_tests_rv32im: 3/3 programs, 18/18 runs passed, 0 trace mismatches
+ok   c_tests zicsr                297s  c_tests_zicsr: 4/4 programs, 24/24 runs passed, 0 trace mismatches
+ok   c_tests zicsr_m               43s  c_tests_zicsr_m: 4/4 programs, 24/24 runs passed, 0 trace mismatches
+ok   c_tests zicsr_mc              49s  c_tests_zicsr_mc: 4/4 programs, 24/24 runs passed, 0 trace mismatches
+ok   rvfi_check                     5s  rvfi_check: 84/84 runs pass, 40749 RVFI records checked (838 traps, 1528 handler entries, 2734 loads, 4528 stores)
+regress_all: 0 failing suite(s)

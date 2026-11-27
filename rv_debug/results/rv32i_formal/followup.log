@@ -1,0 +1,29 @@
+=== --config zicsr --only ^pc_fwd --depth-scale 0.4 --jobs 1 2026-11-15 15:18:00
+1 checks for zicsr (rv32i), 1 in parallel
+PASS    pc_fwd_ch0                       43.7 s
+formal zicsr: PASS 1
+=== --config zicsr_m --only ^pc_fwd --depth-scale 0.45 --jobs 1 2026-11-15 15:18:44
+1 checks for zicsr_m (rv32im), 1 in parallel
+PASS    pc_fwd_ch0                     2056.9 s
+formal zicsr_m: PASS 1
+=== --config zicsr_mc --only ^pc_fwd --depth-scale 0.4 --jobs 1 2026-11-15 15:53:01
+1 checks for zicsr_mc (rv32imc), 1 in parallel
+PASS    pc_fwd_ch0                      123.3 s
+formal zicsr_mc: PASS 1
+=== --config zicsr --debug --only ^pc_fwd --depth-scale 0.4 --jobs 1 2026-11-15 15:55:05
+1 checks for zicsr (rv32i), 1 in parallel
+PASS    pc_fwd_ch0                       40.2 s
+formal zicsr: PASS 1
+=== --config zicsr_m --debug --only ^pc_fwd --depth-scale 0.45 --jobs 1 2026-11-15 15:55:46
+1 checks for zicsr_m (rv32im), 1 in parallel
+PASS    pc_fwd_ch0                     2455.6 s
+formal zicsr_m: PASS 1
+=== --config zicsr_mc --debug --only ^pc_fwd --depth-scale 0.4 --jobs 1 2026-11-15 16:36:42
+1 checks for zicsr_mc (rv32imc), 1 in parallel
+PASS    pc_fwd_ch0                      135.7 s
+formal zicsr_mc: PASS 1
+=== --config zicsr --debug --only ^insn_(beq|bgeu)_ --depth-scale 0.6 --jobs 2 2026-11-15 16:38:59
+PASS    insn_beq_ch0                     28.7 s
+PASS    insn_bgeu_ch0                    27.0 s
+formal zicsr: PASS 2
+=== done 2026-11-15 16:39:28

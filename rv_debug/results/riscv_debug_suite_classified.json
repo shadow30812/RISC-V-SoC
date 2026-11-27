@@ -1,0 +1,581 @@
+{
+ "source": "results/riscv_debug_suite.json",
+ "reruns": [
+  "riscv_debug_rerun"
+ ],
+ "suite_counts_main_run": {
+  "not_applicable": 28,
+  "pass": 40,
+  "exception": 5,
+  "fail": 5
+ },
+ "class_counts": {
+  "pass": 40,
+  "not_applicable": 31,
+  "by_design": 6,
+  "tool_limit": 1,
+  "fail": 0
+ },
+ "classes": {
+  "pass": [
+   "CheckMisa",
+   "DebugBreakpoint",
+   "DebugCompareSections",
+   "DebugExit",
+   "DebugSymbols",
+   "DebugTurbostep",
+   "DisconnectTest",
+   "DownloadTest",
+   "EbreakTest",
+   "Hwbp1",
+   "Hwbp2",
+   "InfoTest",
+   "InstantHaltTest",
+   "JumpHbreak",
+   "MemTest16",
+   "MemTest32",
+   "MemTest64",
+   "MemTest8",
+   "MemTestBlock0",
+   "MemTestBlock1",
+   "MemTestBlock2",
+   "PrivRw",
+   "ProgramHwWatchpoint",
+   "ProgramSwWatchpoint",
+   "Registers",
+   "SimpleF18Test",
+   "SimpleNoExistTest",
+   "SimpleS0Test",
+   "SimpleS1Test",
+   "SimpleT0Test",
+   "SimpleT1Test",
+   "SimpleV13Test",
+   "StepTest",
+   "TooManyHwbp",
+   "TriggerExecuteInstant",
+   "TriggerLoadAddressInstant",
+   "TriggerStoreAddressInstant",
+   "UserInterrupt",
+   "WriteCsrs",
+   "WriteGprs"
+  ],
+  "not_applicable": [
+   "CeaseStepiTest",
+   "CustomRegisterTest",
+   "EtriggerTest",
+   "FreeRtosTest",
+   "IcountTest",
+   "ItriggerTest",
+   "Mcontrol6Manual",
+   "Mcontrol6Test",
+   "McontrolManual",
+   "MemTestBlockReadInvalid",
+   "MemTestReadInvalid",
+   "MemorySampleMixed",
+   "MemorySampleSingle",
+   "MulticoreRegTest",
+   "MulticoreRtosSwitchActiveHartTest",
+   "MulticoreRunAllHaltOne",
+   "PrivChange",
+   "Semihosting",
+   "SmpSimultaneousRunHalt",
+   "StepThread2Test",
+   "Sv32HWTest",
+   "Sv32Test",
+   "Sv39HWTest",
+   "Sv39Test",
+   "Sv48HWTest",
+   "Sv48Test",
+   "UnavailableCycleTest",
+   "UnavailableHaltedTest",
+   "UnavailableMultiTest",
+   "UnavailableRunTest",
+   "VectorTest"
+  ],
+  "by_design": [
+   "DebugChangeString",
+   "DebugFunctionCall",
+   "InstantChangePc",
+   "InterruptTest",
+   "McontrolTest",
+   "SemihostingFileio"
+  ],
+  "tool_limit": [
+   "RepeatReadTest"
+  ],
+  "fail": []
+ },
+ "tests": [
+  {
+   "test": "CeaseStepiTest",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "no CEASE instruction (hart.support_cease)"
+  },
+  {
+   "test": "CheckMisa",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "CustomRegisterTest",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "no custom debug registers (target.implements_custom_test)"
+  },
+  {
+   "test": "DebugBreakpoint",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "DebugChangeString",
+   "suite_result": "exception",
+   "class": "by_design",
+   "reason": "Harvard memory: GDB's inferior call puts its return breakpoint on the stack (data RAM), which the core cannot fetch"
+  },
+  {
+   "test": "DebugCompareSections",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "DebugExit",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "DebugFunctionCall",
+   "suite_result": "exception",
+   "class": "by_design",
+   "reason": "Harvard memory: GDB's inferior call puts its return breakpoint on the stack (data RAM), which the core cannot fetch"
+  },
+  {
+   "test": "DebugSymbols",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "DebugTurbostep",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "DisconnectTest",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "DownloadTest",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "EbreakTest",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "EtriggerTest",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "triggers are mcontrol (type 2) only: no etrigger"
+  },
+  {
+   "test": "FreeRtosTest",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "no FreeRTOS image for this target"
+  },
+  {
+   "test": "Hwbp1",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "Hwbp2",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "IcountTest",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "triggers are mcontrol (type 2) only: no icount"
+  },
+  {
+   "test": "InfoTest",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "InstantChangePc",
+   "suite_result": "fail",
+   "class": "by_design",
+   "reason": "Harvard memory (spec 10): the test writes NOPs to the target's `ram` (the data RAM, 0x10000) and steps from there; the core fetches only instruction RAM, whose word at that alias is the idle image's `j .`, so the step correctly stays at 0x10000"
+  },
+  {
+   "test": "InstantHaltTest",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "InterruptTest",
+   "suite_result": "fail",
+   "class": "by_design",
+   "reason": "platform timer: mtime counts every clk_cpu cycle (125 MHz, rv_fft_soc axil_clint), and the test's handler re-arms mtimecmp only 0x100 ticks ahead, less than its own trap entry, C handler and MMIO round trips, so the timer is pending again at MRET and main never runs (interrupt_count rose 0x9d -> 0x13a between halts, local stayed 0); the debug part (halt, resume, memory reads while interrupts are taken) worked throughout"
+  },
+  {
+   "test": "ItriggerTest",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "triggers are mcontrol (type 2) only: no itrigger"
+  },
+  {
+   "test": "JumpHbreak",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "Mcontrol6Manual",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "triggers are mcontrol (type 2), not mcontrol6"
+  },
+  {
+   "test": "Mcontrol6Test",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "triggers are mcontrol (type 2), not mcontrol6",
+   "from_rerun": "riscv_debug_rerun"
+  },
+  {
+   "test": "McontrolManual",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "the test needs `riscv reserve_trigger`, which upstream OpenOCD 0.12 lacks (it checks and skips itself); debugger-set mcontrol triggers are covered by Hwbp1/Hwbp2, the watchpoint tests and the GDB session (rv_debug openocd/gdb_session.gdb)"
+  },
+  {
+   "test": "McontrolTest",
+   "suite_result": "fail",
+   "class": "by_design",
+   "reason": "trigger CSRs are reachable only by the debugger (spec change C13): the test's program (trigger.S) writes tselect / tdata1 / tdata2 from M-mode, which traps; the debugger-side trigger tests (McontrolManual, Hwbp*, watchpoints) are the applicable ones"
+  },
+  {
+   "test": "MemTest16",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "MemTest32",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "MemTest64",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "MemTest8",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "MemTestBlock0",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "MemTestBlock1",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "MemTestBlock2",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "MemTestBlockReadInvalid",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "an unmapped address answers a bus error, not zeros (invalid_memory_returns_zero)"
+  },
+  {
+   "test": "MemTestReadInvalid",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "no PMP (target.support_set_pmp_deny)"
+  },
+  {
+   "test": "MemorySampleMixed",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "upstream OpenOCD 0.12 has no `riscv memory_sample` (riscv-openocd fork only): target flag support_memory_sampling = False",
+   "from_rerun": "riscv_debug_rerun"
+  },
+  {
+   "test": "MemorySampleSingle",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "upstream OpenOCD 0.12 has no `riscv memory_sample` (riscv-openocd fork only): target flag support_memory_sampling = False",
+   "from_rerun": "riscv_debug_rerun"
+  },
+  {
+   "test": "MulticoreRegTest",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "single hart"
+  },
+  {
+   "test": "MulticoreRtosSwitchActiveHartTest",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "single hart"
+  },
+  {
+   "test": "MulticoreRunAllHaltOne",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "single hart"
+  },
+  {
+   "test": "PrivChange",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "M-mode only: no U-mode to change to (the test skips when privilege 0 is not supported)"
+  },
+  {
+   "test": "PrivRw",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "ProgramHwWatchpoint",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "ProgramSwWatchpoint",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "Registers",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "RepeatReadTest",
+   "suite_result": "exception",
+   "class": "tool_limit",
+   "reason": "needs `monitor riscv repeat_read`, which upstream OpenOCD 0.12 lacks (riscv-openocd fork only); the reply was the command list, which the test could not parse"
+  },
+  {
+   "test": "Semihosting",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "no semihosting (target.test_semihosting = False)"
+  },
+  {
+   "test": "SemihostingFileio",
+   "suite_result": "exception",
+   "class": "by_design",
+   "reason": "no semihosting: the suite's early_applicable() for this test omits the test_semihosting flag (the Semihosting test honours it), so it ran and hung on the first semihosting call; stopped by hand after 14 min"
+  },
+  {
+   "test": "SimpleF18Test",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "SimpleNoExistTest",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "SimpleS0Test",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "SimpleS1Test",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "SimpleT0Test",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "SimpleT1Test",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "SimpleV13Test",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "SmpSimultaneousRunHalt",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "single hart"
+  },
+  {
+   "test": "StepTest",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "StepThread2Test",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "single hart"
+  },
+  {
+   "test": "Sv32HWTest",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "M-mode only: no virtual memory"
+  },
+  {
+   "test": "Sv32Test",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "M-mode only: no virtual memory"
+  },
+  {
+   "test": "Sv39HWTest",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "M-mode only: no virtual memory"
+  },
+  {
+   "test": "Sv39Test",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "M-mode only: no virtual memory"
+  },
+  {
+   "test": "Sv48HWTest",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "M-mode only: no virtual memory"
+  },
+  {
+   "test": "Sv48Test",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "M-mode only: no virtual memory"
+  },
+  {
+   "test": "TooManyHwbp",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "TriggerExecuteInstant",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "TriggerLoadAddressInstant",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "TriggerStoreAddressInstant",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "UnavailableCycleTest",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "single hart, always available (support_unavailable_control)"
+  },
+  {
+   "test": "UnavailableHaltedTest",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "single hart, always available (support_unavailable_control)"
+  },
+  {
+   "test": "UnavailableMultiTest",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "single hart, always available (support_unavailable_control)"
+  },
+  {
+   "test": "UnavailableRunTest",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "single hart, always available (support_unavailable_control)"
+  },
+  {
+   "test": "UserInterrupt",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "VectorTest",
+   "suite_result": "not_applicable",
+   "class": "not_applicable",
+   "reason": "no V extension"
+  },
+  {
+   "test": "WriteCsrs",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  },
+  {
+   "test": "WriteGprs",
+   "suite_result": "pass",
+   "class": "pass",
+   "reason": ""
+  }
+ ]
+}

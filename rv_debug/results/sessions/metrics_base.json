@@ -1,0 +1,33 @@
+{
+ "name": "metrics_base",
+ "fw": "tests/gen/fft_impulse_n256",
+ "core": "v2m_sdram_dbg",
+ "checks_pass": 0,
+ "checks_fail": 0,
+ "checks": [],
+ "bench_result": "FAIL",
+ "rbb_commands": 13553,
+ "tck_cycles": 4676,
+ "halt_latency_clk": {
+  "halts": 2,
+  "min": 3,
+  "max": 3,
+  "mean": 3.0
+ },
+ "metrics": {
+  "start_pc": "0x00000670",
+  "done": "1"
+ },
+ "gdb_returncode": null,
+ "openocd_errors": [],
+ "wall_s": 0.5,
+ "symbols": {
+  "EXP_TEXT0": "0x12197",
+  "EXP_DATA0": "0x33323130",
+  "BP_HW": "0x48c",
+  "BP_SW": "0x4ec",
+  "EXP_SW_WORD": "0x800407b7",
+  "METRIC": "base",
+  "N": "0"
+ }
+}

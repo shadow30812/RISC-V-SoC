@@ -1,0 +1,18 @@
+=== soc_dma 06:08:28
+PASS  dma_irq_autoscale_n256@fpga_125_200              pass   cycles 32024, mmio 57r/291w, errors 0, wdt 0, max stall 13, frames 5
+system soc_dma: 112/112 runs as expected; faults detected 0/0
+=== soc_kf 06:09:15
+PASS  kf_sw_double@fpga_125_200                        pass   cycles 11152588, mmio 0r/122w, errors 0, wdt 0, max stall 8, frames 0
+system soc_kf: 14/14 runs as expected; faults detected 0/0
+=== soc_sdram 06:13:31
+PASS  sdram_err_x32@fpga_125_200                       pass   cycles 37801, mmio 1267r/306w, errors 0, wdt 0, max stall 26, frames 3
+system soc_sdram: 12/12 runs as expected; faults detected 0/0
+=== soc_sdram_bench 06:13:40
+PASS  base_kf_batch_x32@fpga_125_200                   pass   cycles 88535, mmio 4249r/1434w, errors 0, wdt 0, max stall 12, frames 0
+system soc_sdram_bench: 16/16 runs as expected; faults detected 0/0
+MISSING  kf_paced_p1000@fpga_125_200  (no record newer than the reference)
+MISSING  kf_paced_p1250@fpga_125_200  (no record newer than the reference)
+MISSING  kf_paced_p625@fpga_125_200  (no record newer than the reference)
+MISSING  kf_paced_p800@fpga_125_200  (no record newer than the reference)
+154 compared: 154 identical, 0 with accepted differences, 0 with other differences, 17 missing
+=== done 06:14:55

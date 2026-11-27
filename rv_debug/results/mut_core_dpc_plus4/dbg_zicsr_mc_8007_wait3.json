@@ -1,0 +1,65 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv32i",
+ "bench": "tb_core",
+ "test": "debug_lockstep",
+ "seed": 8007,
+ "config": {
+  "mmio_mode": "wait3",
+  "mmio_wait": 3,
+  "dbg_gap": 200,
+  "dbg_seed": 8007,
+  "dbg_irqsync": 1,
+  "irq_rand": 400,
+  "ram_addr_width": 12,
+  "core": "zicsr_mc"
+ },
+ "counts": {
+  "instret": 3613,
+  "branches": 564,
+  "mispredicts": 79,
+  "target_mispredicts": 4,
+  "checks": 1,
+  "halt_assertions": 0,
+  "mmio_reads": 1,
+  "mmio_writes": 74,
+  "mmio_wait_cycles": 225,
+  "mmio_back_to_back": 0,
+  "mismatches": 0,
+  "assert_failures": 0,
+  "check_failures": 0,
+  "traps": 66,
+  "interrupts": 36,
+  "irq_raised": 37,
+  "mmio_errors": 0,
+  "debug_halts": 32,
+  "debug_steps": 39,
+  "debug_state_mismatches": 1,
+  "debug_irq_collisions": 122
+ },
+ "cycle_causes": {
+  "icache": 7166,
+  "dcache": 570,
+  "mmio": 225,
+  "hazard": 246,
+  "mispredict": 80,
+  "div": 2265,
+  "trap": 6632,
+  "wfi": 1153,
+  "other": 3
+ },
+ "timing": {
+  "cycles": 21962
+ },
+ "halt": {
+  "halted": 0,
+  "cause": 0,
+  "pc": 0,
+  "tohost": 0
+ },
+ "first_failure": "ISS: RTL took interrupt 0x8000000b at pc 0x4d6, ISS is at pc 0x4d2",
+ "result": "FAIL",
+ "run_id": "dbg_zicsr_mc_8007_wait3",
+ "wall_s": 1.307,
+ "returncode": 0
+}

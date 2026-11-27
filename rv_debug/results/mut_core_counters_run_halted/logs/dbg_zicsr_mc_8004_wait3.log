@@ -1,0 +1,12 @@
+WARNING: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:173: $readmemh(/mnt/Windows/Well/Projects/EE Core/tmp/rv_debug/build/debug_lockstep/dbg_zicsr_mc_8004.hex): Not enough words in the file for the requested range [0:4095].
+[FAIL] debug: mcycle counted in debug mode (0x00000089 -> 0x000000ef)
+[FAIL] debug: mcycle counted in debug mode (0x00000105 -> 0x0000016b)
+[FAIL] debug: mcycle counted in debug mode (0x00000181 -> 0x000001e7)
+[FAIL] debug: mcycle counted in debug mode (0x0000021f -> 0x00000285)
+[FAIL] debug: mcycle counted in debug mode (0x0000029d -> 0x00000303)
+[FAIL] debug: mcycle counted in debug mode (0x00000452 -> 0x000004b8)
+[FAIL] debug: mcycle counted in debug mode (0x000004d2 -> 0x00000538)
+[FAIL] debug: mcycle counted in debug mode (0x0000086a -> 0x000008d0)
+STATS cycles=2983 instret=485 branches=51 mispredicts=28 target_mispredicts=0 halted=0 cause=0 halt_pc=0x00000000 tohost=0x00000000 mmio_reads=5 mmio_writes=13 mmio_wait_cycles=54 mmio_b2b=0 checks=1 traps=12 interrupts=4 irq_raised=4 mmio_errors=1 c_icache=1573 c_dcache=153 c_mmio=54 c_hazard=21 c_mispredict=29 c_div=89 c_trap=567 c_wfi=0 c_other=3
+RESULT: FAIL (8 errors)
+/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:682: $finish called at 29855000 (1ps)

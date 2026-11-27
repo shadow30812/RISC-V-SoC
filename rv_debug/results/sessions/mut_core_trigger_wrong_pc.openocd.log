@@ -1,0 +1,43 @@
+xPack Open On-Chip Debugger 0.12.0+dev-02228-ge5888bda3-dirty (2025-10-04-22:42)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+37105
+disabled
+0x12197
+0x33323130
+0x48c
+0x4ec
+0x800407b7
+Info : Initializing remote_bitbang driver
+Info : Connecting to 127.0.0.1:37105
+Info : remote_bitbang driver initialized
+Info : Note: The adapter "remote_bitbang" doesn't support configurable speed
+Info : JTAG tap: rvsoc.cpu tap/device found: 0x10008001 (mfg: 0x000 (<invalid>), part: 0x0008, ver: 0x1)
+Info : datacount=1 progbufsize=0
+Warn : We won't be able to execute fence instructions on this target. Memory may not always appear consistent. (progbufsize=0, impebreak=0)
+Info : Examined RISC-V core; found 1 harts
+Info :  hart 0: XLEN=32, misa=0x40001100
+Info : [rvsoc.cpu] Examination succeed
+Info : [rvsoc.cpu] gdb port disabled
+Info : [rvsoc.cpu] Found 2 triggers
+shutdown command invoked
+Info : remote_bitbang interface quit
+halted at 0x0000067c
+CHECK PASS misa = 0x40001100
+CHECK PASS halt_cause = 3
+CHECK PASS imem_text0 = 0x12197
+CHECK PASS dmem_data0 = 0x33323130
+CHECK PASS fft_version_mmio = 0x46010000
+CHECK PASS gpr_write = 0x5a5aa5a5
+CHECK PASS dmem_write = 0xc0ffee11
+CHECK FAIL hw_bp_pc = 0x00000490 (want 0x48c)
+CHECK PASS hw_bp_cause = 2
+after step: 0x00000494
+CHECK PASS step_cause = 4
+CHECK PASS step_moved = 1
+CHECK PASS sw_bp_pc = 0x000004ec
+CHECK PASS sw_bp_cause = 1
+CHECK PASS sw_bp_restored = 0x800407b7
+a0 = 0x000110ac, sp = 0x00013fd0
+resumed; firmware runs to its end

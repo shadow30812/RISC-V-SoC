@@ -1,0 +1,27 @@
+{
+ "schema": "rtl-regression-summary-v1",
+ "project": "rv_debug",
+ "suite": "debug_lockstep_zicsr_m",
+ "config": "zicsr_m",
+ "seeds": [
+  8000,
+  8099
+ ],
+ "gap": 200,
+ "wall_s": 24.7,
+ "totals": {
+  "instret": 61440,
+  "debug_halts": 1389,
+  "debug_steps": 2097,
+  "debug_state_mismatches": 0,
+  "trace_reg_events": 41211,
+  "trace_store_events": 6889,
+  "trace_trap_events": 3048,
+  "trace_mismatches": 0,
+  "interrupts": 1566,
+  "runs": 100,
+  "pass": 100,
+  "fail": 0
+ },
+ "failed_runs": []
+}

@@ -1,0 +1,5 @@
+WARNING: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:173: $readmemh(/mnt/Windows/Well/Projects/EE Core/tmp/rv_debug/build/debug_lockstep/dbg_zicsr_mc_8002.hex): Not enough words in the file for the requested range [0:4095].
+[FAIL] debug: single step did not halt (560 instructions retired since the step)
+STATS cycles=2491 instret=649 branches=97 mispredicts=59 target_mispredicts=6 halted=0 cause=0 halt_pc=0x00000000 tohost=0x00000000 mmio_reads=9 mmio_writes=29 mmio_wait_cycles=38 mmio_b2b=5 checks=1 traps=18 interrupts=3 irq_raised=4 mmio_errors=3 c_icache=1096 c_dcache=174 c_mmio=38 c_hazard=17 c_mispredict=60 c_div=113 c_trap=323 c_wfi=0 c_other=3
+RESULT: FAIL (1 errors)
+/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:682: $finish called at 24935000 (1ps)

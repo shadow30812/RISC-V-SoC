@@ -1,0 +1,11 @@
+T3 ratio tck 100 ns : clk 5 ns -> final idle 2, busy so far 0
+T3 ratio tck 100 ns : clk 30 ns -> final idle 2, busy so far 0
+T3 ratio tck 50 ns : clk 50 ns -> final idle 5, busy so far 3
+T3 ratio tck 20 ns : clk 60 ns -> final idle 11, busy so far 12
+T3 ratio tck 10 ns : clk 100 ns -> final idle 34, busy so far 44
+STATS checks=4696 check_failures=0 dmi_busy_retries=61 dmi_scans=3075
+RESULT: PASS
+- tb/tb_dm.sv:481: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.030 2024-10-27
+- Verilator: $finish at 10ms; walltime 0.400 s; speed 24.340 ms/s
+- Verilator: cpu 0.399 s on 1 threads; alloced 128 MB

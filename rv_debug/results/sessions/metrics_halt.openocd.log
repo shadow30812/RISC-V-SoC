@@ -1,0 +1,28 @@
+xPack Open On-Chip Debugger 0.12.0+dev-02228-ge5888bda3-dirty (2025-10-04-22:42)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+60355
+disabled
+0x12197
+0x33323130
+0x48c
+0x4ec
+0x800407b7
+halt
+20
+Info : Initializing remote_bitbang driver
+Info : Connecting to 127.0.0.1:60355
+Info : remote_bitbang driver initialized
+Info : Note: The adapter "remote_bitbang" doesn't support configurable speed
+Info : JTAG tap: rvsoc.cpu tap/device found: 0x10008001 (mfg: 0x000 (<invalid>), part: 0x0008, ver: 0x1)
+Info : datacount=1 progbufsize=0
+Warn : We won't be able to execute fence instructions on this target. Memory may not always appear consistent. (progbufsize=0, impebreak=0)
+Info : Examined RISC-V core; found 1 harts
+Info :  hart 0: XLEN=32, misa=0x40001100
+Info : [rvsoc.cpu] Examination succeed
+Info : [rvsoc.cpu] gdb port disabled
+shutdown command invoked
+Info : remote_bitbang interface quit
+METRIC start_pc 0x0000067c
+METRIC done 1

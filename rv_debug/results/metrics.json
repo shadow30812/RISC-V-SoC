@@ -1,0 +1,69 @@
+{
+ "bench": "rv_fft_soc tb_soc, SOC_CORE=v2m_sdram_dbg, clk_cpu 125 MHz, TCK = clk_cpu / 4 (simulated)",
+ "openocd": "xPack 0.12.0-7, riscv-013, remote_bitbang",
+ "base_session_tck_cycles": 4676,
+ "metrics": {
+  "reg": {
+   "n": 200,
+   "session_tck_cycles": 63631,
+   "metric_lines": {
+    "start_pc": "0x0000067c",
+    "done": "1"
+   },
+   "openocd_errors": [],
+   "tck_cycles_per_item": 294.8,
+   "us_per_item_10mhz": 29.48,
+   "us_per_item_30mhz": 9.83
+  },
+  "sba": {
+   "n": 1024,
+   "session_tck_cycles": 54180,
+   "metric_lines": {
+    "start_pc": "0x0000067c",
+    "words_read": "1024",
+    "done": "1"
+   },
+   "openocd_errors": [],
+   "tck_cycles_per_item": 48.3,
+   "us_per_item_10mhz": 4.83,
+   "us_per_item_30mhz": 1.61,
+   "dump_4kb_ms_10mhz": 4.95,
+   "dump_4kb_kib_per_s_10mhz": 808.0
+  },
+  "sbaw": {
+   "n": 256,
+   "session_tck_cycles": 19966,
+   "metric_lines": {
+    "start_pc": "0x0000067c",
+    "readback0": "0x5a000000",
+    "done": "1"
+   },
+   "openocd_errors": [],
+   "tck_cycles_per_item": 59.7,
+   "us_per_item_10mhz": 5.97,
+   "us_per_item_30mhz": 1.99
+  },
+  "halt": {
+   "n": 20,
+   "session_tck_cycles": 47001,
+   "metric_lines": {
+    "start_pc": "0x0000067c",
+    "done": "1"
+   },
+   "openocd_errors": [],
+   "halt_latency_clk_cpu": {
+    "halts": 22,
+    "min": 3,
+    "max": 23,
+    "mean": 4.81
+   }
+  }
+ },
+ "dtmcs_idle_sweep_tb_dm": [
+  "T3 ratio tck 100 ns : clk 5 ns -> final idle 2, busy so far 0",
+  "T3 ratio tck 100 ns : clk 30 ns -> final idle 2, busy so far 0",
+  "T3 ratio tck 50 ns : clk 50 ns -> final idle 5, busy so far 3",
+  "T3 ratio tck 20 ns : clk 60 ns -> final idle 11, busy so far 12",
+  "T3 ratio tck 10 ns : clk 100 ns -> final idle 34, busy so far 44"
+ ]
+}

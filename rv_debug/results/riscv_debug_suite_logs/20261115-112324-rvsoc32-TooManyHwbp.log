@@ -1,0 +1,492 @@
+Test: TooManyHwbp
+Target: rvsoc32
+-------------------------[ /tmp/rvsoc_7nfzv257.log ]--------------------------
+RBB listening on 46009
+RBB client connected
+RBB_STATS commands=617230
+[1308336] end of program (timeout); waiting for OpenOCD to quit
+[FAIL] t=104668730000: no end of program after 2000000000 cycles (MEM PC 0x00000000)
+STATS cycles=1308336 t_cpu_ps=8000 t_dsp_ps=7000 mmio_loads=0 mmio_stores=0 back_to_back=0 error_responses=0 watchdog=0 orphan=0 max_mmio_stall=0 max_stall_pc=0x00000000 fft_samples_in=0 fft_samples_out=0 fft_frames_out=0 signature=0x00000000 end=timeout fw_detect=1 fw_cycle=-1 sb_mismatches=0 sb_cycle=-1 sva_cycle=-1 check_failures=1 assert_failures=0
+RESULT: FAIL (1 check failures, 0 assertion failures)
+- tb/tb_soc.sv:478: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.030 2024-10-27
+- Verilator: $finish at 10ms; walltime 19.433 s; speed 556.716 us/s
+- Verilator: cpu 18.801 s on 1 threads; alloced 122 MB
+
+-------------------------[ /tmp/openocdefkvm53o.log ]-------------------------
++ REMOTE_BITBANG_HOST=127.0.0.1 REMOTE_BITBANG_PORT=46009 USE_FREERTOS=0 ~/eda/xpack-openocd-0.12.0-7/bin/openocd --command 'gdb port 0' --command 'tcl port 0' --command 'telnet port disabled' -f ../../../rv_debug/tests/riscv_debug/rvsoc.cfg
+xPack Open On-Chip Debugger 0.12.0+dev-02228-ge5888bda3-dirty (2025-10-04-22:42)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Warn : DEPRECATED: auto-selecting transport "jtag". Use 'transport select jtag' to suppress this message.
+DEPRECATED! use 'gdb report_data_abort', not 'gdb_report_data_abort'
+DEPRECATED! use 'gdb report_register_access_error', not 'gdb_report_register_access_error'
+Info : Initializing remote_bitbang driver
+Info : Connecting to 127.0.0.1:46009
+Info : remote_bitbang driver initialized
+Info : Note: The adapter "remote_bitbang" doesn't support configurable speed
+Info : JTAG tap: riscv.cpu tap/device found: 0x10008001 (mfg: 0x000 (<invalid>), part: 0x0008, ver: 0x1)
+Info : datacount=1 progbufsize=0
+Warn : We won't be able to execute fence instructions on this target. Memory may not always appear consistent. (progbufsize=0, impebreak=0)
+Info : Examined RISC-V core; found 1 harts
+Info :  hart 0: XLEN=32, misa=0x40001100
+Info : [riscv.cpu] Examination succeed
+Info : [riscv.cpu] starting gdb server on 0
+Info : Listening on port 40415 for gdb connections
+Info : Listening on port 46539 for tcl connections
+Info : telnet server disabled
+Info : accepting 'tcl' connection on tcp/0
+Hello TCL-RPC!
+Hello TCL-RPC!
+
+Info : accepting 'gdb' connection on tcp/0
+Info : [riscv.cpu] Found 2 triggers
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Error: Couldn't find an available hardware trigger.
+Error: [riscv.cpu] can't add breakpoint: resource not available
+Info : dropped 'gdb' connection
+shutdown command invoked
+Info : remote_bitbang interface quit
+
+-----------------------[ /tmp/gdb@40415-nhlq2fs7.log ]------------------------
++ riscv-none-elf-gdb
+GNU gdb (xPack GNU RISC-V Embedded GCC x86_64) 16.3
+Copyright (C) 2024 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+Type "show copying" and "show warranty" for details.
+This GDB was configured as "--host=x86_64-pc-linux-gnu --target=riscv-none-elf".
+Type "show configuration" for configuration details.
+For bug reporting instructions, please see:
+<https://www.gnu.org/software/gdb/bugs/>.
+Find the GDB manual and other documentation resources online at:
+    <http://www.gnu.org/software/gdb/documentation/>.
+
+For help, type "help".
+Type "apropos word" to search for commands related to "word".
+(gdb) set style enabled off
+set style enabled off
+(gdb) set confirm off
+set confirm off
+(gdb) set width 0
+set width 0
+(gdb) set height 0
+set height 0
+(gdb) set print entry-values no
+set print entry-values no
+(gdb) set remotetimeout 300
+set remotetimeout 300
+(gdb) target extended-remote localhost:40415
+target extended-remote localhost:40415
+Remote debugging using localhost:40415
+warning: No executable has been specified and target does not support
+determining executable automatically.  Try using the "file" command.
+0x00000000 in ?? ()
+(gdb) monitor riscv reset_delays 127
+monitor riscv reset_delays 127
+(gdb) file rvsoc32_debug-40001100
+file rvsoc32_debug-40001100
+Reading symbols from rvsoc32_debug-40001100...
+(gdb) monitor riscv reset_delays 181
+monitor riscv reset_delays 181
+(gdb) info threads
+info threads
+  Id   Target Id         Frame 
+* 1    Remote target     _start () at programs/entry.S:18
+(gdb) monitor riscv reset_delays 17
+monitor riscv reset_delays 17
+(gdb) monitor targets 0
+monitor targets 0
+(gdb) monitor riscv reset_delays 13
+monitor riscv reset_delays 13
+(gdb) load
+load
+Loading section .text, size 0xbf8 lma 0x0
+Loading section .rodata, size 0x38 lma 0x10000
+Loading section .data, size 0x16c lma 0x10040
+Loading section .sdata, size 0x4 lma 0x101ac
+Start address 0x00000000, load size 3488
+Transfer rate: 1009 bytes/sec, 872 bytes/write.
+(gdb) monitor riscv reset_delays 83
+monitor riscv reset_delays 83
+(gdb) compare-sections
+compare-sections
+Section .text, range 0x0 -- 0xbf8: matched.
+Section .rodata, range 0x10000 -- 0x10038: matched.
+Section .data, range 0x10040 -- 0x101ac: matched.
+Section .sdata, range 0x101ac -- 0x101b0: matched.
+(gdb) monitor riscv reset_delays 151
+monitor riscv reset_delays 151
+(gdb) b _exit
+b _exit
+Breakpoint 1 at 0xbc0: file programs/init.c, line 36.
+(gdb) monitor riscv reset_delays 31
+monitor riscv reset_delays 31
+(gdb) hbreak *rot13 + 0
+hbreak *rot13 + 0
+Hardware assisted breakpoint 2 at 0x2a4: file programs/debug.c, line 27.
+(gdb) monitor riscv reset_delays 67
+monitor riscv reset_delays 67
+(gdb) hbreak *rot13 + 4
+hbreak *rot13 + 4
+Hardware assisted breakpoint 3 at 0x2a8: file programs/debug.c, line 27.
+(gdb) monitor riscv reset_delays 131
+monitor riscv reset_delays 131
+(gdb) hbreak *rot13 + 8
+hbreak *rot13 + 8
+Hardware assisted breakpoint 4 at 0x2ac: file programs/debug.c, line 27.
+(gdb) monitor riscv reset_delays 167
+monitor riscv reset_delays 167
+(gdb) hbreak *rot13 + 12
+hbreak *rot13 + 12
+Hardware assisted breakpoint 5 at 0x2b0: file programs/debug.c, line 27.
+(gdb) monitor riscv reset_delays 23
+monitor riscv reset_delays 23
+(gdb) hbreak *rot13 + 16
+hbreak *rot13 + 16
+Hardware assisted breakpoint 6 at 0x2b4: file programs/debug.c, line 27.
+(gdb) monitor riscv reset_delays 41
+monitor riscv reset_delays 41
+(gdb) hbreak *rot13 + 20
+hbreak *rot13 + 20
+Hardware assisted breakpoint 7 at 0x2b8: file programs/debug.c, line 28.
+(gdb) monitor riscv reset_delays 61
+monitor riscv reset_delays 61
+(gdb) hbreak *rot13 + 24
+hbreak *rot13 + 24
+Hardware assisted breakpoint 8 at 0x2bc: file programs/debug.c, line 29.
+(gdb) monitor riscv reset_delays 11
+monitor riscv reset_delays 11
+(gdb) hbreak *rot13 + 28
+hbreak *rot13 + 28
+Hardware assisted breakpoint 9 at 0x2c0: file programs/debug.c, line 29.
+(gdb) monitor riscv reset_delays 149
+monitor riscv reset_delays 149
+(gdb) hbreak *rot13 + 32
+hbreak *rot13 + 32
+Hardware assisted breakpoint 10 at 0x2c4: file programs/debug.c, line 29.
+(gdb) monitor riscv reset_delays 107
+monitor riscv reset_delays 107
+(gdb) hbreak *rot13 + 36
+hbreak *rot13 + 36
+Hardware assisted breakpoint 11 at 0x2c8: file programs/debug.c, line 29.
+(gdb) monitor riscv reset_delays 163
+monitor riscv reset_delays 163
+(gdb) hbreak *rot13 + 40
+hbreak *rot13 + 40
+Hardware assisted breakpoint 12 at 0x2cc: file programs/debug.c, line 29.
+(gdb) monitor riscv reset_delays 73
+monitor riscv reset_delays 73
+(gdb) hbreak *rot13 + 44
+hbreak *rot13 + 44
+Hardware assisted breakpoint 13 at 0x2d0: file programs/debug.c, line 29.
+(gdb) monitor riscv reset_delays 47
+monitor riscv reset_delays 47
+(gdb) hbreak *rot13 + 48
+hbreak *rot13 + 48
+Hardware assisted breakpoint 14 at 0x2d4: file programs/debug.c, line 29.
+(gdb) monitor riscv reset_delays 43
+monitor riscv reset_delays 43
+(gdb) hbreak *rot13 + 52
+hbreak *rot13 + 52
+Hardware assisted breakpoint 15 at 0x2d8: file programs/debug.c, line 29.
+(gdb) monitor riscv reset_delays 173
+monitor riscv reset_delays 173
+(gdb) hbreak *rot13 + 56
+hbreak *rot13 + 56
+Hardware assisted breakpoint 16 at 0x2dc: file programs/debug.c, line 30.
+(gdb) monitor riscv reset_delays 7
+monitor riscv reset_delays 7
+(gdb) hbreak *rot13 + 60
+hbreak *rot13 + 60
+Hardware assisted breakpoint 17 at 0x2e0: file programs/debug.c, line 30.
+(gdb) monitor riscv reset_delays 109
+monitor riscv reset_delays 109
+(gdb) hbreak *rot13 + 64
+hbreak *rot13 + 64
+Hardware assisted breakpoint 18 at 0x2e4: file programs/debug.c, line 29.
+(gdb) monitor riscv reset_delays 101
+monitor riscv reset_delays 101
+(gdb) hbreak *rot13 + 68
+hbreak *rot13 + 68
+Hardware assisted breakpoint 19 at 0x2e8: file programs/debug.c, line 29.
+(gdb) monitor riscv reset_delays 103
+monitor riscv reset_delays 103
+(gdb) hbreak *rot13 + 72
+hbreak *rot13 + 72
+Hardware assisted breakpoint 20 at 0x2ec: file programs/debug.c, line 30.
+(gdb) monitor riscv reset_delays 191
+monitor riscv reset_delays 191
+(gdb) hbreak *rot13 + 76
+hbreak *rot13 + 76
+Hardware assisted breakpoint 21 at 0x2f0: file programs/debug.c, line 30.
+(gdb) monitor riscv reset_delays 2
+monitor riscv reset_delays 2
+(gdb) hbreak *rot13 + 80
+hbreak *rot13 + 80
+Hardware assisted breakpoint 22 at 0x2f4: file programs/debug.c, line 30.
+(gdb) monitor riscv reset_delays 139
+monitor riscv reset_delays 139
+(gdb) hbreak *rot13 + 84
+hbreak *rot13 + 84
+Hardware assisted breakpoint 23 at 0x2f8: file programs/debug.c, line 30.
+(gdb) monitor riscv reset_delays 97
+monitor riscv reset_delays 97
+(gdb) hbreak *rot13 + 88
+hbreak *rot13 + 88
+Hardware assisted breakpoint 24 at 0x2fc: file programs/debug.c, line 31.
+(gdb) monitor riscv reset_delays 193
+monitor riscv reset_delays 193
+(gdb) hbreak *rot13 + 92
+hbreak *rot13 + 92
+Hardware assisted breakpoint 25 at 0x300: file programs/debug.c, line 31.
+(gdb) monitor riscv reset_delays 157
+monitor riscv reset_delays 157
+(gdb) hbreak *rot13 + 96
+hbreak *rot13 + 96
+Hardware assisted breakpoint 26 at 0x304: file programs/debug.c, line 31.
+(gdb) monitor riscv reset_delays 3
+monitor riscv reset_delays 3
+(gdb) hbreak *rot13 + 100
+hbreak *rot13 + 100
+Hardware assisted breakpoint 27 at 0x308: file programs/debug.c, line 31.
+(gdb) monitor riscv reset_delays 29
+monitor riscv reset_delays 29
+(gdb) hbreak *rot13 + 104
+hbreak *rot13 + 104
+Hardware assisted breakpoint 28 at 0x30c: file programs/debug.c, line 31.
+(gdb) monitor riscv reset_delays 79
+monitor riscv reset_delays 79
+(gdb) hbreak *rot13 + 108
+hbreak *rot13 + 108
+Hardware assisted breakpoint 29 at 0x310: file programs/debug.c, line 31.
+(gdb) monitor riscv reset_delays 113
+monitor riscv reset_delays 113
+(gdb) hbreak *rot13 + 112
+hbreak *rot13 + 112
+Hardware assisted breakpoint 30 at 0x314: file programs/debug.c, line 31.
+(gdb) monitor riscv reset_delays 5
+monitor riscv reset_delays 5
+(gdb) hbreak *rot13 + 116
+hbreak *rot13 + 116
+Hardware assisted breakpoint 31 at 0x318: file programs/debug.c, line 32.
+(gdb) monitor riscv reset_delays 89
+monitor riscv reset_delays 89
+(gdb) c
+c
+Continuing.
+Warning:
+Cannot insert hardware breakpoint 4:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 5:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 6:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 7:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 8:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 9:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 10:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 11:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 12:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 13:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 14:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 15:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 16:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 17:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 18:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 19:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 20:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 21:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 22:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 23:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 24:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 25:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 26:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 27:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 28:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 29:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 30:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 31:Remote failure reply: 0E.
+
+Command aborted.
+(gdb) monitor riscv reset_delays 19
+monitor riscv reset_delays 19
+(gdb) c
+c
+Continuing.
+Warning:
+Cannot insert hardware breakpoint 4:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 5:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 6:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 7:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 8:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 9:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 10:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 11:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 12:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 13:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 14:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 15:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 16:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 17:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 18:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 19:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 20:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 21:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 22:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 23:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 24:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 25:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 26:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 27:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 28:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 29:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 30:Remote failure reply: 0E.
+Cannot insert hardware breakpoint 31:Remote failure reply: 0E.
+
+Command aborted.
+(gdb) monitor riscv reset_delays 37
+monitor riscv reset_delays 37
+(gdb) delete
+delete
+(gdb) monitor riscv reset_delays 71
+monitor riscv reset_delays 71
+(gdb) b _exit
+b _exit
+Breakpoint 32 at 0xbc0: file programs/init.c, line 36.
+(gdb) monitor riscv reset_delays 179
+monitor riscv reset_delays 179
+(gdb) delete
+delete
+(gdb) monitor riscv reset_delays 59
+monitor riscv reset_delays 59
+(gdb) b _exit
+b _exit
+Breakpoint 33 at 0xbc0: file programs/init.c, line 36.
+(gdb) monitor riscv reset_delays 137
+monitor riscv reset_delays 137
+(gdb) c
+c
+Continuing.
+
+Breakpoint 33, _exit (status=-932948524) at programs/init.c:36
+36	    volatile int i = 42;
+(gdb) monitor riscv reset_delays 53
+monitor riscv reset_delays 53
+(gdb) p/x status
+p/x status
+$1 = 0xc86455d4
+(gdb) 
+-------------------------------[ End of logs ]--------------------------------
+Result: pass
+Logfile: /mnt/Windows/Well/Projects/EE Core/tmp/rv_debug/results/riscv_debug_suite_logs/20261115-112324-rvsoc32-TooManyHwbp.log
+Reproduce: gdbserver.py /mnt/Windows/Well/Projects/EE Core/tmp/rv_debug/tests/riscv_debug/rvsoc32.py TooManyHwbp
+Time elapsed: 19.54s

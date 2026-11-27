@@ -1,0 +1,200 @@
+{
+ "mutants": 21,
+ "detected": 19,
+ "missed": [
+  "core_step_never_halts",
+  "core_irq_over_halt"
+ ],
+ "errors": [],
+ "results": [
+  {
+   "mutant": "tap_ex2dr_to_pause",
+   "file": "rtl/jtag_tap.sv",
+   "breaks": "TAP next state",
+   "check": "unit",
+   "detected": true,
+   "by": "[FAIL] T1 tap state step 21: got 0x6 want 0x4 (t=3300000)",
+   "wall_s": 9.2
+  },
+  {
+   "mutant": "tap_ir_capture",
+   "file": "rtl/jtag_tap.sv",
+   "breaks": "IR capture value",
+   "check": "unit",
+   "detected": true,
+   "by": "[FAIL] T2 IR capture: got 0x0 want 0x1 (t=441800000)",
+   "wall_s": 9.3
+  },
+  {
+   "mutant": "dtm_no_sticky_busy",
+   "file": "rtl/dtm.sv",
+   "breaks": "busy is not sticky",
+   "check": "unit",
+   "detected": true,
+   "by": "[FAIL] T4 busy seen by a NOP scan is sticky: got 0x0 want 0x3 (t=7326250000)",
+   "wall_s": 9.1
+  },
+  {
+   "mutant": "dtm_no_discard",
+   "file": "rtl/dtm.sv",
+   "breaks": "late answer of an aborted request returned",
+   "check": "unit",
+   "detected": true,
+   "by": "[FAIL] T5 dmihardreset: next read gets its own answer: got 0xaaaaaaaa want 0x55555554 (t=7342330000)",
+   "wall_s": 9.0
+  },
+  {
+   "mutant": "dtm_dmireset_ignored",
+   "file": "rtl/dtm.sv",
+   "breaks": "dmireset does nothing",
+   "check": "unit",
+   "detected": true,
+   "by": "[FAIL] watchdog",
+   "wall_s": 100.2
+  },
+  {
+   "mutant": "dm_no_resumeack",
+   "file": "rtl/dm_top.sv",
+   "breaks": "resumeack never set",
+   "check": "unit",
+   "detected": true,
+   "by": "[FAIL] T6 resumed, resumeack: got 0xc want 0x3c (t=7446300000)",
+   "wall_s": 98.4
+  },
+  {
+   "mutant": "dm_haltreq_beats_resume",
+   "file": "rtl/dm_top.sv",
+   "breaks": "resumereq not ignored with haltreq",
+   "check": "unit",
+   "detected": true,
+   "by": "[FAIL] T6 haltreq wins over resumereq (resumereq ignored, resumeack kept): got 0x3 want 0xf (t=7465500000)",
+   "wall_s": 9.9
+  },
+  {
+   "mutant": "dm_busy_not_set",
+   "file": "rtl/dm_top.sv",
+   "breaks": "abstractcs.busy never set",
+   "check": "unit",
+   "detected": true,
+   "by": "[FAIL] T7 data0 write while busy: cmderr 1: got 0x0 want 0x1 (t=7996320000)",
+   "wall_s": 10.1
+  },
+  {
+   "mutant": "dm_cmderr_2_for_missing",
+   "file": "rtl/dm_top.sv",
+   "breaks": "missing register reported as not supported",
+   "check": "unit",
+   "detected": true,
+   "by": "[FAIL] T7 missing CSR: cmderr 3 (not 2): got 0x2 want 0x3 (t=7945500000)",
+   "wall_s": 9.5
+  },
+  {
+   "mutant": "dm_autoinc_by_2",
+   "file": "rtl/dm_top.sv",
+   "breaks": "SBA auto-increment by twice the size",
+   "check": "unit",
+   "detected": true,
+   "by": "[FAIL] T8 autoincrement: got 0x10240 want 0x10220 (t=8463940000)",
+   "wall_s": 9.4
+  },
+  {
+   "mutant": "dm_no_busyerror",
+   "file": "rtl/dm_top.sv",
+   "breaks": "read of sbdata0 while busy not flagged",
+   "check": "unit",
+   "detected": true,
+   "by": "[FAIL] T8 read of sbdata0 while busy: sbbusyerror: got 0x1 want 0x3 (t=9481540000)",
+   "wall_s": 92.4
+  },
+  {
+   "mutant": "sba_byte_lane",
+   "file": "rtl/sba_router.sv",
+   "breaks": "byte writes always to lane 0",
+   "check": "unit",
+   "detected": true,
+   "by": "[FAIL] T8 byte read zero-extended: got 0x11 want 0xcd (t=8291140000)",
+   "wall_s": 9.5
+  },
+  {
+   "mutant": "sba_decerr_as_7",
+   "file": "rtl/sba_router.sv",
+   "breaks": "DECERR reported as bus error",
+   "check": "unit",
+   "detected": true,
+   "by": "[FAIL] T8 DECERR: sberror 2: got 0x7 want 0x2 (t=9193540000)",
+   "wall_s": 9.7
+  },
+  {
+   "mutant": "core_dpc_plus4",
+   "file": "core:debug.v",
+   "breaks": "dpc off by 4",
+   "check": "lockstep",
+   "detected": true,
+   "by": "FAIL dbg_zicsr_mc_8000_wait3: ISS: RTL took interrupt 0x8000000b at pc 0xa8, ISS is at pc 0xa4",
+   "wall_s": 222.2
+  },
+  {
+   "mutant": "core_step_never_halts",
+   "file": "core:debug.v",
+   "breaks": "single step does not stop",
+   "check": "lockstep",
+   "detected": false,
+   "by": "debug_lockstep zicsr_mc: 8/8 passed, 4286 instructions, 11 halts, 0 steps, 0 state mismatches, 0 trace mismatches, 11 interrupts",
+   "wall_s": 1.1
+  },
+  {
+   "mutant": "core_counters_run_halted",
+   "file": "core:csr.v",
+   "breaks": "mcycle counts in debug mode (stopcount)",
+   "check": "lockstep",
+   "detected": true,
+   "by": "FAIL dbg_zicsr_mc_8000_wait3: [FAIL] debug: mcycle counted in debug mode (0x000000a9 -> 0x0000010f)",
+   "wall_s": 1.9
+  },
+  {
+   "mutant": "core_irq_over_halt",
+   "file": "core:decode.v",
+   "breaks": "an interrupt tag overrides a debug tag",
+   "check": "lockstep",
+   "detected": false,
+   "by": "debug_lockstep zicsr_mc: 8/8 passed, 4762 instructions, 103 halts, 151 steps, 0 state mismatches, 0 trace mismatches, 130 interrupts",
+   "wall_s": 1.9
+  },
+  {
+   "mutant": "core_gpr_write_lost",
+   "file": "core:rv32i_core.v",
+   "breaks": "debugger GPR writes lost",
+   "check": "soc",
+   "detected": true,
+   "by": "FAIL gpr_write = 0x00000000 (want 0x5a5aa5a5)",
+   "wall_s": 40.1
+  },
+  {
+   "mutant": "core_no_icache_flush",
+   "file": "core:debug.v",
+   "breaks": "I-cache not flushed on resume (stale code after a software breakpoint)",
+   "check": "soc",
+   "detected": true,
+   "by": "bench FAIL, 14 checks pass",
+   "wall_s": 42.5
+  },
+  {
+   "mutant": "core_trigger_wrong_pc",
+   "file": "core:debug.v",
+   "breaks": "execute trigger one instruction late",
+   "check": "soc",
+   "detected": true,
+   "by": "FAIL hw_bp_pc = 0x00000490 (want 0x48c)",
+   "wall_s": 28.7
+  },
+  {
+   "mutant": "core_ebreakm_ignored",
+   "file": "core:decode.v",
+   "breaks": "EBREAK traps instead of entering debug mode",
+   "check": "soc",
+   "detected": true,
+   "by": "bench FAIL, 11 checks pass",
+   "wall_s": 622.4
+  }
+ ]
+}

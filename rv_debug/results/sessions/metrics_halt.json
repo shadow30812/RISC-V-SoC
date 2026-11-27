@@ -1,0 +1,33 @@
+{
+ "name": "metrics_halt",
+ "fw": "tests/gen/fft_impulse_n256",
+ "core": "v2m_sdram_dbg",
+ "checks_pass": 0,
+ "checks_fail": 0,
+ "checks": [],
+ "bench_result": "PASS",
+ "rbb_commands": 135937,
+ "tck_cycles": 47001,
+ "halt_latency_clk": {
+  "halts": 22,
+  "min": 3,
+  "max": 23,
+  "mean": 4.81
+ },
+ "metrics": {
+  "start_pc": "0x0000067c",
+  "done": "1"
+ },
+ "gdb_returncode": null,
+ "openocd_errors": [],
+ "wall_s": 4.6,
+ "symbols": {
+  "EXP_TEXT0": "0x12197",
+  "EXP_DATA0": "0x33323130",
+  "BP_HW": "0x48c",
+  "BP_SW": "0x4ec",
+  "EXP_SW_WORD": "0x800407b7",
+  "METRIC": "halt",
+  "N": "20"
+ }
+}

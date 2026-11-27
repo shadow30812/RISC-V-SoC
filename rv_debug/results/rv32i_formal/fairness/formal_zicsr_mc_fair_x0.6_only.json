@@ -1,0 +1,49 @@
+{
+ "schema": "riscv-formal-v1",
+ "config": "zicsr_mc",
+ "isa": "rv32imc",
+ "depths": {
+  "insn": 12,
+  "reg_lo": 9,
+  "reg": 15,
+  "pc_lo": 6,
+  "pc": 18,
+  "live_lo": 6,
+  "live": 50,
+  "uniq_lo": 6,
+  "uniq": 18,
+  "caus_lo": 6,
+  "caus": 18,
+  "cover": 9
+ },
+ "bp_bits": 2,
+ "imem_bits": 5,
+ "framework": "riscv-formal c992aa6",
+ "solver": "boolector (yosys-smtbmc)",
+ "tools": {
+  "yosys": "Yosys 0.68+182 (git sha1 0bf55a858-dirty, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "sby": "SBY v0.68"
+ },
+ "defines": [
+  "RISCV_FORMAL_ALIGNED_MEM",
+  "RISCV_FORMAL_ALTOPS",
+  "RV32I_FAIRNESS_RUNS"
+ ],
+ "counts": {
+  "PASS": 0,
+  "FAIL": 1,
+  "ERROR": 0,
+  "TIMEOUT": 0,
+  "UNKNOWN": 0
+ },
+ "wall_s": 330.9,
+ "checks": [
+  {
+   "check": "liveness_ch0",
+   "status": "FAIL",
+   "seconds": 330.3,
+   "last_step": 50,
+   "error": "SBY 21:06:38 [liveness_ch0] engine_0: ##   0:05:14  Assert failed in rvfi_testbench: rvfi_liveness_check.sv:38.5-38.28 (_witness_.check_flatten_checker_inst__assert_rvfi_liveness_check_sv_38_79)"
+  }
+ ]
+}

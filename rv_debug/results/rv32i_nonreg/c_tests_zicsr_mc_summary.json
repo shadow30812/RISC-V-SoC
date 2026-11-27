@@ -1,0 +1,154 @@
+{
+ "schema": "rtl-regression-summary-v1",
+ "project": "rv32i",
+ "suite": "c_tests_zicsr_mc",
+ "ram_addr_width": 12,
+ "core": "zicsr_mc",
+ "march": "rv32imc_zicsr",
+ "wall_s": 48.7,
+ "tools": {
+  "iverilog": "Icarus Verilog version 13.0 (stable) (v13_0)",
+  "gcc": "riscv-none-elf-gcc (xPack GNU RISC-V Embedded GCC x86_64) 15.2.0",
+  "cflags": "-march=rv32imc_zicsr -mabi=ilp32 -O2 -g -ffreestanding -Wall -DTRAPS"
+ },
+ "programs": {
+  "crc32": {
+   "sizes": {
+    "text_bytes": 816,
+    "data_bytes": 40,
+    "bss_bytes": 1536,
+    "data_end": 1576,
+    "min_ram_aw": 10,
+    "ram_aw": 12,
+    "ram_bytes": 16384,
+    "status": "ok",
+    "elf": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32imc_zicsr/aw12/crc32.elf",
+    "hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32imc_zicsr/aw12/crc32.hex",
+    "data_hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32imc_zicsr/aw12/crc32.data.hex",
+    "stack_bytes": 14808,
+    "march": "rv32imc_zicsr",
+    "traps": true
+   },
+   "asm_crosscheck": {
+    "instructions": 296,
+    "reassembled": 296,
+    "compressed": 184,
+    "mismatches": 0,
+    "first_mismatch": null
+   },
+   "wait0": {
+    "instret": 59206,
+    "cycles": 72009,
+    "branches": 8831,
+    "mispredicts": 813
+   },
+   "passed": true
+  },
+  "fft256": {
+   "sizes": {
+    "text_bytes": 974,
+    "data_bytes": 2632,
+    "bss_bytes": 1024,
+    "data_end": 3656,
+    "min_ram_aw": 11,
+    "ram_aw": 12,
+    "ram_bytes": 16384,
+    "status": "ok",
+    "elf": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32imc_zicsr/aw12/fft256.elf",
+    "hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32imc_zicsr/aw12/fft256.hex",
+    "data_hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32imc_zicsr/aw12/fft256.data.hex",
+    "stack_bytes": 12728,
+    "march": "rv32imc_zicsr",
+    "traps": true
+   },
+   "asm_crosscheck": {
+    "instructions": 352,
+    "reassembled": 352,
+    "compressed": 217,
+    "mismatches": 0,
+    "first_mismatch": null
+   },
+   "wait0": {
+    "instret": 69580,
+    "cycles": 108202,
+    "branches": 6939,
+    "mispredicts": 668
+   },
+   "passed": true
+  },
+  "irqtest": {
+   "sizes": {
+    "text_bytes": 1214,
+    "data_bytes": 40,
+    "bss_bytes": 276,
+    "data_end": 316,
+    "min_ram_aw": 9,
+    "ram_aw": 12,
+    "ram_bytes": 16384,
+    "status": "ok",
+    "elf": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32imc_zicsr/aw12/irqtest.elf",
+    "hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32imc_zicsr/aw12/irqtest.hex",
+    "data_hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32imc_zicsr/aw12/irqtest.data.hex",
+    "stack_bytes": 16068,
+    "march": "rv32imc_zicsr",
+    "traps": true
+   },
+   "asm_crosscheck": {
+    "instructions": 420,
+    "reassembled": 418,
+    "compressed": 233,
+    "mismatches": 0,
+    "first_mismatch": null
+   },
+   "wait0": {
+    "instret": 38310,
+    "cycles": 45855,
+    "branches": 5587,
+    "mispredicts": 556
+   },
+   "passed": true
+  },
+  "selftest": {
+   "sizes": {
+    "text_bytes": 1924,
+    "data_bytes": 124,
+    "bss_bytes": 0,
+    "data_end": 124,
+    "min_ram_aw": 9,
+    "ram_aw": 12,
+    "ram_bytes": 16384,
+    "status": "ok",
+    "elf": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32imc_zicsr/aw12/selftest.elf",
+    "hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32imc_zicsr/aw12/selftest.hex",
+    "data_hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32imc_zicsr/aw12/selftest.data.hex",
+    "stack_bytes": 16260,
+    "march": "rv32imc_zicsr",
+    "traps": true
+   },
+   "asm_crosscheck": {
+    "instructions": 727,
+    "reassembled": 727,
+    "compressed": 492,
+    "mismatches": 0,
+    "first_mismatch": null
+   },
+   "wait0": {
+    "instret": 16744,
+    "cycles": 31237,
+    "branches": 2045,
+    "mispredicts": 454
+   },
+   "passed": true
+  }
+ },
+ "totals": {
+  "programs": 4,
+  "programs_passed": 4,
+  "runs": 24,
+  "pass": 24,
+  "fail": 0,
+  "instret": 1103800,
+  "trace_mismatches": 0
+ },
+ "failed_runs": []
+}

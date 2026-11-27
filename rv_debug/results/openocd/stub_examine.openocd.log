@@ -1,0 +1,44 @@
+pc: pc (/32): 0x0001a198
+CHECK PASS fp = 0x12345678
+CHECK PASS misa = 0x40001104
+CHECK PASS dmem_word = 0xdeadbeef
+CHECK PASS dmem_byte = 0xdead55ef
+CHECK PASS dmem_half = 0x55ef 0x1234
+CHECK PASS dmem_burst = 0x1 0x2 0x3 0x4
+CHECK PASS imem_word = 0x100073 0x13
+CHECK PASS mmio = 0x80000000 0x80000001
+CHECK PASS mmio_write = 0xcafef00d
+CHECK PASS mmio_byte_rejected = 1
+CHECK PASS unmapped_rejected = 1
+CHECK PASS decerr_rejected = 1
+CHECK FAIL step_pc = 0x0001a19c (want 0x1a19c)
+after reset halt: pc (/32): 0x00000018
+CHECK PASS dcsr_cause = 3
+xPack Open On-Chip Debugger 0.12.0+dev-02228-ge5888bda3-dirty (2025-10-04-22:42)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+54253
+Info : Initializing remote_bitbang driver
+Info : Connecting to 127.0.0.1:54253
+Info : remote_bitbang driver initialized
+Info : Note: The adapter "remote_bitbang" doesn't support configurable speed
+Info : JTAG tap: rvdbg.cpu tap/device found: 0x10008001 (mfg: 0x000 (<invalid>), part: 0x0008, ver: 0x1)
+Info : datacount=1 progbufsize=0
+Warn : We won't be able to execute fence instructions on this target. Memory may not always appear consistent. (progbufsize=0, impebreak=0)
+Info : Examined RISC-V core; found 1 harts
+Info :  hart 0: XLEN=32, misa=0x40001104
+Info : [rvdbg.cpu] Examination succeed
+Info : [rvdbg.cpu] gdb port disabled
+Warn : Failed to read memory via system bus.
+Warn : Failed to read memory via abstract access.
+Error: Target rvdbg.cpu: Failed to read memory (addr=0x80000000)
+Error:   progbuf=skipped (insufficient progbuf), sysbus=failed, abstract=failed
+Error: Target rvdbg.cpu: Failed to read memory (addr=0x20000000)
+Error:   progbuf=skipped (insufficient progbuf), sysbus=failed, abstract=failed
+Error: Target rvdbg.cpu: Failed to read memory (addr=0x80001000)
+Error:   progbuf=skipped (insufficient progbuf), sysbus=failed, abstract=failed
+Info : [rvdbg.cpu] Found 2 triggers
+Info : JTAG tap: rvdbg.cpu tap/device found: 0x10008001 (mfg: 0x000 (<invalid>), part: 0x0008, ver: 0x1)
+shutdown command invoked
+Info : remote_bitbang interface quit

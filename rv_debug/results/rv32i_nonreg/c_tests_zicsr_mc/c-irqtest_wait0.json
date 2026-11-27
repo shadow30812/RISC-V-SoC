@@ -1,0 +1,93 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv32i",
+ "bench": "tb_core",
+ "test": "c-irqtest",
+ "seed": 1,
+ "config": {
+  "mmio_mode": "wait0",
+  "mmio_wait": 0,
+  "ram_addr_width": 12,
+  "core": "zicsr_mc"
+ },
+ "counts": {
+  "instret": 38310,
+  "branches": 5587,
+  "mispredicts": 556,
+  "target_mispredicts": 1,
+  "checks": 1,
+  "halt_assertions": 0,
+  "mmio_reads": 216,
+  "mmio_writes": 236,
+  "mmio_wait_cycles": 0,
+  "mmio_back_to_back": 211,
+  "mismatches": 0,
+  "assert_failures": 0,
+  "check_failures": 0,
+  "traps": 77,
+  "interrupts": 74,
+  "irq_raised": 0,
+  "mmio_errors": 0,
+  "trace_reg_events": 30659,
+  "trace_store_events": 1951,
+  "trace_trap_events": 77,
+  "trace_nondet_values": 216,
+  "trace_mismatches": 0,
+  "iss_instret": 38310
+ },
+ "cycle_causes": {
+  "icache": 4103,
+  "dcache": 522,
+  "mmio": 0,
+  "hazard": 828,
+  "mispredict": 557,
+  "div": 0,
+  "trap": 905,
+  "wfi": 609,
+  "other": 3
+ },
+ "timing": {
+  "cycles": 45855
+ },
+ "halt": {
+  "halted": 0,
+  "cause": 0,
+  "pc": 0,
+  "tohost": 1
+ },
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "c-irqtest_wait0",
+ "wall_s": 4.09,
+ "returncode": 0,
+ "iss": {
+  "halt_cause": null,
+  "tohost": 1,
+  "console": "irqtest: PASS\n",
+  "traps": 77,
+  "interrupts": 74
+ },
+ "sizes": {
+  "text_bytes": 1214,
+  "data_bytes": 40,
+  "bss_bytes": 276,
+  "data_end": 316,
+  "min_ram_aw": 9,
+  "ram_aw": 12,
+  "ram_bytes": 16384,
+  "status": "ok",
+  "elf": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32imc_zicsr/aw12/irqtest.elf",
+  "hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32imc_zicsr/aw12/irqtest.hex",
+  "data_hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32imc_zicsr/aw12/irqtest.data.hex",
+  "stack_bytes": 16068,
+  "march": "rv32imc_zicsr",
+  "traps": true
+ },
+ "asm_crosscheck": {
+  "instructions": 420,
+  "reassembled": 418,
+  "compressed": 233,
+  "mismatches": 0,
+  "first_mismatch": null
+ }
+}

@@ -1,0 +1,24 @@
+RBB listening on 40769
+RBB client connected
+impulse: frame 0 push 3647 pop 3702
+impulse: frame 1 push 3645 pop 3621
+impulse: PASS
+[134945] end of program (signature); waiting for OpenOCD to quit
+RBB_STATS commands=938189 tck_cycles=324115
+STATS cycles=1627252 t_cpu_ps=8000 t_dsp_ps=7000 mmio_loads=535 mmio_stores=605 back_to_back=0 error_responses=0 watchdog=0 orphan=0 max_mmio_stall=59 max_stall_pc=0x00000504 fft_samples_in=512 fft_samples_out=512 fft_frames_out=2 signature=0x600dc0de end=signature fw_detect=0 fw_cycle=134895 sb_mismatches=0 sb_cycle=-1 sva_cycle=-1 check_failures=0 assert_failures=0
+MMIOLAT slave=1 dir=r latency=14 count=8
+MMIOLAT slave=1 dir=r latency=15 count=4
+MMIOLAT slave=1 dir=w latency=14 count=2
+MMIOLAT slave=1 dir=w latency=15 count=4
+MMIOLAT slave=2 dir=w latency=8 count=512
+MMIOLAT slave=3 dir=r latency=8 count=512
+MMIOLAT slave=3 dir=r latency=36 count=1
+MMIOLAT slave=3 dir=r latency=59 count=1
+MMIOLAT slave=4 dir=r latency=8 count=9
+MMIOLAT slave=4 dir=w latency=8 count=87
+RESULT: PASS
+- tb/tb_soc.sv:504: Verilog $finish
+DBG_HALT_STATS halts=2 lat_min=3 lat_max=3 lat_mean_x100=300
+- S i m u l a t i o n   R e p o r t: Verilator 5.030 2024-10-27
+- Verilator: $finish at 13ms; walltime 21.840 s; speed 616.786 us/s
+- Verilator: cpu 21.106 s on 1 threads; alloced 122 MB

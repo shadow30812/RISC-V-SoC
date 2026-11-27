@@ -1,0 +1,19 @@
+=== --config zicsr --fair-runs --only ^liveness --depth-scale 0.6 --jobs 1 2026-11-15 21:00:23
+FAIL    liveness_ch0                      9.9 s
+formal zicsr: FAIL 1
+=== --config zicsr --only ^liveness --depth-scale 0.6 --jobs 1 2026-11-15 21:00:33
+PASS    liveness_ch0                      5.0 s
+formal zicsr: PASS 1
+=== --config zicsr_m --fair-runs --only ^liveness --depth-scale 0.6 --jobs 1 2026-11-15 21:00:39
+PASS    liveness_ch0                     22.0 s
+formal zicsr_m: PASS 1
+=== --config zicsr_m --only ^liveness --depth-scale 0.6 --jobs 1 2026-11-15 21:01:01
+PASS    liveness_ch0                     19.1 s
+formal zicsr_m: PASS 1
+=== --config zicsr_mc --fair-runs --only ^liveness --depth-scale 0.6 --jobs 1 2026-11-15 21:01:21
+FAIL    liveness_ch0                    330.3 s
+formal zicsr_mc: FAIL 1
+=== --config zicsr_mc --only ^liveness --depth-scale 0.6 --jobs 1 2026-11-15 21:06:52
+PASS    liveness_ch0                     24.1 s
+formal zicsr_mc: PASS 1
+=== done 2026-11-15 21:07:17

@@ -1,0 +1,49 @@
+{
+ "schema": "riscv-formal-v1",
+ "config": "zicsr_m",
+ "isa": "rv32im",
+ "depths": {
+  "insn": 12,
+  "reg_lo": 9,
+  "reg": 15,
+  "pc_lo": 6,
+  "pc": 18,
+  "live_lo": 6,
+  "live": 50,
+  "uniq_lo": 6,
+  "uniq": 18,
+  "caus_lo": 6,
+  "caus": 18,
+  "cover": 9
+ },
+ "bp_bits": 2,
+ "imem_bits": 5,
+ "framework": "riscv-formal c992aa6",
+ "solver": "boolector (yosys-smtbmc)",
+ "tools": {
+  "yosys": "Yosys 0.68+182 (git sha1 0bf55a858-dirty, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "sby": "SBY v0.68"
+ },
+ "defines": [
+  "RISCV_FORMAL_ALIGNED_MEM",
+  "RISCV_FORMAL_ALTOPS",
+  "RV32I_FORMAL_DEBUG"
+ ],
+ "counts": {
+  "PASS": 0,
+  "FAIL": 1,
+  "ERROR": 0,
+  "TIMEOUT": 0,
+  "UNKNOWN": 0
+ },
+ "wall_s": 4264.1,
+ "checks": [
+  {
+   "check": "pc_fwd_ch0",
+   "status": "FAIL",
+   "seconds": 4263.8,
+   "last_step": 18,
+   "error": "SBY 17:51:11 [pc_fwd_ch0] engine_0: ##   1:11:01  Assert failed in rvfi_testbench: rvfi_pc_fwd_check.sv:41.6-41.69 (_witness_.check_flatten_checker_inst__assert_rvfi_pc_fwd_check_sv_41_91)"
+  }
+ ]
+}

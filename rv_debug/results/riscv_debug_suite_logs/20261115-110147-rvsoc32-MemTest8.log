@@ -1,0 +1,119 @@
+Test: MemTest8
+Target: rvsoc32
+-------------------------[ /tmp/rvsoc_yv_yve6r.log ]--------------------------
+RBB listening on 35077
+RBB client connected
+RBB_STATS commands=60019
+[141826] end of program (timeout); waiting for OpenOCD to quit
+[FAIL] t=11347930000: no end of program after 2000000000 cycles (MEM PC 0x00000000)
+STATS cycles=141826 t_cpu_ps=8000 t_dsp_ps=7000 mmio_loads=0 mmio_stores=0 back_to_back=0 error_responses=0 watchdog=0 orphan=0 max_mmio_stall=0 max_stall_pc=0x00000000 fft_samples_in=0 fft_samples_out=0 fft_frames_out=0 signature=0x00000000 end=timeout fw_detect=1 fw_cycle=-1 sb_mismatches=0 sb_cycle=-1 sva_cycle=-1 check_failures=1 assert_failures=0
+RESULT: FAIL (1 check failures, 0 assertion failures)
+- tb/tb_soc.sv:478: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.030 2024-10-27
+- Verilator: $finish at 1ms; walltime 3.570 s; speed 336.055 us/s
+- Verilator: cpu 3.377 s on 1 threads; alloced 122 MB
+
+-------------------------[ /tmp/openocdefkvm53o.log ]-------------------------
++ REMOTE_BITBANG_HOST=127.0.0.1 REMOTE_BITBANG_PORT=35077 USE_FREERTOS=0 ~/eda/xpack-openocd-0.12.0-7/bin/openocd --command 'gdb port 0' --command 'tcl port 0' --command 'telnet port disabled' -f ../../../rv_debug/tests/riscv_debug/rvsoc.cfg
+xPack Open On-Chip Debugger 0.12.0+dev-02228-ge5888bda3-dirty (2025-10-04-22:42)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Warn : DEPRECATED: auto-selecting transport "jtag". Use 'transport select jtag' to suppress this message.
+DEPRECATED! use 'gdb report_data_abort', not 'gdb_report_data_abort'
+DEPRECATED! use 'gdb report_register_access_error', not 'gdb_report_register_access_error'
+Info : Initializing remote_bitbang driver
+Info : Connecting to 127.0.0.1:35077
+Info : remote_bitbang driver initialized
+Info : Note: The adapter "remote_bitbang" doesn't support configurable speed
+Info : JTAG tap: riscv.cpu tap/device found: 0x10008001 (mfg: 0x000 (<invalid>), part: 0x0008, ver: 0x1)
+Info : datacount=1 progbufsize=0
+Warn : We won't be able to execute fence instructions on this target. Memory may not always appear consistent. (progbufsize=0, impebreak=0)
+Info : Examined RISC-V core; found 1 harts
+Info :  hart 0: XLEN=32, misa=0x40001100
+Info : [riscv.cpu] Examination succeed
+Info : [riscv.cpu] starting gdb server on 0
+Info : Listening on port 46785 for gdb connections
+Info : Listening on port 45789 for tcl connections
+Info : telnet server disabled
+Info : accepting 'tcl' connection on tcp/0
+Hello TCL-RPC!
+Hello TCL-RPC!
+
+Info : accepting 'gdb' connection on tcp/0
+Info : dropped 'gdb' connection
+shutdown command invoked
+Info : remote_bitbang interface quit
+
+-----------------------[ /tmp/gdb@46785-d4ype0d3.log ]------------------------
++ riscv-none-elf-gdb
+GNU gdb (xPack GNU RISC-V Embedded GCC x86_64) 16.3
+Copyright (C) 2024 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+Type "show copying" and "show warranty" for details.
+This GDB was configured as "--host=x86_64-pc-linux-gnu --target=riscv-none-elf".
+Type "show configuration" for configuration details.
+For bug reporting instructions, please see:
+<https://www.gnu.org/software/gdb/bugs/>.
+Find the GDB manual and other documentation resources online at:
+    <http://www.gnu.org/software/gdb/documentation/>.
+
+For help, type "help".
+Type "apropos word" to search for commands related to "word".
+(gdb) set style enabled off
+set style enabled off
+(gdb) set confirm off
+set confirm off
+(gdb) set width 0
+set width 0
+(gdb) set height 0
+set height 0
+(gdb) set print entry-values no
+set print entry-values no
+(gdb) set remotetimeout 300
+set remotetimeout 300
+(gdb) target extended-remote localhost:46785
+target extended-remote localhost:46785
+Remote debugging using localhost:46785
+warning: No executable has been specified and target does not support
+determining executable automatically.  Try using the "file" command.
+0x00000000 in ?? ()
+(gdb) monitor riscv reset_delays 127
+monitor riscv reset_delays 127
+(gdb) info threads
+info threads
+  Id   Target Id         Frame 
+* 1    Remote target     0x00000000 in ?? ()
+(gdb) monitor riscv reset_delays 181
+monitor riscv reset_delays 181
+(gdb) p/x sizeof(char)
+p/x sizeof(char)
+$1 = 0x1
+(gdb) monitor riscv reset_delays 17
+monitor riscv reset_delays 17
+(gdb) p/x *((char*)0x10000) = 0xaa
+p/x *((char*)0x10000) = 0xaa
+$2 = 0xaa
+(gdb) monitor riscv reset_delays 13
+monitor riscv reset_delays 13
+(gdb) p/x *((char*)0x13fff) = 0x78
+p/x *((char*)0x13fff) = 0x78
+$3 = 0x78
+(gdb) monitor riscv reset_delays 83
+monitor riscv reset_delays 83
+(gdb) p/x *((char*)0x10000)
+p/x *((char*)0x10000)
+$4 = 0xaa
+(gdb) monitor riscv reset_delays 151
+monitor riscv reset_delays 151
+(gdb) p/x *((char*)0x13fff)
+p/x *((char*)0x13fff)
+$5 = 0x78
+(gdb) 
+-------------------------------[ End of logs ]--------------------------------
+Result: pass
+Logfile: /mnt/Windows/Well/Projects/EE Core/tmp/rv_debug/results/riscv_debug_suite_logs/20261115-110147-rvsoc32-MemTest8.log
+Reproduce: gdbserver.py /mnt/Windows/Well/Projects/EE Core/tmp/rv_debug/tests/riscv_debug/rvsoc32.py MemTest8
+Time elapsed: 3.67s

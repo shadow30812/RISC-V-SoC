@@ -1,0 +1,1105 @@
+{
+ "unit": {
+  "checks": 4696,
+  "failures": 0,
+  "busy_retries": 61,
+  "scans": 3075,
+  "result": "PASS",
+  "idle_sweep": [
+   "T3 ratio tck 100 ns : clk 5 ns -> final idle 2, busy so far 0",
+   "T3 ratio tck 100 ns : clk 30 ns -> final idle 2, busy so far 0",
+   "T3 ratio tck 50 ns : clk 50 ns -> final idle 5, busy so far 3",
+   "T3 ratio tck 20 ns : clk 60 ns -> final idle 11, busy so far 12",
+   "T3 ratio tck 10 ns : clk 100 ns -> final idle 34, busy so far 44"
+  ]
+ },
+ "nonreg": {
+  "rv32i": {
+   "compared_runs": 3077,
+   "differing_runs": 0,
+   "differences": [],
+   "new_runs_without_published_record": 0,
+   "missing_examples": [],
+   "records_by_suite": {
+    "c_tests": 18,
+    "c_tests_rv32im": 18,
+    "c_tests_zicsr": 24,
+    "c_tests_zicsr_m": 24,
+    "c_tests_zicsr_mc": 24,
+    "directed": 72,
+    "directed_rv32im": 75,
+    "directed_zicsr": 40,
+    "directed_zicsr_m": 50,
+    "directed_zicsr_mc": 46,
+    "lint": 1,
+    "random": 200,
+    "random_rv32im": 200,
+    "random_zicsr": 200,
+    "random_zicsr_m": 200,
+    "random_zicsr_mc": 200,
+    "riscv_tests": 240,
+    "riscv_tests_rv32im": 288,
+    "riscv_tests_zicsr": 324,
+    "riscv_tests_zicsr_m": 372,
+    "riscv_tests_zicsr_mc": 378,
+    "rvfi_check": 84
+   }
+  },
+  "soc": {
+   "reference": "results/core_v2m_sdram/system",
+   "new": "results/core_v2m_sdram_dbg/system",
+   "compared": 171,
+   "missing": [],
+   "identical": 171,
+   "accepted_differences": 0,
+   "unaccepted_differences": 0,
+   "allowed_keys": [],
+   "rows": []
+  }
+ },
+ "lockstep": {
+  "zicsr": {
+   "instret": 56350,
+   "debug_halts": 1220,
+   "debug_steps": 1837,
+   "debug_state_mismatches": 0,
+   "debug_irq_collisions": 144,
+   "trace_reg_events": 36504,
+   "trace_store_events": 6832,
+   "trace_trap_events": 2876,
+   "trace_mismatches": 0,
+   "interrupts": 1396,
+   "runs": 100,
+   "pass": 100,
+   "fail": 0
+  },
+  "zicsr_m": {
+   "instret": 61440,
+   "debug_halts": 1389,
+   "debug_steps": 2097,
+   "debug_state_mismatches": 0,
+   "debug_irq_collisions": 343,
+   "trace_reg_events": 41211,
+   "trace_store_events": 6889,
+   "trace_trap_events": 3048,
+   "trace_mismatches": 0,
+   "interrupts": 1566,
+   "runs": 100,
+   "pass": 100,
+   "fail": 0
+  },
+  "zicsr_mc": {
+   "instret": 58440,
+   "debug_halts": 1246,
+   "debug_steps": 1871,
+   "debug_state_mismatches": 0,
+   "debug_irq_collisions": 283,
+   "trace_reg_events": 39987,
+   "trace_store_events": 6186,
+   "trace_trap_events": 2591,
+   "trace_mismatches": 0,
+   "interrupts": 1502,
+   "runs": 100,
+   "pass": 100,
+   "fail": 0
+  }
+ },
+ "lockstep_irqsync": {
+  "zicsr": {
+   "instret": 55580,
+   "debug_halts": 642,
+   "debug_steps": 932,
+   "debug_state_mismatches": 0,
+   "debug_irq_collisions": 1375,
+   "trace_reg_events": 36319,
+   "trace_store_events": 6637,
+   "trace_trap_events": 2681,
+   "trace_mismatches": 0,
+   "interrupts": 1201,
+   "runs": 100,
+   "pass": 100,
+   "fail": 0
+  },
+  "zicsr_m": {
+   "instret": 60380,
+   "debug_halts": 688,
+   "debug_steps": 1014,
+   "debug_state_mismatches": 0,
+   "debug_irq_collisions": 1634,
+   "trace_reg_events": 40943,
+   "trace_store_events": 6625,
+   "trace_trap_events": 2784,
+   "trace_mismatches": 0,
+   "interrupts": 1302,
+   "runs": 100,
+   "pass": 100,
+   "fail": 0
+  },
+  "zicsr_mc": {
+   "instret": 57336,
+   "debug_halts": 616,
+   "debug_steps": 901,
+   "debug_state_mismatches": 0,
+   "debug_irq_collisions": 1413,
+   "trace_reg_events": 39711,
+   "trace_store_events": 5910,
+   "trace_trap_events": 2315,
+   "trace_mismatches": 0,
+   "interrupts": 1226,
+   "runs": 100,
+   "pass": 100,
+   "fail": 0
+  }
+ },
+ "sessions": {
+  "soc_tcl": {
+   "name": "soc_tcl",
+   "fw": "tests/gen/fft_impulse_n256",
+   "core": "v2m_sdram_dbg",
+   "checks_pass": 14,
+   "checks_fail": 0,
+   "checks": [
+    "PASS misa = 0x40001100",
+    "PASS halt_cause = 3",
+    "PASS imem_text0 = 0x12197",
+    "PASS dmem_data0 = 0x33323130",
+    "PASS fft_version_mmio = 0x46010000",
+    "PASS gpr_write = 0x5a5aa5a5",
+    "PASS dmem_write = 0xc0ffee11",
+    "PASS hw_bp_pc = 0x0000048c",
+    "PASS hw_bp_cause = 2",
+    "PASS step_cause = 4",
+    "PASS step_moved = 1",
+    "PASS sw_bp_pc = 0x000004ec",
+    "PASS sw_bp_cause = 1",
+    "PASS sw_bp_restored = 0x800407b7"
+   ],
+   "bench_result": "PASS",
+   "rbb_commands": 938189,
+   "tck_cycles": 324115,
+   "halt_latency_clk": {
+    "halts": 2,
+    "min": 3,
+    "max": 3,
+    "mean": 3.0
+   },
+   "metrics": {},
+   "gdb_returncode": null,
+   "openocd_errors": [],
+   "wall_s": 21.9,
+   "symbols": {
+    "EXP_TEXT0": "0x12197",
+    "EXP_DATA0": "0x33323130",
+    "BP_HW": "0x48c",
+    "BP_SW": "0x4ec",
+    "EXP_SW_WORD": "0x800407b7"
+   }
+  },
+  "soc_gdb": {
+   "name": "soc_gdb",
+   "fw": "tests/gen/fft_impulse_n256",
+   "core": "v2m_sdram_dbg",
+   "checks_pass": 10,
+   "checks_fail": 0,
+   "checks": [
+    "PASS gdb_break_function",
+    "PASS gdb_finish_returns_to_caller",
+    "PASS gdb_stepi",
+    "PASS gdb_hw_watchpoint value 3647 -> 3645",
+    "PASS gdb_hbreak",
+    "PASS gdb_register_write",
+    "PASS gdb_memory_write",
+    "PASS gdb_reset_halt_at_0",
+    "PASS gdb_load_restored_text",
+    "PASS gdb_reloaded_program_reaches_exit"
+   ],
+   "bench_result": "PASS",
+   "rbb_commands": 1156045,
+   "tck_cycles": 396045,
+   "halt_latency_clk": {
+    "halts": 3,
+    "min": 3,
+    "max": 496,
+    "mean": 331.66
+   },
+   "metrics": {},
+   "gdb_returncode": 1,
+   "openocd_errors": [],
+   "wall_s": 24.2,
+   "symbols": {
+    "EXP_TEXT0": "0x12197",
+    "EXP_DATA0": "0x33323130",
+    "BP_HW": "0x48c",
+    "BP_SW": "0x4ec",
+    "EXP_SW_WORD": "0x800407b7"
+   }
+  }
+ },
+ "riscv_tests_debug": {
+  "pass": 40,
+  "not_applicable": 31,
+  "by_design": 6,
+  "tool_limit": 1,
+  "fail": 0
+ },
+ "mutation": {
+  "mutants": 21,
+  "detected": 20,
+  "missed": [
+   "core_irq_over_halt"
+  ],
+  "errors": [],
+  "non_equivalent": 20,
+  "non_equivalent_detected": 20,
+  "equivalent": [
+   "core_irq_over_halt"
+  ]
+ },
+ "formal": [
+  [
+   "formal_zicsr_dbg_x0.4_only.json",
+   "zicsr",
+   "yes",
+   "0.4",
+   "PASS 4",
+   "\u2013"
+  ],
+  [
+   "formal_zicsr_dbg_x0.6.json",
+   "zicsr",
+   "yes",
+   "0.6",
+   "ERROR 2, PASS 41, TIMEOUT 1",
+   "insn_beq_ch0 ERROR; insn_bgeu_ch0 ERROR; pc_fwd_ch0 TIMEOUT"
+  ],
+  [
+   "formal_zicsr_m_dbg_x0.6.json",
+   "zicsr_m",
+   "yes",
+   "0.6",
+   "FAIL 1, PASS 51",
+   "pc_fwd_ch0 FAIL"
+  ],
+  [
+   "formal_zicsr_m_x0.6.json",
+   "zicsr_m",
+   "no",
+   "0.6",
+   "PASS 51, TIMEOUT 1",
+   "pc_fwd_ch0 TIMEOUT"
+  ],
+  [
+   "formal_zicsr_mc_dbg_x0.6.json",
+   "zicsr_mc",
+   "yes",
+   "0.6",
+   "PASS 75, TIMEOUT 2",
+   "liveness_ch0 TIMEOUT; pc_fwd_ch0 TIMEOUT"
+  ],
+  [
+   "formal_zicsr_mc_x0.6.json",
+   "zicsr_mc",
+   "no",
+   "0.6",
+   "ERROR 1, PASS 76",
+   "pc_fwd_ch0 ERROR"
+  ],
+  [
+   "formal_zicsr_x0.6.json",
+   "zicsr",
+   "no",
+   "0.6",
+   "FAIL 1, PASS 43",
+   "pc_fwd_ch0 FAIL"
+  ],
+  [
+   "followup/formal_zicsr_dbg_x0.4_only.json",
+   "zicsr",
+   "yes",
+   "0.4",
+   "PASS 1",
+   "\u2013"
+  ],
+  [
+   "followup/formal_zicsr_dbg_x0.6_only.json",
+   "zicsr",
+   "yes",
+   "0.6",
+   "PASS 2",
+   "\u2013"
+  ],
+  [
+   "followup/formal_zicsr_m_dbg_x0.45_only.json",
+   "zicsr_m",
+   "yes",
+   "0.45",
+   "PASS 1",
+   "\u2013"
+  ],
+  [
+   "followup/formal_zicsr_m_dbg_x0.6_only.json",
+   "zicsr_m",
+   "yes",
+   "0.6",
+   "FAIL 1",
+   "pc_fwd_ch0 FAIL"
+  ],
+  [
+   "followup/formal_zicsr_m_x0.45_only.json",
+   "zicsr_m",
+   "no",
+   "0.45",
+   "PASS 1",
+   "\u2013"
+  ],
+  [
+   "followup/formal_zicsr_mc_dbg_x0.4_only.json",
+   "zicsr_mc",
+   "yes",
+   "0.4",
+   "PASS 1",
+   "\u2013"
+  ],
+  [
+   "followup/formal_zicsr_mc_x0.4_only.json",
+   "zicsr_mc",
+   "no",
+   "0.4",
+   "PASS 1",
+   "\u2013"
+  ],
+  [
+   "followup/formal_zicsr_x0.4_only.json",
+   "zicsr",
+   "no",
+   "0.4",
+   "PASS 1",
+   "\u2013"
+  ]
+ ],
+ "fairness": [
+  [
+   "fairness_x0.4_vacuous/formal_zicsr_dbg_fair_x0.4_only.json",
+   "zicsr",
+   "yes",
+   "per-kind runs",
+   "4 \u2192 12",
+   8,
+   "ERROR",
+   "4.3"
+  ],
+  [
+   "fairness_x0.4_vacuous/formal_zicsr_fair_x0.4_only.json",
+   "zicsr",
+   "no",
+   "per-kind runs",
+   "4 \u2192 12",
+   8,
+   "ERROR",
+   "3.0"
+  ],
+  [
+   "fairness_x0.4_vacuous/formal_zicsr_m_dbg_fair_x0.45_only.json",
+   "zicsr_m",
+   "yes",
+   "per-kind runs",
+   "4 \u2192 48",
+   44,
+   "ERROR",
+   "7.4"
+  ],
+  [
+   "fairness_x0.4_vacuous/formal_zicsr_m_fair_x0.45_only.json",
+   "zicsr_m",
+   "no",
+   "per-kind runs",
+   "4 \u2192 48",
+   44,
+   "ERROR",
+   "5.6"
+  ],
+  [
+   "fairness_x0.4_vacuous/formal_zicsr_m_x0.45_only.json",
+   "zicsr_m",
+   "no",
+   "published",
+   "4 \u2192 48",
+   44,
+   "ERROR",
+   "5.7"
+  ],
+  [
+   "fairness_x0.4_vacuous/formal_zicsr_mc_dbg_fair_x0.4_only.json",
+   "zicsr_mc",
+   "yes",
+   "per-kind runs",
+   "4 \u2192 48",
+   44,
+   "ERROR",
+   "7.5"
+  ],
+  [
+   "fairness_x0.4_vacuous/formal_zicsr_mc_dbg_x0.4_only.json",
+   "zicsr_mc",
+   "yes",
+   "published",
+   "4 \u2192 48",
+   44,
+   "ERROR",
+   "4.7"
+  ],
+  [
+   "fairness_x0.4_vacuous/formal_zicsr_mc_fair_x0.4_only.json",
+   "zicsr_mc",
+   "no",
+   "per-kind runs",
+   "4 \u2192 48",
+   44,
+   "ERROR",
+   "6.8"
+  ],
+  [
+   "fairness_x0.4_vacuous/formal_zicsr_mc_x0.4_only.json",
+   "zicsr_mc",
+   "no",
+   "published",
+   "4 \u2192 48",
+   44,
+   "ERROR",
+   "7.2"
+  ],
+  [
+   "fairness_x0.4_vacuous/formal_zicsr_x0.4_only.json",
+   "zicsr",
+   "no",
+   "published",
+   "4 \u2192 12",
+   8,
+   "ERROR",
+   "2.9"
+  ],
+  [
+   "fairness_perkind_defeated/formal_zicsr_dbg_fair_x0.6_only.json",
+   "zicsr",
+   "yes",
+   "per-kind runs",
+   "6 \u2192 18",
+   12,
+   "FAIL",
+   "11.2"
+  ],
+  [
+   "fairness_perkind_defeated/formal_zicsr_fair_x0.6_only.json",
+   "zicsr",
+   "no",
+   "per-kind runs",
+   "6 \u2192 18",
+   12,
+   "FAIL",
+   "13.5"
+  ],
+  [
+   "fairness_perkind_defeated/formal_zicsr_m_dbg_fair_x0.6_only.json",
+   "zicsr_m",
+   "yes",
+   "per-kind runs",
+   "6 \u2192 50",
+   44,
+   "FAIL",
+   "350.8"
+  ],
+  [
+   "fairness_perkind_defeated/formal_zicsr_m_fair_x0.6_only.json",
+   "zicsr_m",
+   "no",
+   "per-kind runs",
+   "6 \u2192 50",
+   44,
+   "FAIL",
+   "69.3"
+  ],
+  [
+   "fairness_perkind_defeated/formal_zicsr_m_x0.6_only.json",
+   "zicsr_m",
+   "no",
+   "published",
+   "6 \u2192 50",
+   44,
+   "PASS",
+   "26.3"
+  ],
+  [
+   "fairness_perkind_defeated/formal_zicsr_mc_dbg_fair_x0.6_only.json",
+   "zicsr_mc",
+   "yes",
+   "per-kind runs",
+   "6 \u2192 50",
+   44,
+   "FAIL",
+   "705.3"
+  ],
+  [
+   "fairness_perkind_defeated/formal_zicsr_mc_fair_x0.6_only.json",
+   "zicsr_mc",
+   "no",
+   "per-kind runs",
+   "6 \u2192 50",
+   44,
+   "FAIL",
+   "160.3"
+  ],
+  [
+   "fairness_perkind_defeated/formal_zicsr_mc_x0.6_only.json",
+   "zicsr_mc",
+   "no",
+   "published",
+   "6 \u2192 50",
+   44,
+   "PASS",
+   "23.9"
+  ],
+  [
+   "fairness_perkind_defeated/formal_zicsr_x0.6_only.json",
+   "zicsr",
+   "no",
+   "published",
+   "6 \u2192 18",
+   12,
+   "PASS",
+   "6.1"
+  ],
+  [
+   "fairness/formal_zicsr_fair_x0.6_only.json",
+   "zicsr",
+   "no",
+   "one run counter",
+   "6 \u2192 18",
+   12,
+   "FAIL",
+   "9.9"
+  ],
+  [
+   "fairness/formal_zicsr_fair_x0.6_w44_only.json",
+   "zicsr",
+   "no",
+   "one run counter",
+   "6 \u2192 50",
+   44,
+   "PASS",
+   "16.8"
+  ],
+  [
+   "fairness/formal_zicsr_m_fair_x0.6_only.json",
+   "zicsr_m",
+   "no",
+   "one run counter",
+   "6 \u2192 50",
+   44,
+   "PASS",
+   "22.0"
+  ],
+  [
+   "fairness/formal_zicsr_m_x0.6_only.json",
+   "zicsr_m",
+   "no",
+   "published",
+   "6 \u2192 50",
+   44,
+   "PASS",
+   "19.1"
+  ],
+  [
+   "fairness/formal_zicsr_mc_fair_x0.6_only.json",
+   "zicsr_mc",
+   "no",
+   "one run counter",
+   "6 \u2192 50",
+   44,
+   "FAIL",
+   "330.3"
+  ],
+  [
+   "fairness/formal_zicsr_mc_x0.6_only.json",
+   "zicsr_mc",
+   "no",
+   "published",
+   "6 \u2192 50",
+   44,
+   "PASS",
+   "24.1"
+  ],
+  [
+   "fairness/formal_zicsr_x0.6_only.json",
+   "zicsr",
+   "no",
+   "published",
+   "6 \u2192 18",
+   12,
+   "PASS",
+   "5.0"
+  ],
+  [
+   "fairness_window_sweep/formal_zicsr_fair_x0.6_w12_only.json",
+   "zicsr",
+   "no",
+   "one run counter",
+   "6 \u2192 18",
+   12,
+   "FAIL",
+   "8.8"
+  ],
+  [
+   "fairness_window_sweep/formal_zicsr_fair_x0.6_w13_only.json",
+   "zicsr",
+   "no",
+   "one run counter",
+   "6 \u2192 19",
+   13,
+   "PASS",
+   "5.7"
+  ],
+  [
+   "fairness_window_sweep/formal_zicsr_fair_x0.6_w14_only.json",
+   "zicsr",
+   "no",
+   "one run counter",
+   "6 \u2192 20",
+   14,
+   "PASS",
+   "6.1"
+  ],
+  [
+   "fairness_window_sweep/formal_zicsr_fair_x0.6_w16_only.json",
+   "zicsr",
+   "no",
+   "one run counter",
+   "6 \u2192 22",
+   16,
+   "PASS",
+   "6.6"
+  ],
+  [
+   "fairness_window_sweep/formal_zicsr_fair_x0.6_w18_only.json",
+   "zicsr",
+   "no",
+   "one run counter",
+   "6 \u2192 24",
+   18,
+   "PASS",
+   "7.2"
+  ],
+  [
+   "fairness_window_sweep/formal_zicsr_fair_x0.6_w20_only.json",
+   "zicsr",
+   "no",
+   "one run counter",
+   "6 \u2192 26",
+   20,
+   "PASS",
+   "7.9"
+  ],
+  [
+   "fairness_window_sweep/formal_zicsr_fair_x0.6_w22_only.json",
+   "zicsr",
+   "no",
+   "one run counter",
+   "6 \u2192 28",
+   22,
+   "PASS",
+   "8.4"
+  ],
+  [
+   "fairness_window_sweep/formal_zicsr_fair_x0.6_w24_only.json",
+   "zicsr",
+   "no",
+   "one run counter",
+   "6 \u2192 30",
+   24,
+   "PASS",
+   "9.2"
+  ],
+  [
+   "fairness_window_sweep/formal_zicsr_fair_x0.6_w28_only.json",
+   "zicsr",
+   "no",
+   "one run counter",
+   "6 \u2192 34",
+   28,
+   "PASS",
+   "10.9"
+  ],
+  [
+   "fairness_window_sweep/formal_zicsr_fair_x0.6_w32_only.json",
+   "zicsr",
+   "no",
+   "one run counter",
+   "6 \u2192 38",
+   32,
+   "PASS",
+   "12.8"
+  ],
+  [
+   "fairness_irqhold/formal_zicsr_dbg_fair_ih_x0.6_only.json",
+   "zicsr",
+   "yes",
+   "one run counter + held interrupts",
+   "6 \u2192 18",
+   12,
+   "FAIL",
+   "9.9"
+  ],
+  [
+   "fairness_irqhold/formal_zicsr_dbg_fair_ih_x0.6_w13_only.json",
+   "zicsr",
+   "yes",
+   "one run counter + held interrupts",
+   "6 \u2192 19",
+   13,
+   "FAIL",
+   "6.5"
+  ],
+  [
+   "fairness_irqhold/formal_zicsr_fair_ih_x0.6_only.json",
+   "zicsr",
+   "no",
+   "one run counter + held interrupts",
+   "6 \u2192 18",
+   12,
+   "FAIL",
+   "9.1"
+  ],
+  [
+   "fairness_irqhold/formal_zicsr_fair_ih_x0.6_w13_only.json",
+   "zicsr",
+   "no",
+   "one run counter + held interrupts",
+   "6 \u2192 19",
+   13,
+   "PASS",
+   "5.8"
+  ],
+  [
+   "fairness_irqhold/formal_zicsr_m_dbg_fair_ih_x0.6_only.json",
+   "zicsr_m",
+   "yes",
+   "one run counter + held interrupts",
+   "6 \u2192 50",
+   44,
+   "FAIL",
+   "61.8"
+  ],
+  [
+   "fairness_irqhold/formal_zicsr_m_fair_ih_x0.6_only.json",
+   "zicsr_m",
+   "no",
+   "one run counter + held interrupts",
+   "6 \u2192 50",
+   44,
+   "PASS",
+   "27.5"
+  ],
+  [
+   "fairness_irqhold/formal_zicsr_mc_dbg_fair_ih_x0.6_only.json",
+   "zicsr_mc",
+   "yes",
+   "one run counter + held interrupts",
+   "6 \u2192 50",
+   44,
+   "FAIL",
+   "1,006.6"
+  ],
+  [
+   "fairness_irqhold/formal_zicsr_mc_fair_ih_x0.6_only.json",
+   "zicsr_mc",
+   "no",
+   "one run counter + held interrupts",
+   "6 \u2192 50",
+   44,
+   "PASS",
+   "137.3"
+  ]
+ ],
+ "metrics": {
+  "bench": "rv_fft_soc tb_soc, SOC_CORE=v2m_sdram_dbg, clk_cpu 125 MHz, TCK = clk_cpu / 4 (simulated)",
+  "openocd": "xPack 0.12.0-7, riscv-013, remote_bitbang",
+  "base_session_tck_cycles": 4676,
+  "metrics": {
+   "reg": {
+    "n": 200,
+    "session_tck_cycles": 63631,
+    "metric_lines": {
+     "start_pc": "0x0000067c",
+     "done": "1"
+    },
+    "openocd_errors": [],
+    "tck_cycles_per_item": 294.8,
+    "us_per_item_10mhz": 29.48,
+    "us_per_item_30mhz": 9.83
+   },
+   "sba": {
+    "n": 1024,
+    "session_tck_cycles": 54180,
+    "metric_lines": {
+     "start_pc": "0x0000067c",
+     "words_read": "1024",
+     "done": "1"
+    },
+    "openocd_errors": [],
+    "tck_cycles_per_item": 48.3,
+    "us_per_item_10mhz": 4.83,
+    "us_per_item_30mhz": 1.61,
+    "dump_4kb_ms_10mhz": 4.95,
+    "dump_4kb_kib_per_s_10mhz": 808.0
+   },
+   "sbaw": {
+    "n": 256,
+    "session_tck_cycles": 19966,
+    "metric_lines": {
+     "start_pc": "0x0000067c",
+     "readback0": "0x5a000000",
+     "done": "1"
+    },
+    "openocd_errors": [],
+    "tck_cycles_per_item": 59.7,
+    "us_per_item_10mhz": 5.97,
+    "us_per_item_30mhz": 1.99
+   },
+   "halt": {
+    "n": 20,
+    "session_tck_cycles": 47001,
+    "metric_lines": {
+     "start_pc": "0x0000067c",
+     "done": "1"
+    },
+    "openocd_errors": [],
+    "halt_latency_clk_cpu": {
+     "halts": 22,
+     "min": 3,
+     "max": 23,
+     "mean": 4.81
+    }
+   }
+  },
+  "dtmcs_idle_sweep_tb_dm": [
+   "T3 ratio tck 100 ns : clk 5 ns -> final idle 2, busy so far 0",
+   "T3 ratio tck 100 ns : clk 30 ns -> final idle 2, busy so far 0",
+   "T3 ratio tck 50 ns : clk 50 ns -> final idle 5, busy so far 3",
+   "T3 ratio tck 20 ns : clk 60 ns -> final idle 11, busy so far 12",
+   "T3 ratio tck 10 ns : clk 100 ns -> final idle 34, busy so far 44"
+  ]
+ },
+ "fpga": {
+  "v2m_sdram": {
+   "vivado": "2026.1",
+   "part": "xc7k325tffg900-2",
+   "mmcm": "M=10.0 D_CPU=8.0 D_DSP=5",
+   "core": "PRECISE=1 EN_M=1 EN_C=0 EN_DMA=1 COH=0 EN_KF=1 EN_SDRAM=1 SDRAM_DQ=16 GRADE_7E=0",
+   "clk_cpu_period_ns": "8.000",
+   "clk_dsp_period_ns": "5.000",
+   "wns_cpu_ns": "0.125",
+   "wns_dsp_ns": "0.365",
+   "whs_cpu_ns": "0.068",
+   "whs_dsp_ns": "0.053",
+   "wns_all_ns": "0.125",
+   "whs_all_ns": "0.053",
+   "lut": "38837",
+   "ff": "21097",
+   "ramb36": "9",
+   "ramb18": "19",
+   "dsp48": "36",
+   "sdram_out_setup_slack_ns": "2.113",
+   "sdram_out_hold_slack_ns": "0.572",
+   "sdram_in_setup_slack_ns": "1.117",
+   "sdram_in_hold_slack_ns": "1.382",
+   "sdram_iob_ff_packed": "69",
+   "sdram_iob_ff_requested": "69"
+  },
+  "v2m_sdram_dbg": {
+   "vivado": "2026.1",
+   "part": "xc7k325tffg900-2",
+   "mmcm": "M=10.0 D_CPU=8.0 D_DSP=5",
+   "core": "PRECISE=1 EN_M=1 EN_C=0 EN_DMA=1 COH=0 EN_KF=1 EN_SDRAM=1 SDRAM_DQ=16 GRADE_7E=0 EN_DEBUG=1",
+   "clk_cpu_period_ns": "8.000",
+   "clk_dsp_period_ns": "5.000",
+   "wns_cpu_ns": "0.038",
+   "wns_dsp_ns": "0.250",
+   "whs_cpu_ns": "0.066",
+   "whs_dsp_ns": "0.054",
+   "wns_all_ns": "0.038",
+   "whs_all_ns": "0.054",
+   "lut": "40170",
+   "ff": "21732",
+   "ramb36": "9",
+   "ramb18": "19",
+   "dsp48": "36",
+   "clk_tck_period_ns": "33.333",
+   "wns_tck_ns": "1.001",
+   "whs_tck_ns": "0.076",
+   "debug_cells": "2",
+   "sdram_out_setup_slack_ns": "2.116",
+   "sdram_out_hold_slack_ns": "0.572",
+   "sdram_in_setup_slack_ns": "1.114",
+   "sdram_in_hold_slack_ns": "1.385",
+   "sdram_iob_ff_packed": "69",
+   "sdram_iob_ff_requested": "69"
+  }
+ },
+ "cdc_rows": [
+  [
+   "Warning",
+   "clk_dsp_mmcm",
+   "clk_cpu_mmcm",
+   "Safely Timed",
+   "Max Delay Datapath Only",
+   "123",
+   "123",
+   "0",
+   "0"
+  ],
+  [
+   "Warning",
+   "tck",
+   "clk_cpu_mmcm",
+   "No Common Primary Clock",
+   "Max Delay Datapath Only",
+   "189",
+   "189",
+   "0",
+   "0"
+  ],
+  [
+   "Warning",
+   "clk_cpu_mmcm",
+   "clk_dsp_mmcm",
+   "Safely Timed",
+   "Max Delay Datapath Only",
+   "110",
+   "110",
+   "0",
+   "0"
+  ],
+  [
+   "Warning",
+   "clk_cpu_mmcm",
+   "tck",
+   "No Common Primary Clock",
+   "Max Delay Datapath Only",
+   "68",
+   "68",
+   "0",
+   "0"
+  ],
+  [
+   "Info",
+   "input port clock",
+   "clk_cpu_mmcm",
+   "No Common Primary Clock",
+   "False Path",
+   "2",
+   "2",
+   "0",
+   "0"
+  ],
+  [
+   "Info",
+   "sdram_clk_out",
+   "clk_cpu_mmcm",
+   "Safely Timed",
+   "None",
+   "16",
+   "16",
+   "0",
+   "0"
+  ],
+  [
+   "Info",
+   "input port clock",
+   "clk_dsp_mmcm",
+   "No Common Primary Clock",
+   "False Path",
+   "1",
+   "1",
+   "0",
+   "0"
+  ],
+  [
+   "Info",
+   "input port clock",
+   "tck",
+   "No Common Primary Clock",
+   "False Path",
+   "1",
+   "1",
+   "0",
+   "0"
+  ]
+ ],
+ "cdc_waived": [
+  "CDC-1",
+  "238",
+  "CDC-7",
+  "15",
+  "CDC-10",
+  "1",
+  "CDC-13",
+  "32"
+ ],
+ "asic": {
+  "label": "Project 8: rv_debug_top (JTAG debug module)",
+  "synth_area_um2": 26311.4848,
+  "synth_cells": 2551,
+  "synth_s": 2.0,
+  "macros": 0,
+  "macro_bits": 0,
+  "design": "dbg",
+  "top": "rv_debug_top",
+  "openroad": "bazel-nostamp",
+  "liberty": "sky130_fd_sc_hd__tt_025C_1v80.lib",
+  "core_util_target_pct": 40.0,
+  "die_um": "276.48 x 276.48",
+  "die_area_um2": 76438.4,
+  "core_area_um2": 64813.4,
+  "std_cell_area_um2": 27714.1,
+  "std_cells": 2499.0,
+  "sequential_cells": 570.0,
+  "utilization_pct": 42.8,
+  "clk_period_ns": 15.0,
+  "clk_wns_ns": 9.099,
+  "clk_reg2reg_wns_ns": 9.349,
+  "clk_reg2reg_fmax_mhz": 177.0,
+  "clk_reg2reg_startpoint": "_3495_/Q",
+  "clk_reg2reg_endpoint": "_3845_/D",
+  "tck_period_ns": 33.333,
+  "tck_wns_ns": 9.047,
+  "tck_reg2reg_wns_ns": 15.751,
+  "tck_reg2reg_fmax_mhz": 56.9,
+  "tck_reg2reg_startpoint": "_3615_/Q",
+  "tck_reg2reg_endpoint": "_3730_/D",
+  "wns_ns": 9.047,
+  "tns_ns": 0.0,
+  "hold_wns_ns": 0.349,
+  "clock_skew_ns": 0.034,
+  "max_slew_violations": 0.0,
+  "max_cap_violations": 0.0,
+  "route_drc_violations": 0.0,
+  "antenna_violations": 0.0,
+  "time_read_s": 0.436,
+  "time_floorplan_s": 0.068,
+  "time_global_place_s": 4.718,
+  "time_repair_design_s": 0.91,
+  "time_cts_s": 2.954,
+  "time_repair_timing_s": 0.262,
+  "time_global_route_s": 5.822,
+  "time_post_grt_repair_s": 4.832,
+  "time_detailed_route_s": 142.577,
+  "time_save_s": 0.225,
+  "time_extract_s": 0.7,
+  "time_reports_s": 0.882,
+  "time_total_s": 164.386,
+  "antenna_violations_before": 0.0,
+  "power_internal_w": 0.0022848,
+  "power_switching_w": 0.0010222,
+  "power_leakage_w": 1.2108e-08,
+  "power_total_w": 0.0033069
+ }
+}

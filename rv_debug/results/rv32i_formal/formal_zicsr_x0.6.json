@@ -1,0 +1,349 @@
+{
+ "schema": "riscv-formal-v1",
+ "config": "zicsr",
+ "isa": "rv32i",
+ "depths": {
+  "insn": 12,
+  "reg_lo": 9,
+  "reg": 15,
+  "pc_lo": 6,
+  "pc": 18,
+  "live_lo": 6,
+  "live": 18,
+  "uniq_lo": 6,
+  "uniq": 18,
+  "caus_lo": 6,
+  "caus": 18,
+  "cover": 9
+ },
+ "bp_bits": 2,
+ "imem_bits": 5,
+ "framework": "riscv-formal c992aa6",
+ "solver": "boolector (yosys-smtbmc)",
+ "tools": {
+  "yosys": "Yosys 0.68+182 (git sha1 0bf55a858-dirty, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "sby": "SBY v0.68"
+ },
+ "defines": [
+  "RISCV_FORMAL_ALIGNED_MEM",
+  "RISCV_FORMAL_ALTOPS"
+ ],
+ "counts": {
+  "PASS": 43,
+  "FAIL": 1,
+  "ERROR": 0,
+  "TIMEOUT": 0,
+  "UNKNOWN": 0
+ },
+ "wall_s": 3021.3,
+ "checks": [
+  {
+   "check": "causal_ch0",
+   "status": "PASS",
+   "seconds": 20.8,
+   "last_step": 18,
+   "error": null
+  },
+  {
+   "check": "cover",
+   "status": "PASS",
+   "seconds": 2.0,
+   "last_step": null,
+   "error": null
+  },
+  {
+   "check": "insn_add_ch0",
+   "status": "PASS",
+   "seconds": 6.6,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_addi_ch0",
+   "status": "PASS",
+   "seconds": 8.7,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_and_ch0",
+   "status": "PASS",
+   "seconds": 5.4,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_andi_ch0",
+   "status": "PASS",
+   "seconds": 4.3,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_auipc_ch0",
+   "status": "PASS",
+   "seconds": 7.6,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_beq_ch0",
+   "status": "PASS",
+   "seconds": 21.4,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_bge_ch0",
+   "status": "PASS",
+   "seconds": 20.9,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_bgeu_ch0",
+   "status": "PASS",
+   "seconds": 20.8,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_blt_ch0",
+   "status": "PASS",
+   "seconds": 22.3,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_bltu_ch0",
+   "status": "PASS",
+   "seconds": 20.9,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_bne_ch0",
+   "status": "PASS",
+   "seconds": 24.1,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_jal_ch0",
+   "status": "PASS",
+   "seconds": 14.7,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_jalr_ch0",
+   "status": "PASS",
+   "seconds": 11.1,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_lb_ch0",
+   "status": "PASS",
+   "seconds": 11.8,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_lbu_ch0",
+   "status": "PASS",
+   "seconds": 12.4,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_lh_ch0",
+   "status": "PASS",
+   "seconds": 14.8,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_lhu_ch0",
+   "status": "PASS",
+   "seconds": 10.5,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_lui_ch0",
+   "status": "PASS",
+   "seconds": 5.1,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_lw_ch0",
+   "status": "PASS",
+   "seconds": 10.0,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_or_ch0",
+   "status": "PASS",
+   "seconds": 6.5,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_ori_ch0",
+   "status": "PASS",
+   "seconds": 9.6,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_sb_ch0",
+   "status": "PASS",
+   "seconds": 11.6,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_sh_ch0",
+   "status": "PASS",
+   "seconds": 13.8,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_sll_ch0",
+   "status": "PASS",
+   "seconds": 8.4,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_slli_ch0",
+   "status": "PASS",
+   "seconds": 11.0,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_slt_ch0",
+   "status": "PASS",
+   "seconds": 8.3,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_slti_ch0",
+   "status": "PASS",
+   "seconds": 9.9,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_sltiu_ch0",
+   "status": "PASS",
+   "seconds": 8.6,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_sltu_ch0",
+   "status": "PASS",
+   "seconds": 11.1,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_sra_ch0",
+   "status": "PASS",
+   "seconds": 9.2,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_srai_ch0",
+   "status": "PASS",
+   "seconds": 8.6,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_srl_ch0",
+   "status": "PASS",
+   "seconds": 9.9,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_srli_ch0",
+   "status": "PASS",
+   "seconds": 9.4,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_sub_ch0",
+   "status": "PASS",
+   "seconds": 10.0,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_sw_ch0",
+   "status": "PASS",
+   "seconds": 16.9,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_xor_ch0",
+   "status": "PASS",
+   "seconds": 8.7,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "insn_xori_ch0",
+   "status": "PASS",
+   "seconds": 9.9,
+   "last_step": 12,
+   "error": null
+  },
+  {
+   "check": "liveness_ch0",
+   "status": "PASS",
+   "seconds": 3.6,
+   "last_step": 18,
+   "error": null
+  },
+  {
+   "check": "pc_bwd_ch0",
+   "status": "PASS",
+   "seconds": 3.8,
+   "last_step": 18,
+   "error": null
+  },
+  {
+   "check": "pc_fwd_ch0",
+   "status": "FAIL",
+   "seconds": 2867.4,
+   "last_step": 18,
+   "error": "SBY  6:42:30 [pc_fwd_ch0] engine_0: ##   0:47:43  Assert failed in rvfi_testbench: rvfi_pc_fwd_check.sv:41.6-41.69 (_witness_.check_flatten_checker_inst__assert_rvfi_pc_fwd_check_sv_41_58)"
+  },
+  {
+   "check": "reg_ch0",
+   "status": "PASS",
+   "seconds": 26.4,
+   "last_step": 15,
+   "error": null
+  },
+  {
+   "check": "unique_ch0",
+   "status": "PASS",
+   "seconds": 5.2,
+   "last_step": 18,
+   "error": null
+  }
+ ]
+}

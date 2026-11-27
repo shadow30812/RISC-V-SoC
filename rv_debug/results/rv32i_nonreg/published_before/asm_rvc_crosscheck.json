@@ -1,0 +1,477 @@
+{
+ "march": "rv32imc_zicsr",
+ "skipped": [
+  "fence_i"
+ ],
+ "totals": {
+  "programs": 66,
+  "instructions": 20383,
+  "compressed": 8295,
+  "reassembled_from_mnemonics": 20368,
+  "mismatches": 0
+ },
+ "per_test": {
+  "rv32ui-simple": {
+   "instructions": 85,
+   "reassembled": 85,
+   "compressed": 45,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-add": {
+   "instructions": 410,
+   "reassembled": 410,
+   "compressed": 246,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-addi": {
+   "instructions": 258,
+   "reassembled": 258,
+   "compressed": 134,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-and": {
+   "instructions": 403,
+   "reassembled": 403,
+   "compressed": 168,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-andi": {
+   "instructions": 210,
+   "reassembled": 210,
+   "compressed": 102,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-auipc": {
+   "instructions": 122,
+   "reassembled": 122,
+   "compressed": 55,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-beq": {
+   "instructions": 274,
+   "reassembled": 274,
+   "compressed": 166,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-bge": {
+   "instructions": 295,
+   "reassembled": 295,
+   "compressed": 176,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-bgeu": {
+   "instructions": 316,
+   "reassembled": 316,
+   "compressed": 154,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-blt": {
+   "instructions": 274,
+   "reassembled": 274,
+   "compressed": 166,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-bltu": {
+   "instructions": 297,
+   "reassembled": 297,
+   "compressed": 148,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-bne": {
+   "instructions": 274,
+   "reassembled": 274,
+   "compressed": 166,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-jal": {
+   "instructions": 126,
+   "reassembled": 126,
+   "compressed": 62,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-jalr": {
+   "instructions": 162,
+   "reassembled": 162,
+   "compressed": 70,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-lb": {
+   "instructions": 251,
+   "reassembled": 251,
+   "compressed": 120,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-lbu": {
+   "instructions": 264,
+   "reassembled": 264,
+   "compressed": 114,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-lh": {
+   "instructions": 269,
+   "reassembled": 269,
+   "compressed": 124,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-lhu": {
+   "instructions": 273,
+   "reassembled": 273,
+   "compressed": 132,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-lw": {
+   "instructions": 285,
+   "reassembled": 285,
+   "compressed": 124,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-ld_st": {
+   "instructions": 1016,
+   "reassembled": 1016,
+   "compressed": 274,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-lui": {
+   "instructions": 123,
+   "reassembled": 123,
+   "compressed": 56,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-ma_data": {
+   "instructions": 446,
+   "reassembled": 446,
+   "compressed": 94,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-or": {
+   "instructions": 404,
+   "reassembled": 404,
+   "compressed": 170,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-ori": {
+   "instructions": 225,
+   "reassembled": 225,
+   "compressed": 100,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-sb": {
+   "instructions": 381,
+   "reassembled": 381,
+   "compressed": 156,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-sh": {
+   "instructions": 426,
+   "reassembled": 426,
+   "compressed": 182,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-sw": {
+   "instructions": 426,
+   "reassembled": 426,
+   "compressed": 182,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-st_ld": {
+   "instructions": 540,
+   "reassembled": 540,
+   "compressed": 154,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-sll": {
+   "instructions": 442,
+   "reassembled": 442,
+   "compressed": 214,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-slli": {
+   "instructions": 267,
+   "reassembled": 267,
+   "compressed": 120,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-slt": {
+   "instructions": 410,
+   "reassembled": 410,
+   "compressed": 246,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-slti": {
+   "instructions": 261,
+   "reassembled": 261,
+   "compressed": 140,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-sltiu": {
+   "instructions": 261,
+   "reassembled": 261,
+   "compressed": 140,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-sltu": {
+   "instructions": 410,
+   "reassembled": 410,
+   "compressed": 246,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-sra": {
+   "instructions": 453,
+   "reassembled": 453,
+   "compressed": 204,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-srai": {
+   "instructions": 268,
+   "reassembled": 268,
+   "compressed": 122,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-srl": {
+   "instructions": 450,
+   "reassembled": 450,
+   "compressed": 198,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-srli": {
+   "instructions": 264,
+   "reassembled": 264,
+   "compressed": 114,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-sub": {
+   "instructions": 407,
+   "reassembled": 407,
+   "compressed": 240,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-xor": {
+   "instructions": 406,
+   "reassembled": 406,
+   "compressed": 174,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32ui-xori": {
+   "instructions": 226,
+   "reassembled": 226,
+   "compressed": 102,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32um-div": {
+   "instructions": 162,
+   "reassembled": 162,
+   "compressed": 70,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32um-divu": {
+   "instructions": 163,
+   "reassembled": 163,
+   "compressed": 72,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32um-mul": {
+   "instructions": 409,
+   "reassembled": 409,
+   "compressed": 212,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32um-mulh": {
+   "instructions": 414,
+   "reassembled": 414,
+   "compressed": 190,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32um-mulhsu": {
+   "instructions": 412,
+   "reassembled": 412,
+   "compressed": 186,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32um-mulhu": {
+   "instructions": 412,
+   "reassembled": 412,
+   "compressed": 186,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32um-rem": {
+   "instructions": 164,
+   "reassembled": 164,
+   "compressed": 74,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32um-remu": {
+   "instructions": 164,
+   "reassembled": 164,
+   "compressed": 74,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32uc-rvc": {
+   "instructions": 2033,
+   "reassembled": 2032,
+   "compressed": 138,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32mi-breakpoint": {
+   "instructions": 178,
+   "reassembled": 178,
+   "compressed": 73,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32mi-csr": {
+   "instructions": 240,
+   "reassembled": 240,
+   "compressed": 98,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32mi-mcsr": {
+   "instructions": 123,
+   "reassembled": 123,
+   "compressed": 56,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32mi-illegal": {
+   "instructions": 302,
+   "reassembled": 291,
+   "compressed": 45,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32mi-ma_fetch": {
+   "instructions": 220,
+   "reassembled": 219,
+   "compressed": 59,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32mi-ma_addr": {
+   "instructions": 212,
+   "reassembled": 211,
+   "compressed": 45,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32mi-scall": {
+   "instructions": 140,
+   "reassembled": 140,
+   "compressed": 58,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32mi-sbreak": {
+   "instructions": 123,
+   "reassembled": 123,
+   "compressed": 56,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32mi-shamt": {
+   "instructions": 124,
+   "reassembled": 123,
+   "compressed": 59,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32mi-lw-misaligned": {
+   "instructions": 156,
+   "reassembled": 156,
+   "compressed": 58,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32mi-lh-misaligned": {
+   "instructions": 122,
+   "reassembled": 122,
+   "compressed": 55,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32mi-sh-misaligned": {
+   "instructions": 141,
+   "reassembled": 141,
+   "compressed": 61,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32mi-sw-misaligned": {
+   "instructions": 160,
+   "reassembled": 160,
+   "compressed": 67,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32mi-zicntr": {
+   "instructions": 168,
+   "reassembled": 168,
+   "compressed": 83,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32mi-instret_overflow": {
+   "instructions": 124,
+   "reassembled": 124,
+   "compressed": 59,
+   "mismatches": 0,
+   "first_mismatch": null
+  },
+  "rv32mi-pmpaddr": {
+   "instructions": 157,
+   "reassembled": 157,
+   "compressed": 61,
+   "mismatches": 0,
+   "first_mismatch": null
+  }
+ }
+}

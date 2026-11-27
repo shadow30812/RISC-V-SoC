@@ -1,0 +1,439 @@
+SBY 11:09:02 [pc_fwd_ch0] Removing directory '/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/formal/work/zicsr_replay_v21/cores/rv32i/checks/pc_fwd_ch0'.
+SBY 11:09:02 [pc_fwd_ch0] Writing '/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/formal/work/zicsr_replay_v21/cores/rv32i/checks/pc_fwd_ch0/src/defines.sv'.
+SBY 11:09:02 [pc_fwd_ch0] Writing '/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/formal/work/zicsr_replay_v21/cores/rv32i/checks/pc_fwd_ch0/src/pc_fwd_ch0.sv'.
+SBY 11:09:02 [pc_fwd_ch0] Copy '/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/formal/work/zicsr_replay_v21/cores/rv32i/checks/../../../cores/rv32i/../../checks/rvfi_macros.vh' to '/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/formal/work/zicsr_replay_v21/cores/rv32i/checks/pc_fwd_ch0/src/rvfi_macros.vh'.
+SBY 11:09:02 [pc_fwd_ch0] Copy '/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/formal/work/zicsr_replay_v21/cores/rv32i/checks/../../../cores/rv32i/../../checks/rvfi_channel.sv' to '/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/formal/work/zicsr_replay_v21/cores/rv32i/checks/pc_fwd_ch0/src/rvfi_channel.sv'.
+SBY 11:09:02 [pc_fwd_ch0] Copy '/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/formal/work/zicsr_replay_v21/cores/rv32i/checks/../../../cores/rv32i/../../checks/rvfi_testbench.sv' to '/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/formal/work/zicsr_replay_v21/cores/rv32i/checks/pc_fwd_ch0/src/rvfi_testbench.sv'.
+SBY 11:09:02 [pc_fwd_ch0] Copy '/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/formal/work/zicsr_replay_v21/cores/rv32i/checks/../../../cores/rv32i/../../checks/rvfi_pc_fwd_check.sv' to '/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/formal/work/zicsr_replay_v21/cores/rv32i/checks/pc_fwd_ch0/src/rvfi_pc_fwd_check.sv'.
+SBY 11:09:02 [pc_fwd_ch0] engine_0: smtbmc boolector
+SBY 11:09:02 [pc_fwd_ch0] base: starting process "cd pc_fwd_ch0/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Replacing memory \hpm with list of registers. See ../../../../../cores/rv32i/../../cores/rv32i/rtl/csr.v:284
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Replacing memory \val_table with list of registers. See ../../../../../cores/rv32i/../../cores/rv32i/rtl/fetch.v:231
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [63] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [62] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [61] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [60] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [59] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [58] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [57] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [56] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [55] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [54] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [53] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [52] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [51] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [50] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [49] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [48] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [47] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [46] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [45] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [44] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [43] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [42] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [41] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [40] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [39] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [38] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [37] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [36] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [35] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [34] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [33] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [32] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [31] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [30] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [29] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [28] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [27] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [26] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [25] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [24] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [23] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [22] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [21] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [20] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [19] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [18] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [17] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [16] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [15] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [14] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [13] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [12] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [11] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [10] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [9] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [8] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [7] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [6] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [5] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [4] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [3] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [2] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [1] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [0] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [63] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [62] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [61] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [60] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [59] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [58] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [57] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [56] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [55] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [54] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [53] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [52] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [51] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [50] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [49] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [48] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [47] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [46] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [45] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [44] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [43] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [42] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [41] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [40] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [39] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [38] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [37] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [36] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [35] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [34] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [33] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [32] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [31] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [30] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [29] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [28] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [27] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [26] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [25] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [24] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [23] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [22] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [21] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [20] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [19] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [18] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [17] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [16] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [15] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [14] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [13] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [12] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [11] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [10] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [9] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [8] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [7] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [6] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [5] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [4] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [3] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [2] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [1] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [0] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [63] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [62] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [61] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [60] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [59] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [58] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [57] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [56] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [55] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [54] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [53] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [52] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [51] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [50] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [49] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [48] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [47] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [46] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [45] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [44] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [43] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [42] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [41] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [40] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [39] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [38] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [37] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [36] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [35] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [34] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [33] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [32] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [31] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [30] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [29] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [28] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [27] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [26] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [25] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [24] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [23] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [22] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [21] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [20] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [19] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [18] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [17] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [16] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [15] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [14] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [13] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [12] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [11] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [10] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [9] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [8] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [7] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [6] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [5] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [4] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [3] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [2] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [1] is used but has no driver.
+SBY 11:09:02 [pc_fwd_ch0] base: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [0] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] base: finished (returncode=0)
+SBY 11:09:03 [pc_fwd_ch0] prep: starting process "cd pc_fwd_ch0/model; yosys -ql design_prep.log design_prep.ys"
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [63] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [62] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [61] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [60] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [59] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [58] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [57] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [56] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [55] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [54] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [53] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [52] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [51] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [50] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [49] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [48] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [47] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [46] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [45] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [44] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [43] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [42] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [41] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [40] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [39] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [38] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [37] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [36] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [35] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [34] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [33] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [32] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [31] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [30] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [29] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [28] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [27] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [26] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [25] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [24] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [23] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [22] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [21] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [20] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [19] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [18] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [17] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [16] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [15] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [14] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [13] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [12] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [11] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [10] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [9] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [8] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [7] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [6] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [5] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [4] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [3] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [2] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [1] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[0] [0] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [63] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [62] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [61] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [60] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [59] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [58] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [57] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [56] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [55] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [54] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [53] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [52] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [51] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [50] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [49] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [48] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [47] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [46] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [45] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [44] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [43] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [42] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [41] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [40] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [39] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [38] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [37] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [36] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [35] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [34] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [33] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [32] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [31] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [30] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [29] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [28] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [27] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [26] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [25] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [24] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [23] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [22] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [21] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [20] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [19] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [18] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [17] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [16] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [15] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [14] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [13] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [12] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [11] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [10] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [9] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [8] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [7] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [6] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [5] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [4] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [3] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [2] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [1] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[1] [0] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [63] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [62] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [61] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [60] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [59] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [58] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [57] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [56] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [55] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [54] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [53] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [52] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [51] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [50] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [49] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [48] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [47] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [46] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [45] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [44] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [43] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [42] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [41] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [40] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [39] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [38] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [37] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [36] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [35] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [34] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [33] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [32] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [31] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [30] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [29] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [28] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [27] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [26] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [25] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [24] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [23] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [22] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [21] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [20] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [19] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [18] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [17] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [16] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [15] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [14] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [13] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [12] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [11] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [10] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [9] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [8] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [7] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [6] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [5] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [4] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [3] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [2] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [1] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: Warning: Wire rvfi_testbench.\wrapper.uut.g_csr.u_csr.hpm[2] [0] is used but has no driver.
+SBY 11:09:03 [pc_fwd_ch0] prep: finished (returncode=0)
+SBY 11:09:03 [pc_fwd_ch0] smt2: starting process "cd pc_fwd_ch0/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 11:09:03 [pc_fwd_ch0] smt2: finished (returncode=0)
+SBY 11:09:03 [pc_fwd_ch0] engine_0: starting process "cd pc_fwd_ch0; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 18:19  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 11:09:03 [pc_fwd_ch0] engine_0: ##   0:00:00  Solver: boolector
+SBY 11:09:03 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 0..
+SBY 11:09:03 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 1..
+SBY 11:09:03 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 2..
+SBY 11:09:03 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 3..
+SBY 11:09:03 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 4..
+SBY 11:09:03 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 5..
+SBY 11:09:03 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 6..
+SBY 11:09:03 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 7..
+SBY 11:09:03 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 8..
+SBY 11:09:04 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 9..
+SBY 11:09:04 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 10..
+SBY 11:09:04 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 11..
+SBY 11:09:04 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 12..
+SBY 11:09:04 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 13..
+SBY 11:09:04 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 14..
+SBY 11:09:04 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 15..
+SBY 11:09:04 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 16..
+SBY 11:09:04 [pc_fwd_ch0] engine_0: ##   0:00:00  Skipping step 17..
+SBY 11:09:04 [pc_fwd_ch0] engine_0: ##   0:00:00  Checking assumptions in step 18..
+SBY 11:09:08 [pc_fwd_ch0] engine_0: ##   0:00:05  Checking assertions in step 18..
+SBY 11:09:18 [pc_fwd_ch0] engine_0: ##   0:00:14  BMC failed!
+SBY 11:09:18 [pc_fwd_ch0] engine_0: ##   0:00:14  Value for anyconst rvfi_testbench.insn_order (rvfi_pc_fwd_check.sv:19.24-19.34): 7
+SBY 11:09:18 [pc_fwd_ch0] engine_0: ##   0:00:14  Value for anyconst rvfi_testbench.imem_rom (../../../../../cores/rv32i/../../cores/rv32i/wrapper.sv:56.46-56.54): 133642485388929569566817612489064701375406568369254787315408895600285728860863285078923714008631845137366768699884905787790293192768667677102185647087724932106857009840570682982457914682736969644129510294811126671307799905213764745486991106565644162981984259909505964358841723613843788114676878780489815705699
+SBY 11:09:18 [pc_fwd_ch0] engine_0: ##   0:00:14  Assert failed in rvfi_testbench: rvfi_pc_fwd_check.sv:41.6-41.69 (_witness_.check_flatten_checker_inst__assert_rvfi_pc_fwd_check_sv_41_59)
+SBY 11:09:18 [pc_fwd_ch0] engine_0: ##   0:00:14  Writing trace to VCD file: engine_0/trace.vcd
+SBY 11:09:19 [pc_fwd_ch0] engine_0: ##   0:00:15  Writing trace to Verilog testbench: engine_0/trace_tb.v
+SBY 11:09:19 [pc_fwd_ch0] engine_0: ##   0:00:15  Writing trace to constraints file: engine_0/trace.smtc
+SBY 11:09:19 [pc_fwd_ch0] engine_0: ##   0:00:15  Writing trace to Yosys witness file: engine_0/trace.yw
+SBY 11:09:19 [pc_fwd_ch0] engine_0: ##   0:00:16  Status: failed
+SBY 11:09:19 [pc_fwd_ch0] engine_0: finished (returncode=1)
+SBY 11:09:19 [pc_fwd_ch0] engine_0: Status returned by engine: FAIL
+SBY 11:09:19 [pc_fwd_ch0] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:17 (17)
+SBY 11:09:19 [pc_fwd_ch0] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:17 (17)
+SBY 11:09:19 [pc_fwd_ch0] summary: engine_0 (smtbmc boolector) returned FAIL
+SBY 11:09:19 [pc_fwd_ch0] summary: counterexample trace: pc_fwd_ch0/engine_0/trace.vcd
+SBY 11:09:19 [pc_fwd_ch0] summary:   failed assertion rvfi_testbench._witness_.check_flatten_checker_inst__assert_rvfi_pc_fwd_check_sv_41_59 at rvfi_pc_fwd_check.sv:41.6-41.69 step 18
+SBY 11:09:19 [pc_fwd_ch0] DONE (FAIL, rc=0)

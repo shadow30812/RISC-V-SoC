@@ -1,0 +1,62 @@
+_start () at /mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/sw/crt0.S:22
+22	        la      gp, __global_pointer$
+connected, pc=0
+Breakpoint 1 at 0x48c: file /mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/sw/lib/fft_drv.c, line 18.
+
+Breakpoint 1, fft_push_frame (x=0x10888 <vec_stim>, n=256) at /mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/sw/lib/fft_drv.c:18
+18	  uint32_t t0 = TIMER_CYCLE_LO;
+CHECK PASS gdb_break_function
+#0  fft_push_frame (x=0x10888 <vec_stim>, n=256) at /mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/sw/lib/fft_drv.c:18
+#1  0x00000630 in main () at /mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/sw/tests/gen/../fft_test_body.h:32
+a0             0x10888	67720
+a1             0x100	256
+sp             0x13fd0	0x13fd0
+ra             0x630	0x630 <main+168>
+[rvsoc.cpu] Found 2 triggers
+main () at /mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/sw/tests/gen/../fft_test_body.h:33
+33	    uint32_t st = fft_pop_frame(y, VEC_N);
+CHECK PASS gdb_finish_returns_to_caller
+0x00000634	33	    uint32_t st = fft_pop_frame(y, VEC_N);
+0x00000638	33	    uint32_t st = fft_pop_frame(y, VEC_N);
+fft_pop_frame (y=y@entry=0x110ac <y>, n=n@entry=256) at /mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/sw/lib/fft_drv.c:25
+25	  uint32_t t0 = TIMER_CYCLE_LO;
+CHECK PASS gdb_stepi
+=> 0x4ec <fft_pop_frame>:	lui	a5,0x80040
+   0x4f0 <fft_pop_frame+4>:	lw	a2,0(a5)
+   0x4f4 <fft_pop_frame+8>:	beqz	a1,0x514 <fft_pop_frame+40>
+26	  for (uint32_t i = 0; i < n; i++) y[i] = RX_DATA;
+Line 26 of "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/sw/lib/fft_drv.c" starts at address 0x4f4 <fft_pop_frame+8> and ends at 0x514 <fft_pop_frame+40>.
+Hardware watchpoint 2: fft_push_cycles
+
+Hardware watchpoint 2: fft_push_cycles
+
+Old value = 3647
+New value = 3645
+0x000004e8 in fft_push_frame (x=<optimized out>, n=<optimized out>) at /mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/sw/lib/fft_drv.c:22
+22	}
+CHECK PASS gdb_hw_watchpoint value 3647 -> 3645
+Hardware assisted breakpoint 3 at 0x4ec: file /mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/sw/lib/fft_drv.c, line 25.
+
+Breakpoint 3, fft_pop_frame (y=y@entry=0x110ac <y>, n=n@entry=256) at /mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/sw/lib/fft_drv.c:25
+25	  uint32_t t0 = TIMER_CYCLE_LO;
+CHECK PASS gdb_hbreak
+CHECK PASS gdb_register_write
+CHECK PASS gdb_memory_write
+JTAG tap: rvsoc.cpu tap/device found: 0x10008001 (mfg: 0x000 (<invalid>), part: 0x0008, ver: 0x1)
+CHECK PASS gdb_reset_halt_at_0
+Loading section .text, size 0xb90 lma 0x0
+Loading section .data, size 0x10a4 lma 0x10000
+Start address 0x00000000, load size 7220
+Transfer rate: 2 KB/sec, 3610 bytes/write.
+Section .text, range 0x0 -- 0xb90: matched.
+Section .data, range 0x10000 -- 0x110a4: matched.
+CHECK PASS gdb_load_restored_text
+Breakpoint 4 at 0x74: file /mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/sw/crt0.S, line 49.
+
+Breakpoint 4, _exit () at /mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/sw/crt0.S:49
+49	5:      j       5b
+CHECK PASS gdb_reloaded_program_reaches_exit
+shutdown command invoked
+/mnt/Windows/Well/Projects/EE Core/tmp/rv_debug/openocd/gdb_session.gdb:103: Error in sourced command file:
+Protocol error with Rcmd: 06.
+Remote connection closed

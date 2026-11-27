@@ -1,0 +1,47 @@
+{
+ "schema": "rtl-regression-summary-v1",
+ "project": "rv32i",
+ "suite": "riscv_tests_zicsr",
+ "config": "zicsr",
+ "environment": "env_p (machine mode)",
+ "wall_s": 7.0,
+ "source": {
+  "repo": "https://github.com/riscv-software-src/riscv-tests",
+  "commit": ""
+ },
+ "tools": {
+  "iverilog": "Icarus Verilog version 13.0 (stable) (v13_0)",
+  "gcc": "riscv-none-elf-gcc (xPack GNU RISC-V Embedded GCC x86_64) 15.2.0",
+  "python": "3.12.15"
+ },
+ "tests": 54,
+ "tests_passed": 54,
+ "per_suite": {
+  "rv32ui": {
+   "tests": 40,
+   "passed": 40
+  },
+  "rv32mi": {
+   "tests": 14,
+   "passed": 14
+  }
+ },
+ "out_of_scope": {
+  "rv32ui-fence_i": "Zifencei (and stores cannot reach the instruction RAM of this Harvard core)",
+  "rv32ui-ma_data": "misaligned data access: traps (cause 4 / 6), and this test has no trap handler",
+  "rv32mi-breakpoint": "debug triggers (tselect / tdata) are not implemented",
+  "rv32mi-pmpaddr": "PMP is not implemented"
+ },
+ "totals": {
+  "runs": 324,
+  "pass": 324,
+  "fail": 0,
+  "instret": 97752,
+  "trace_mismatches": 0,
+  "trap_events": 1440,
+  "asm_words_checked": 15092,
+  "asm_words_total": 15103,
+  "asm_mismatches": 0
+ },
+ "failed_runs": []
+}

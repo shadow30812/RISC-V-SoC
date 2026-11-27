@@ -1,0 +1,80 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv32i",
+ "bench": "tb_core",
+ "test": "random",
+ "seed": 2113,
+ "config": {
+  "mmio_mode": "wait3",
+  "mmio_wait": 3,
+  "ram_addr_width": 12,
+  "core": "rv32im"
+ },
+ "counts": {
+  "instret": 369,
+  "branches": 48,
+  "mispredicts": 33,
+  "target_mispredicts": 0,
+  "checks": 1,
+  "halt_assertions": 0,
+  "mmio_reads": 3,
+  "mmio_writes": 6,
+  "mmio_wait_cycles": 27,
+  "mmio_back_to_back": 0,
+  "mismatches": 0,
+  "assert_failures": 0,
+  "check_failures": 0,
+  "traps": 0,
+  "interrupts": 0,
+  "irq_raised": 0,
+  "mmio_errors": 0,
+  "trace_reg_events": 291,
+  "trace_store_events": 35,
+  "trace_trap_events": 0,
+  "trace_nondet_values": 0,
+  "trace_mismatches": 0,
+  "iss_instret": 369
+ },
+ "cycle_causes": {
+  "icache": 1021,
+  "dcache": 156,
+  "mmio": 27,
+  "hazard": 1,
+  "mispredict": 33,
+  "div": 93,
+  "trap": 0,
+  "wfi": 0,
+  "other": 23
+ },
+ "timing": {
+  "cycles": 1723
+ },
+ "halt": {
+  "halted": 1,
+  "cause": 11,
+  "pc": 1684,
+  "tohost": 0
+ },
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "rand_rv32im_2113_wait3",
+ "wall_s": 0.103,
+ "returncode": 0,
+ "iss": {
+  "halt_cause": 11,
+  "tohost": null,
+  "console": "",
+  "traps": 0,
+  "interrupts": 0
+ },
+ "mix": {
+  "divu": 3,
+  "div": 3,
+  "remu": 3,
+  "mul": 4,
+  "mulhsu": 6,
+  "mulhu": 2,
+  "rem": 1,
+  "mulh": 4
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "schema": "riscv-formal-v1",
+ "config": "zicsr",
+ "isa": "rv32i",
+ "depths": {
+  "insn": 8,
+  "reg_lo": 6,
+  "reg": 10,
+  "pc_lo": 4,
+  "pc": 12,
+  "live_lo": 4,
+  "live": 12,
+  "uniq_lo": 4,
+  "uniq": 12,
+  "caus_lo": 4,
+  "caus": 12,
+  "cover": 6
+ },
+ "bp_bits": 2,
+ "imem_bits": 5,
+ "framework": "riscv-formal c992aa6",
+ "solver": "boolector (yosys-smtbmc)",
+ "tools": {
+  "yosys": "Yosys 0.68+182 (git sha1 0bf55a858-dirty, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "sby": "SBY v0.68"
+ },
+ "defines": [
+  "RISCV_FORMAL_ALIGNED_MEM",
+  "RISCV_FORMAL_ALTOPS"
+ ],
+ "counts": {
+  "PASS": 1,
+  "FAIL": 0,
+  "ERROR": 0,
+  "TIMEOUT": 0,
+  "UNKNOWN": 0
+ },
+ "wall_s": 44.0,
+ "checks": [
+  {
+   "check": "pc_fwd_ch0",
+   "status": "PASS",
+   "seconds": 43.7,
+   "last_step": 12,
+   "error": null
+  }
+ ]
+}

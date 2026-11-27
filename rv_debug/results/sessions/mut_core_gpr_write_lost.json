@@ -1,0 +1,43 @@
+{
+ "name": "mut_core_gpr_write_lost",
+ "fw": "tests/gen/fft_impulse_n256",
+ "core": "v2m_sdram_dbg",
+ "checks_pass": 13,
+ "checks_fail": 1,
+ "checks": [
+  "PASS misa = 0x40001100",
+  "PASS halt_cause = 3",
+  "PASS imem_text0 = 0x12197",
+  "PASS dmem_data0 = 0x33323130",
+  "PASS fft_version_mmio = 0x46010000",
+  "FAIL gpr_write = 0x00000000 (want 0x5a5aa5a5)",
+  "PASS dmem_write = 0xc0ffee11",
+  "PASS hw_bp_pc = 0x0000048c",
+  "PASS hw_bp_cause = 2",
+  "PASS step_cause = 4",
+  "PASS step_moved = 1",
+  "PASS sw_bp_pc = 0x000004ec",
+  "PASS sw_bp_cause = 1",
+  "PASS sw_bp_restored = 0x800407b7"
+ ],
+ "bench_result": "PASS",
+ "rbb_commands": 822365,
+ "tck_cycles": 284110,
+ "halt_latency_clk": {
+  "halts": 2,
+  "min": 7,
+  "max": 8,
+  "mean": 7.5
+ },
+ "metrics": {},
+ "gdb_returncode": null,
+ "openocd_errors": [],
+ "wall_s": 22.3,
+ "symbols": {
+  "EXP_TEXT0": "0x12197",
+  "EXP_DATA0": "0x33323130",
+  "BP_HW": "0x48c",
+  "BP_SW": "0x4ec",
+  "EXP_SW_WORD": "0x800407b7"
+ }
+}

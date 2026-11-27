@@ -1,0 +1,62 @@
+{
+ "schema": "rtl-regression-summary-v1",
+ "project": "rv_debug",
+ "suite": "debug_lockstep_zicsr_mc",
+ "config": "zicsr_mc",
+ "seeds": [
+  8000,
+  8007
+ ],
+ "gap": 200,
+ "irqsync": true,
+ "wall_s": 1.1,
+ "totals": {
+  "instret": 4310,
+  "debug_halts": 12,
+  "debug_steps": 0,
+  "debug_state_mismatches": 0,
+  "debug_irq_collisions": 38,
+  "trace_reg_events": 3169,
+  "trace_store_events": 405,
+  "trace_trap_events": 97,
+  "trace_mismatches": 0,
+  "interrupts": 17,
+  "runs": 8,
+  "pass": 0,
+  "fail": 8
+ },
+ "failed_runs": [
+  {
+   "run_id": "dbg_zicsr_mc_8000_wait3",
+   "failure": "[FAIL] debug: single step did not halt (440 instructions retired since the step)"
+  },
+  {
+   "run_id": "dbg_zicsr_mc_8001_wait0",
+   "failure": "[FAIL] debug: single step did not halt (543 instructions retired since the step)"
+  },
+  {
+   "run_id": "dbg_zicsr_mc_8002_wait1",
+   "failure": "[FAIL] debug: single step did not halt (560 instructions retired since the step)"
+  },
+  {
+   "run_id": "dbg_zicsr_mc_8003_rand4_s8003",
+   "failure": "[FAIL] debug: single step did not halt (521 instructions retired since the step)"
+  },
+  {
+   "run_id": "dbg_zicsr_mc_8004_wait3",
+   "failure": "[FAIL] debug: single step did not halt (445 instructions retired since the step)"
+  },
+  {
+   "run_id": "dbg_zicsr_mc_8005_wait3",
+   "failure": "[FAIL] debug: single step did not halt (533 instructions retired since the step)"
+  },
+  {
+   "run_id": "dbg_zicsr_mc_8006_wait1",
+   "failure": "[FAIL] debug: single step did not halt (315 instructions retired since the step)"
+  },
+  {
+   "run_id": "dbg_zicsr_mc_8007_wait3",
+   "failure": "[FAIL] debug: single step did not halt (348 instructions retired since the step)"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "suite": "riscv-tests/debug gdbserver.py",
+ "target": "rvsoc32 (rv_fft_soc v2.3, SOC_CORE=v2m_sdram_dbg)",
+ "openocd": "xPack 0.12.0-7",
+ "gdb": "xPack riscv-none-elf-gdb 16.3",
+ "counts": {
+  "pass": 1
+ },
+ "tests": {
+  "SimpleS0Test": "pass"
+ },
+ "wall_s": 7.4,
+ "returncode": 0
+}

@@ -1,0 +1,19 @@
+{
+ "mutants": 1,
+ "detected": 0,
+ "missed": [
+  "core_irq_over_halt"
+ ],
+ "errors": [],
+ "results": [
+  {
+   "mutant": "core_irq_over_halt",
+   "file": "core:decode.v",
+   "breaks": "an interrupt tag overrides a debug tag",
+   "check": "lockstep",
+   "detected": false,
+   "by": "debug_lockstep zicsr_mc: 8/8 passed, 4702 instructions, 51 halts, 80 steps, 0 state mismatches, 0 trace mismatches, 115 interrupts, 139 halt/interrupt collisions",
+   "wall_s": 1.3
+  }
+ ]
+}

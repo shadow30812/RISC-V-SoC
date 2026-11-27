@@ -1,0 +1,22 @@
+DETECTED tap_ex2dr_to_pause           unit     [FAIL] T1 tap state step 21: got 0x6 want 0x4 (t=3300000)
+DETECTED tap_ir_capture               unit     [FAIL] T2 IR capture: got 0x0 want 0x1 (t=441800000)
+DETECTED dtm_no_sticky_busy           unit     [FAIL] T4 busy seen by a NOP scan is sticky: got 0x0 want 0x3 (t=7326250000)
+DETECTED dtm_no_discard               unit     [FAIL] T5 dmihardreset: next read gets its own answer: got 0xaaaaaaaa want 0x55555554 (t=7342330000)
+DETECTED dtm_dmireset_ignored         unit     [FAIL] watchdog
+DETECTED dm_no_resumeack              unit     [FAIL] T6 resumed, resumeack: got 0xc want 0x3c (t=7446300000)
+DETECTED dm_haltreq_beats_resume      unit     [FAIL] T6 haltreq wins over resumereq (resumereq ignored, resumeack kept): got 0x3 want 0xf (t=7465500000)
+DETECTED dm_busy_not_set              unit     [FAIL] T7 data0 write while busy: cmderr 1: got 0x0 want 0x1 (t=7996320000)
+DETECTED dm_cmderr_2_for_missing      unit     [FAIL] T7 missing CSR: cmderr 3 (not 2): got 0x2 want 0x3 (t=7945500000)
+DETECTED dm_autoinc_by_2              unit     [FAIL] T8 autoincrement: got 0x10240 want 0x10220 (t=8463940000)
+DETECTED dm_no_busyerror              unit     [FAIL] T8 read of sbdata0 while busy: sbbusyerror: got 0x1 want 0x3 (t=9481540000)
+DETECTED sba_byte_lane                unit     [FAIL] T8 byte read zero-extended: got 0x11 want 0xcd (t=8291140000)
+DETECTED sba_decerr_as_7              unit     [FAIL] T8 DECERR: sberror 2: got 0x7 want 0x2 (t=9193540000)
+DETECTED core_dpc_plus4               lockstep FAIL dbg_zicsr_mc_8000_wait3: ISS: RTL took interrupt 0x8000000b at pc 0xa8, ISS is at pc 0xa4
+MISSED   core_step_never_halts        lockstep debug_lockstep zicsr_mc: 8/8 passed, 4286 instructions, 11 halts, 0 steps, 0 state mismatches, 0 trace mismatches, 11 interrupts
+DETECTED core_counters_run_halted     lockstep FAIL dbg_zicsr_mc_8000_wait3: [FAIL] debug: mcycle counted in debug mode (0x000000a9 -> 0x0000010f)
+MISSED   core_irq_over_halt           lockstep debug_lockstep zicsr_mc: 8/8 passed, 4762 instructions, 103 halts, 151 steps, 0 state mismatches, 0 trace mismatches, 130 interrupts
+DETECTED core_gpr_write_lost          soc      FAIL gpr_write = 0x00000000 (want 0x5a5aa5a5)
+DETECTED core_no_icache_flush         soc      bench FAIL, 14 checks pass
+DETECTED core_trigger_wrong_pc        soc      FAIL hw_bp_pc = 0x00000490 (want 0x48c)
+DETECTED core_ebreakm_ignored         soc      bench FAIL, 11 checks pass
+mutation: 19/21 detected, missed ['core_step_never_halts', 'core_irq_over_halt'], errors []

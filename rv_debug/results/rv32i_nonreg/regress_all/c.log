@@ -1,0 +1,28 @@
+=== c_tests rv32i
+PASS  c-crc32     6 modes,  59202 instr,  66045 cycles, IPC 0.896 (wait0), branches 8831 / 813 mp, code 1212 B, data+bss 1576 B, asm.py 303/303 words 0 diff, console 'crc32: acd45bed\n'
+PASS  c-fft256    6 modes, 571615 instr, 785745 cycles, IPC 0.727 (wait0), branches 178215 / 27763 mp, code 1672 B, data+bss 3656 B, asm.py 418/418 words 0 diff, console 'fft256: PASS\n'
+PASS  c-selftest  6 modes,  17631 instr,  56883 cycles, IPC 0.310 (wait0), branches 2448 / 524 mp, code 3024 B, data+bss 124 B, asm.py 756/756 words 0 diff, console 'selftest: PASS\n'
+c_tests: 3/3 programs, 18/18 runs passed, 0 trace mismatches
+=== c_tests rv32im
+PASS  c-crc32     6 modes,  59202 instr,  66051 cycles, IPC 0.896 (wait0), branches 8831 / 813 mp, code 980 B, data+bss 1576 B, asm.py 245/245 words 0 diff, console 'crc32: acd45bed\n'
+PASS  c-fft256    6 modes,  69576 instr, 104204 cycles, IPC 0.668 (wait0), branches 6939 / 668 mp, code 1204 B, data+bss 3656 B, asm.py 301/301 words 0 diff, console 'fft256: PASS\n'
+PASS  c-selftest  6 modes,  16740 instr,  55808 cycles, IPC 0.300 (wait0), branches 2045 / 452 mp, code 2704 B, data+bss 124 B, asm.py 676/676 words 0 diff, console 'selftest: PASS\n'
+c_tests_rv32im: 3/3 programs, 18/18 runs passed, 0 trace mismatches
+=== c_tests zicsr
+PASS  c-crc32     6 modes,  59206 instr,  66060 cycles, IPC 0.896 (wait0), branches 8831 / 813 mp, code 1408 B, data+bss 1576 B, asm.py 352/352 words 0 diff, console 'crc32: acd45bed\n'
+PASS  c-fft256    6 modes, 571619 instr, 785757 cycles, IPC 0.727 (wait0), branches 178215 / 27763 mp, code 1868 B, data+bss 3656 B, asm.py 467/467 words 0 diff, console 'fft256: PASS\n'
+PASS  c-irqtest   6 modes,  39918 instr,  59463 cycles, IPC 0.671 (wait0), branches 5742 / 555 mp, code 1904 B, data+bss 316 B, asm.py 474/476 words 0 diff, console 'irqtest: PASS\n'
+PASS  c-selftest  6 modes,  17635 instr,  56898 cycles, IPC 0.310 (wait0), branches 2448 / 524 mp, code 3220 B, data+bss 124 B, asm.py 805/805 words 0 diff, console 'selftest: PASS\n'
+c_tests_zicsr: 4/4 programs, 24/24 runs passed, 0 trace mismatches
+=== c_tests zicsr_m
+PASS  c-crc32     6 modes,  59206 instr,  66063 cycles, IPC 0.896 (wait0), branches 8831 / 813 mp, code 1176 B, data+bss 1576 B, asm.py 294/294 words 0 diff, console 'crc32: acd45bed\n'
+PASS  c-fft256    6 modes,  69580 instr, 104216 cycles, IPC 0.668 (wait0), branches 6939 / 668 mp, code 1400 B, data+bss 3656 B, asm.py 350/350 words 0 diff, console 'fft256: PASS\n'
+PASS  c-irqtest   6 modes,  40064 instr,  59983 cycles, IPC 0.668 (wait0), branches 5756 / 555 mp, code 1672 B, data+bss 316 B, asm.py 416/418 words 0 diff, console 'irqtest: PASS\n'
+PASS  c-selftest  6 modes,  16744 instr,  55817 cycles, IPC 0.300 (wait0), branches 2045 / 452 mp, code 2900 B, data+bss 124 B, asm.py 725/725 words 0 diff, console 'selftest: PASS\n'
+c_tests_zicsr_m: 4/4 programs, 24/24 runs passed, 0 trace mismatches
+=== c_tests zicsr_mc
+PASS  c-crc32     6 modes,  59206 instr,  72009 cycles, IPC 0.822 (wait0), branches 8831 / 813 mp, code 816 B, data+bss 1576 B, asm.py 296/296 words 0 diff, console 'crc32: acd45bed\n'
+PASS  c-fft256    6 modes,  69580 instr, 108202 cycles, IPC 0.643 (wait0), branches 6939 / 668 mp, code 974 B, data+bss 3656 B, asm.py 352/352 words 0 diff, console 'fft256: PASS\n'
+PASS  c-irqtest   6 modes,  38310 instr,  45855 cycles, IPC 0.835 (wait0), branches 5587 / 556 mp, code 1214 B, data+bss 316 B, asm.py 418/420 words 0 diff, console 'irqtest: PASS\n'
+PASS  c-selftest  6 modes,  16744 instr,  31237 cycles, IPC 0.536 (wait0), branches 2045 / 454 mp, code 1924 B, data+bss 124 B, asm.py 727/727 words 0 diff, console 'selftest: PASS\n'
+c_tests_zicsr_mc: 4/4 programs, 24/24 runs passed, 0 trace mismatches

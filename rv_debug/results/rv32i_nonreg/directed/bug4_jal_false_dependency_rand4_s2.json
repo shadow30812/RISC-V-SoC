@@ -1,0 +1,41 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv32i",
+ "bench": "tb_core",
+ "test": "bug4_jal_false_dependency",
+ "seed": 2,
+ "config": {
+  "mmio_mode": "rand4",
+  "mmio_rand": 4,
+  "ram_addr_width": 12
+ },
+ "counts": {
+  "instret": 7,
+  "branches": 3,
+  "mispredicts": 3,
+  "target_mispredicts": 0,
+  "checks": 5,
+  "halt_assertions": 0,
+  "mmio_reads": 0,
+  "mmio_writes": 0,
+  "mmio_wait_cycles": 0,
+  "mmio_back_to_back": 0,
+  "mismatches": 0,
+  "assert_failures": 0,
+  "check_failures": 0
+ },
+ "timing": {
+  "cycles": 62
+ },
+ "halt": {
+  "halted": 0,
+  "cause": 0,
+  "pc": 0,
+  "tohost": 0
+ },
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "bug4_jal_false_dependency_rand4_s2",
+ "wall_s": 0.019,
+ "returncode": 0
+}

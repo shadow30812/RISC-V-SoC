@@ -1,0 +1,5 @@
+WARNING: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:153: $readmemh(/mnt/Windows/Well/Projects/EE Core/tmp/rv_debug/build/rv32i_nonreg/illegal_slli_alt.hex): Not enough words in the file for the requested range [0:4095].
+[ASSERT] t=135000: illegal instruction 0x40109093 at PC 0x00000004, hart halted
+STATS cycles=36 instret=1 branches=0 mispredicts=0 target_mispredicts=0 halted=1 cause=2 halt_pc=0x00000004 tohost=0x00000000 mmio_reads=0 mmio_writes=0 mmio_wait_cycles=0 mmio_b2b=0 checks=4 traps=0 interrupts=0 irq_raised=0 mmio_errors=0 c_icache=12 c_dcache=0 c_mmio=0 c_hazard=0 c_mispredict=0 c_div=0 c_trap=0 c_wfi=0 c_other=23
+RESULT: PASS
+/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:652: $finish called at 385000 (1ps)

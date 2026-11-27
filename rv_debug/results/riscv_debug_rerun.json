@@ -1,0 +1,16 @@
+{
+ "suite": "riscv-tests/debug gdbserver.py",
+ "target": "rvsoc32 (rv_fft_soc v2.3, SOC_CORE=v2m_sdram_dbg)",
+ "openocd": "xPack 0.12.0-7",
+ "gdb": "xPack riscv-none-elf-gdb 16.3",
+ "counts": {
+  "not_applicable": 3
+ },
+ "tests": {
+  "Mcontrol6Test": "not_applicable",
+  "MemorySampleMixed": "not_applicable",
+  "MemorySampleSingle": "not_applicable"
+ },
+ "wall_s": 0.1,
+ "returncode": 0
+}

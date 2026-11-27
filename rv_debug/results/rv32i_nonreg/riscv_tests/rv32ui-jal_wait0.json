@@ -1,0 +1,67 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv32i",
+ "bench": "tb_core",
+ "test": "rv32ui-jal",
+ "seed": 1,
+ "config": {
+  "mmio_mode": "wait0",
+  "mmio_wait": 0,
+  "ram_addr_width": 12
+ },
+ "counts": {
+  "instret": 18,
+  "branches": 5,
+  "mispredicts": 3,
+  "target_mispredicts": 0,
+  "checks": 2,
+  "halt_assertions": 0,
+  "mmio_reads": 0,
+  "mmio_writes": 1,
+  "mmio_wait_cycles": 0,
+  "mmio_back_to_back": 0,
+  "mismatches": 0,
+  "assert_failures": 0,
+  "check_failures": 0,
+  "trace_reg_events": 12,
+  "trace_store_events": 1,
+  "trace_trap_events": 0,
+  "trace_nondet_values": 0,
+  "trace_mismatches": 0,
+  "iss_instret": 18
+ },
+ "timing": {
+  "cycles": 116
+ },
+ "halt": {
+  "halted": 1,
+  "cause": 11,
+  "pc": 128,
+  "tohost": 1
+ },
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "rv32ui-jal_wait0",
+ "wall_s": 0.019,
+ "returncode": 0,
+ "iss": {
+  "halt_cause": 11,
+  "tohost": 1,
+  "console": "",
+  "traps": 0,
+  "interrupts": 0
+ },
+ "image": {
+  "text_words": 34,
+  "data_words": 0,
+  "bss_end": 65536,
+  "data_base": 65536
+ },
+ "asm_crosscheck": {
+  "instructions": 34,
+  "reassembled": 34,
+  "compressed": 0,
+  "mismatches": 0,
+  "first_mismatch": null
+ }
+}

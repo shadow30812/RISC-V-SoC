@@ -1,0 +1,382 @@
+Test: MemTestBlock2
+Target: rvsoc32
+-------------------------[ /tmp/rvsoc_37futvra.log ]--------------------------
+RBB listening on 45663
+RBB client connected
+RBB_STATS commands=174607
+[404910] end of program (timeout); waiting for OpenOCD to quit
+[FAIL] t=32394650000: no end of program after 2000000000 cycles (MEM PC 0x00000000)
+STATS cycles=404910 t_cpu_ps=8000 t_dsp_ps=7000 mmio_loads=0 mmio_stores=0 back_to_back=0 error_responses=0 watchdog=0 orphan=0 max_mmio_stall=0 max_stall_pc=0x00000000 fft_samples_in=0 fft_samples_out=0 fft_frames_out=0 signature=0x00000000 end=timeout fw_detect=1 fw_cycle=-1 sb_mismatches=0 sb_cycle=-1 sva_cycle=-1 check_failures=1 assert_failures=0
+RESULT: FAIL (1 check failures, 0 assertion failures)
+- tb/tb_soc.sv:478: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.030 2024-10-27
+- Verilator: $finish at 3ms; walltime 7.575 s; speed 444.560 us/s
+- Verilator: cpu 7.287 s on 1 threads; alloced 122 MB
+
+-------------------------[ /tmp/openocdefkvm53o.log ]-------------------------
++ REMOTE_BITBANG_HOST=127.0.0.1 REMOTE_BITBANG_PORT=45663 USE_FREERTOS=0 ~/eda/xpack-openocd-0.12.0-7/bin/openocd --command 'gdb port 0' --command 'tcl port 0' --command 'telnet port disabled' -f ../../../rv_debug/tests/riscv_debug/rvsoc.cfg
+xPack Open On-Chip Debugger 0.12.0+dev-02228-ge5888bda3-dirty (2025-10-04-22:42)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Warn : DEPRECATED: auto-selecting transport "jtag". Use 'transport select jtag' to suppress this message.
+DEPRECATED! use 'gdb report_data_abort', not 'gdb_report_data_abort'
+DEPRECATED! use 'gdb report_register_access_error', not 'gdb_report_register_access_error'
+Info : Initializing remote_bitbang driver
+Info : Connecting to 127.0.0.1:45663
+Info : remote_bitbang driver initialized
+Info : Note: The adapter "remote_bitbang" doesn't support configurable speed
+Info : JTAG tap: riscv.cpu tap/device found: 0x10008001 (mfg: 0x000 (<invalid>), part: 0x0008, ver: 0x1)
+Info : datacount=1 progbufsize=0
+Warn : We won't be able to execute fence instructions on this target. Memory may not always appear consistent. (progbufsize=0, impebreak=0)
+Info : Examined RISC-V core; found 1 harts
+Info :  hart 0: XLEN=32, misa=0x40001100
+Info : [riscv.cpu] Examination succeed
+Info : [riscv.cpu] starting gdb server on 0
+Info : Listening on port 34355 for gdb connections
+Info : Listening on port 37203 for tcl connections
+Info : telnet server disabled
+Info : accepting 'tcl' connection on tcp/0
+Hello TCL-RPC!
+Hello TCL-RPC!
+
+Info : accepting 'gdb' connection on tcp/0
+Info : dropped 'gdb' connection
+shutdown command invoked
+Info : remote_bitbang interface quit
+
+-----------------------[ /tmp/gdb@34355-rorqegom.log ]------------------------
++ riscv-none-elf-gdb
+GNU gdb (xPack GNU RISC-V Embedded GCC x86_64) 16.3
+Copyright (C) 2024 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+Type "show copying" and "show warranty" for details.
+This GDB was configured as "--host=x86_64-pc-linux-gnu --target=riscv-none-elf".
+Type "show configuration" for configuration details.
+For bug reporting instructions, please see:
+<https://www.gnu.org/software/gdb/bugs/>.
+Find the GDB manual and other documentation resources online at:
+    <http://www.gnu.org/software/gdb/documentation/>.
+
+For help, type "help".
+Type "apropos word" to search for commands related to "word".
+(gdb) set style enabled off
+set style enabled off
+(gdb) set confirm off
+set confirm off
+(gdb) set width 0
+set width 0
+(gdb) set height 0
+set height 0
+(gdb) set print entry-values no
+set print entry-values no
+(gdb) set remotetimeout 300
+set remotetimeout 300
+(gdb) target extended-remote localhost:34355
+target extended-remote localhost:34355
+Remote debugging using localhost:34355
+warning: No executable has been specified and target does not support
+determining executable automatically.  Try using the "file" command.
+0x00000000 in ?? ()
+(gdb) monitor riscv reset_delays 127
+monitor riscv reset_delays 127
+(gdb) info threads
+info threads
+  Id   Target Id         Frame 
+* 1    Remote target     0x00000000 in ?? ()
+(gdb) monitor riscv reset_delays 181
+monitor riscv reset_delays 181
+(gdb) shell cat /tmp/tmpwv4cgloa.ihex
+shell cat /tmp/tmpwv4cgloa.ihex
+:10000000434571A7FAB31CECF5017E96AC54F8DBBE
+:1000100007E0F1A53CF71967F488535790095ABFD8
+:10002000E5FC27388588AFCC23DD8C4C6826E88832
+:10003000CEAF3A38D9C7283879D83139B8C7BAD607
+:1000400053B0125F84BDBABBEE2EBF78CB9E79ED64
+:10005000F7F3C9DE0FA84D052E867A35195C60D5F9
+:1000600060B0C29F4045A62DB26E1123FCBDB88A78
+:10007000C43D5130AFE9EDC4531C9033FC7D824D3B
+:10008000A5E4BD9D6AAE55A1665E06F42DEBEA714E
+:10009000770A8CC268E9CD37E4DCCF6D5F9E03013F
+:1000A000F3DDFDB65E9D9930B7D3C11BC4DEAD98BC
+:1000B000BF90A481B6B423EAC519EA9E757822B729
+:1000C000914478A502EF406833438AD72E1D713AD8
+:1000D0000E9E89E438EA5D5D94BFB082549114CAE3
+:1000E000CC21681B94B8BD5AA2054D1A83C7D7739B
+:1000F00011A27987D73C455929D65C1F6A7E0C7BB3
+:10010000716AD8EDE303A2B8B199B083C81075D372
+:10011000401716CFDAFBBFDAEB5A3CA570263BF549
+:10012000039458201F55DF77893DE2E41F7F5689ED
+:1001300036F0EB62CC3A4C2DE238F3D4CE6CB56598
+:100140009443F1B337438011E07B83D21AA5D27C6C
+:100150005D66E002373A60ED1E31CF14FBCA9DADFB
+:10016000FFAFC98C0D91CB9051E83C720C494638D9
+:10017000EF45CE80E3AD2CCDC717932300EDB2FC45
+:10018000C725CC01D061B7E50F85F858851E2ECB69
+:10019000BE6B7FB4A74D8BA8D81371E0467B30B9F6
+:1001A0006D7C42ACF01D2AB248626D742ED9418C30
+:1001B000B86B11D29B6AD5C8D7ED2C136A1A338558
+:1001C000F0328E5A0B10289815C0E9E654A02CACDA
+:1001D0005ED1BF57F3F4EDF1EC4546D15949F3B286
+:1001E0003E30FA5C09F22EC50E2360738CBFD9CE67
+:1001F00091B0A7CC57EA778125C3898B0E533A7FFC
+:10020000AF73361F7A2D8EE9FC143B66F7FB572936
+:100210003BE0FAD4B59DF6BC105F4FE10187E7A83B
+:1002200058360F46E366AA55B3E8F4D44690303109
+:10023000626DDFDE16543DCA69387CCC24BA12A741
+:1002400016C51F90962A600C7EE57DF97CE003AC14
+:100250003BABAA82788A5C701AAC8A229D0E11ADE3
+:10026000FFB051C4A42A9E5B75AE576217468F64D7
+:100270005252067D483DF089513D0D5CEDDC131E68
+:100280001CCF800C9BAE387B663125CD96D8DC6FB9
+:10029000AB0BC575AB5CD3712772BEA4AAB04F0877
+:1002A000DA95B6D1BC5912EC9CB3C253E908ADF053
+:1002B00061C7467D6A5C06240816AC97FB71CCEDDD
+:1002C000BE82788058F77E1FE3D754DD6A36799175
+:1002D00069DF6ABE86F571AFD832ADFEF2011888CB
+:1002E000A83CF870328C1A779C2CE7181E55A6D5BE
+:1002F000ED6FA1A91134EBFCF5DCBDA81A1A553736
+:100300009F749BD597DF2E177BF42E9090F22921B6
+:10031000325794722CB4EEFFF612119BD12E692D38
+:10032000609456F3E81F9575C48EF765FAD067DDC3
+:10033000C8A41EBDDB8639975ADE9B0356E389BCF1
+:100340006867BD78C2320BA063BB3D9C8C83EEEE28
+:1003500056B61E167FBC75920D90F2C66FCDDD9A13
+:1003600094B52A26AE46F56C60CC5E90F3CF4E4B2A
+:10037000ECD8E3C96C3988967F44DC0D5644385973
+:10038000896CDFC760DB183DBB0B204BC2F343EA2F
+:1003900040A59C75157FDDC999847368000392CAD6
+:1003A0004DC34BBC4C478594624D2A65EC57D5E74D
+:1003B000BC5FEAA85AD753B2078F43A30C57938C5C
+:1003C000D2E5609C37D53AE414BE52FA658CF9BC8C
+:1003D000AF8B75976E31C8F48C9FF05594F8C51E9D
+:1003E0001DF4F4FA17377D1D776BA74B354449325E
+:1003F0004F3C44948ABC36366D123E57B7CD1286B8
+(gdb) monitor riscv reset_delays 52
+monitor riscv reset_delays 52
+(gdb) restore /tmp/tmpwv4cgloa.ihex 0x10000
+restore /tmp/tmpwv4cgloa.ihex 0x10000
+Restoring section .sec1 (0x0 to 0x400) into memory (0x10000 to 0x10400)
+(gdb) monitor riscv reset_delays 17
+monitor riscv reset_delays 17
+(gdb) p/x *((int*)0x10000)
+p/x *((int*)0x10000)
+$1 = 0xa7714543
+(gdb) monitor riscv reset_delays 13
+monitor riscv reset_delays 13
+(gdb) p/x *((int*)0x1004c)
+p/x *((int*)0x1004c)
+$2 = 0xed799ecb
+(gdb) monitor riscv reset_delays 83
+monitor riscv reset_delays 83
+(gdb) p/x *((int*)0x10098)
+p/x *((int*)0x10098)
+$3 = 0x6dcfdce4
+(gdb) monitor riscv reset_delays 151
+monitor riscv reset_delays 151
+(gdb) p/x *((int*)0x100e4)
+p/x *((int*)0x100e4)
+$4 = 0x5abdb894
+(gdb) monitor riscv reset_delays 31
+monitor riscv reset_delays 31
+(gdb) p/x *((int*)0x10130)
+p/x *((int*)0x10130)
+$5 = 0x62ebf036
+(gdb) monitor riscv reset_delays 67
+monitor riscv reset_delays 67
+(gdb) p/x *((int*)0x1017c)
+p/x *((int*)0x1017c)
+$6 = 0xfcb2ed00
+(gdb) monitor riscv reset_delays 131
+monitor riscv reset_delays 131
+(gdb) p/x *((int*)0x101c8)
+p/x *((int*)0x101c8)
+$7 = 0xe6e9c015
+(gdb) monitor riscv reset_delays 167
+monitor riscv reset_delays 167
+(gdb) p/x *((int*)0x10214)
+p/x *((int*)0x10214)
+$8 = 0xbcf69db5
+(gdb) monitor riscv reset_delays 23
+monitor riscv reset_delays 23
+(gdb) p/x *((int*)0x10260)
+p/x *((int*)0x10260)
+$9 = 0xc451b0ff
+(gdb) monitor riscv reset_delays 41
+monitor riscv reset_delays 41
+(gdb) p/x *((int*)0x102ac)
+p/x *((int*)0x102ac)
+$10 = 0xf0ad08e9
+(gdb) monitor riscv reset_delays 61
+monitor riscv reset_delays 61
+(gdb) p/x *((int*)0x102f8)
+p/x *((int*)0x102f8)
+$11 = 0xa8bddcf5
+(gdb) monitor riscv reset_delays 11
+monitor riscv reset_delays 11
+(gdb) p/x *((int*)0x10344)
+p/x *((int*)0x10344)
+$12 = 0xa00b32c2
+(gdb) monitor riscv reset_delays 149
+monitor riscv reset_delays 149
+(gdb) p/x *((int*)0x10390)
+p/x *((int*)0x10390)
+$13 = 0x759ca540
+(gdb) monitor riscv reset_delays 107
+monitor riscv reset_delays 107
+(gdb) p/x *((int*)0x103dc)
+p/x *((int*)0x103dc)
+$14 = 0x1ec5f894
+(gdb) monitor riscv reset_delays 163
+monitor riscv reset_delays 163
+(gdb) p/x *((int*)0x103fc)
+p/x *((int*)0x103fc)
+$15 = 0x8612cdb7
+(gdb) monitor riscv reset_delays 102
+monitor riscv reset_delays 102
+(gdb) dump srec memory /tmp/tmpr5h6y00i.srec 0x10000 0x10400
+dump srec memory /tmp/tmpr5h6y00i.srec 0x10000 0x10400
+(gdb) monitor riscv reset_delays 73
+monitor riscv reset_delays 73
+(gdb) shell cat /tmp/tmpr5h6y00i.srec
+shell cat /tmp/tmpr5h6y00i.srec
+S01800002F746D702F746D7072356836793030692E7372656385
+
+S214010000434571A7FAB31CECF5017E96AC54F8DBB8
+
+S21401001007E0F1A53CF71967F488535790095ABFD2
+
+S214010020E5FC27388588AFCC23DD8C4C6826E8882C
+
+S214010030CEAF3A38D9C7283879D83139B8C7BAD601
+
+S21401004053B0125F84BDBABBEE2EBF78CB9E79ED5E
+
+S214010050F7F3C9DE0FA84D052E867A35195C60D5F3
+
+S21401006060B0C29F4045A62DB26E1123FCBDB88A72
+
+S214010070C43D5130AFE9EDC4531C9033FC7D824D35
+
+S214010080A5E4BD9D6AAE55A1665E06F42DEBEA7148
+
+S214010090770A8CC268E9CD37E4DCCF6D5F9E030139
+
+S2140100A0F3DDFDB65E9D9930B7D3C11BC4DEAD98B6
+
+S2140100B0BF90A481B6B423EAC519EA9E757822B723
+
+S2140100C0914478A502EF406833438AD72E1D713AD2
+
+S2140100D00E9E89E438EA5D5D94BFB082549114CADD
+
+S2140100E0CC21681B94B8BD5AA2054D1A83C7D77395
+
+S2140100F011A27987D73C455929D65C1F6A7E0C7BAD
+
+S214010100716AD8EDE303A2B8B199B083C81075D36C
+
+S214010110401716CFDAFBBFDAEB5A3CA570263BF543
+
+S214010120039458201F55DF77893DE2E41F7F5689E7
+
+S21401013036F0EB62CC3A4C2DE238F3D4CE6CB56592
+
+S2140101409443F1B337438011E07B83D21AA5D27C66
+
+S2140101505D66E002373A60ED1E31CF14FBCA9DADF5
+
+S214010160FFAFC98C0D91CB9051E83C720C494638D3
+
+S214010170EF45CE80E3AD2CCDC717932300EDB2FC3F
+
+S214010180C725CC01D061B7E50F85F858851E2ECB63
+
+S214010190BE6B7FB4A74D8BA8D81371E0467B30B9F0
+
+S2140101A06D7C42ACF01D2AB248626D742ED9418C2A
+
+S2140101B0B86B11D29B6AD5C8D7ED2C136A1A338552
+
+S2140101C0F0328E5A0B10289815C0E9E654A02CACD4
+
+S2140101D05ED1BF57F3F4EDF1EC4546D15949F3B280
+
+S2140101E03E30FA5C09F22EC50E2360738CBFD9CE61
+
+S2140101F091B0A7CC57EA778125C3898B0E533A7FF6
+
+S214010200AF73361F7A2D8EE9FC143B66F7FB572930
+
+S2140102103BE0FAD4B59DF6BC105F4FE10187E7A835
+
+S21401022058360F46E366AA55B3E8F4D44690303103
+
+S214010230626DDFDE16543DCA69387CCC24BA12A73B
+
+S21401024016C51F90962A600C7EE57DF97CE003AC0E
+
+S2140102503BABAA82788A5C701AAC8A229D0E11ADDD
+
+S214010260FFB051C4A42A9E5B75AE576217468F64D1
+
+S2140102705252067D483DF089513D0D5CEDDC131E62
+
+S2140102801CCF800C9BAE387B663125CD96D8DC6FB3
+
+S214010290AB0BC575AB5CD3712772BEA4AAB04F0871
+
+S2140102A0DA95B6D1BC5912EC9CB3C253E908ADF04D
+
+S2140102B061C7467D6A5C06240816AC97FB71CCEDD7
+
+S2140102C0BE82788058F77E1FE3D754DD6A3679916F
+
+S2140102D069DF6ABE86F571AFD832ADFEF2011888C5
+
+S2140102E0A83CF870328C1A779C2CE7181E55A6D5B8
+
+S2140102F0ED6FA1A91134EBFCF5DCBDA81A1A553730
+
+S2140103009F749BD597DF2E177BF42E9090F22921B0
+
+S214010310325794722CB4EEFFF612119BD12E692D32
+
+S214010320609456F3E81F9575C48EF765FAD067DDBD
+
+S214010330C8A41EBDDB8639975ADE9B0356E389BCEB
+
+S2140103406867BD78C2320BA063BB3D9C8C83EEEE22
+
+S21401035056B61E167FBC75920D90F2C66FCDDD9A0D
+
+S21401036094B52A26AE46F56C60CC5E90F3CF4E4B24
+
+S214010370ECD8E3C96C3988967F44DC0D564438596D
+
+S214010380896CDFC760DB183DBB0B204BC2F343EA29
+
+S21401039040A59C75157FDDC999847368000392CAD0
+
+S2140103A04DC34BBC4C478594624D2A65EC57D5E747
+
+S2140103B0BC5FEAA85AD753B2078F43A30C57938C56
+
+S2140103C0D2E5609C37D53AE414BE52FA658CF9BC86
+
+S2140103D0AF8B75976E31C8F48C9FF05594F8C51E97
+
+S2140103E01DF4F4FA17377D1D776BA74B3544493258
+
+S2140103F04F3C44948ABC36366D123E57B7CD1286B2
+
+S804000000FB
+
+(gdb) 
+-------------------------------[ End of logs ]--------------------------------
+Result: pass
+Logfile: /mnt/Windows/Well/Projects/EE Core/tmp/rv_debug/results/riscv_debug_suite_logs/20261115-110206-rvsoc32-MemTestBlock2.log
+Reproduce: gdbserver.py /mnt/Windows/Well/Projects/EE Core/tmp/rv_debug/tests/riscv_debug/rvsoc32.py MemTestBlock2
+Time elapsed: 7.68s

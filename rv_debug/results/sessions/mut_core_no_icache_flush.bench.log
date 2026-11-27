@@ -1,0 +1,23 @@
+RBB listening on 44731
+RBB client connected
+impulse: frame 0 push 3647 pop 3702
+RBB_STATS commands=819185 tck_cycles=283013
+[1414732] end of program (timeout); waiting for OpenOCD to quit
+[FAIL] t=113180410000: no end of program after 400000000 cycles (MEM PC 0x00000000)
+STATS cycles=1414732 t_cpu_ps=8000 t_dsp_ps=7000 mmio_loads=270 mmio_stores=553 back_to_back=0 error_responses=0 watchdog=0 orphan=0 max_mmio_stall=59 max_stall_pc=0x00000504 fft_samples_in=512 fft_samples_out=512 fft_frames_out=2 signature=0x00000000 end=timeout fw_detect=1 fw_cycle=-1 sb_mismatches=0 sb_cycle=-1 sva_cycle=-1 check_failures=1 assert_failures=0
+MMIOLAT slave=1 dir=r latency=14 count=5
+MMIOLAT slave=1 dir=r latency=15 count=2
+MMIOLAT slave=1 dir=w latency=14 count=2
+MMIOLAT slave=1 dir=w latency=15 count=3
+MMIOLAT slave=2 dir=w latency=8 count=512
+MMIOLAT slave=3 dir=r latency=8 count=255
+MMIOLAT slave=3 dir=r latency=36 count=1
+MMIOLAT slave=3 dir=r latency=59 count=1
+MMIOLAT slave=4 dir=r latency=8 count=6
+MMIOLAT slave=4 dir=w latency=8 count=36
+RESULT: FAIL (1 check failures, 0 assertion failures)
+- tb/tb_soc.sv:504: Verilog $finish
+DBG_HALT_STATS halts=2 lat_min=3 lat_max=8 lat_mean_x100=550
+- S i m u l a t i o n   R e p o r t: Verilator 5.030 2024-10-27
+- Verilator: $finish at 11ms; walltime 22.131 s; speed 528.513 us/s
+- Verilator: cpu 21.415 s on 1 threads; alloced 122 MB
