@@ -1,0 +1,64 @@
+{
+ "period_ns": 3.0,
+ "vendor": {
+  "unscaled": {
+   "period_ns": 3.0,
+   "wns_ns": 0.242,
+   "fmax_mhz": 362.58158085569255,
+   "lut": 1418.0,
+   "lut_as_memory": 654.0,
+   "ff": 3089.0,
+   "bram_tiles": 1.5,
+   "dsp": 30.0,
+   "power_total_w": 0.345,
+   "power_dynamic_w": 0.187,
+   "power_static_w": 0.158,
+   "vivado": "2026.1",
+   "critical_path": {
+    "from": "U0/<hidden>/<hidden>/<hidden>/<hidden>",
+    "to": "U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>",
+    "logic_levels": 0
+   }
+  },
+  "scaled": {
+   "period_ns": 3.0,
+   "wns_ns": 0.415,
+   "fmax_mhz": 386.84719535783364,
+   "lut": 1486.0,
+   "lut_as_memory": 603.0,
+   "ff": 2889.0,
+   "bram_tiles": 1.0,
+   "dsp": 30.0,
+   "power_total_w": 0.331,
+   "power_dynamic_w": 0.174,
+   "power_static_w": 0.157,
+   "vivado": "2026.1",
+   "critical_path": {
+    "from": "U0/<hidden>/<hidden>/<hidden>/<hidden>",
+    "to": "U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>",
+    "logic_levels": 0
+   }
+  }
+ },
+ "fft_top": {
+  "period_ns": 3.0,
+  "wns_ns": -0.617,
+  "fmax_mhz": 276.4722145424385,
+  "lut": 2862.0,
+  "lut_as_memory": 350.0,
+  "ff": 2662.0,
+  "bram_tiles": 3.0,
+  "dsp": 28.0,
+  "power_total_w": 0.494,
+  "power_dynamic_w": 0.335,
+  "power_static_w": 0.158,
+  "vivado": "2026.1",
+  "scaler_lut": 69,
+  "scaler_ff": 159,
+  "critical_path": {
+   "from": "u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/CLKARDCLK",
+   "to": "u_core/g_stage[0].u_stage/g_ram.u_mem/rr_q_reg_i_1__1_psdsp/D",
+   "logic_levels": 7
+  }
+ }
+}

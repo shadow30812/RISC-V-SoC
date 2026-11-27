@@ -1,0 +1,95 @@
+{
+ "test": "random_mix",
+ "seed": 6,
+ "shift_policy": "fixed:0",
+ "error_mode": "none",
+ "tlast_ignore": false,
+ "log2n": 6,
+ "n": 64,
+ "w_in": 16,
+ "w_int": 20,
+ "tw_width": 16,
+ "out_width": 16,
+ "round_mode": "half_even",
+ "schedule": "grow_first",
+ "natural_order": true,
+ "s_max": 4,
+ "n_scaled": 3,
+ "n_stim": 768,
+ "n_frames": 12,
+ "n_exp": 768,
+ "exp_early_tlast": 0,
+ "exp_missing_tlast": 0,
+ "exp_sat_total": 77,
+ "shifts": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "frame_infos": [
+  {
+   "kind": "two_tone",
+   "amp": 0.3726746176245381,
+   "k0": 60,
+   "k1": 33
+  },
+  {
+   "kind": "two_tone",
+   "amp": 0.6447908962507173,
+   "k0": 62,
+   "k1": 27
+  },
+  {
+   "kind": "random",
+   "amp": 0.16559403239395865
+  },
+  {
+   "kind": "random",
+   "amp": 0.8163205748159029
+  },
+  {
+   "kind": "near_overflow",
+   "amp": 1.0,
+   "k0": 45
+  },
+  {
+   "kind": "max_amp",
+   "amp": 1.0
+  },
+  {
+   "kind": "constant",
+   "amp": 0.27235250354131585
+  },
+  {
+   "kind": "complex_sine",
+   "amp": 0.5179320994357478,
+   "freq": 34.78992215891228
+  },
+  {
+   "kind": "constant",
+   "amp": 0.5179313241248305
+  },
+  {
+   "kind": "alternating",
+   "amp": 0.26479732161186603
+  },
+  {
+   "kind": "complex_sine",
+   "amp": 0.9731963617722773,
+   "freq": 30.498360829332178
+  },
+  {
+   "kind": "alternating",
+   "amp": 0.7372780054217949
+  }
+ ]
+}

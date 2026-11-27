@@ -1,0 +1,30 @@
+# CI: lint, Python reference tests, unit + smoke regression, Yosys synthesis.
+name: ci
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: YosysHQ/setup-oss-cad-suite@v3     # verilator, yosys (+ yosys-slang)
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Lint (verilator -Wall)
+        run: make -C sim lint
+      - name: Python reference tests
+        run: make -C sim pytest
+      - name: Unit benches
+        run: make -C sim unit JOBS=4
+      - name: Smoke regression
+        run: make -C sim smoke JOBS=4
+      - name: Yosys synthesis (N=256)
+        run: mkdir -p synth/out/abctmp && TMPDIR=synth/out/abctmp FFT_OUT=synth/out/ci yosys -m slang -c synth/synth.tcl
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results
+          path: |
+            results/regression/*_summary.json
+            synth/out/ci/*.txt

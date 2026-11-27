@@ -1,0 +1,16 @@
+rtl/fixed_point_utils.sv
+rtl/fft_twiddle_pkg.sv
+rtl/complex_add.sv
+rtl/complex_mult.sv
+rtl/sdp_ram.sv
+rtl/twiddle_rom.sv
+rtl/fft_stage.sv
+rtl/fft_core.sv
+rtl/reorder_buffer.sv
+rtl/output_scaler.sv
+rtl/axis_register.sv
+rtl/sync_fifo.sv
+rtl/fft_framer.sv
+rtl/axi_lite_slave.sv
+rtl/fft_control.sv
+rtl/fft_top.sv

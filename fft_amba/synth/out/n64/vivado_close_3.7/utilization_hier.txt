@@ -1,0 +1,64 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Mon Oct  5 21:35:01 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_utilization -hierarchical -hierarchical_depth 4 -file synth/out/n64/vivado_close_3.7/utilization_hier.txt
+| Design       : fft_top
+| Device       : xc7k325tffg900-2
+| Speed File   : -2
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------------+-------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+|          Instance          |             Module            | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++----------------------------+-------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+| fft_top                    |                         (top) |       1978 |       1737 |     170 |   71 | 2053 |      1 |      1 |         20 |
+|   (fft_top)                |                         (top) |          1 |          1 |       0 |    0 |   42 |      0 |      0 |          0 |
+|   u_axil                   |                axi_lite_slave |         60 |         60 |       0 |    0 |   58 |      0 |      0 |          0 |
+|   u_core                   |                      fft_core |       1498 |       1291 |     136 |   71 | 1456 |      0 |      1 |         20 |
+|     g_stage[5].u_stage     |     fft_stage__parameterized4 |        162 |        161 |       0 |    1 |  232 |      0 |      0 |          0 |
+|       (g_stage[5].u_stage) |     fft_stage__parameterized4 |         59 |         58 |       0 |    1 |  232 |      0 |      0 |          0 |
+|       u_bfly               |   complex_add__parameterized4 |         63 |         63 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     g_stage[0].u_stage     |                     fft_stage |        275 |        239 |      24 |   12 |  233 |      0 |      1 |          4 |
+|       (g_stage[0].u_stage) |                     fft_stage |         39 |         27 |       0 |   12 |  161 |      0 |      0 |          0 |
+|       g_mul.u_cmul         |                  complex_mult |         69 |         69 |       0 |    0 |    0 |      0 |      0 |          4 |
+|       g_ram.u_mem          |       sdp_ram__parameterized0 |         98 |         74 |      24 |    0 |   72 |      0 |      0 |          0 |
+|       u_bfly               |                   complex_add |         58 |         58 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     g_stage[1].u_stage     |     fft_stage__parameterized0 |        278 |        239 |      26 |   13 |  243 |      0 |      0 |          4 |
+|       (g_stage[1].u_stage) |     fft_stage__parameterized0 |         40 |         27 |       0 |   13 |  167 |      0 |      0 |          0 |
+|       g_mul.u_cmul         |  complex_mult__parameterized0 |        101 |        101 |       0 |    0 |    0 |      0 |      0 |          4 |
+|       g_ram.u_mem          |       sdp_ram__parameterized1 |         99 |         73 |      26 |    0 |   76 |      0 |      0 |          0 |
+|     g_stage[2].u_stage     |     fft_stage__parameterized1 |        268 |        226 |      28 |   14 |  253 |      0 |      0 |          4 |
+|       (g_stage[2].u_stage) |     fft_stage__parameterized1 |         39 |         25 |       0 |   14 |  173 |      0 |      0 |          0 |
+|       g_mul.u_cmul         |  complex_mult__parameterized1 |         87 |         87 |       0 |    0 |    0 |      0 |      0 |          4 |
+|       g_ram.u_mem          |       sdp_ram__parameterized2 |        105 |         77 |      28 |    0 |   80 |      0 |      0 |          0 |
+|     g_stage[3].u_stage     |     fft_stage__parameterized2 |        270 |        227 |      28 |   15 |  263 |      0 |      0 |          4 |
+|       (g_stage[3].u_stage) |     fft_stage__parameterized2 |         43 |         28 |       0 |   15 |  179 |      0 |      0 |          0 |
+|       g_mul.u_cmul         |  complex_mult__parameterized2 |         79 |         79 |       0 |    0 |    0 |      0 |      0 |          4 |
+|       g_ram.u_mem          |       sdp_ram__parameterized3 |        107 |         79 |      28 |    0 |   84 |      0 |      0 |          0 |
+|     g_stage[4].u_stage     |     fft_stage__parameterized3 |        251 |        205 |      30 |   16 |  229 |      0 |      0 |          4 |
+|       (g_stage[4].u_stage) |     fft_stage__parameterized3 |         43 |         27 |       0 |   16 |  141 |      0 |      0 |          0 |
+|       g_mul.u_cmul         |  complex_mult__parameterized3 |         78 |         78 |       0 |    0 |    0 |      0 |      0 |          4 |
+|       g_ram.u_mem          |       sdp_ram__parameterized4 |         99 |         69 |      30 |    0 |   88 |      0 |      0 |          0 |
+|   u_core_fifo              |     sync_fifo__parameterized0 |         75 |         45 |      30 |    0 |    6 |      0 |      0 |          0 |
+|   u_ctrl                   |                   fft_control |         20 |         20 |       0 |    0 |   62 |      0 |      0 |          0 |
+|   u_in_reg                 |                 axis_register |         54 |         54 |       0 |    0 |   76 |      0 |      0 |          0 |
+|   u_ord_reg                | axis_register__parameterized0 |        127 |        127 |       0 |    0 |   92 |      0 |      0 |          0 |
+|   u_out_reg                | axis_register__parameterized1 |         23 |         23 |       0 |    0 |   68 |      0 |      0 |          0 |
+|   u_scaler                 |                 output_scaler |         71 |         71 |       0 |    0 |  159 |      0 |      0 |          0 |
+|     (u_scaler)             |                 output_scaler |         71 |         71 |       0 |    0 |  159 |      0 |      0 |          0 |
++----------------------------+-------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

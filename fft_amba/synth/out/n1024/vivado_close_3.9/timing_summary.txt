@@ -1,0 +1,674 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Mon Oct  5 21:37:11 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_timing_summary -max_paths 5 -file synth/out/n1024/vivado_close_3.9/timing_summary.txt
+| Design       : fft_top
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+No report available as report_methodology has not been run prior. Run report_methodology on the current design for the summary of methodology violations.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (60)
+6. checking no_output_delay (74)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (60)
+-------------------------------
+ There are 60 input ports with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (74)
+--------------------------------
+ There are 74 ports with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+     -0.225       -5.700                     50                11990        0.065        0.000                      0                11990        1.182        0.000                       0                  4092  
+
+
+Timing constraints are not met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock  Waveform(ns)         Period(ns)      Frequency(MHz)
+-----  ------------         ----------      --------------
+clk    {0.000 1.950}        3.900           256.410         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+clk                -0.225       -5.700                     50                11990        0.065        0.000                      0                11990        1.182        0.000                       0                  4092  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk
+  To Clock:  clk
+
+Setup :           50  Failing Endpoints,  Worst Slack       -0.225ns,  Total Violation       -5.700ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.065ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        1.182ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (VIOLATED) :        -0.225ns  (required time - arrival time)
+  Source:                 u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Destination:            u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg/C[29]
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.900ns  (clk rise@3.900ns - clk rise@0.000ns)
+  Data Path Delay:        2.855ns  (logic 1.565ns (54.812%)  route 1.290ns (45.188%))
+  Logic Levels:           0  
+  Clock Path Skew:        -0.027ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.510ns = ( 4.410 - 3.900 ) 
+    Source Clock Delay      (SCD):    0.537ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=4091, unset)         0.537     0.537    u_core/g_stage[5].u_stage/g_mul.u_cmul/clk
+    DSP48_X2Y52          DSP48E1                                      r  u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg/CLK
+  -------------------------------------------------------------------    -------------------
+    DSP48_X2Y52          DSP48E1 (Prop_dsp48e1_CLK_P[29])
+                                                      1.565     2.102 r  u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg/P[29]
+                         net (fo=1, routed)           1.290     3.392    u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg_n_76
+    DSP48_X3Y54          DSP48E1                                      r  u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg/C[29]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        3.900     3.900 r  <hidden>
+                                                      0.000     3.900 r  clk
+                         net (fo=4091, unset)         0.510     4.410    u_core/g_stage[5].u_stage/g_mul.u_cmul/clk
+    DSP48_X3Y54          DSP48E1                                      r  u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg/CLK
+                         clock pessimism              0.000     4.410    <hidden>
+                         clock uncertainty           -0.035     4.375    <hidden>
+    DSP48_X3Y54          DSP48E1 (Setup_dsp48e1_CLK_C[29])
+                                                     -1.208     3.167    u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg
+  -------------------------------------------------------------------
+                         required time                          3.167    <hidden>
+                         arrival time                          -3.392    <hidden>
+  -------------------------------------------------------------------
+                         slack                                 -0.225    <hidden>
+
+Slack (VIOLATED) :        -0.225ns  (required time - arrival time)
+  Source:                 u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Destination:            u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg/C[15]
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.900ns  (clk rise@3.900ns - clk rise@0.000ns)
+  Data Path Delay:        2.855ns  (logic 1.565ns (54.814%)  route 1.290ns (45.186%))
+  Logic Levels:           0  
+  Clock Path Skew:        -0.027ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.510ns = ( 4.410 - 3.900 ) 
+    Source Clock Delay      (SCD):    0.537ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=4091, unset)         0.537     0.537    u_core/g_stage[5].u_stage/g_mul.u_cmul/clk
+    DSP48_X2Y52          DSP48E1                                      r  u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg/CLK
+  -------------------------------------------------------------------    -------------------
+    DSP48_X2Y52          DSP48E1 (Prop_dsp48e1_CLK_P[15])
+                                                      1.565     2.102 r  u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg/P[15]
+                         net (fo=1, routed)           1.290     3.392    u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg_n_90
+    DSP48_X3Y54          DSP48E1                                      r  u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg/C[15]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        3.900     3.900 r  <hidden>
+                                                      0.000     3.900 r  clk
+                         net (fo=4091, unset)         0.510     4.410    u_core/g_stage[5].u_stage/g_mul.u_cmul/clk
+    DSP48_X3Y54          DSP48E1                                      r  u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg/CLK
+                         clock pessimism              0.000     4.410    <hidden>
+                         clock uncertainty           -0.035     4.375    <hidden>
+    DSP48_X3Y54          DSP48E1 (Setup_dsp48e1_CLK_C[15])
+                                                     -1.208     3.167    u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg
+  -------------------------------------------------------------------
+                         required time                          3.167    <hidden>
+                         arrival time                          -3.392    <hidden>
+  -------------------------------------------------------------------
+                         slack                                 -0.225    <hidden>
+
+Slack (VIOLATED) :        -0.225ns  (required time - arrival time)
+  Source:                 u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Destination:            u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg/C[37]
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.900ns  (clk rise@3.900ns - clk rise@0.000ns)
+  Data Path Delay:        2.855ns  (logic 1.565ns (54.814%)  route 1.290ns (45.186%))
+  Logic Levels:           0  
+  Clock Path Skew:        -0.027ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.510ns = ( 4.410 - 3.900 ) 
+    Source Clock Delay      (SCD):    0.537ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=4091, unset)         0.537     0.537    u_core/g_stage[5].u_stage/g_mul.u_cmul/clk
+    DSP48_X2Y52          DSP48E1                                      r  u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg/CLK
+  -------------------------------------------------------------------    -------------------
+    DSP48_X2Y52          DSP48E1 (Prop_dsp48e1_CLK_P[37])
+                                                      1.565     2.102 r  u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg/P[37]
+                         net (fo=1, routed)           1.290     3.392    u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg_n_68
+    DSP48_X3Y54          DSP48E1                                      r  u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg/C[37]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        3.900     3.900 r  <hidden>
+                                                      0.000     3.900 r  clk
+                         net (fo=4091, unset)         0.510     4.410    u_core/g_stage[5].u_stage/g_mul.u_cmul/clk
+    DSP48_X3Y54          DSP48E1                                      r  u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg/CLK
+                         clock pessimism              0.000     4.410    <hidden>
+                         clock uncertainty           -0.035     4.375    <hidden>
+    DSP48_X3Y54          DSP48E1 (Setup_dsp48e1_CLK_C[37])
+                                                     -1.208     3.167    u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg
+  -------------------------------------------------------------------
+                         required time                          3.167    <hidden>
+                         arrival time                          -3.392    <hidden>
+  -------------------------------------------------------------------
+                         slack                                 -0.225    <hidden>
+
+Slack (VIOLATED) :        -0.225ns  (required time - arrival time)
+  Source:                 u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Destination:            u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg/C[3]
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.900ns  (clk rise@3.900ns - clk rise@0.000ns)
+  Data Path Delay:        2.855ns  (logic 1.565ns (54.814%)  route 1.290ns (45.186%))
+  Logic Levels:           0  
+  Clock Path Skew:        -0.027ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.510ns = ( 4.410 - 3.900 ) 
+    Source Clock Delay      (SCD):    0.537ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=4091, unset)         0.537     0.537    u_core/g_stage[5].u_stage/g_mul.u_cmul/clk
+    DSP48_X2Y52          DSP48E1                                      r  u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg/CLK
+  -------------------------------------------------------------------    -------------------
+    DSP48_X2Y52          DSP48E1 (Prop_dsp48e1_CLK_P[3])
+                                                      1.565     2.102 r  u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg/P[3]
+                         net (fo=1, routed)           1.290     3.392    u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg_n_102
+    DSP48_X3Y54          DSP48E1                                      r  u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg/C[3]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        3.900     3.900 r  <hidden>
+                                                      0.000     3.900 r  clk
+                         net (fo=4091, unset)         0.510     4.410    u_core/g_stage[5].u_stage/g_mul.u_cmul/clk
+    DSP48_X3Y54          DSP48E1                                      r  u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg/CLK
+                         clock pessimism              0.000     4.410    <hidden>
+                         clock uncertainty           -0.035     4.375    <hidden>
+    DSP48_X3Y54          DSP48E1 (Setup_dsp48e1_CLK_C[3])
+                                                     -1.208     3.167    u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg
+  -------------------------------------------------------------------
+                         required time                          3.167    <hidden>
+                         arrival time                          -3.392    <hidden>
+  -------------------------------------------------------------------
+                         slack                                 -0.225    <hidden>
+
+Slack (VIOLATED) :        -0.225ns  (required time - arrival time)
+  Source:                 u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Destination:            u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg/C[31]
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.900ns  (clk rise@3.900ns - clk rise@0.000ns)
+  Data Path Delay:        2.855ns  (logic 1.565ns (54.815%)  route 1.290ns (45.185%))
+  Logic Levels:           0  
+  Clock Path Skew:        -0.027ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.510ns = ( 4.410 - 3.900 ) 
+    Source Clock Delay      (SCD):    0.537ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=4091, unset)         0.537     0.537    u_core/g_stage[5].u_stage/g_mul.u_cmul/clk
+    DSP48_X2Y52          DSP48E1                                      r  u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg/CLK
+  -------------------------------------------------------------------    -------------------
+    DSP48_X2Y52          DSP48E1 (Prop_dsp48e1_CLK_P[31])
+                                                      1.565     2.102 r  u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg/P[31]
+                         net (fo=1, routed)           1.290     3.392    u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg_n_74
+    DSP48_X3Y54          DSP48E1                                      r  u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg/C[31]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        3.900     3.900 r  <hidden>
+                                                      0.000     3.900 r  clk
+                         net (fo=4091, unset)         0.510     4.410    u_core/g_stage[5].u_stage/g_mul.u_cmul/clk
+    DSP48_X3Y54          DSP48E1                                      r  u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg/CLK
+                         clock pessimism              0.000     4.410    <hidden>
+                         clock uncertainty           -0.035     4.375    <hidden>
+    DSP48_X3Y54          DSP48E1 (Setup_dsp48e1_CLK_C[31])
+                                                     -1.208     3.167    u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg
+  -------------------------------------------------------------------
+                         required time                          3.167    <hidden>
+                         arrival time                          -3.392    <hidden>
+  -------------------------------------------------------------------
+                         slack                                 -0.225    <hidden>
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.065ns  (arrival time - required time)
+  Source:                 u_core/g_stage[1].u_stage/g_ram.g_dly.wdata_m_reg[20]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Destination:            u_core/g_stage[1].u_stage/g_ram.u_mem/g_block.mem_reg/DIADI[20]
+                            (rising edge-triggered cell RAMB36E1 clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.196ns  (logic 0.091ns (46.394%)  route 0.105ns (53.606%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.014ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.280ns
+    Source Clock Delay      (SCD):    0.266ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=4091, unset)         0.266     0.266    u_core/g_stage[1].u_stage/clk
+    SLICE_X53Y100        FDRE                                         r  u_core/g_stage[1].u_stage/g_ram.g_dly.wdata_m_reg[20]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X53Y100        FDRE (Prop_fdre_C_Q)         0.091     0.357 r  u_core/g_stage[1].u_stage/g_ram.g_dly.wdata_m_reg[20]/Q
+                         net (fo=1, routed)           0.105     0.462    u_core/g_stage[1].u_stage/g_ram.u_mem/g_block.mem_reg_10[20]
+    RAMB36_X2Y20         RAMB36E1                                     r  u_core/g_stage[1].u_stage/g_ram.u_mem/g_block.mem_reg/DIADI[20]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=4091, unset)         0.280     0.280    u_core/g_stage[1].u_stage/g_ram.u_mem/clk
+    RAMB36_X2Y20         RAMB36E1                                     r  u_core/g_stage[1].u_stage/g_ram.u_mem/g_block.mem_reg/CLKBWRCLK
+                         clock pessimism              0.000     0.280    <hidden>
+    RAMB36_X2Y20         RAMB36E1 (Hold_ramb36e1_CLKBWRCLK_DIADI[20])
+                                                      0.117     0.397    u_core/g_stage[1].u_stage/g_ram.u_mem/g_block.mem_reg
+  -------------------------------------------------------------------
+                         required time                         -0.397    <hidden>
+                         arrival time                           0.462    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.065    <hidden>
+
+Slack (MET) :             0.069ns  (arrival time - required time)
+  Source:                 u_core/g_stage[0].u_stage/g_ram.g_dly.wdata_m_reg[18]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Destination:            u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/DIBDI[2]
+                            (rising edge-triggered cell RAMB18E1 clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.238ns  (logic 0.100ns (41.961%)  route 0.138ns (58.039%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.014ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.280ns
+    Source Clock Delay      (SCD):    0.266ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=4091, unset)         0.266     0.266    u_core/g_stage[0].u_stage/clk
+    SLICE_X51Y111        FDRE                                         r  u_core/g_stage[0].u_stage/g_ram.g_dly.wdata_m_reg[18]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X51Y111        FDRE (Prop_fdre_C_Q)         0.100     0.366 r  u_core/g_stage[0].u_stage/g_ram.g_dly.wdata_m_reg[18]/Q
+                         net (fo=1, routed)           0.138     0.505    u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg_11[18]
+    RAMB18_X2Y44         RAMB18E1                                     r  u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/DIBDI[2]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=4091, unset)         0.280     0.280    u_core/g_stage[0].u_stage/g_ram.u_mem/clk
+    RAMB18_X2Y44         RAMB18E1                                     r  u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/CLKBWRCLK
+                         clock pessimism              0.000     0.280    <hidden>
+    RAMB18_X2Y44         RAMB18E1 (Hold_ramb18e1_CLKBWRCLK_DIBDI[2])
+                                                      0.155     0.435    u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg
+  -------------------------------------------------------------------
+                         required time                         -0.435    <hidden>
+                         arrival time                           0.505    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.069    <hidden>
+
+Slack (MET) :             0.069ns  (arrival time - required time)
+  Source:                 u_core/g_stage[2].u_stage/g_ram.g_dly.wdata_m_reg[10]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Destination:            u_core/g_stage[2].u_stage/g_ram.u_mem/g_block.mem_reg/DIADI[10]
+                            (rising edge-triggered cell RAMB36E1 clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.238ns  (logic 0.100ns (41.961%)  route 0.138ns (58.039%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.014ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.280ns
+    Source Clock Delay      (SCD):    0.266ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=4091, unset)         0.266     0.266    u_core/g_stage[2].u_stage/clk
+    SLICE_X105Y102       FDRE                                         r  u_core/g_stage[2].u_stage/g_ram.g_dly.wdata_m_reg[10]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X105Y102       FDRE (Prop_fdre_C_Q)         0.100     0.366 r  u_core/g_stage[2].u_stage/g_ram.g_dly.wdata_m_reg[10]/Q
+                         net (fo=1, routed)           0.138     0.505    u_core/g_stage[2].u_stage/g_ram.u_mem/g_block.mem_reg_11[10]
+    RAMB36_X3Y20         RAMB36E1                                     r  u_core/g_stage[2].u_stage/g_ram.u_mem/g_block.mem_reg/DIADI[10]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=4091, unset)         0.280     0.280    u_core/g_stage[2].u_stage/g_ram.u_mem/clk
+    RAMB36_X3Y20         RAMB36E1                                     r  u_core/g_stage[2].u_stage/g_ram.u_mem/g_block.mem_reg/CLKBWRCLK
+                         clock pessimism              0.000     0.280    <hidden>
+    RAMB36_X3Y20         RAMB36E1 (Hold_ramb36e1_CLKBWRCLK_DIADI[10])
+                                                      0.155     0.435    u_core/g_stage[2].u_stage/g_ram.u_mem/g_block.mem_reg
+  -------------------------------------------------------------------
+                         required time                         -0.435    <hidden>
+                         arrival time                           0.505    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.069    <hidden>
+
+Slack (MET) :             0.073ns  (arrival time - required time)
+  Source:                 u_core/g_stage[2].u_stage/g_ram.g_dly.wdata_m_reg[13]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Destination:            u_core/g_stage[2].u_stage/g_ram.u_mem/g_block.mem_reg/DIADI[13]
+                            (rising edge-triggered cell RAMB36E1 clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.206ns  (logic 0.107ns (52.057%)  route 0.099ns (47.943%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.014ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.280ns
+    Source Clock Delay      (SCD):    0.266ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=4091, unset)         0.266     0.266    u_core/g_stage[2].u_stage/clk
+    SLICE_X104Y103       FDRE                                         r  u_core/g_stage[2].u_stage/g_ram.g_dly.wdata_m_reg[13]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X104Y103       FDRE (Prop_fdre_C_Q)         0.107     0.373 r  u_core/g_stage[2].u_stage/g_ram.g_dly.wdata_m_reg[13]/Q
+                         net (fo=1, routed)           0.099     0.472    u_core/g_stage[2].u_stage/g_ram.u_mem/g_block.mem_reg_11[13]
+    RAMB36_X3Y20         RAMB36E1                                     r  u_core/g_stage[2].u_stage/g_ram.u_mem/g_block.mem_reg/DIADI[13]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=4091, unset)         0.280     0.280    u_core/g_stage[2].u_stage/g_ram.u_mem/clk
+    RAMB36_X3Y20         RAMB36E1                                     r  u_core/g_stage[2].u_stage/g_ram.u_mem/g_block.mem_reg/CLKBWRCLK
+                         clock pessimism              0.000     0.280    <hidden>
+    RAMB36_X3Y20         RAMB36E1 (Hold_ramb36e1_CLKBWRCLK_DIADI[13])
+                                                      0.119     0.399    u_core/g_stage[2].u_stage/g_ram.u_mem/g_block.mem_reg
+  -------------------------------------------------------------------
+                         required time                         -0.399    <hidden>
+                         arrival time                           0.472    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.073    <hidden>
+
+Slack (MET) :             0.077ns  (arrival time - required time)
+  Source:                 u_core/g_stage[1].u_stage/g_ram.g_dly.wdata_m_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Destination:            u_core/g_stage[1].u_stage/g_ram.u_mem/g_block.mem_reg/DIADI[2]
+                            (rising edge-triggered cell RAMB36E1 clocked by clk  {rise@0.000ns fall@1.950ns period=3.900ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.247ns  (logic 0.100ns (40.567%)  route 0.147ns (59.433%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.014ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.280ns
+    Source Clock Delay      (SCD):    0.266ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=4091, unset)         0.266     0.266    u_core/g_stage[1].u_stage/clk
+    SLICE_X51Y100        FDRE                                         r  u_core/g_stage[1].u_stage/g_ram.g_dly.wdata_m_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X51Y100        FDRE (Prop_fdre_C_Q)         0.100     0.366 r  u_core/g_stage[1].u_stage/g_ram.g_dly.wdata_m_reg[2]/Q
+                         net (fo=1, routed)           0.147     0.513    u_core/g_stage[1].u_stage/g_ram.u_mem/g_block.mem_reg_10[2]
+    RAMB36_X2Y20         RAMB36E1                                     r  u_core/g_stage[1].u_stage/g_ram.u_mem/g_block.mem_reg/DIADI[2]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=4091, unset)         0.280     0.280    u_core/g_stage[1].u_stage/g_ram.u_mem/clk
+    RAMB36_X2Y20         RAMB36E1                                     r  u_core/g_stage[1].u_stage/g_ram.u_mem/g_block.mem_reg/CLKBWRCLK
+                         clock pessimism              0.000     0.280    <hidden>
+    RAMB36_X2Y20         RAMB36E1 (Hold_ramb36e1_CLKBWRCLK_DIADI[2])
+                                                      0.155     0.435    u_core/g_stage[1].u_stage/g_ram.u_mem/g_block.mem_reg
+  -------------------------------------------------------------------
+                         required time                         -0.435    <hidden>
+                         arrival time                           0.513    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.077    <hidden>
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         clk
+Waveform(ns):       { 0.000 1.950 }
+Period(ns):         3.900
+Sources:            { clk }
+
+Check Type        Corner  Lib Pin      Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location        Pin
+Min Period        n/a     DSP48E1/CLK  n/a            2.634         3.900       1.266      DSP48_X2Y48     u_core/g_stage[0].u_stage/g_mul.u_cmul/ri_q_reg/CLK
+Min Period        n/a     DSP48E1/CLK  n/a            2.634         3.900       1.266      DSP48_X2Y46     u_core/g_stage[0].u_stage/g_mul.u_cmul/rr_q_reg/CLK
+Min Period        n/a     DSP48E1/CLK  n/a            2.634         3.900       1.266      DSP48_X2Y40     u_core/g_stage[1].u_stage/g_mul.u_cmul/ri_q_reg/CLK
+Min Period        n/a     DSP48E1/CLK  n/a            2.634         3.900       1.266      DSP48_X2Y38     u_core/g_stage[1].u_stage/g_mul.u_cmul/rr_q_reg/CLK
+Min Period        n/a     DSP48E1/CLK  n/a            2.634         3.900       1.266      DSP48_X3Y42     u_core/g_stage[2].u_stage/g_mul.u_cmul/ri_q_reg/CLK
+Low Pulse Width   Slow    RAMD64E/CLK  n/a            0.768         1.950       1.182      SLICE_X106Y120  u_core/g_stage[3].u_stage/g_ram.u_mem/g_dist.mem_reg_0_63_0_2/RAMA/CLK
+Low Pulse Width   Fast    RAMD64E/CLK  n/a            0.768         1.950       1.182      SLICE_X106Y120  u_core/g_stage[3].u_stage/g_ram.u_mem/g_dist.mem_reg_0_63_0_2/RAMA/CLK
+Low Pulse Width   Slow    RAMD64E/CLK  n/a            0.768         1.950       1.182      SLICE_X106Y120  u_core/g_stage[3].u_stage/g_ram.u_mem/g_dist.mem_reg_0_63_0_2/RAMB/CLK
+Low Pulse Width   Fast    RAMD64E/CLK  n/a            0.768         1.950       1.182      SLICE_X106Y120  u_core/g_stage[3].u_stage/g_ram.u_mem/g_dist.mem_reg_0_63_0_2/RAMB/CLK
+Low Pulse Width   Slow    RAMD64E/CLK  n/a            0.768         1.950       1.182      SLICE_X106Y120  u_core/g_stage[3].u_stage/g_ram.u_mem/g_dist.mem_reg_0_63_0_2/RAMC/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            0.768         1.950       1.182      SLICE_X106Y120  u_core/g_stage[3].u_stage/g_ram.u_mem/g_dist.mem_reg_0_63_0_2/RAMA/CLK
+High Pulse Width  Fast    RAMD64E/CLK  n/a            0.768         1.950       1.182      SLICE_X106Y120  u_core/g_stage[3].u_stage/g_ram.u_mem/g_dist.mem_reg_0_63_0_2/RAMA/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            0.768         1.950       1.182      SLICE_X106Y120  u_core/g_stage[3].u_stage/g_ram.u_mem/g_dist.mem_reg_0_63_0_2/RAMB/CLK
+High Pulse Width  Fast    RAMD64E/CLK  n/a            0.768         1.950       1.182      SLICE_X106Y120  u_core/g_stage[3].u_stage/g_ram.u_mem/g_dist.mem_reg_0_63_0_2/RAMB/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            0.768         1.950       1.182      SLICE_X106Y120  u_core/g_stage[3].u_stage/g_ram.u_mem/g_dist.mem_reg_0_63_0_2/RAMC/CLK
+
+
+

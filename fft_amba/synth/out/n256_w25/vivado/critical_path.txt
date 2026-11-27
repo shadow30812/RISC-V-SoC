@@ -1,0 +1,80 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Mon Oct  5 20:51:27 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_timing -max_paths 1 -nworst 1 -file synth/out/n256_w25/vivado/critical_path.txt
+| Design       : fft_top
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (VIOLATED) :        -0.657ns  (required time - arrival time)
+  Source:                 u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/CLKARDCLK
+                            (rising edge-triggered cell RAMB18E1 clocked by clk  {rise@0.000ns fall@1.500ns period=3.000ns})
+  Destination:            u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_6_psdsp_1/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@1.500ns period=3.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.000ns  (clk rise@3.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.587ns  (logic 2.438ns (67.975%)  route 1.149ns (32.025%))
+  Logic Levels:           6  (CARRY4=4 LUT3=2)
+  Clock Path Skew:        -0.027ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.510ns = ( 3.510 - 3.000 ) 
+    Source Clock Delay      (SCD):    0.537ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=3450, unset)         0.537     0.537    u_core/g_stage[0].u_stage/g_ram.u_mem/clk
+    RAMB18_X1Y34         RAMB18E1                                     r  u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/CLKARDCLK
+  -------------------------------------------------------------------    -------------------
+    RAMB18_X1Y34         RAMB18E1 (Prop_ramb18e1_CLKARDCLK_DOADO[1])
+                                                      1.800     2.337 r  u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/DOADO[1]
+                         net (fo=5, routed)           0.476     2.813    u_core/g_stage[0].u_stage/g_ram.u_mem/DOADO[1]
+    SLICE_X22Y83         LUT3 (Prop_lut3_I0_O)        0.043     2.856 r  u_core/g_stage[0].u_stage/g_ram.u_mem/sum_re_carry_i_3/O
+                         net (fo=1, routed)           0.000     2.856    u_core/g_stage[0].u_stage/u_bfly/rr_q_reg[1]
+    SLICE_X22Y83         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.256     3.112 r  u_core/g_stage[0].u_stage/u_bfly/sum_re_carry/CO[3]
+                         net (fo=1, routed)           0.000     3.112    u_core/g_stage[0].u_stage/u_bfly/sum_re_carry_n_0
+    SLICE_X22Y84         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.054     3.166 r  u_core/g_stage[0].u_stage/u_bfly/sum_re_carry__0/CO[3]
+                         net (fo=1, routed)           0.000     3.166    u_core/g_stage[0].u_stage/u_bfly/sum_re_carry__0_n_0
+    SLICE_X22Y85         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.054     3.220 r  u_core/g_stage[0].u_stage/u_bfly/sum_re_carry__1/CO[3]
+                         net (fo=1, routed)           0.000     3.220    u_core/g_stage[0].u_stage/u_bfly/sum_re_carry__1_n_0
+    SLICE_X22Y86         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.108     3.328 r  u_core/g_stage[0].u_stage/u_bfly/sum_re_carry__2/O[0]
+                         net (fo=1, routed)           0.290     3.618    u_core/g_stage[0].u_stage/u_bfly/sum_re[12]
+    SLICE_X23Y86         LUT3 (Prop_lut3_I0_O)        0.123     3.741 r  u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_6/O
+                         net (fo=3, routed)           0.383     4.124    u_core/g_stage[0].u_stage/u_bfly/A[12]
+    SLICE_X23Y85         FDRE                                         r  u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_6_psdsp_1/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        3.000     3.000 r  <hidden>
+                                                      0.000     3.000 r  clk
+                         net (fo=3450, unset)         0.510     3.510    u_core/g_stage[0].u_stage/u_bfly/clk
+    SLICE_X23Y85         FDRE                                         r  u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_6_psdsp_1/C
+                         clock pessimism              0.000     3.510    <hidden>
+                         clock uncertainty           -0.035     3.475    <hidden>
+    SLICE_X23Y85         FDRE (Setup_fdre_C_D)       -0.008     3.467    u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_6_psdsp_1
+  -------------------------------------------------------------------
+                         required time                          3.467    <hidden>
+                         arrival time                          -4.124    <hidden>
+  -------------------------------------------------------------------
+                         slack                                 -0.657    <hidden>
+
+
+
+

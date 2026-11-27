@@ -1,0 +1,91 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "fft_amba",
+ "bench": "tb_fft",
+ "test": "complex_sine",
+ "seed": 1006,
+ "config": {
+  "log2n": 10,
+  "n": 1024,
+  "w_in": 16,
+  "w_int": 22,
+  "tw_width": 16,
+  "out_width": 16,
+  "round_mode": 2,
+  "schedule": 0,
+  "natural_order": 1,
+  "p_in": 80,
+  "p_out": 60,
+  "reset": "none",
+  "enable_toggle": 0,
+  "tlast_ignore": 0,
+  "regs": 0
+ },
+ "counts": {
+  "frames_in": 4,
+  "frames_out": 4,
+  "samples_in": 4096,
+  "samples_out": 4096,
+  "compared": 4096,
+  "mismatches": 0,
+  "unexpected": 0,
+  "missing": 0,
+  "skipped": 0,
+  "tlast_errors": 0,
+  "stat_checks": 4,
+  "stat_mismatches": 0,
+  "assert_failures": 0,
+  "check_failures": 0,
+  "axil_writes": 8,
+  "axil_reads": 10,
+  "scale_writes": 3
+ },
+ "timing": {
+  "cycles": 13544,
+  "in_first": 18,
+  "in_last": 5714,
+  "out_first": 1351,
+  "out_last": 9147,
+  "in_rate": 0.718926,
+  "out_rate": 0.525269,
+  "latency_first_min": 1332,
+  "latency_first_max": 3324,
+  "latency_first_mean": 2600.75,
+  "frame_latency_min": 3962,
+  "frame_latency_max": 5044,
+  "drain_cycles": 3433
+ },
+ "result": "PASS",
+ "run_id": "0078_complex_sine_n1024_s1006",
+ "params": {
+  "LOG2_N": 10,
+  "W_INT": 22,
+  "TW_W": 16,
+  "ROUND_MODE": 2,
+  "SCHEDULE": 0,
+  "NATURAL_ORDER": 1
+ },
+ "wall_s": 0.06,
+ "returncode": 0,
+ "stimulus": {
+  "test": "complex_sine",
+  "shift_policy": "sweep",
+  "errors": "none",
+  "shifts": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "numerical": {
+  "python_bitexact": true,
+  "max_abs_error": 9446839.589129547,
+  "mean_abs_error": 8037.050203323399,
+  "rms_error": 237279.60426394193,
+  "snr_db": 5.04864711280714,
+  "max_rel_error": 0.8743795543454551,
+  "core_snr_db": 84.73572142786341,
+  "core_max_abs_error": 166.38288032933522
+ }
+}

@@ -1,0 +1,194 @@
+175 runs, 21 builds
+built tb_fft {'LOG2_N': 8, 'W_INT': 18, 'TW_W': 16, 'ROUND_MODE': 2, 'SCHEDULE': 0, 'NATURAL_ORDER': 1} in 16s
+built tb_fft {'LOG2_N': 8, 'W_INT': 20, 'TW_W': 16, 'ROUND_MODE': 2, 'SCHEDULE': 0, 'NATURAL_ORDER': 1} in 16s
+built tb_fft {'LOG2_N': 8, 'W_INT': 17, 'TW_W': 16, 'ROUND_MODE': 2, 'SCHEDULE': 0, 'NATURAL_ORDER': 1} in 16s
+built tb_fft {'LOG2_N': 8, 'W_INT': 25, 'TW_W': 16, 'ROUND_MODE': 2, 'SCHEDULE': 0, 'NATURAL_ORDER': 1} in 17s
+built tb_fft {'LOG2_N': 8, 'W_INT': 24, 'TW_W': 16, 'ROUND_MODE': 2, 'SCHEDULE': 1, 'NATURAL_ORDER': 1} in 16s
+built tb_fft {'LOG2_N': 8, 'W_INT': 22, 'TW_W': 16, 'ROUND_MODE': 2, 'SCHEDULE': 1, 'NATURAL_ORDER': 1} in 17s
+built tb_fft {'LOG2_N': 8, 'W_INT': 22, 'TW_W': 16, 'ROUND_MODE': 2, 'SCHEDULE': 0, 'NATURAL_ORDER': 0} in 17s
+built tb_fft {'LOG2_N': 6, 'W_INT': 22, 'TW_W': 16, 'ROUND_MODE': 2, 'SCHEDULE': 0, 'NATURAL_ORDER': 0} in 18s
+built tb_fft {'LOG2_N': 8, 'W_INT': 22, 'TW_W': 16, 'ROUND_MODE': 0, 'SCHEDULE': 0, 'NATURAL_ORDER': 1} in 16s
+built tb_fft {'LOG2_N': 8, 'W_INT': 22, 'TW_W': 16, 'ROUND_MODE': 1, 'SCHEDULE': 0, 'NATURAL_ORDER': 1} in 18s
+built tb_fft {'LOG2_N': 8, 'W_INT': 22, 'TW_W': 16, 'ROUND_MODE': 3, 'SCHEDULE': 0, 'NATURAL_ORDER': 1} in 17s
+built tb_fft {'LOG2_N': 8, 'W_INT': 22, 'TW_W': 12, 'ROUND_MODE': 2, 'SCHEDULE': 0, 'NATURAL_ORDER': 1} in 19s
+built tb_fft {'LOG2_N': 8, 'W_INT': 22, 'TW_W': 18, 'ROUND_MODE': 2, 'SCHEDULE': 0, 'NATURAL_ORDER': 1} in 18s
+built tb_fft {'LOG2_N': 2, 'W_INT': 19, 'TW_W': 16, 'ROUND_MODE': 2, 'SCHEDULE': 0, 'NATURAL_ORDER': 1} in 16s
+built tb_fft {'LOG2_N': 10, 'W_INT': 27, 'TW_W': 16, 'ROUND_MODE': 2, 'SCHEDULE': 0, 'NATURAL_ORDER': 1} in 17s
+built tb_fft {'LOG2_N': 3, 'W_INT': 18, 'TW_W': 16, 'ROUND_MODE': 2, 'SCHEDULE': 0, 'NATURAL_ORDER': 1} in 15s
+PASS 0004_two_tone_n64_s604  frames_out=6 compared=384 mismatches=0 assert_failures=0
+PASS 0000_zero_n64_s600  frames_out=6 compared=384 mismatches=0 assert_failures=0
+PASS 0001_impulse_n64_s601  frames_out=6 compared=384 mismatches=0 assert_failures=0
+PASS 0003_tone_n64_s603  frames_out=6 compared=384 mismatches=0 assert_failures=0
+PASS 0008_max_amp_n64_s608  frames_out=6 compared=384 mismatches=0 assert_failures=0
+PASS 0002_constant_n64_s602  frames_out=6 compared=384 mismatches=0 assert_failures=0
+PASS 0007_random_n64_s607  frames_out=6 compared=384 mismatches=0 assert_failures=0
+PASS 0005_real_sine_n64_s605  frames_out=6 compared=384 mismatches=0 assert_failures=0
+PASS 0006_complex_sine_n64_s606  frames_out=6 compared=384 mismatches=0 assert_failures=0
+PASS 0010_alternating_n64_s610  frames_out=6 compared=384 mismatches=0 assert_failures=0
+PASS 0009_near_overflow_n64_s609  frames_out=6 compared=384 mismatches=0 assert_failures=0
+PASS 0011_random_mix_bp100_100_n64_s6000  frames_out=24 compared=1536 mismatches=0 assert_failures=0
+PASS 0018_zero_n128_s700  frames_out=6 compared=768 mismatches=0 assert_failures=0
+PASS 0012_random_mix_bp70_50_n64_s6001  frames_out=24 compared=1536 mismatches=0 assert_failures=0
+PASS 0019_impulse_n128_s701  frames_out=6 compared=768 mismatches=0 assert_failures=0
+PASS 0013_random_mix_bp40_90_n64_s6002  frames_out=24 compared=1536 mismatches=0 assert_failures=0
+PASS 0020_constant_n128_s702  frames_out=6 compared=768 mismatches=0 assert_failures=0
+PASS 0014_random_mix_bp90_30_n64_s6003  frames_out=24 compared=1536 mismatches=0 assert_failures=0
+PASS 0015_frame_errors_n64_s12000  frames_out=20 compared=1280 mismatches=0 assert_failures=0
+PASS 0016_single_frame_drain_n64_s18000  frames_out=1 compared=64 mismatches=0 assert_failures=0
+PASS 0021_tone_n128_s703  frames_out=6 compared=768 mismatches=0 assert_failures=0
+PASS 0022_two_tone_n128_s704  frames_out=6 compared=768 mismatches=0 assert_failures=0
+PASS 0023_real_sine_n128_s705  frames_out=6 compared=768 mismatches=0 assert_failures=0
+PASS 0017_throughput_n64_s24000  frames_out=40 compared=2560 mismatches=0 assert_failures=0
+PASS 0024_complex_sine_n128_s706  frames_out=6 compared=768 mismatches=0 assert_failures=0
+PASS 0025_random_n128_s707  frames_out=6 compared=768 mismatches=0 assert_failures=0
+PASS 0027_near_overflow_n128_s709  frames_out=6 compared=768 mismatches=0 assert_failures=0
+PASS 0026_max_amp_n128_s708  frames_out=6 compared=768 mismatches=0 assert_failures=0
+PASS 0028_alternating_n128_s710  frames_out=6 compared=768 mismatches=0 assert_failures=0
+PASS 0029_random_mix_bp100_100_n128_s7000  frames_out=24 compared=3072 mismatches=0 assert_failures=0
+PASS 0036_zero_n256_s800  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0037_impulse_n256_s801  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0030_random_mix_bp70_50_n128_s7001  frames_out=24 compared=3072 mismatches=0 assert_failures=0
+PASS 0038_constant_n256_s802  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0031_random_mix_bp40_90_n128_s7002  frames_out=24 compared=3072 mismatches=0 assert_failures=0
+PASS 0034_single_frame_drain_n128_s21000  frames_out=1 compared=128 mismatches=0 assert_failures=0
+PASS 0032_random_mix_bp90_30_n128_s7003  frames_out=24 compared=3072 mismatches=0 assert_failures=0
+PASS 0039_tone_n256_s803  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0040_two_tone_n256_s804  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0033_frame_errors_n128_s14000  frames_out=22 compared=2816 mismatches=0 assert_failures=0
+PASS 0041_real_sine_n256_s805  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0035_throughput_n128_s28000  frames_out=40 compared=5120 mismatches=0 assert_failures=0
+PASS 0042_complex_sine_n256_s806  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0043_random_n256_s807  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0044_max_amp_n256_s808  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0045_near_overflow_n256_s809  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0046_alternating_n256_s810  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0047_random_mix_bp100_100_n256_s8000  frames_out=24 compared=6144 mismatches=0 assert_failures=0
+PASS 0048_random_mix_bp70_50_n256_s8001  frames_out=24 compared=6144 mismatches=0 assert_failures=0
+PASS 0052_single_frame_drain_n256_s24000  frames_out=1 compared=256 mismatches=0 assert_failures=0
+PASS 0050_random_mix_bp90_30_n256_s8003  frames_out=24 compared=6144 mismatches=0 assert_failures=0
+PASS 0049_random_mix_bp40_90_n256_s8002  frames_out=24 compared=6144 mismatches=0 assert_failures=0
+PASS 0051_frame_errors_n256_s16000  frames_out=19 compared=4864 mismatches=0 assert_failures=0
+PASS 0055_impulse_n512_s901  frames_out=4 compared=2048 mismatches=0 assert_failures=0
+PASS 0056_constant_n512_s902  frames_out=4 compared=2048 mismatches=0 assert_failures=0
+PASS 0054_zero_n512_s900  frames_out=4 compared=2048 mismatches=0 assert_failures=0
+PASS 0053_throughput_n256_s32000  frames_out=40 compared=10240 mismatches=0 assert_failures=0
+PASS 0058_two_tone_n512_s904  frames_out=4 compared=2048 mismatches=0 assert_failures=0
+PASS 0059_real_sine_n512_s905  frames_out=4 compared=2048 mismatches=0 assert_failures=0
+PASS 0057_tone_n512_s903  frames_out=4 compared=2048 mismatches=0 assert_failures=0
+PASS 0061_random_n512_s907  frames_out=4 compared=2048 mismatches=0 assert_failures=0
+PASS 0060_complex_sine_n512_s906  frames_out=4 compared=2048 mismatches=0 assert_failures=0
+PASS 0063_near_overflow_n512_s909  frames_out=4 compared=2048 mismatches=0 assert_failures=0
+PASS 0062_max_amp_n512_s908  frames_out=4 compared=2048 mismatches=0 assert_failures=0
+PASS 0064_alternating_n512_s910  frames_out=4 compared=2048 mismatches=0 assert_failures=0
+PASS 0070_single_frame_drain_n512_s27000  frames_out=1 compared=512 mismatches=0 assert_failures=0
+PASS 0065_random_mix_bp100_100_n512_s9000  frames_out=10 compared=5120 mismatches=0 assert_failures=0
+PASS 0068_random_mix_bp90_30_n512_s9003  frames_out=10 compared=5120 mismatches=0 assert_failures=0
+PASS 0067_random_mix_bp40_90_n512_s9002  frames_out=10 compared=5120 mismatches=0 assert_failures=0
+PASS 0066_random_mix_bp70_50_n512_s9001  frames_out=10 compared=5120 mismatches=0 assert_failures=0
+PASS 0069_frame_errors_n512_s18000  frames_out=10 compared=5120 mismatches=0 assert_failures=0
+PASS 0071_throughput_n512_s36000  frames_out=12 compared=6144 mismatches=0 assert_failures=0
+PASS 0072_zero_n1024_s1000  frames_out=4 compared=4096 mismatches=0 assert_failures=0
+PASS 0073_impulse_n1024_s1001  frames_out=4 compared=4096 mismatches=0 assert_failures=0
+PASS 0075_tone_n1024_s1003  frames_out=4 compared=4096 mismatches=0 assert_failures=0
+PASS 0074_constant_n1024_s1002  frames_out=4 compared=4096 mismatches=0 assert_failures=0
+PASS 0077_real_sine_n1024_s1005  frames_out=4 compared=4096 mismatches=0 assert_failures=0
+PASS 0076_two_tone_n1024_s1004  frames_out=4 compared=4096 mismatches=0 assert_failures=0
+PASS 0078_complex_sine_n1024_s1006  frames_out=4 compared=4096 mismatches=0 assert_failures=0
+PASS 0080_max_amp_n1024_s1008  frames_out=4 compared=4096 mismatches=0 assert_failures=0
+PASS 0082_alternating_n1024_s1010  frames_out=4 compared=4096 mismatches=0 assert_failures=0
+PASS 0079_random_n1024_s1007  frames_out=4 compared=4096 mismatches=0 assert_failures=0
+PASS 0090_registers_n256_s51  frames_out=10 compared=2560 mismatches=0 assert_failures=0
+PASS 0081_near_overflow_n1024_s1009  frames_out=4 compared=4096 mismatches=0 assert_failures=0
+PASS 0088_single_frame_drain_n1024_s30000  frames_out=1 compared=1024 mismatches=0 assert_failures=0
+PASS 0091_early_tlast_n256_s52  frames_out=12 compared=3072 mismatches=0 assert_failures=0
+PASS 0092_missing_tlast_n256_s53  frames_out=12 compared=3072 mismatches=0 assert_failures=0
+PASS 0093_extra_samples_n256_s54  frames_out=24 compared=6144 mismatches=0 assert_failures=0
+PASS 0094_tlast_ignore_n256_s55  frames_out=10 compared=2560 mismatches=0 assert_failures=0
+PASS 0096_soft_reset_n256_s60  frames_out=7 compared=1823 mismatches=0 assert_failures=0
+PASS 0095_enable_toggle_n256_s56  frames_out=20 compared=5120 mismatches=0 assert_failures=0
+PASS 0097_hard_reset_n256_s70  frames_out=7 compared=1822 mismatches=0 assert_failures=0
+PASS 0098_soft_reset_n256_s61  frames_out=7 compared=1982 mismatches=0 assert_failures=0
+PASS 0099_hard_reset_n256_s71  frames_out=7 compared=1966 mismatches=0 assert_failures=0
+PASS 0100_soft_reset_n256_s62  frames_out=9 compared=2304 mismatches=0 assert_failures=0
+PASS 0101_hard_reset_n256_s72  frames_out=9 compared=2304 mismatches=0 assert_failures=0
+PASS 0102_soft_reset_n256_s63  frames_out=7 compared=2029 mismatches=0 assert_failures=0
+PASS 0103_hard_reset_n256_s73  frames_out=7 compared=2026 mismatches=0 assert_failures=0
+PASS 0104_out_shift_0_n256_s80  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0105_out_shift_1_n256_s81  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0106_out_shift_2_n256_s82  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0107_out_shift_3_n256_s83  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0108_out_shift_4_n256_s84  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0109_out_shift_5_n256_s85  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0110_out_shift_6_n256_s86  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0111_saturation_n256_s90  frames_out=10 compared=2560 mismatches=0 assert_failures=0
+PASS 0113_variant_w_int17_errors_n256_s713  frames_out=9 compared=2304 mismatches=0 assert_failures=0
+PASS 0112_variant_w_int17_n256_s612  frames_out=12 compared=3072 mismatches=0 assert_failures=0
+PASS 0114_variant_w_int17_ovf_n256_s814  frames_out=4 compared=1024 mismatches=0 assert_failures=0
+PASS 0115_variant_w_int18_n256_s615  frames_out=12 compared=3072 mismatches=0 assert_failures=0
+PASS 0116_variant_w_int18_errors_n256_s716  frames_out=9 compared=2304 mismatches=0 assert_failures=0
+PASS 0117_variant_w_int18_ovf_n256_s817  frames_out=4 compared=1024 mismatches=0 assert_failures=0
+PASS 0118_variant_w_int22_n256_s618  frames_out=12 compared=3072 mismatches=0 assert_failures=0
+PASS 0119_variant_w_int22_errors_n256_s719  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0120_variant_w_int22_ovf_n256_s820  frames_out=4 compared=1024 mismatches=0 assert_failures=0
+PASS 0121_variant_w_int25_n256_s621  frames_out=12 compared=3072 mismatches=0 assert_failures=0
+PASS 0123_variant_w_int25_ovf_n256_s823  frames_out=4 compared=1024 mismatches=0 assert_failures=0
+PASS 0122_variant_w_int25_errors_n256_s722  frames_out=8 compared=2048 mismatches=0 assert_failures=0
+PASS 0126_variant_w_int20_ovf_n256_s826  frames_out=4 compared=1024 mismatches=0 assert_failures=0
+PASS 0124_variant_w_int20_n256_s624  frames_out=12 compared=3072 mismatches=0 assert_failures=0
+PASS 0125_variant_w_int20_errors_n256_s725  frames_out=9 compared=2304 mismatches=0 assert_failures=0
+PASS 0129_variant_schedule1_ovf_n256_s829  frames_out=4 compared=1024 mismatches=0 assert_failures=0
+PASS 0127_variant_schedule1_n256_s627  frames_out=12 compared=3072 mismatches=0 assert_failures=0
+PASS 0128_variant_schedule1_errors_n256_s728  frames_out=8 compared=2048 mismatches=0 assert_failures=0
+PASS 0130_variant_schedule1_w_int24_n256_s630  frames_out=12 compared=3072 mismatches=0 assert_failures=0
+PASS 0132_variant_schedule1_w_int24_ovf_n256_s832  frames_out=4 compared=1024 mismatches=0 assert_failures=0
+PASS 0131_variant_schedule1_w_int24_errors_n256_s731  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0135_variant_natural_order0_ovf_n256_s835  frames_out=4 compared=1024 mismatches=0 assert_failures=0
+PASS 0133_variant_natural_order0_n256_s633  frames_out=12 compared=3072 mismatches=0 assert_failures=0
+PASS 0134_variant_natural_order0_errors_n256_s734  frames_out=8 compared=2048 mismatches=0 assert_failures=0
+PASS 0136_variant_natural_order0_log2_n6_n64_s636  frames_out=12 compared=768 mismatches=0 assert_failures=0
+PASS 0138_variant_natural_order0_log2_n6_ovf_n64_s838  frames_out=4 compared=256 mismatches=0 assert_failures=0
+PASS 0137_variant_natural_order0_log2_n6_errors_n64_s737  frames_out=8 compared=512 mismatches=0 assert_failures=0
+PASS 0141_variant_round_mode0_ovf_n256_s841  frames_out=4 compared=1024 mismatches=0 assert_failures=0
+PASS 0083_random_mix_bp100_100_n1024_s10000  frames_out=10 compared=10240 mismatches=0 assert_failures=0
+PASS 0139_variant_round_mode0_n256_s639  frames_out=12 compared=3072 mismatches=0 assert_failures=0
+PASS 0140_variant_round_mode0_errors_n256_s740  frames_out=7 compared=1792 mismatches=0 assert_failures=0
+PASS 0144_variant_round_mode1_ovf_n256_s844  frames_out=4 compared=1024 mismatches=0 assert_failures=0
+PASS 0142_variant_round_mode1_n256_s642  frames_out=12 compared=3072 mismatches=0 assert_failures=0
+PASS 0143_variant_round_mode1_errors_n256_s743  frames_out=7 compared=1792 mismatches=0 assert_failures=0
+PASS 0145_variant_round_mode3_n256_s645  frames_out=12 compared=3072 mismatches=0 assert_failures=0
+PASS 0146_variant_round_mode3_errors_n256_s746  frames_out=6 compared=1536 mismatches=0 assert_failures=0
+PASS 0147_variant_round_mode3_ovf_n256_s847  frames_out=4 compared=1024 mismatches=0 assert_failures=0
+PASS 0148_variant_tw_w12_n256_s648  frames_out=12 compared=3072 mismatches=0 assert_failures=0
+PASS 0150_variant_tw_w12_ovf_n256_s850  frames_out=4 compared=1024 mismatches=0 assert_failures=0
+PASS 0149_variant_tw_w12_errors_n256_s749  frames_out=7 compared=1792 mismatches=0 assert_failures=0
+PASS 0151_variant_tw_w18_n256_s651  frames_out=12 compared=3072 mismatches=0 assert_failures=0
+PASS 0153_variant_tw_w18_ovf_n256_s853  frames_out=4 compared=1024 mismatches=0 assert_failures=0
+PASS 0152_variant_tw_w18_errors_n256_s752  frames_out=8 compared=2048 mismatches=0 assert_failures=0
+PASS 0157_variant_log2_n2_w_int19_n4_s657  frames_out=12 compared=48 mismatches=0 assert_failures=0
+PASS 0158_variant_log2_n2_w_int19_errors_n4_s758  frames_out=8 compared=32 mismatches=0 assert_failures=0
+PASS 0160_variant_log2_n3_w_int18_n8_s660  frames_out=12 compared=96 mismatches=0 assert_failures=0
+PASS 0159_variant_log2_n2_w_int19_ovf_n4_s859  frames_out=4 compared=16 mismatches=0 assert_failures=0
+PASS 0084_random_mix_bp70_50_n1024_s10001  frames_out=10 compared=10240 mismatches=0 assert_failures=0
+PASS 0161_variant_log2_n3_w_int18_errors_n8_s761  frames_out=6 compared=48 mismatches=0 assert_failures=0
+PASS 0162_variant_log2_n3_w_int18_ovf_n8_s862  frames_out=4 compared=32 mismatches=0 assert_failures=0
+PASS 0086_random_mix_bp90_30_n1024_s10003  frames_out=10 compared=10240 mismatches=0 assert_failures=0
+PASS 0085_random_mix_bp40_90_n1024_s10002  frames_out=10 compared=10240 mismatches=0 assert_failures=0
+PASS 0164_random_seed_n256_s9001  frames_out=16 compared=4096 mismatches=0 assert_failures=0
+PASS 0163_random_seed_n256_s9000  frames_out=16 compared=4096 mismatches=0 assert_failures=0
+PASS 0165_random_seed_n256_s9002  frames_out=16 compared=4096 mismatches=0 assert_failures=0
+PASS 0167_random_seed_n256_s9004  frames_out=16 compared=4096 mismatches=0 assert_failures=0
+PASS 0166_random_seed_n256_s9003  frames_out=16 compared=4096 mismatches=0 assert_failures=0
+PASS 0168_random_seed_n256_s9005  frames_out=16 compared=4096 mismatches=0 assert_failures=0
+PASS 0169_random_seed_n256_s9006  frames_out=16 compared=4096 mismatches=0 assert_failures=0
+PASS 0170_random_seed_n256_s9007  frames_out=16 compared=4096 mismatches=0 assert_failures=0
+PASS 0171_random_seed_n256_s9008  frames_out=16 compared=4096 mismatches=0 assert_failures=0
+PASS 0172_random_seed_n256_s9009  frames_out=16 compared=4096 mismatches=0 assert_failures=0
+PASS 0173_random_seed_n256_s9010  frames_out=16 compared=4096 mismatches=0 assert_failures=0
+PASS 0174_random_seed_n256_s9011  frames_out=16 compared=4096 mismatches=0 assert_failures=0
+PASS 0156_variant_log2_n10_w_int27_ovf_n1024_s856  frames_out=4 compared=4096 mismatches=0 assert_failures=0
+PASS 0089_throughput_n1024_s40000  frames_out=12 compared=12288 mismatches=0 assert_failures=0
+PASS 0087_frame_errors_n1024_s20000  frames_out=13 compared=13312 mismatches=0 assert_failures=0
+PASS 0155_variant_log2_n10_w_int27_errors_n1024_s755  frames_out=9 compared=9216 mismatches=0 assert_failures=0
+PASS 0154_variant_log2_n10_w_int27_n1024_s654  frames_out=12 compared=12288 mismatches=0 assert_failures=0
+
+full: 175/175 passed in 81.8 s

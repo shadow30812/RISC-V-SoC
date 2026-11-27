@@ -1,0 +1,74 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Mon Oct  5 20:49:22 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_timing -max_paths 1 -nworst 1 -file synth/out/n1024/vivado/critical_path.txt
+| Design       : fft_top
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (VIOLATED) :        -0.794ns  (required time - arrival time)
+  Source:                 u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/CLKARDCLK
+                            (rising edge-triggered cell RAMB18E1 clocked by clk  {rise@0.000ns fall@1.500ns period=3.000ns})
+  Destination:            u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_14_psdsp/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@1.500ns period=3.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.000ns  (clk rise@3.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.730ns  (logic 2.330ns (62.464%)  route 1.400ns (37.536%))
+  Logic Levels:           4  (CARRY4=2 LUT3=2)
+  Clock Path Skew:        -0.027ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.510ns = ( 3.510 - 3.000 ) 
+    Source Clock Delay      (SCD):    0.537ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=4136, unset)         0.537     0.537    u_core/g_stage[0].u_stage/g_ram.u_mem/clk
+    RAMB18_X2Y54         RAMB18E1                                     r  u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/CLKARDCLK
+  -------------------------------------------------------------------    -------------------
+    RAMB18_X2Y54         RAMB18E1 (Prop_ramb18e1_CLKARDCLK_DOADO[1])
+                                                      1.800     2.337 r  u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/DOADO[1]
+                         net (fo=5, routed)           0.522     2.859    u_core/g_stage[0].u_stage/g_ram.u_mem/DOADO[1]
+    SLICE_X52Y132        LUT3 (Prop_lut3_I0_O)        0.043     2.902 r  u_core/g_stage[0].u_stage/g_ram.u_mem/sum_re_carry_i_3/O
+                         net (fo=1, routed)           0.000     2.902    u_core/g_stage[0].u_stage/u_bfly/S[1]
+    SLICE_X52Y132        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.256     3.158 r  u_core/g_stage[0].u_stage/u_bfly/sum_re_carry/CO[3]
+                         net (fo=1, routed)           0.000     3.158    u_core/g_stage[0].u_stage/u_bfly/sum_re_carry_n_0
+    SLICE_X52Y133        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.108     3.266 r  u_core/g_stage[0].u_stage/u_bfly/sum_re_carry__0/O[0]
+                         net (fo=1, routed)           0.369     3.635    u_core/g_stage[0].u_stage/u_bfly/sum_re[4]
+    SLICE_X56Y132        LUT3 (Prop_lut3_I0_O)        0.123     3.758 r  u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_14/O
+                         net (fo=3, routed)           0.509     4.267    u_core/g_stage[0].u_stage/u_bfly/A[4]
+    SLICE_X56Y141        FDRE                                         r  u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_14_psdsp/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        3.000     3.000 r  <hidden>
+                                                      0.000     3.000 r  clk
+                         net (fo=4136, unset)         0.510     3.510    u_core/g_stage[0].u_stage/u_bfly/clk
+    SLICE_X56Y141        FDRE                                         r  u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_14_psdsp/C
+                         clock pessimism              0.000     3.510    <hidden>
+                         clock uncertainty           -0.035     3.475    <hidden>
+    SLICE_X56Y141        FDRE (Setup_fdre_C_D)       -0.002     3.473    u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_14_psdsp
+  -------------------------------------------------------------------
+                         required time                          3.473    <hidden>
+                         arrival time                          -4.267    <hidden>
+  -------------------------------------------------------------------
+                         slack                                 -0.794    <hidden>
+
+
+
+

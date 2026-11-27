@@ -1,0 +1,93 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "fft_amba",
+ "bench": "tb_fft",
+ "test": "near_overflow",
+ "seed": 709,
+ "config": {
+  "log2n": 7,
+  "n": 128,
+  "w_in": 16,
+  "w_int": 22,
+  "tw_width": 16,
+  "out_width": 16,
+  "round_mode": 2,
+  "schedule": 0,
+  "natural_order": 1,
+  "p_in": 100,
+  "p_out": 60,
+  "reset": "none",
+  "enable_toggle": 0,
+  "tlast_ignore": 0,
+  "regs": 0
+ },
+ "counts": {
+  "frames_in": 6,
+  "frames_out": 6,
+  "samples_in": 768,
+  "samples_out": 768,
+  "compared": 768,
+  "mismatches": 0,
+  "unexpected": 0,
+  "missing": 0,
+  "skipped": 0,
+  "tlast_errors": 0,
+  "stat_checks": 6,
+  "stat_mismatches": 0,
+  "assert_failures": 0,
+  "check_failures": 0,
+  "axil_writes": 10,
+  "axil_reads": 10,
+  "scale_writes": 5
+ },
+ "timing": {
+  "cycles": 2382,
+  "in_first": 16,
+  "in_last": 1086,
+  "out_first": 179,
+  "out_last": 1574,
+  "in_rate": 0.716822,
+  "out_rate": 0.549821,
+  "latency_first_min": 162,
+  "latency_first_max": 486,
+  "latency_first_mean": 399.833,
+  "frame_latency_min": 474,
+  "frame_latency_max": 705,
+  "drain_cycles": 488
+ },
+ "result": "PASS",
+ "run_id": "0027_near_overflow_n128_s709",
+ "params": {
+  "LOG2_N": 7,
+  "W_INT": 22,
+  "TW_W": 16,
+  "ROUND_MODE": 2,
+  "SCHEDULE": 0,
+  "NATURAL_ORDER": 1
+ },
+ "wall_s": 0.06,
+ "returncode": 0,
+ "stimulus": {
+  "test": "near_overflow",
+  "shift_policy": "sweep",
+  "errors": "none",
+  "shifts": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "numerical": {
+  "python_bitexact": true,
+  "max_abs_error": 5150624.140021025,
+  "mean_abs_error": 37527.71371295733,
+  "rms_error": 360772.77323320793,
+  "snr_db": 3.246583816915813,
+  "max_rel_error": 0.9652626014564901,
+  "core_snr_db": 95.80913753692678,
+  "core_max_abs_error": 59.11327002100124
+ }
+}

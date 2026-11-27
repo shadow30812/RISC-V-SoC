@@ -1,0 +1,42 @@
+{
+ "test": "tone",
+ "seed": 3,
+ "shift_policy": "fixed:1",
+ "error_mode": "none",
+ "tlast_ignore": false,
+ "log2n": 4,
+ "n": 16,
+ "w_in": 16,
+ "w_int": 21,
+ "tw_width": 16,
+ "out_width": 16,
+ "round_mode": "half_even",
+ "schedule": "grow_first",
+ "natural_order": true,
+ "s_max": 5,
+ "n_scaled": 0,
+ "n_stim": 32,
+ "n_frames": 2,
+ "n_exp": 32,
+ "exp_early_tlast": 0,
+ "exp_missing_tlast": 0,
+ "exp_sat_total": 3,
+ "shifts": [
+  1,
+  1
+ ],
+ "frame_infos": [
+  {
+   "kind": "tone",
+   "amp": 0.9,
+   "k0": 12,
+   "phase": 1.4879242956303682
+  },
+  {
+   "kind": "tone",
+   "amp": 0.9,
+   "k0": 1,
+   "phase": 5.034555946803014
+  }
+ ]
+}

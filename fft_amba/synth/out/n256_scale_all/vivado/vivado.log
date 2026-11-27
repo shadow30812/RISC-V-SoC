@@ -1,0 +1,2016 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 22-aug-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Mon Oct  5 20:49:37 2026
+# Process ID         : 447486
+# Current directory  : /mnt/Windows/Well/Projects/EE Core/tmp/fft_amba
+# Command line       : vivado -mode batch -nojournal -log synth/out/n256_scale_all/vivado/vivado.log -source synth/run_vivado.tcl -tclargs synth/out/n256_scale_all/vivado 3.0 LOG2_N=8 SCHEDULE=1
+# Log file           : /mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/synth/out/n256_scale_all/vivado/vivado.log
+# Journal file       : 
+# Running On         : localhost.localdomain
+# Platform           : rocky
+# Operating System   : Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13500H
+# CPU Frequency      : 399.743 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 16
+# Host memory        : 14107 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 22697 MB
+# Available Virtual  : 10171 MB
+#-----------------------------------------------------------
+INFO: [Common 17-1239] XILINX_LOCAL_USER_DATA is set to 'no'.
+source synth/run_vivado.tcl
+# set outdir [lindex $argv 0]
+# set period [lindex $argv 1]
+# set generics [lrange $argv 2 end]
+# set part xc7k325tffg900-2
+# file mkdir $outdir
+# set fp [open synth/files.f r]
+# set files [split [string trim [read $fp]] "\n"]
+# close $fp
+# foreach f $files { read_verilog -sv $f }
+# set gopt {}
+# foreach g $generics { lappend gopt -generic $g }
+# synth_design -top fft_top -part $part -mode out_of_context {*}$gopt
+Command: synth_design -top fft_top -part xc7k325tffg900-2 -mode out_of_context -generic LOG2_N=8 -generic SCHEDULE=1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7k325t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7k325t'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 447691
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2440.746 ; gain = 501.469 ; free physical = 391 ; free virtual = 7913
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'fft_top' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_top.sv:30]
+	Parameter LOG2_N bound to: 32'sb00000000000000000000000000001000 
+	Parameter SCHEDULE bound to: 32'sb00000000000000000000000000000001 
+INFO: [Synth 8-6157] synthesizing module 'reorder_buffer' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/reorder_buffer.sv:31]
+	Parameter LOG2_N bound to: 32'sb00000000000000000000000000001000 
+	Parameter W bound to: 32'sb00000000000000000000000000101100 
+INFO: [Synth 8-6157] synthesizing module 'sdp_ram' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sdp_ram.sv:17]
+	Parameter DEPTH bound to: 32'sb00000000000000000000000100000000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000000101100 
+INFO: [Synth 8-6155] done synthesizing module 'sdp_ram' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sdp_ram.sv:17]
+INFO: [Synth 8-6155] done synthesizing module 'reorder_buffer' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/reorder_buffer.sv:31]
+INFO: [Synth 8-6157] synthesizing module 'axi_lite_slave' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/axi_lite_slave.sv:30]
+	Parameter ADDR_W bound to: 32'sb00000000000000000000000000001000 
+	Parameter DATA_W bound to: 32'sb00000000000000000000000000100000 
+INFO: [Synth 8-6155] done synthesizing module 'axi_lite_slave' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/axi_lite_slave.sv:30]
+INFO: [Synth 8-6157] synthesizing module 'fft_control' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_control.sv:36]
+	Parameter ADDR_W bound to: 32'sb00000000000000000000000000001000 
+	Parameter LOG2_N bound to: 32'sb00000000000000000000000000001000 
+	Parameter W_IN bound to: 32'sb00000000000000000000000000010000 
+	Parameter W_INT bound to: 32'sb00000000000000000000000000010110 
+	Parameter TW_W bound to: 32'sb00000000000000000000000000010000 
+	Parameter OUT_W bound to: 32'sb00000000000000000000000000010000 
+	Parameter ROUND_MODE bound to: 32'sb00000000000000000000000000000010 
+	Parameter SCHEDULE bound to: 32'sb00000000000000000000000000000001 
+	Parameter NATURAL_ORDER bound to: 32'sb00000000000000000000000000000001 
+	Parameter OUT_SHIFT_RESET bound to: 32'sb00000000000000000000000000000110 
+INFO: [Synth 8-6155] done synthesizing module 'fft_control' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_control.sv:36]
+INFO: [Synth 8-6157] synthesizing module 'axis_register' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/axis_register.sv:21]
+	Parameter W bound to: 32'sb00000000000000000000000000100101 
+	Parameter KEEP_PRESENTED bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'axis_register' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/axis_register.sv:21]
+INFO: [Synth 8-6157] synthesizing module 'fft_framer' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_framer.sv:31]
+	Parameter LOG2_N bound to: 32'sb00000000000000000000000000001000 
+	Parameter W_IN bound to: 32'sb00000000000000000000000000010000 
+INFO: [Synth 8-6155] done synthesizing module 'fft_framer' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_framer.sv:31]
+INFO: [Synth 8-6157] synthesizing module 'sync_fifo' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sync_fifo.sv:11]
+	Parameter DEPTH bound to: 32'sb00000000000000000000000000001000 
+	Parameter W bound to: 32'sb00000000000000000000000000000011 
+INFO: [Synth 8-6155] done synthesizing module 'sync_fifo' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sync_fifo.sv:11]
+INFO: [Synth 8-6157] synthesizing module 'fft_core' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_core.sv:24]
+	Parameter FFT_LOG2 bound to: 32'sb00000000000000000000000000001000 
+	Parameter W_IN bound to: 32'sb00000000000000000000000000010000 
+	Parameter W_INT bound to: 32'sb00000000000000000000000000010110 
+	Parameter TW_W bound to: 32'sb00000000000000000000000000010000 
+	Parameter ROUND_MODE bound to: 32'sb00000000000000000000000000000010 
+	Parameter SCHEDULE bound to: 32'sb00000000000000000000000000000001 
+INFO: [Synth 8-6157] synthesizing module 'fft_stage' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_stage.sv:65]
+	Parameter FFT_LOG2 bound to: 32'sb00000000000000000000000000001000 
+	Parameter STAGE_INDEX bound to: 0 - type: integer 
+	Parameter IN_W bound to: 32'sb00000000000000000000000000010110 
+	Parameter SCALE bound to: 32'sb00000000000000000000000000000001 
+	Parameter TW_W bound to: 32'sb00000000000000000000000000010000 
+	Parameter ROUND_MODE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6157] synthesizing module 'sdp_ram__parameterized0' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sdp_ram.sv:17]
+	Parameter DEPTH bound to: 32'sb00000000000000000000000010000000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000000101110 
+	Parameter STYLE bound to: 32'sb00000000000000000000000000000001 
+INFO: [Synth 8-6155] done synthesizing module 'sdp_ram__parameterized0' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sdp_ram.sv:17]
+INFO: [Synth 8-6157] synthesizing module 'twiddle_rom' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/twiddle_rom.sv:20]
+	Parameter SPAN_LOG2 bound to: 32'sb00000000000000000000000000001000 
+	Parameter TW_W bound to: 32'sb00000000000000000000000000010000 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_twiddle_pkg.sv:2094]
+INFO: [Synth 8-226] default block is never used [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_twiddle_pkg.sv:2094]
+INFO: [Synth 8-6155] done synthesizing module 'twiddle_rom' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/twiddle_rom.sv:20]
+INFO: [Synth 8-6157] synthesizing module 'complex_mult' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/complex_mult.sv:23]
+	Parameter A_W bound to: 32'sb00000000000000000000000000010111 
+	Parameter B_W bound to: 32'sb00000000000000000000000000010000 
+INFO: [Synth 8-6155] done synthesizing module 'complex_mult' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/complex_mult.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'complex_add' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/complex_add.sv:11]
+	Parameter W bound to: 32'sb00000000000000000000000000010110 
+INFO: [Synth 8-6155] done synthesizing module 'complex_add' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/complex_add.sv:11]
+INFO: [Synth 8-6157] synthesizing module 'fxp_round' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fixed_point_utils.sv:44]
+	Parameter IN_W bound to: 32'sb00000000000000000000000000101000 
+	Parameter SHIFT bound to: 32'sb00000000000000000000000000010000 
+	Parameter MODE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6155] done synthesizing module 'fxp_round' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fixed_point_utils.sv:44]
+INFO: [Synth 8-6157] synthesizing module 'fxp_round__parameterized0' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fixed_point_utils.sv:44]
+	Parameter IN_W bound to: 32'sb00000000000000000000000000010111 
+	Parameter SHIFT bound to: 32'sb00000000000000000000000000000001 
+	Parameter MODE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6155] done synthesizing module 'fxp_round__parameterized0' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fixed_point_utils.sv:44]
+INFO: [Synth 8-6157] synthesizing module 'fxp_narrow' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fixed_point_utils.sv:122]
+	Parameter IN_W bound to: 32'sb00000000000000000000000000011001 
+	Parameter OUT_W bound to: 32'sb00000000000000000000000000010110 
+INFO: [Synth 8-6155] done synthesizing module 'fxp_narrow' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fixed_point_utils.sv:122]
+INFO: [Synth 8-6157] synthesizing module 'fxp_narrow__parameterized0' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fixed_point_utils.sv:122]
+	Parameter IN_W bound to: 32'sb00000000000000000000000000010111 
+	Parameter OUT_W bound to: 32'sb00000000000000000000000000010110 
+INFO: [Synth 8-6155] done synthesizing module 'fxp_narrow__parameterized0' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fixed_point_utils.sv:122]
+INFO: [Synth 8-6155] done synthesizing module 'fft_stage' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_stage.sv:65]
+INFO: [Synth 8-6157] synthesizing module 'fft_stage__parameterized0' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_stage.sv:65]
+	Parameter FFT_LOG2 bound to: 32'sb00000000000000000000000000001000 
+	Parameter STAGE_INDEX bound to: 1 - type: integer 
+	Parameter IN_W bound to: 32'sb00000000000000000000000000010110 
+	Parameter SCALE bound to: 32'sb00000000000000000000000000000001 
+	Parameter TW_W bound to: 32'sb00000000000000000000000000010000 
+	Parameter ROUND_MODE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6157] synthesizing module 'sdp_ram__parameterized1' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sdp_ram.sv:17]
+	Parameter DEPTH bound to: 32'sb00000000000000000000000001000000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000000101110 
+	Parameter STYLE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6155] done synthesizing module 'sdp_ram__parameterized1' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sdp_ram.sv:17]
+INFO: [Synth 8-6157] synthesizing module 'twiddle_rom__parameterized0' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/twiddle_rom.sv:20]
+	Parameter SPAN_LOG2 bound to: 32'sb00000000000000000000000000000111 
+	Parameter TW_W bound to: 32'sb00000000000000000000000000010000 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_twiddle_pkg.sv:2094]
+INFO: [Synth 8-226] default block is never used [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_twiddle_pkg.sv:2094]
+INFO: [Synth 8-6155] done synthesizing module 'twiddle_rom__parameterized0' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/twiddle_rom.sv:20]
+INFO: [Synth 8-6155] done synthesizing module 'fft_stage__parameterized0' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_stage.sv:65]
+INFO: [Synth 8-6157] synthesizing module 'fft_stage__parameterized1' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_stage.sv:65]
+	Parameter FFT_LOG2 bound to: 32'sb00000000000000000000000000001000 
+	Parameter STAGE_INDEX bound to: 2 - type: integer 
+	Parameter IN_W bound to: 32'sb00000000000000000000000000010110 
+	Parameter SCALE bound to: 32'sb00000000000000000000000000000001 
+	Parameter TW_W bound to: 32'sb00000000000000000000000000010000 
+	Parameter ROUND_MODE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6157] synthesizing module 'sdp_ram__parameterized2' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sdp_ram.sv:17]
+	Parameter DEPTH bound to: 32'sb00000000000000000000000000100000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000000101110 
+	Parameter STYLE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6155] done synthesizing module 'sdp_ram__parameterized2' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sdp_ram.sv:17]
+INFO: [Synth 8-6157] synthesizing module 'twiddle_rom__parameterized1' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/twiddle_rom.sv:20]
+	Parameter SPAN_LOG2 bound to: 32'sb00000000000000000000000000000110 
+	Parameter TW_W bound to: 32'sb00000000000000000000000000010000 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_twiddle_pkg.sv:2094]
+INFO: [Synth 8-226] default block is never used [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_twiddle_pkg.sv:2094]
+INFO: [Synth 8-6155] done synthesizing module 'twiddle_rom__parameterized1' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/twiddle_rom.sv:20]
+INFO: [Synth 8-6155] done synthesizing module 'fft_stage__parameterized1' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_stage.sv:65]
+INFO: [Synth 8-6157] synthesizing module 'fft_stage__parameterized2' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_stage.sv:65]
+	Parameter FFT_LOG2 bound to: 32'sb00000000000000000000000000001000 
+	Parameter STAGE_INDEX bound to: 3 - type: integer 
+	Parameter IN_W bound to: 32'sb00000000000000000000000000010110 
+	Parameter SCALE bound to: 32'sb00000000000000000000000000000001 
+	Parameter TW_W bound to: 32'sb00000000000000000000000000010000 
+	Parameter ROUND_MODE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6157] synthesizing module 'sdp_ram__parameterized3' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sdp_ram.sv:17]
+	Parameter DEPTH bound to: 32'sb00000000000000000000000000010000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000000101110 
+	Parameter STYLE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6155] done synthesizing module 'sdp_ram__parameterized3' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sdp_ram.sv:17]
+INFO: [Synth 8-6157] synthesizing module 'twiddle_rom__parameterized2' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/twiddle_rom.sv:20]
+	Parameter SPAN_LOG2 bound to: 32'sb00000000000000000000000000000101 
+	Parameter TW_W bound to: 32'sb00000000000000000000000000010000 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_twiddle_pkg.sv:2094]
+INFO: [Synth 8-226] default block is never used [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_twiddle_pkg.sv:2094]
+INFO: [Synth 8-6155] done synthesizing module 'twiddle_rom__parameterized2' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/twiddle_rom.sv:20]
+INFO: [Synth 8-6155] done synthesizing module 'fft_stage__parameterized2' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_stage.sv:65]
+INFO: [Synth 8-6157] synthesizing module 'fft_stage__parameterized3' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_stage.sv:65]
+	Parameter FFT_LOG2 bound to: 32'sb00000000000000000000000000001000 
+	Parameter STAGE_INDEX bound to: 4 - type: integer 
+	Parameter IN_W bound to: 32'sb00000000000000000000000000010110 
+	Parameter SCALE bound to: 32'sb00000000000000000000000000000001 
+	Parameter TW_W bound to: 32'sb00000000000000000000000000010000 
+	Parameter ROUND_MODE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6157] synthesizing module 'sdp_ram__parameterized4' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sdp_ram.sv:17]
+	Parameter DEPTH bound to: 32'sb00000000000000000000000000001000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000000101110 
+	Parameter STYLE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6155] done synthesizing module 'sdp_ram__parameterized4' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sdp_ram.sv:17]
+INFO: [Synth 8-6157] synthesizing module 'twiddle_rom__parameterized3' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/twiddle_rom.sv:20]
+	Parameter SPAN_LOG2 bound to: 32'sb00000000000000000000000000000100 
+	Parameter TW_W bound to: 32'sb00000000000000000000000000010000 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_twiddle_pkg.sv:2094]
+INFO: [Synth 8-226] default block is never used [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_twiddle_pkg.sv:2094]
+INFO: [Synth 8-6155] done synthesizing module 'twiddle_rom__parameterized3' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/twiddle_rom.sv:20]
+INFO: [Synth 8-6155] done synthesizing module 'fft_stage__parameterized3' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_stage.sv:65]
+INFO: [Synth 8-6157] synthesizing module 'fft_stage__parameterized4' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_stage.sv:65]
+	Parameter FFT_LOG2 bound to: 32'sb00000000000000000000000000001000 
+	Parameter STAGE_INDEX bound to: 5 - type: integer 
+	Parameter IN_W bound to: 32'sb00000000000000000000000000010110 
+	Parameter SCALE bound to: 32'sb00000000000000000000000000000001 
+	Parameter TW_W bound to: 32'sb00000000000000000000000000010000 
+	Parameter ROUND_MODE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6157] synthesizing module 'sdp_ram__parameterized5' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sdp_ram.sv:17]
+	Parameter DEPTH bound to: 32'sb00000000000000000000000000000100 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000000101110 
+	Parameter STYLE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6155] done synthesizing module 'sdp_ram__parameterized5' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sdp_ram.sv:17]
+INFO: [Synth 8-6157] synthesizing module 'twiddle_rom__parameterized4' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/twiddle_rom.sv:20]
+	Parameter SPAN_LOG2 bound to: 32'sb00000000000000000000000000000011 
+	Parameter TW_W bound to: 32'sb00000000000000000000000000010000 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_twiddle_pkg.sv:2094]
+INFO: [Synth 8-226] default block is never used [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_twiddle_pkg.sv:2094]
+INFO: [Synth 8-6155] done synthesizing module 'twiddle_rom__parameterized4' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/twiddle_rom.sv:20]
+INFO: [Synth 8-6155] done synthesizing module 'fft_stage__parameterized4' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_stage.sv:65]
+INFO: [Synth 8-6157] synthesizing module 'fft_stage__parameterized5' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_stage.sv:65]
+	Parameter FFT_LOG2 bound to: 32'sb00000000000000000000000000001000 
+	Parameter STAGE_INDEX bound to: 6 - type: integer 
+	Parameter IN_W bound to: 32'sb00000000000000000000000000010110 
+	Parameter SCALE bound to: 32'sb00000000000000000000000000000001 
+	Parameter TW_W bound to: 32'sb00000000000000000000000000010000 
+	Parameter ROUND_MODE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6157] synthesizing module 'sdp_ram__parameterized6' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sdp_ram.sv:17]
+	Parameter DEPTH bound to: 32'sb00000000000000000000000000000010 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000000101110 
+	Parameter STYLE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6155] done synthesizing module 'sdp_ram__parameterized6' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sdp_ram.sv:17]
+INFO: [Synth 8-6157] synthesizing module 'twiddle_rom__parameterized5' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/twiddle_rom.sv:20]
+	Parameter SPAN_LOG2 bound to: 32'sb00000000000000000000000000000010 
+	Parameter TW_W bound to: 32'sb00000000000000000000000000010000 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_twiddle_pkg.sv:2094]
+INFO: [Synth 8-226] default block is never used [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_twiddle_pkg.sv:2094]
+INFO: [Synth 8-6155] done synthesizing module 'twiddle_rom__parameterized5' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/twiddle_rom.sv:20]
+INFO: [Synth 8-6155] done synthesizing module 'fft_stage__parameterized5' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_stage.sv:65]
+INFO: [Synth 8-6157] synthesizing module 'fft_stage__parameterized6' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_stage.sv:65]
+	Parameter FFT_LOG2 bound to: 32'sb00000000000000000000000000001000 
+	Parameter STAGE_INDEX bound to: 7 - type: integer 
+	Parameter IN_W bound to: 32'sb00000000000000000000000000010110 
+	Parameter SCALE bound to: 32'sb00000000000000000000000000000001 
+	Parameter TW_W bound to: 32'sb00000000000000000000000000010000 
+	Parameter ROUND_MODE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6155] done synthesizing module 'fft_stage__parameterized6' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_stage.sv:65]
+INFO: [Synth 8-6155] done synthesizing module 'fft_core' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_core.sv:24]
+INFO: [Synth 8-6157] synthesizing module 'sync_fifo__parameterized0' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sync_fifo.sv:11]
+	Parameter DEPTH bound to: 32'sb00000000000000000000000000000100 
+	Parameter W bound to: 32'sb00000000000000000000000000101100 
+INFO: [Synth 8-6155] done synthesizing module 'sync_fifo__parameterized0' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/sync_fifo.sv:11]
+INFO: [Synth 8-6157] synthesizing module 'axis_register__parameterized0' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/axis_register.sv:21]
+	Parameter W bound to: 32'sb00000000000000000000000000101101 
+	Parameter KEEP_PRESENTED bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'axis_register__parameterized0' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/axis_register.sv:21]
+INFO: [Synth 8-6157] synthesizing module 'output_scaler' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/output_scaler.sv:31]
+	Parameter W_INT bound to: 32'sb00000000000000000000000000010110 
+	Parameter OUT_W bound to: 32'sb00000000000000000000000000010000 
+	Parameter ROUND_MODE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6157] synthesizing module 'fxp_round__parameterized1' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fixed_point_utils.sv:44]
+	Parameter IN_W bound to: 32'sb00000000000000000000000000011100 
+	Parameter SHIFT bound to: 32'sb00000000000000000000000000000110 
+	Parameter MODE bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6155] done synthesizing module 'fxp_round__parameterized1' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fixed_point_utils.sv:44]
+INFO: [Synth 8-6157] synthesizing module 'fxp_sat' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fixed_point_utils.sv:94]
+	Parameter IN_W bound to: 32'sb00000000000000000000000000010111 
+	Parameter OUT_W bound to: 32'sb00000000000000000000000000010000 
+INFO: [Synth 8-6155] done synthesizing module 'fxp_sat' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fixed_point_utils.sv:94]
+INFO: [Synth 8-6155] done synthesizing module 'output_scaler' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/output_scaler.sv:31]
+INFO: [Synth 8-6157] synthesizing module 'axis_register__parameterized1' [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/axis_register.sv:21]
+	Parameter W bound to: 32'sb00000000000000000000000000100001 
+	Parameter KEEP_PRESENTED bound to: 1'b1 
+INFO: [Synth 8-6155] done synthesizing module 'axis_register__parameterized1' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/axis_register.sv:21]
+INFO: [Synth 8-6155] done synthesizing module 'fft_top' (0#1) [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/fft_top.sv:30]
+WARNING: [Synth 8-7129] Port wr_addr[1] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_addr[0] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[31] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[30] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[29] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[28] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[27] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[26] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[25] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[24] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[23] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[22] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[21] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[20] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[19] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[18] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[17] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[16] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[15] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[14] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[13] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[12] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[11] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[10] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[9] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[8] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[7] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[6] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_strb[3] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_strb[2] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_strb[1] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[1] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[0] in module fft_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_awprot[2] in module axi_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_awprot[1] in module axi_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_awprot[0] in module axi_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_arprot[2] in module axi_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_arprot[1] in module axi_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_arprot[0] in module axi_lite_slave is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2545.715 ; gain = 606.438 ; free physical = 673 ; free virtual = 8224
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2563.527 ; gain = 624.250 ; free physical = 617 ; free virtual = 8185
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7k325tffg900-2
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7k325tffg900-2
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2563.527 ; gain = 624.250 ; free physical = 612 ; free virtual = 8180
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2595.285 ; gain = 656.008 ; free physical = 464 ; free virtual = 8042
+---------------------------------------------------------------------------------
+INFO: [Synth 8-223] decloning instance 'u_core/g_stage[7].u_stage/u_rmr' (fxp_round) to 'u_core/g_stage[7].u_stage/u_rmi'
+INFO: [Synth 8-223] decloning instance 'u_core/g_stage[7].u_stage/u_nmr' (fxp_narrow) to 'u_core/g_stage[7].u_stage/u_nmi'
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   41 Bit       Adders := 15    
+	   2 Input   29 Bit       Adders := 2     
+	   2 Input   24 Bit       Adders := 16    
+	   2 Input   23 Bit       Adders := 16    
+	   3 Input   23 Bit       Adders := 16    
+	   2 Input   17 Bit       Adders := 15    
+	   3 Input   14 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 5     
+	   2 Input    7 Bit       Adders := 4     
+	   2 Input    6 Bit       Adders := 2     
+	   2 Input    5 Bit       Adders := 3     
+	   2 Input    4 Bit       Adders := 4     
+	   3 Input    4 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 4     
+	   3 Input    3 Bit       Adders := 1     
+	   4 Input    3 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 2     
+	   2 Input    1 Bit       Adders := 2     
++---XORs : 
+	   2 Input     21 Bit         XORs := 2     
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               46 Bit    Registers := 9     
+	               45 Bit    Registers := 2     
+	               44 Bit    Registers := 1     
+	               37 Bit    Registers := 2     
+	               33 Bit    Registers := 2     
+	               32 Bit    Registers := 10    
+	               23 Bit    Registers := 50    
+	               22 Bit    Registers := 16    
+	               21 Bit    Registers := 2     
+	               16 Bit    Registers := 30    
+	               14 Bit    Registers := 2     
+	                8 Bit    Registers := 7     
+	                7 Bit    Registers := 3     
+	                6 Bit    Registers := 2     
+	                5 Bit    Registers := 5     
+	                4 Bit    Registers := 5     
+	                3 Bit    Registers := 3     
+	                2 Bit    Registers := 4     
+	                1 Bit    Registers := 93    
++---RAMs : 
+	              11K Bit	(256 X 44 bit)          RAMs := 1     
+	               5K Bit	(128 X 46 bit)          RAMs := 1     
+	              176 Bit	(4 X 44 bit)          RAMs := 1     
+	               24 Bit	(8 X 3 bit)          RAMs := 1     
++---ROMs : 
+	                    ROMs := 3     
++---Muxes : 
+	   2 Input   46 Bit        Muxes := 8     
+	   2 Input   45 Bit        Muxes := 1     
+	   2 Input   37 Bit        Muxes := 1     
+	   2 Input   33 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 1     
+	   2 Input   23 Bit        Muxes := 16    
+	   2 Input   22 Bit        Muxes := 16    
+	   2 Input   16 Bit        Muxes := 2     
+	   3 Input   16 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 15    
+	   2 Input    7 Bit        Muxes := 14    
+	   2 Input    6 Bit        Muxes := 14    
+	   2 Input    5 Bit        Muxes := 15    
+	   2 Input    4 Bit        Muxes := 14    
+	   2 Input    3 Bit        Muxes := 15    
+	   2 Input    2 Bit        Muxes := 16    
+	   3 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 39    
+	   3 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 840 (col length:140)
+BRAMs: 890 (col length: RAMB18 140 RAMB36 70)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP g_mul.u_cmul/rr_q_reg, operation Mode is: (A2*B2)'.
+DSP Report: register g_mul.u_cmul/br_q_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: register b1_re_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: register g_mul.u_cmul/rr_q_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: operator g_mul.u_cmul/rr_q0 is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: Generating DSP g_mul.u_cmul/p_re_reg, operation Mode is: (PCIN-(A2*B2)')'.
+DSP Report: register g_mul.u_cmul/bi_q_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register b1_im_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/p_re_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/ii_q_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: operator g_mul.u_cmul/p_re0 is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: operator g_mul.u_cmul/ii_q0 is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: Generating DSP g_mul.u_cmul/ri_q_reg, operation Mode is: (A2*B2)'.
+DSP Report: register g_mul.u_cmul/bi_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register b1_re_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register g_mul.u_cmul/ri_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: operator g_mul.u_cmul/ri_q0 is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: Generating DSP g_mul.u_cmul/p_im_reg, operation Mode is: (PCIN+(A2*B2)')'.
+DSP Report: register g_mul.u_cmul/br_q_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register b1_im_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register g_mul.u_cmul/p_im_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register g_mul.u_cmul/ir_q_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: operator g_mul.u_cmul/p_im0 is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: operator g_mul.u_cmul/ir_q0 is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: Generating DSP g_mul.u_cmul/rr_q_reg, operation Mode is: (((0 or A))*B2)'.
+DSP Report: register g_mul.u_cmul/br_q_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: register g_mul.u_cmul/rr_q_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: register b1_re_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: operator u_bfly/sum_re is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: operator g_mul.u_cmul/rr_q0 is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: Generating DSP g_mul.u_cmul/p_re_reg, operation Mode is: (C-(A2*B2)')'.
+DSP Report: register g_mul.u_cmul/bi_q_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register b1_im_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/p_re_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/ii_q_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: operator g_mul.u_cmul/p_re0 is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: operator g_mul.u_cmul/ii_q0 is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: Generating DSP g_mul.u_cmul/ri_q_reg, operation Mode is: (((0 or A))*B2)'.
+DSP Report: register g_mul.u_cmul/bi_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register g_mul.u_cmul/ri_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register b1_re_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: operator u_bfly/sum_re is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: operator g_mul.u_cmul/ri_q0 is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: Generating DSP g_mul.u_cmul/p_im_reg, operation Mode is: (C+(A2*B2)')'.
+DSP Report: register g_mul.u_cmul/br_q_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register b1_im_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register g_mul.u_cmul/p_im_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register g_mul.u_cmul/ir_q_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: operator g_mul.u_cmul/p_im0 is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: operator g_mul.u_cmul/ir_q0 is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: Generating DSP g_mul.u_cmul/rr_q_reg, operation Mode is: (((0 or A))*B2)'.
+DSP Report: register g_mul.u_cmul/br_q_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: register g_mul.u_cmul/rr_q_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: register b1_re_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: operator u_bfly/sum_re is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: operator g_mul.u_cmul/rr_q0 is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: Generating DSP g_mul.u_cmul/p_re_reg, operation Mode is: (C-(A2*B2)')'.
+DSP Report: register g_mul.u_cmul/bi_q_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register b1_im_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/p_re_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/ii_q_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: operator g_mul.u_cmul/p_re0 is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: operator g_mul.u_cmul/ii_q0 is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: Generating DSP g_mul.u_cmul/ri_q_reg, operation Mode is: (((0 or A))*B2)'.
+DSP Report: register g_mul.u_cmul/bi_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register g_mul.u_cmul/ri_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register b1_re_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: operator u_bfly/sum_re is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: operator g_mul.u_cmul/ri_q0 is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: Generating DSP g_mul.u_cmul/p_im_reg, operation Mode is: (C+(A2*B2)')'.
+DSP Report: register g_mul.u_cmul/br_q_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register b1_im_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register g_mul.u_cmul/p_im_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register g_mul.u_cmul/ir_q_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: operator g_mul.u_cmul/p_im0 is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: operator g_mul.u_cmul/ir_q0 is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: Generating DSP g_mul.u_cmul/rr_q_reg, operation Mode is: (((0 or A))*B2)'.
+DSP Report: register g_mul.u_cmul/br_q_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: register g_mul.u_cmul/rr_q_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: register b1_re_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: operator u_bfly/sum_re is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: operator g_mul.u_cmul/rr_q0 is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: Generating DSP g_mul.u_cmul/p_re_reg, operation Mode is: (C-(A2*B'')')'.
+DSP Report: register g_mul.u_cmul/p_re_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/bi_q_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register b1_im_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/p_re_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/ii_q_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: operator g_mul.u_cmul/p_re0 is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: operator g_mul.u_cmul/ii_q0 is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: Generating DSP g_mul.u_cmul/ri_q_reg, operation Mode is: (((0 or A))*B'')'.
+DSP Report: register g_mul.u_cmul/ri_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register g_mul.u_cmul/bi_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register g_mul.u_cmul/ri_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register b1_re_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: operator u_bfly/sum_re is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: operator g_mul.u_cmul/ri_q0 is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: Generating DSP g_mul.u_cmul/p_im_reg, operation Mode is: (C+(A2*B2)')'.
+DSP Report: register g_mul.u_cmul/br_q_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register b1_im_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register g_mul.u_cmul/p_im_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register g_mul.u_cmul/ir_q_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: operator g_mul.u_cmul/p_im0 is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: operator g_mul.u_cmul/ir_q0 is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: Generating DSP g_mul.u_cmul/rr_q_reg, operation Mode is: (((0 or A))*B2)'.
+DSP Report: register g_mul.u_cmul/br_q_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: register g_mul.u_cmul/rr_q_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: register b1_re_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: operator u_bfly/sum_re is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: operator g_mul.u_cmul/rr_q0 is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: Generating DSP g_mul.u_cmul/p_re_reg, operation Mode is: (C-(A2*B'')')'.
+DSP Report: register g_mul.u_cmul/p_re_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/bi_q_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register b1_im_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/p_re_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/ii_q_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: operator g_mul.u_cmul/p_re0 is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: operator g_mul.u_cmul/ii_q0 is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: Generating DSP g_mul.u_cmul/ri_q_reg, operation Mode is: (((0 or A))*B'')'.
+DSP Report: register g_mul.u_cmul/ri_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register g_mul.u_cmul/bi_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register g_mul.u_cmul/ri_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register b1_re_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: operator u_bfly/sum_re is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: operator g_mul.u_cmul/ri_q0 is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: Generating DSP g_mul.u_cmul/p_im_reg, operation Mode is: (C+(A2*B2)')'.
+DSP Report: register g_mul.u_cmul/br_q_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register b1_im_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register g_mul.u_cmul/p_im_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register g_mul.u_cmul/ir_q_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: operator g_mul.u_cmul/p_im0 is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: operator g_mul.u_cmul/ir_q0 is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: Generating DSP g_mul.u_cmul/rr_q_reg, operation Mode is: (((0 or A))*B2)'.
+DSP Report: register g_mul.u_cmul/br_q_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: register g_mul.u_cmul/rr_q_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: register b1_re_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: operator u_bfly/sum_re is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: operator g_mul.u_cmul/rr_q0 is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: Generating DSP g_mul.u_cmul/p_re_reg, operation Mode is: (C-(A2*B'')')'.
+DSP Report: register g_mul.u_cmul/p_re_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/bi_q_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register b1_im_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/p_re_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/ii_q_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: operator g_mul.u_cmul/p_re0 is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: operator g_mul.u_cmul/ii_q0 is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: Generating DSP g_mul.u_cmul/ri_q_reg, operation Mode is: (((0 or A))*B'')'.
+DSP Report: register g_mul.u_cmul/ri_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register g_mul.u_cmul/bi_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register g_mul.u_cmul/ri_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register b1_re_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: operator u_bfly/sum_re is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: operator g_mul.u_cmul/ri_q0 is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: Generating DSP g_mul.u_cmul/p_im_reg, operation Mode is: (C+(A2*B2)')'.
+DSP Report: register g_mul.u_cmul/br_q_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register b1_im_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register g_mul.u_cmul/p_im_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register g_mul.u_cmul/ir_q_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: operator g_mul.u_cmul/p_im0 is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: operator g_mul.u_cmul/ir_q0 is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: Generating DSP g_mul.u_cmul/rr_q_reg, operation Mode is: (((0 or A))*B2)'.
+DSP Report: register g_mul.u_cmul/br_q_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: register g_mul.u_cmul/rr_q_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: register b1_re_reg is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: operator u_bfly/sum_re is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: operator g_mul.u_cmul/rr_q0 is absorbed into DSP g_mul.u_cmul/rr_q_reg.
+DSP Report: Generating DSP g_mul.u_cmul/p_re_reg, operation Mode is: (C-(A2*B'')')'.
+DSP Report: register g_mul.u_cmul/p_re_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/bi_q_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register b1_im_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/p_re_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: register g_mul.u_cmul/ii_q_reg is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: operator g_mul.u_cmul/p_re0 is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: operator g_mul.u_cmul/ii_q0 is absorbed into DSP g_mul.u_cmul/p_re_reg.
+DSP Report: Generating DSP g_mul.u_cmul/ri_q_reg, operation Mode is: (((0 or A))*B'')'.
+DSP Report: register g_mul.u_cmul/ri_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register g_mul.u_cmul/bi_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register g_mul.u_cmul/ri_q_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: register b1_re_reg is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: operator u_bfly/sum_re is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: operator g_mul.u_cmul/ri_q0 is absorbed into DSP g_mul.u_cmul/ri_q_reg.
+DSP Report: Generating DSP g_mul.u_cmul/p_im_reg, operation Mode is: (C+(A2*B2)')'.
+DSP Report: register g_mul.u_cmul/br_q_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register b1_im_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register g_mul.u_cmul/p_im_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: register g_mul.u_cmul/ir_q_reg is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: operator g_mul.u_cmul/p_im0 is absorbed into DSP g_mul.u_cmul/p_im_reg.
+DSP Report: operator g_mul.u_cmul/ir_q0 is absorbed into DSP g_mul.u_cmul/p_im_reg.
+WARNING: [Synth 8-3936] Found unconnected internal register 'u_axil/wr_strb_reg' and it is trimmed from '4' to '1' bits. [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/axi_lite_slave.sv:103]
+WARNING: [Synth 8-3936] Found unconnected internal register 'u_axil/wr_data_reg' and it is trimmed from '32' to '6' bits. [/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/rtl/axi_lite_slave.sv:102]
+WARNING: [Synth 8-7129] Port s_axil_awprot[2] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_awprot[1] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_awprot[0] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[31] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[30] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[29] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[28] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[27] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[26] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[25] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[24] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[23] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[22] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[21] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[20] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[19] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[18] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[17] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[16] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[15] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[14] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[13] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[12] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[11] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[10] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[9] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[8] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[7] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wdata[6] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wstrb[3] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wstrb[2] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_wstrb[1] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_arprot[2] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_arprot[1] in module fft_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axil_arprot[0] in module fft_top is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 2783.332 ; gain = 844.055 ; free physical = 495 ; free virtual = 8121
+---------------------------------------------------------------------------------
+ Sort Area is  g_mul.u_cmul/rr_q_reg_0 : 0 0 : 2664 5647 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/rr_q_reg_0 : 0 1 : 2983 5647 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/ri_q_reg_3 : 0 0 : 2664 5489 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/ri_q_reg_3 : 0 1 : 2825 5489 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/p_re_reg_11 : 0 0 : 2999 2999 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/p_re_reg_17 : 0 0 : 2999 2999 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/p_re_reg_1b : 0 0 : 2999 2999 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/p_re_reg_1f : 0 0 : 2999 2999 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/p_re_reg_7 : 0 0 : 2983 2983 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/p_re_reg_d : 0 0 : 2983 2983 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/p_im_reg_15 : 0 0 : 2825 2825 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/p_im_reg_19 : 0 0 : 2825 2825 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/p_im_reg_1d : 0 0 : 2825 2825 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/p_im_reg_21 : 0 0 : 2825 2825 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/p_im_reg_a : 0 0 : 2825 2825 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/p_im_reg_f : 0 0 : 2825 2825 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/ri_q_reg_13 : 0 0 : 2773 2773 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/ri_q_reg_18 : 0 0 : 2773 2773 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/ri_q_reg_1c : 0 0 : 2773 2773 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/ri_q_reg_20 : 0 0 : 2773 2773 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/ri_q_reg_9 : 0 0 : 2757 2757 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/ri_q_reg_e : 0 0 : 2757 2757 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/rr_q_reg_10 : 0 0 : 2757 2757 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/rr_q_reg_16 : 0 0 : 2757 2757 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/rr_q_reg_1a : 0 0 : 2757 2757 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/rr_q_reg_1e : 0 0 : 2757 2757 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/rr_q_reg_5 : 0 0 : 2757 2757 : Used 1 time 0
+ Sort Area is  g_mul.u_cmul/rr_q_reg_c : 0 0 : 2757 2757 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------+----------------------------+---------------+----------------+
+|Module Name | RTL Object                 | Depth x Width | Implemented As | 
++------------+----------------------------+---------------+----------------+
+|fft_stage   | g_mul.u_rom/g_t16.word_reg | 512x32        | Block RAM      | 
+|fft_stage   | g_mul.u_rom/g_t16.word_reg | 512x32        | Block RAM      | 
+|fft_stage   | g_mul.u_rom/g_t16.word_reg | 512x32        | Block RAM      | 
++------------+----------------------------+---------------+----------------+
+
+
+Block RAM: Preliminary Mapping Report (see note below)
++----------------------------+------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name                 | RTL Object                               | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++----------------------------+------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|fft_top                     | g_reorder.u_reorder/u_mem/g_auto.mem_reg | 256 x 44(READ_FIRST)   | W |   | 256 x 44(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|u_core/\g_stage[0].u_stage  | g_ram.u_mem/g_block.mem_reg              | 128 x 46(READ_FIRST)   | W |   | 128 x 46(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
++----------------------------+------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++----------------------------+----------------------------+----------------+----------------------+--------------+
+|Module Name                 | RTL Object                 | Inference      | Size (Depth x Width) | Primitives   | 
++----------------------------+----------------------------+----------------+----------------------+--------------+
+|u_core/\g_stage[1].u_stage  | g_ram.u_mem/g_dist.mem_reg | User Attribute | 64 x 46              | RAM64M x 16  | 
+|u_core/\g_stage[2].u_stage  | g_ram.u_mem/g_dist.mem_reg | User Attribute | 32 x 46              | RAM32M x 8   | 
+|u_core/\g_stage[3].u_stage  | g_ram.u_mem/g_dist.mem_reg | User Attribute | 16 x 46              | RAM32M x 8   | 
+|u_core/\g_stage[4].u_stage  | g_ram.u_mem/g_dist.mem_reg | User Attribute | 8 x 46               | RAM32M x 8   | 
+|u_core/\g_stage[5].u_stage  | g_ram.u_mem/g_dist.mem_reg | User Attribute | 4 x 46               | RAM32M x 8   | 
+|u_core/\g_stage[6].u_stage  | g_ram.u_mem/g_dist.mem_reg | User Attribute | 2 x 46               | RAM32M x 8   | 
+|fft_top                     | u_frame_cfg/mem_reg        | Implied        | 8 x 3                | RAM32M x 1   | 
+|fft_top                     | u_core_fifo/mem_reg        | Implied        | 4 x 44               | RAM32M x 8   | 
++----------------------------+----------------------------+----------------+----------------------+--------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++-------------+-------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name  | DSP Mapping       | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------+-------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|complex_mult | (A2*B2)'          | 23     | 16     | -      | -      | 39     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|complex_mult | (PCIN-(A2*B2)')'  | 23     | 16     | -      | -      | 40     | 1    | 1    | -    | -    | -     | 1    | 1    | 
+|complex_mult | (A2*B2)'          | 23     | 16     | -      | -      | 39     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|complex_mult | (PCIN+(A2*B2)')'  | 23     | 16     | -      | -      | 40     | 1    | 1    | -    | -    | -     | 1    | 1    | 
+|complex_mult | (((0 or A))*B2)'  | 22     | 16     | -      | -      | 39     | 0    | 1    | -    | -    | -     | 1    | 0    | 
+|complex_mult | (C-(A2*B2)')'     | 23     | 16     | 39     | -      | 40     | 1    | 1    | 0    | -    | -     | 1    | 1    | 
+|complex_mult | (((0 or A))*B2)'  | 22     | 16     | -      | -      | 39     | 0    | 1    | -    | -    | -     | 1    | 0    | 
+|complex_mult | (C+(A2*B2)')'     | 23     | 16     | 39     | -      | 40     | 1    | 1    | 0    | -    | -     | 1    | 1    | 
+|complex_mult | (((0 or A))*B2)'  | 22     | 16     | -      | -      | 39     | 0    | 1    | -    | -    | -     | 1    | 0    | 
+|complex_mult | (C-(A2*B2)')'     | 23     | 16     | 39     | -      | 40     | 1    | 1    | 0    | -    | -     | 1    | 1    | 
+|complex_mult | (((0 or A))*B2)'  | 22     | 16     | -      | -      | 39     | 0    | 1    | -    | -    | -     | 1    | 0    | 
+|complex_mult | (C+(A2*B2)')'     | 23     | 16     | 39     | -      | 40     | 1    | 1    | 0    | -    | -     | 1    | 1    | 
+|complex_mult | (((0 or A))*B2)'  | 22     | 16     | -      | -      | 39     | 0    | 1    | -    | -    | -     | 1    | 0    | 
+|fft_stage    | (C-(A2*B'')')'    | 23     | 16     | 39     | -      | 40     | 1    | 2    | 0    | -    | -     | 1    | 1    | 
+|fft_stage    | (((0 or A))*B'')' | 22     | 16     | -      | -      | 39     | 0    | 2    | -    | -    | -     | 1    | 0    | 
+|complex_mult | (C+(A2*B2)')'     | 23     | 16     | 39     | -      | 40     | 1    | 1    | 0    | -    | -     | 1    | 1    | 
+|complex_mult | (((0 or A))*B2)'  | 22     | 16     | -      | -      | 39     | 0    | 1    | -    | -    | -     | 1    | 0    | 
+|fft_stage    | (C-(A2*B'')')'    | 23     | 16     | 39     | -      | 40     | 1    | 2    | 0    | -    | -     | 1    | 1    | 
+|fft_stage    | (((0 or A))*B'')' | 22     | 16     | -      | -      | 39     | 0    | 2    | -    | -    | -     | 1    | 0    | 
+|complex_mult | (C+(A2*B2)')'     | 23     | 16     | 39     | -      | 40     | 1    | 1    | 0    | -    | -     | 1    | 1    | 
+|complex_mult | (((0 or A))*B2)'  | 22     | 16     | -      | -      | 39     | 0    | 1    | -    | -    | -     | 1    | 0    | 
+|fft_stage    | (C-(A2*B'')')'    | 23     | 16     | 39     | -      | 40     | 1    | 2    | 0    | -    | -     | 1    | 1    | 
+|fft_stage    | (((0 or A))*B'')' | 22     | 16     | -      | -      | 39     | 0    | 2    | -    | -    | -     | 1    | 0    | 
+|complex_mult | (C+(A2*B2)')'     | 23     | 16     | 39     | -      | 40     | 1    | 1    | 0    | -    | -     | 1    | 1    | 
+|complex_mult | (((0 or A))*B2)'  | 22     | 16     | -      | -      | 39     | 0    | 1    | -    | -    | -     | 1    | 0    | 
+|fft_stage    | (C-(A2*B'')')'    | 23     | 16     | 39     | -      | 40     | 1    | 2    | 0    | -    | -     | 1    | 1    | 
+|fft_stage    | (((0 or A))*B'')' | 22     | 16     | -      | -      | 39     | 0    | 2    | -    | -    | -     | 1    | 0    | 
+|complex_mult | (C+(A2*B2)')'     | 23     | 16     | 39     | -      | 40     | 1    | 1    | 0    | -    | -     | 1    | 1    | 
++-------------+-------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 2783.332 ; gain = 844.055 ; free physical = 495 ; free virtual = 8122
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++----------------------------+------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name                 | RTL Object                               | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++----------------------------+------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|fft_top                     | g_reorder.u_reorder/u_mem/g_auto.mem_reg | 256 x 44(READ_FIRST)   | W |   | 256 x 44(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|u_core/\g_stage[0].u_stage  | g_ram.u_mem/g_block.mem_reg              | 128 x 46(READ_FIRST)   | W |   | 128 x 46(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
++----------------------------+------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+
+Distributed RAM: Final Mapping Report
++----------------------------+----------------------------+----------------+----------------------+--------------+
+|Module Name                 | RTL Object                 | Inference      | Size (Depth x Width) | Primitives   | 
++----------------------------+----------------------------+----------------+----------------------+--------------+
+|u_core/\g_stage[1].u_stage  | g_ram.u_mem/g_dist.mem_reg | User Attribute | 64 x 46              | RAM64M x 16  | 
+|u_core/\g_stage[2].u_stage  | g_ram.u_mem/g_dist.mem_reg | User Attribute | 32 x 46              | RAM32M x 8   | 
+|u_core/\g_stage[3].u_stage  | g_ram.u_mem/g_dist.mem_reg | User Attribute | 16 x 46              | RAM32M x 8   | 
+|u_core/\g_stage[4].u_stage  | g_ram.u_mem/g_dist.mem_reg | User Attribute | 8 x 46               | RAM32M x 8   | 
+|u_core/\g_stage[5].u_stage  | g_ram.u_mem/g_dist.mem_reg | User Attribute | 4 x 46               | RAM32M x 8   | 
+|u_core/\g_stage[6].u_stage  | g_ram.u_mem/g_dist.mem_reg | User Attribute | 2 x 46               | RAM32M x 8   | 
+|fft_top                     | u_frame_cfg/mem_reg        | Implied        | 8 x 3                | RAM32M x 1   | 
+|fft_top                     | u_core_fifo/mem_reg        | Implied        | 4 x 44               | RAM32M x 8   | 
++----------------------------+----------------------------+----------------+----------------------+--------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance g_reorder.u_reorder/u_mem/g_auto.mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/g_stage[0].u_stage/g_mul.u_rom/g_t16.word_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/g_stage[0].u_stage/g_mul.u_rom/g_t16.word_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/g_stage[1].u_stage/g_mul.u_rom/g_t16.word_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/g_stage[1].u_stage/g_mul.u_rom/g_t16.word_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/g_stage[2].u_stage/g_mul.u_rom/g_t16.word_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/g_stage[2].u_stage/g_mul.u_rom/g_t16.word_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 2783.332 ; gain = 844.055 ; free physical = 492 ; free virtual = 8119
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:25 ; elapsed = 00:00:25 . Memory (MB): peak = 2949.145 ; gain = 1009.867 ; free physical = 295 ; free virtual = 7924
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:25 ; elapsed = 00:00:25 . Memory (MB): peak = 2949.145 ; gain = 1009.867 ; free physical = 295 ; free virtual = 7924
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 2949.145 ; gain = 1009.867 ; free physical = 285 ; free virtual = 7913
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:26 ; elapsed = 00:00:26 . Memory (MB): peak = 2949.145 ; gain = 1009.867 ; free physical = 284 ; free virtual = 7913
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:26 ; elapsed = 00:00:26 . Memory (MB): peak = 2955.082 ; gain = 1015.805 ; free physical = 284 ; free virtual = 7912
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:26 ; elapsed = 00:00:26 . Memory (MB): peak = 2955.082 ; gain = 1015.805 ; free physical = 286 ; free virtual = 7914
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++------------+-----------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name | RTL Name                                | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++------------+-----------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|fft_top     | u_core/g_stage[0].u_stage/b3_re_reg[22] | 3      | 184   | NO           | NO                 | YES               | 184    | 0       | 
+|fft_top     | u_core/g_stage[0].u_stage/out_valid_reg | 4      | 8     | YES          | NO                 | YES               | 8      | 0       | 
++------------+-----------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++-------------+----------------------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name  | DSP Mapping                            | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------+----------------------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|complex_mult | (A'*B')'                               | 30     | 18     | -      | -      | 0      | 1    | 1    | -    | -    | -     | 0    | 1    | 
+|complex_mult | (PCIN-((A'*B')'))'                     | 30     | 18     | -      | -      | 40     | 1    | 1    | -    | -    | -     | 1    | 1    | 
+|complex_mult | (A'*B')'                               | 30     | 18     | -      | -      | 0      | 1    | 1    | -    | -    | -     | 0    | 1    | 
+|complex_mult | (PCIN+(A'*B')')'                       | 30     | 18     | -      | -      | 40     | 1    | 1    | -    | -    | -     | 1    | 1    | 
+|complex_mult | ((Dynamically Configured Multiplier))' | -      | -      | -      | -      | 39     | -    | -    | -    | -    | 1     | 1    | 0    | 
+|complex_mult | (C-((A'*B')'))'                        | 30     | 18     | 48     | -      | 40     | 1    | 1    | 0    | -    | -     | 1    | 1    | 
+|complex_mult | ((Dynamically Configured Multiplier))' | -      | -      | -      | -      | 39     | -    | -    | -    | -    | 1     | 1    | 0    | 
+|complex_mult | (C+(A'*B')')'                          | 30     | 18     | 48     | -      | 40     | 1    | 1    | 0    | -    | -     | 1    | 1    | 
+|complex_mult | ((Dynamically Configured Multiplier))' | -      | -      | -      | -      | 39     | -    | -    | -    | -    | 1     | 1    | 0    | 
+|complex_mult | (C-((A'*B')'))'                        | 30     | 18     | 48     | -      | 40     | 1    | 1    | 0    | -    | -     | 1    | 1    | 
+|complex_mult | ((Dynamically Configured Multiplier))' | -      | -      | -      | -      | 39     | -    | -    | -    | -    | 1     | 1    | 0    | 
+|complex_mult | (C+(A'*B')')'                          | 30     | 18     | 48     | -      | 40     | 1    | 1    | 0    | -    | -     | 1    | 1    | 
+|complex_mult | ((Dynamically Configured Multiplier))' | -      | -      | -      | -      | 39     | -    | -    | -    | -    | 1     | 1    | 0    | 
+|fft_stage    | (C-((A'*B'')'))'                       | 30     | 18     | 48     | -      | 40     | 1    | 2    | 0    | -    | -     | 1    | 1    | 
+|fft_stage    | ((Dynamically Configured Multiplier))' | -      | -      | -      | -      | 39     | -    | -    | -    | -    | 1     | 1    | 0    | 
+|complex_mult | (C+(A'*B'')')'                         | 30     | 18     | 48     | -      | 40     | 1    | 2    | 0    | -    | -     | 1    | 1    | 
+|complex_mult | ((Dynamically Configured Multiplier))' | -      | -      | -      | -      | 39     | -    | -    | -    | -    | 1     | 1    | 0    | 
+|fft_stage    | (C-((A'*B'')'))'                       | 30     | 18     | 48     | -      | 40     | 1    | 2    | 0    | -    | -     | 1    | 1    | 
+|fft_stage    | ((Dynamically Configured Multiplier))' | -      | -      | -      | -      | 39     | -    | -    | -    | -    | 1     | 1    | 0    | 
+|complex_mult | (C+(A'*B'')')'                         | 30     | 18     | 48     | -      | 40     | 1    | 2    | 0    | -    | -     | 1    | 1    | 
+|complex_mult | ((Dynamically Configured Multiplier))' | -      | -      | -      | -      | 39     | -    | -    | -    | -    | 1     | 1    | 0    | 
+|fft_stage    | (C-((A'*B'')'))'                       | 30     | 18     | 48     | -      | 40     | 1    | 2    | 0    | -    | -     | 1    | 1    | 
+|fft_stage    | ((Dynamically Configured Multiplier))' | -      | -      | -      | -      | 39     | -    | -    | -    | -    | 1     | 1    | 0    | 
+|complex_mult | (C+(A'*B'')')'                         | 30     | 18     | 48     | -      | 40     | 1    | 2    | 0    | -    | -     | 1    | 1    | 
+|complex_mult | ((Dynamically Configured Multiplier))' | -      | -      | -      | -      | 39     | -    | -    | -    | -    | 1     | 1    | 0    | 
+|fft_stage    | (C-((A'*B'')'))'                       | 30     | 18     | 48     | -      | 40     | 1    | 2    | 0    | -    | -     | 1    | 1    | 
+|fft_stage    | ((Dynamically Configured Multiplier))' | -      | -      | -      | -      | 39     | -    | -    | -    | -    | 1     | 1    | 0    | 
+|complex_mult | (C+(A'*B'')')'                         | 30     | 15     | 48     | -      | 40     | 1    | 2    | 0    | -    | -     | 1    | 1    | 
++-------------+----------------------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |   470|
+|2     |DSP48E1  |    28|
+|3     |LUT1     |    61|
+|4     |LUT2     |  1401|
+|5     |LUT3     |  1319|
+|6     |LUT4     |   199|
+|7     |LUT5     |   117|
+|8     |LUT6     |   295|
+|9     |MUXF7    |     2|
+|10    |RAM32M   |    48|
+|11    |RAM32X1D |     2|
+|12    |RAM64M   |    15|
+|13    |RAM64X1D |     1|
+|14    |RAMB18E1 |     3|
+|15    |RAMB36E1 |     2|
+|16    |SRL16E   |   192|
+|17    |FDRE     |  2193|
+|18    |FDSE     |     1|
++------+---------+------+
+
+Report Instance Areas: 
++------+-------------------------+------------------------------+------+
+|      |Instance                 |Module                        |Cells |
++------+-------------------------+------------------------------+------+
+|1     |top                      |                              |  6349|
+|2     |  \g_reorder.u_reorder   |reorder_buffer                |    79|
+|3     |    u_mem                |sdp_ram                       |    34|
+|4     |  u_axil                 |axi_lite_slave                |   128|
+|5     |  u_core                 |fft_core                      |  5021|
+|6     |    \g_stage[0].u_stage  |fft_stage                     |   667|
+|7     |      \g_mul.u_cmul      |complex_mult_36               |    87|
+|8     |      \g_mul.u_rom       |twiddle_rom                   |    14|
+|9     |      \g_ram.u_mem       |sdp_ram__parameterized0       |   117|
+|10    |      u_bfly             |complex_add_37                |   104|
+|11    |      u_rbi              |fxp_round__parameterized0_38  |    27|
+|12    |      u_rbr              |fxp_round__parameterized0_39  |    27|
+|13    |      u_rmi              |fxp_round_40                  |    31|
+|14    |      u_rmr              |fxp_round_41                  |    31|
+|15    |    \g_stage[1].u_stage  |fft_stage__parameterized0     |   667|
+|16    |      \g_mul.u_cmul      |complex_mult_30               |    88|
+|17    |      \g_mul.u_rom       |twiddle_rom__parameterized0   |    14|
+|18    |      \g_ram.u_mem       |sdp_ram__parameterized1       |   160|
+|19    |      u_bfly             |complex_add_31                |    98|
+|20    |      u_rbi              |fxp_round__parameterized0_32  |    27|
+|21    |      u_rbr              |fxp_round__parameterized0_33  |    27|
+|22    |      u_rmi              |fxp_round_34                  |    31|
+|23    |      u_rmr              |fxp_round_35                  |    31|
+|24    |    \g_stage[2].u_stage  |fft_stage__parameterized1     |   653|
+|25    |      \g_mul.u_cmul      |complex_mult_24               |    88|
+|26    |      \g_mul.u_rom       |twiddle_rom__parameterized1   |    13|
+|27    |      \g_ram.u_mem       |sdp_ram__parameterized2       |   150|
+|28    |      u_bfly             |complex_add_25                |    98|
+|29    |      u_rbi              |fxp_round__parameterized0_26  |    27|
+|30    |      u_rbr              |fxp_round__parameterized0_27  |    27|
+|31    |      u_rmi              |fxp_round_28                  |    31|
+|32    |      u_rmr              |fxp_round_29                  |    31|
+|33    |    \g_stage[3].u_stage  |fft_stage__parameterized2     |   677|
+|34    |      \g_mul.u_cmul      |complex_mult_18               |   128|
+|35    |      \g_ram.u_mem       |sdp_ram__parameterized3       |   150|
+|36    |      u_bfly             |complex_add_19                |    98|
+|37    |      u_rbi              |fxp_round__parameterized0_20  |    27|
+|38    |      u_rbr              |fxp_round__parameterized0_21  |    27|
+|39    |      u_rmi              |fxp_round_22                  |    31|
+|40    |      u_rmr              |fxp_round_23                  |    31|
+|41    |    \g_stage[4].u_stage  |fft_stage__parameterized3     |   656|
+|42    |      \g_mul.u_cmul      |complex_mult_12               |   112|
+|43    |      \g_ram.u_mem       |sdp_ram__parameterized4       |   147|
+|44    |      u_bfly             |complex_add_13                |    98|
+|45    |      u_rbi              |fxp_round__parameterized0_14  |    27|
+|46    |      u_rbr              |fxp_round__parameterized0_15  |    27|
+|47    |      u_rmi              |fxp_round_16                  |    31|
+|48    |      u_rmr              |fxp_round_17                  |    31|
+|49    |    \g_stage[5].u_stage  |fft_stage__parameterized4     |   637|
+|50    |      \g_mul.u_cmul      |complex_mult_6                |    98|
+|51    |      \g_ram.u_mem       |sdp_ram__parameterized5       |   145|
+|52    |      u_bfly             |complex_add_7                 |    98|
+|53    |      u_rbi              |fxp_round__parameterized0_8   |    27|
+|54    |      u_rbr              |fxp_round__parameterized0_9   |    27|
+|55    |      u_rmi              |fxp_round_10                  |    31|
+|56    |      u_rmr              |fxp_round_11                  |    31|
+|57    |    \g_stage[6].u_stage  |fft_stage__parameterized5     |   595|
+|58    |      \g_mul.u_cmul      |complex_mult                  |    87|
+|59    |      \g_ram.u_mem       |sdp_ram__parameterized6       |   135|
+|60    |      u_bfly             |complex_add_2                 |    78|
+|61    |      u_rbi              |fxp_round__parameterized0_3   |    27|
+|62    |      u_rbr              |fxp_round__parameterized0_4   |    27|
+|63    |      u_rmi              |fxp_round                     |    31|
+|64    |      u_rmr              |fxp_round_5                   |    31|
+|65    |    \g_stage[7].u_stage  |fft_stage__parameterized6     |   458|
+|66    |      u_bfly             |complex_add                   |    98|
+|67    |      u_rbi              |fxp_round__parameterized0     |    27|
+|68    |      u_rbr              |fxp_round__parameterized0_1   |    27|
+|69    |  u_core_fifo            |sync_fifo__parameterized0     |    78|
+|70    |  u_ctrl                 |fft_control                   |    92|
+|71    |  u_frame_cfg            |sync_fifo                     |    38|
+|72    |  u_framer               |fft_framer                    |    45|
+|73    |  u_in_reg               |axis_register                 |   159|
+|74    |  u_ord_reg              |axis_register__parameterized0 |   266|
+|75    |  u_out_reg              |axis_register__parameterized1 |   108|
+|76    |  u_scaler               |output_scaler                 |   277|
+|77    |    u_rim                |fxp_round__parameterized1     |     8|
+|78    |    u_rre                |fxp_round__parameterized1_0   |     8|
++------+-------------------------+------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:26 ; elapsed = 00:00:26 . Memory (MB): peak = 2955.082 ; gain = 1015.805 ; free physical = 285 ; free virtual = 7914
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 76 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:26 ; elapsed = 00:00:26 . Memory (MB): peak = 2955.082 ; gain = 1015.805 ; free physical = 285 ; free virtual = 7913
+Synthesis Optimization Complete : Time (s): cpu = 00:00:26 ; elapsed = 00:00:26 . Memory (MB): peak = 2955.090 ; gain = 1015.805 ; free physical = 281 ; free virtual = 7909
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2969.957 ; gain = 0.000 ; free physical = 377 ; free virtual = 8005
+INFO: [Netlist 29-17] Analyzing 571 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3121.445 ; gain = 0.000 ; free physical = 211 ; free virtual = 7879
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 66 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 48 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 2 instances
+  RAM64M => RAM64M (RAMD64E(x4)): 15 instances
+  RAM64X1D => RAM64X1D (RAMD64E(x2)): 1 instance 
+
+Synth Design complete | Checksum: adee0040
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+122 Infos, 76 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:33 ; elapsed = 00:00:31 . Memory (MB): peak = 3124.414 ; gain = 1185.137 ; free physical = 221 ; free virtual = 7893
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1892.689; main = 1892.689; forked = 249.381
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4460.367; main = 3124.418; forked = 1677.031
+# create_clock -name clk -period $period [get_ports clk]
+# opt_design
+Command: opt_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7k325t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7k325t'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 8 threads
+WARNING: [DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:00.95 ; elapsed = 00:00:00.42 . Memory (MB): peak = 3188.445 ; gain = 64.031 ; free physical = 231 ; free virtual = 7875
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: 1e9d9adc1
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 3188.445 ; gain = 0.000 ; free physical = 227 ; free virtual = 7858
+
+Starting Logic Optimization Task
+
+Phase 1 Initialization
+
+Phase 1.1 Core Generation And Design Setup
+Phase 1.1 Core Generation And Design Setup | Checksum: 1e9d9adc1
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3359.445 ; gain = 0.000 ; free physical = 359 ; free virtual = 7728
+
+Phase 1.2 Setup Constraints And Sort Netlist
+Phase 1.2 Setup Constraints And Sort Netlist | Checksum: 1e9d9adc1
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3359.445 ; gain = 0.000 ; free physical = 359 ; free virtual = 7728
+Phase 1 Initialization | Checksum: 1e9d9adc1
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3359.445 ; gain = 0.000 ; free physical = 359 ; free virtual = 7727
+
+Phase 2 Timer Update And Timing Data Collection
+
+Phase 2.1 Detect if minReqCache needed
+Phase 2.1 Detect if minReqCache needed | Checksum: 1e9d9adc1
+
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3359.445 ; gain = 0.000 ; free physical = 359 ; free virtual = 7727
+
+Phase 2.2 Timer Update
+Phase 2.2 Timer Update | Checksum: 1e9d9adc1
+
+Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3359.445 ; gain = 0.000 ; free physical = 359 ; free virtual = 7727
+Phase 2 Timer Update And Timing Data Collection | Checksum: 1e9d9adc1
+
+Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3359.445 ; gain = 0.000 ; free physical = 359 ; free virtual = 7727
+
+Phase 3 Retarget
+INFO: [Opt 31-1851] Number of loadless carry chains removed were: 0
+INFO: [Opt 31-1834] Total Chains To Be Transformed Were: 0 AND Number of Transformed insts Created are: 0
+INFO: [Opt 31-1566] Pulled 2 inverters resulting in an inversion of 9 pins
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 3 Retarget | Checksum: 1ef56c04f
+
+Time (s): cpu = 00:00:00.1 ; elapsed = 00:00:00.1 . Memory (MB): peak = 3359.445 ; gain = 0.000 ; free physical = 358 ; free virtual = 7726
+Retarget | Checksum: 1ef56c04f
+INFO: [Opt 31-389] Phase Retarget created 0 cells and removed 2 cells
+
+Phase 4 Constant propagation
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Phase 4 Constant propagation | Checksum: 1734ab014
+
+Time (s): cpu = 00:00:00.13 ; elapsed = 00:00:00.14 . Memory (MB): peak = 3359.445 ; gain = 0.000 ; free physical = 358 ; free virtual = 7726
+Constant propagation | Checksum: 1734ab014
+INFO: [Opt 31-389] Phase Constant propagation created 0 cells and removed 0 cells
+
+Phase 5 Sweep
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3359.445 ; gain = 0.000 ; free physical = 357 ; free virtual = 7726
+Phase 5 Sweep | Checksum: 1df2aaa33
+
+Time (s): cpu = 00:00:00.21 ; elapsed = 00:00:00.22 . Memory (MB): peak = 3359.445 ; gain = 0.000 ; free physical = 336 ; free virtual = 7705
+Sweep | Checksum: 1df2aaa33
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 0 cells
+
+Phase 6 BUFG optimization
+Phase 6 BUFG optimization | Checksum: 1df2aaa33
+
+Time (s): cpu = 00:00:00.23 ; elapsed = 00:00:00.24 . Memory (MB): peak = 3391.461 ; gain = 32.016 ; free physical = 320 ; free virtual = 7688
+BUFG optimization | Checksum: 1df2aaa33
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 7 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 7 Shift Register Optimization | Checksum: 1df2aaa33
+
+Time (s): cpu = 00:00:00.24 ; elapsed = 00:00:00.25 . Memory (MB): peak = 3391.461 ; gain = 32.016 ; free physical = 320 ; free virtual = 7688
+Shift Register Optimization | Checksum: 1df2aaa33
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 8 Post Processing Netlist
+Phase 8 Post Processing Netlist | Checksum: 1df2aaa33
+
+Time (s): cpu = 00:00:00.26 ; elapsed = 00:00:00.27 . Memory (MB): peak = 3391.461 ; gain = 32.016 ; free physical = 320 ; free virtual = 7689
+Post Processing Netlist | Checksum: 1df2aaa33
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+
+Phase 9 Finalization
+
+Phase 9.1 Finalizing Design Cores and Updating Shapes
+Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: 20761a4ff
+
+Time (s): cpu = 00:00:00.4 ; elapsed = 00:00:00.41 . Memory (MB): peak = 3391.461 ; gain = 32.016 ; free physical = 319 ; free virtual = 7687
+
+Phase 9.2 Verifying Netlist Connectivity
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3391.461 ; gain = 0.000 ; free physical = 318 ; free virtual = 7687
+Phase 9.2 Verifying Netlist Connectivity | Checksum: 20761a4ff
+
+Time (s): cpu = 00:00:00.41 ; elapsed = 00:00:00.42 . Memory (MB): peak = 3391.461 ; gain = 32.016 ; free physical = 318 ; free virtual = 7687
+Phase 9 Finalization | Checksum: 20761a4ff
+
+Time (s): cpu = 00:00:00.41 ; elapsed = 00:00:00.42 . Memory (MB): peak = 3391.461 ; gain = 32.016 ; free physical = 318 ; free virtual = 7687
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |               0  |               2  |                                              0  |
+|  Constant propagation         |               0  |               0  |                                              0  |
+|  Sweep                        |               0  |               0  |                                              0  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                              0  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Ending Logic Optimization Task | Checksum: 20761a4ff
+
+Time (s): cpu = 00:00:00.41 ; elapsed = 00:00:00.42 . Memory (MB): peak = 3391.461 ; gain = 32.016 ; free physical = 318 ; free virtual = 7687
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+INFO: [Pwropt 34-9] Applying IDT optimizations ...
+INFO: [Pwropt 34-10] Applying ODC optimizations ...
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+
+
+Starting PowerOpt Patch Enables Task
+INFO: [Pwropt 34-162] WRITE_MODE attribute of 0 BRAM(s) out of a total of 5 has been updated to save power. Run report_power_opt to get a complete listing of the BRAMs updated.
+INFO: [Pwropt 34-201] Structural ODC has moved 0 WE to EN ports
+Number of BRAM Ports augmented: 0 newly gated: 1 Total Ports: 10
+Ending PowerOpt Patch Enables Task | Checksum: 137fc3ef3
+
+Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 480 ; free virtual = 7854
+Ending Power Optimization Task | Checksum: 137fc3ef3
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 3583.535 ; gain = 192.074 ; free physical = 480 ; free virtual = 7854
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 137fc3ef3
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 480 ; free virtual = 7854
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 480 ; free virtual = 7854
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+26 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:00:13 ; elapsed = 00:00:10 . Memory (MB): peak = 3583.535 ; gain = 459.121 ; free physical = 480 ; free virtual = 7854
+# place_design
+Command: place_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7k325t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7k325t'
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 8 threads
+WARNING: [DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 8 CPUs
+
+Starting Placer Task
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 419 ; free virtual = 7800
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: b890952f
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 419 ; free virtual = 7800
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 419 ; free virtual = 7800
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: 18ab741b1
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.51 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 401 ; free virtual = 7785
+
+Phase 1.3 Build Placer Netlist Model
+Phase 1.3 Build Placer Netlist Model | Checksum: 18adeaa2c
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:02 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 378 ; free virtual = 7768
+
+Phase 1.4 Constrain Clocks/Macros
+Phase 1.4 Constrain Clocks/Macros | Checksum: 18adeaa2c
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:02 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 377 ; free virtual = 7767
+Phase 1 Placer Initialization | Checksum: 18adeaa2c
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:02 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 376 ; free virtual = 7766
+
+Phase 2 Global Placement
+
+Phase 2.1 Floorplanning
+Phase 2.1 Floorplanning | Checksum: 1f0fed4bf
+
+Time (s): cpu = 00:00:13 ; elapsed = 00:00:03 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 389 ; free virtual = 7780
+
+Phase 2.2 Update Timing before SLR Path Opt
+Phase 2.2 Update Timing before SLR Path Opt | Checksum: 18f9100c9
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:04 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 379 ; free virtual = 7771
+
+Phase 2.3 Post-Processing in Floorplanning
+Phase 2.3 Post-Processing in Floorplanning | Checksum: 18f9100c9
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:04 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 379 ; free virtual = 7771
+
+Phase 2.4 Global Place Phase1
+Phase 2.4 Global Place Phase1 | Checksum: 1944b69e1
+
+Time (s): cpu = 00:00:49 ; elapsed = 00:00:13 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 379 ; free virtual = 7772
+
+Phase 2.5 Global Place Phase2
+
+Phase 2.5.1 UpdateTiming Before Physical Synthesis
+Phase 2.5.1 UpdateTiming Before Physical Synthesis | Checksum: 1d7becca8
+
+Time (s): cpu = 00:00:50 ; elapsed = 00:00:13 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 378 ; free virtual = 7770
+
+Phase 2.5.2 Physical Synthesis In Placer
+INFO: [Physopt 32-1035] Found 26 LUTNM shape to break, 421 LUT instances to create LUTNM shape
+INFO: [Physopt 32-1044] Break lutnm for timing: one critical 11, two critical 15, total 26, new lutff created 0
+INFO: [Physopt 32-1138] End 1 Pass. Optimized 231 nets or LUTs. Breaked 26 LUTs, combined 205 existing LUTs and moved 0 existing LUT
+INFO: [Physopt 32-65] No nets found for high-fanout optimization.
+INFO: [Physopt 32-232] Optimized 0 net. Created 0 new instance.
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-457] Pass 1. Identified 40 candidate cells for DSP register optimization.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[0].u_stage/g_mul.u_cmul/p_im_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[0].u_stage/g_mul.u_cmul/p_re_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[0].u_stage/g_mul.u_cmul/ri_q_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[0].u_stage/g_mul.u_cmul/rr_q_reg. No change.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[0].u_stage/g_mul.u_cmul/p_re_reg. 38 registers were pushed out.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[1].u_stage/g_mul.u_cmul/ri_q_reg. No change.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[1].u_stage/g_mul.u_cmul/rr_q_reg. 22 registers were pushed out.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[1].u_stage/g_mul.u_cmul/rr_q_reg. 23 registers were pushed out.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[1].u_stage/g_mul.u_cmul/ri_q_reg. 23 registers were pushed out.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[2].u_stage/g_mul.u_cmul/ri_q_reg. 23 registers were pushed out.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[4].u_stage/g_mul.u_cmul/rr_q_reg. 23 registers were pushed out.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[4].u_stage/g_mul.u_cmul/ri_q_reg. 23 registers were pushed out.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[2].u_stage/g_mul.u_cmul/rr_q_reg. 23 registers were pushed out.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg. 23 registers were pushed out.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[5].u_stage/g_mul.u_cmul/p_re_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[6].u_stage/g_mul.u_cmul/ri_q_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[1].u_stage/g_mul.u_cmul/p_re_reg. No change.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[5].u_stage/g_mul.u_cmul/rr_q_reg. 23 registers were pushed out.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[2].u_stage/g_mul.u_cmul/p_re_reg. No change.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[3].u_stage/g_mul.u_cmul/rr_q_reg. 22 registers were pushed out.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[6].u_stage/g_mul.u_cmul/rr_q_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[4].u_stage/g_mul.u_cmul/p_re_reg. No change.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[5].u_stage/g_mul.u_cmul/ri_q_reg. 22 registers were pushed out.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[1].u_stage/g_mul.u_cmul/p_im_reg. No change.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[3].u_stage/g_mul.u_cmul/ri_q_reg. 22 registers were pushed out.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[2].u_stage/g_mul.u_cmul/rr_q_reg. No change.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[5].u_stage/g_mul.u_cmul/rr_q_reg. 22 registers were pushed out.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[3].u_stage/g_mul.u_cmul/ri_q_reg. 23 registers were pushed out.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[3].u_stage/g_mul.u_cmul/rr_q_reg. 23 registers were pushed out.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[2].u_stage/g_mul.u_cmul/ri_q_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg. No change.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[3].u_stage/g_mul.u_cmul/p_im_reg. 16 registers were pushed out.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[3].u_stage/g_mul.u_cmul/rr_q_reg. 16 registers were pushed out.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[3].u_stage/g_mul.u_cmul/p_im_reg. No change.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[6].u_stage/g_mul.u_cmul/ri_q_reg. 23 registers were pushed out.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[3].u_stage/g_mul.u_cmul/p_re_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[4].u_stage/g_mul.u_cmul/rr_q_reg. No change.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[6].u_stage/g_mul.u_cmul/rr_q_reg. 23 registers were pushed out.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[4].u_stage/g_mul.u_cmul/rr_q_reg. 12 registers were pushed out.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[6].u_stage/g_mul.u_cmul/p_re_reg. No change.
+INFO: [Physopt 32-457] Pass 2. Identified 19 candidate cells for DSP register optimization.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[0].u_stage/g_mul.u_cmul/p_im_reg. 23 registers were pushed out.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[0].u_stage/g_mul.u_cmul/p_re_reg. 23 registers were pushed out.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[0].u_stage/g_mul.u_cmul/ri_q_reg. 23 registers were pushed out.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[0].u_stage/g_mul.u_cmul/rr_q_reg. 23 registers were pushed out.
+INFO: [Physopt 32-665] Processed cell u_core/g_stage[1].u_stage/g_mul.u_cmul/ri_q_reg. 22 registers were pushed out.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[5].u_stage/g_mul.u_cmul/p_re_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[6].u_stage/g_mul.u_cmul/ri_q_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[1].u_stage/g_mul.u_cmul/p_re_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[6].u_stage/g_mul.u_cmul/rr_q_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[1].u_stage/g_mul.u_cmul/p_im_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[2].u_stage/g_mul.u_cmul/rr_q_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[2].u_stage/g_mul.u_cmul/p_re_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[4].u_stage/g_mul.u_cmul/p_re_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[2].u_stage/g_mul.u_cmul/ri_q_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[5].u_stage/g_mul.u_cmul/p_im_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[3].u_stage/g_mul.u_cmul/p_im_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[3].u_stage/g_mul.u_cmul/p_re_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[4].u_stage/g_mul.u_cmul/rr_q_reg. No change.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[6].u_stage/g_mul.u_cmul/p_re_reg. No change.
+INFO: [Physopt 32-775] End 2 Pass. Optimized 26 nets or cells. Created 582 new cells, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 358 ; free virtual = 7756
+INFO: [Physopt 32-1123] No candidate cells found for Shift Register to Pipeline optimization
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-1402] Pass 1: Identified 35 candidate cells for Shift Register optimization.
+INFO: [Physopt 32-775] End 1 Pass. Optimized 19 nets or cells. Created 35 new cells, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 348 ; free virtual = 7745
+INFO: [Physopt 32-526] No candidate cells for BRAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-846] No candidate cells for URAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-846] No candidate cells for URAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-949] No candidate nets found for dynamic/static region interface net replication
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 348 ; free virtual = 7745
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization                                     |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  LUT Combining                                    |           26  |            205  |                   231  |           0  |           1  |  00:00:00  |
+|  Retime                                           |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Very High Fanout                                 |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  DSP Register                                     |          582  |              0  |                    26  |           0  |           1  |  00:00:06  |
+|  Shift Register to Pipeline                       |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Shift Register                                   |           35  |              0  |                    19  |           0  |           1  |  00:00:00  |
+|  BRAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  URAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Dynamic/Static Region Interface Net Replication  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Total                                            |          643  |            205  |                   276  |           0  |           9  |  00:00:06  |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Phase 2.5.2 Physical Synthesis In Placer | Checksum: 10717b140
+
+Time (s): cpu = 00:00:58 ; elapsed = 00:00:20 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 345 ; free virtual = 7743
+Phase 2.5 Global Place Phase2 | Checksum: 17f62c3b5
+
+Time (s): cpu = 00:00:58 ; elapsed = 00:00:20 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 345 ; free virtual = 7743
+Phase 2 Global Placement | Checksum: 17f62c3b5
+
+Time (s): cpu = 00:00:58 ; elapsed = 00:00:20 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 345 ; free virtual = 7743
+
+Phase 3 Detail Placement
+
+Phase 3.1 Commit Multi Column Macros
+Phase 3.1 Commit Multi Column Macros | Checksum: 17eeb17e5
+
+Time (s): cpu = 00:01:00 ; elapsed = 00:00:20 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 294 ; free virtual = 7702
+
+Phase 3.2 Commit Most Macros & LUTRAMs
+Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: 1d2009ac7
+
+Time (s): cpu = 00:01:03 ; elapsed = 00:00:21 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 241 ; free virtual = 7650
+
+Phase 3.3 Area Swap Optimization
+Phase 3.3 Area Swap Optimization | Checksum: 1cb1d789a
+
+Time (s): cpu = 00:01:03 ; elapsed = 00:00:21 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 240 ; free virtual = 7649
+
+Phase 3.4 Pipeline Register Optimization
+Phase 3.4 Pipeline Register Optimization | Checksum: 240ced6db
+
+Time (s): cpu = 00:01:03 ; elapsed = 00:00:21 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 238 ; free virtual = 7648
+
+Phase 3.5 Fast Optimization
+Phase 3.5 Fast Optimization | Checksum: 24123db2b
+
+Time (s): cpu = 00:01:07 ; elapsed = 00:00:23 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 249 ; free virtual = 7659
+
+Phase 3.6 Small Shape Detail Placement
+Phase 3.6 Small Shape Detail Placement | Checksum: 16f75843d
+
+Time (s): cpu = 00:01:10 ; elapsed = 00:00:25 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 195 ; free virtual = 7606
+
+Phase 3.7 Re-assign LUT pins
+Phase 3.7 Re-assign LUT pins | Checksum: 1be10f0d9
+
+Time (s): cpu = 00:01:10 ; elapsed = 00:00:25 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 188 ; free virtual = 7599
+
+Phase 3.8 Pipeline Register Optimization
+Phase 3.8 Pipeline Register Optimization | Checksum: 239b96d10
+
+Time (s): cpu = 00:01:10 ; elapsed = 00:00:25 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 186 ; free virtual = 7597
+
+Phase 3.9 Fast Optimization
+Phase 3.9 Fast Optimization | Checksum: 1b550badd
+
+Time (s): cpu = 00:01:18 ; elapsed = 00:00:31 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 172 ; free virtual = 7565
+Phase 3 Detail Placement | Checksum: 1b550badd
+
+Time (s): cpu = 00:01:18 ; elapsed = 00:00:31 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 196 ; free virtual = 7589
+
+Phase 4 Post Placement Optimization and Clean-Up
+
+Phase 4.1 Post Commit Optimization
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+
+Phase 4.1.1 Post Placement Optimization
+Post Placement Optimization Initialization | Checksum: 1ce54bd7e
+
+Phase 4.1.1.1 BUFG Insertion
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 8 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.207 | TNS=-559.933 |
+Phase 1 Physical Synthesis Initialization | Checksum: 13c7d09e7
+
+Time (s): cpu = 00:00:00.29 ; elapsed = 00:00:00.08 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 193 ; free virtual = 7576
+INFO: [Place 46-56] BUFG insertion identified 0 candidate nets. Inserted BUFG: 0, Replicated BUFG Driver: 0, Skipped due to Placement/Routing Conflicts: 0, Skipped due to Timing Degradation: 0, Skipped due to netlist editing failed: 0.
+Ending Physical Synthesis Task | Checksum: 1f4ae59f6
+
+Time (s): cpu = 00:00:00.32 ; elapsed = 00:00:00.1 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 193 ; free virtual = 7576
+Phase 4.1.1.1 BUFG Insertion | Checksum: 1ce54bd7e
+
+Time (s): cpu = 00:01:22 ; elapsed = 00:00:32 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 193 ; free virtual = 7576
+
+Phase 4.1.1.2 Post Placement Timing Optimization
+INFO: [Place 30-746] Post Placement Timing Summary WNS=-0.957. For the most accurate timing information please run report_timing.
+Phase 4.1.1.2 Post Placement Timing Optimization | Checksum: 160558ee1
+
+Time (s): cpu = 00:01:35 ; elapsed = 00:00:43 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 286 ; free virtual = 7460
+
+Time (s): cpu = 00:01:35 ; elapsed = 00:00:43 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 286 ; free virtual = 7460
+Phase 4.1 Post Commit Optimization | Checksum: 160558ee1
+
+Time (s): cpu = 00:01:35 ; elapsed = 00:00:43 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 286 ; free virtual = 7460
+
+Phase 4.2 Post Placement Cleanup
+Phase 4.2 Post Placement Cleanup | Checksum: 160558ee1
+
+Time (s): cpu = 00:01:35 ; elapsed = 00:00:43 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 286 ; free virtual = 7461
+
+Phase 4.3 Placer Reporting
+
+Phase 4.3.1 Print Estimated Congestion
+INFO: [Place 30-612] Post-Placement Estimated Congestion 
+ ____________________________________________________
+|           | Global Congestion | Short Congestion  |
+| Direction | Region Size       | Region Size       |
+|___________|___________________|___________________|
+|      North|                1x1|                4x4|
+|___________|___________________|___________________|
+|      South|                1x1|                4x4|
+|___________|___________________|___________________|
+|       East|                1x1|                1x1|
+|___________|___________________|___________________|
+|       West|                1x1|                1x1|
+|___________|___________________|___________________|
+
+Phase 4.3.1 Print Estimated Congestion | Checksum: 160558ee1
+
+Time (s): cpu = 00:01:35 ; elapsed = 00:00:43 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 286 ; free virtual = 7461
+Phase 4.3 Placer Reporting | Checksum: 160558ee1
+
+Time (s): cpu = 00:01:35 ; elapsed = 00:00:43 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 286 ; free virtual = 7461
+
+Phase 4.4 Final Placement Cleanup
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 286 ; free virtual = 7461
+
+Time (s): cpu = 00:01:35 ; elapsed = 00:00:43 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 286 ; free virtual = 7461
+Phase 4 Post Placement Optimization and Clean-Up | Checksum: 10003005b
+
+Time (s): cpu = 00:01:35 ; elapsed = 00:00:43 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 286 ; free virtual = 7461
+Ending Placer Task | Checksum: f90d0247
+
+Time (s): cpu = 00:01:35 ; elapsed = 00:00:43 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 286 ; free virtual = 7461
+93 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+place_design completed successfully
+place_design: Time (s): cpu = 00:01:38 ; elapsed = 00:00:44 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 286 ; free virtual = 7461
+# phys_opt_design
+Command: phys_opt_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7k325t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7k325t'
+
+Starting Initial Update Timing Task
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.49 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 268 ; free virtual = 7444
+INFO: [Vivado_Tcl 4-1435] PhysOpt_Tcl_Interface Runtime Before Starting Physical Synthesis Task | CPU: 2.30s |  WALL: 0.53s
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 268 ; free virtual = 7444
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 8 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.136 | TNS=-541.640 |
+Phase 1 Physical Synthesis Initialization | Checksum: 135a85e87
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.67 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 267 ; free virtual = 7443
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.136 | TNS=-541.640 |
+
+Phase 2 DSP Register Optimization
+INFO: [Physopt 32-457] Pass 1. Identified 1 candidate cell for DSP register optimization.
+INFO: [Physopt 32-666] Processed cell u_core/g_stage[2].u_stage/g_mul.u_cmul/p_im_reg. No change.
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 216 ; free virtual = 7394
+Phase 2 DSP Register Optimization | Checksum: 135a85e87
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:03 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 216 ; free virtual = 7394
+
+Phase 3 Critical Path Optimization
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.136 | TNS=-541.640 |
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_6_psdsp_n. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/DOADO[5]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/sum_re[17]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/sum_re_carry__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/sum_re_carry__0_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/sum_re_carry_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 16 pins.
+INFO: [Physopt 32-735] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg_4[0]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.083 | TNS=-537.878 |
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/DOADO[7]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 16 pins.
+INFO: [Physopt 32-735] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg_4[2]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.058 | TNS=-536.468 |
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/DOADO[9]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 14 pins.
+INFO: [Physopt 32-735] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg_5[0]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.049 | TNS=-536.174 |
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/DOADO[13]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 17 pins.
+INFO: [Physopt 32-735] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg_6[0]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.047 | TNS=-536.138 |
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/DOADO[10]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 14 pins.
+INFO: [Physopt 32-735] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg_5[1]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.041 | TNS=-535.958 |
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/DOADO[11]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 14 pins.
+INFO: [Physopt 32-735] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg_5[2]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.028 | TNS=-535.568 |
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/DOADO[8]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 16 pins.
+INFO: [Physopt 32-735] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg_4[3]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.028 | TNS=-535.568 |
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/DOADO[6]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 16 pins.
+INFO: [Physopt 32-735] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg_4[1]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.995 | TNS=-533.963 |
+INFO: [Physopt 32-663] Processed net u_core/g_stage[0].u_stage/u_bfly/A[12].  Re-placed instance u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_6
+INFO: [Physopt 32-735] Processed net u_core/g_stage[0].u_stage/u_bfly/A[12]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.958 | TNS=-533.761 |
+INFO: [Physopt 32-663] Processed net u_core/g_stage[0].u_stage/srlopt_n_28.  Re-placed instance u_core/g_stage[0].u_stage/b2_re_reg[15]_srl2_srlopt
+INFO: [Physopt 32-735] Processed net u_core/g_stage[0].u_stage/srlopt_n_28. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.957 | TNS=-533.694 |
+INFO: [Physopt 32-702] Processed net u_core/g_stage[2].u_stage/out_im_reg[21]_0[21]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[2].u_stage/g_mul.u_cmul/p_im_reg_0[16]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[2].u_stage/u_rmi/p_im_reg_0[1]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[2].u_stage/u_rmi/g_round.sum_carry__7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[2].u_stage/u_rmi/g_round.sum_carry__6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[2].u_stage/u_rmi/g_round.sum_carry__5_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[2].u_stage/u_rmi/g_round.sum_carry__4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[2].u_stage/u_rmi/g_round.sum_carry__3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[2].u_stage/u_rmi/g_round.sum_carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[2].u_stage/g_mul.u_cmul/p_im_reg_4[3]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[2].u_stage/u_rmi/CO[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[2].u_stage/g_mul.u_cmul/p_im_reg_11[1]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net u_core/g_stage[2].u_stage/g_mul.u_cmul/m3_reg_0[1].  Re-placed instance u_core/g_stage[2].u_stage/g_mul.u_cmul/out_im[21]_i_1__1
+INFO: [Physopt 32-735] Processed net u_core/g_stage[2].u_stage/g_mul.u_cmul/m3_reg_0[1]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.957 | TNS=-533.725 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 10 pins.
+INFO: [Physopt 32-735] Processed net u_core/g_stage[0].u_stage/u_bfly/A[12]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.937 | TNS=-533.569 |
+INFO: [Physopt 32-663] Processed net u_core/g_stage[0].u_stage/srlopt_n_26.  Re-placed instance u_core/g_stage[0].u_stage/b2_im_reg[8]_srl2_srlopt
+INFO: [Physopt 32-735] Processed net u_core/g_stage[0].u_stage/srlopt_n_26. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.905 | TNS=-533.427 |
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/A[12]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_6_psdsp_n. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/DOADO[6]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/sum_re[17]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/A[12]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.905 | TNS=-533.427 |
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 222 ; free virtual = 7396
+Phase 3 Critical Path Optimization | Checksum: 135a85e87
+
+Time (s): cpu = 00:00:16 ; elapsed = 00:00:04 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 222 ; free virtual = 7396
+
+Phase 4 Critical Path Optimization
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.905 | TNS=-533.427 |
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_6_psdsp_n. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/DOADO[6]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/sum_re[17]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/sum_re_carry__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/sum_re_carry__0_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/sum_re_carry_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/A[12]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_6_psdsp_n. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/g_ram.u_mem/DOADO[6]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/sum_re[17]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net u_core/g_stage[0].u_stage/u_bfly/A[12]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.905 | TNS=-533.427 |
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 215 ; free virtual = 7390
+Phase 4 Critical Path Optimization | Checksum: 135a85e87
+
+Time (s): cpu = 00:00:17 ; elapsed = 00:00:04 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 215 ; free virtual = 7390
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 215 ; free virtual = 7390
+INFO: [Physopt 32-603] Post Physical Optimization Timing Summary | WNS=-0.905 | TNS=-533.427 |
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization   |  WNS Gain (ns)  |  TNS Gain (ns)  |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  DSP Register   |          0.000  |          0.000  |            0  |              0  |                     0  |           0  |           1  |  00:00:02  |
+|  Critical Path  |          0.231  |          8.213  |            0  |              0  |                    13  |           0  |           2  |  00:00:02  |
+|  Total          |          0.231  |          8.213  |            0  |              0  |                    13  |           0  |           3  |  00:00:04  |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 215 ; free virtual = 7389
+Ending Physical Synthesis Task | Checksum: 15db6d731
+
+Time (s): cpu = 00:00:17 ; elapsed = 00:00:04 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 215 ; free virtual = 7389
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+94 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+phys_opt_design completed successfully
+phys_opt_design: Time (s): cpu = 00:00:20 ; elapsed = 00:00:05 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 214 ; free virtual = 7389
+# route_design
+Command: route_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7k325t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7k325t'
+
+
+Starting Routing Task
+INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 8 CPUs
+
+Phase 1 Build RT Design
+Checksum: PlaceDB: c63ee38b ConstDB: 0 ShapeSum: 7e27dce RouteDB: 287b7a50
+WARNING: [Route 35-197] Clock port "clk" does not have an associated HD.CLK_SRC. Without this constraint, timing analysis may not be accurate and upstream checks cannot be done to ensure correct clock placement.
+WARNING: [Route 35-198] Port "rst_n" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "rst_n". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axis_tready" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axis_tready". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_arvalid" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_arvalid". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_araddr[7]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_araddr[7]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_araddr[6]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_araddr[6]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_araddr[5]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_araddr[5]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_araddr[4]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_araddr[4]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_araddr[3]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_araddr[3]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_araddr[2]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_araddr[2]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_rready" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_rready". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_wdata[5]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_wdata[5]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_wdata[4]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_wdata[4]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_wdata[3]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_wdata[3]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_wdata[2]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_wdata[2]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_wdata[1]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_wdata[1]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_wdata[0]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_wdata[0]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_wstrb[0]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_wstrb[0]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_wvalid" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_wvalid". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_awvalid" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_awvalid". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_bready" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_bready". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_awaddr[5]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_awaddr[5]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_awaddr[4]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_awaddr[4]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_awaddr[3]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_awaddr[3]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_awaddr[2]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_awaddr[2]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_awaddr[7]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_awaddr[7]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axil_awaddr[6]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axil_awaddr[6]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tlast" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tlast". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tvalid" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tvalid". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[31]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[31]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[30]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[30]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[15]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[15]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[14]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[14]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[29]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[29]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[28]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[28]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[25]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[25]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[24]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[24]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[13]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[13]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[12]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[12]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[11]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[11]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[10]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[10]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[19]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[19]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[18]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[18]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[27]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[27]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[26]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[26]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[17]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[17]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[16]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[16]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[5]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[5]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[4]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[4]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[23]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[23]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[22]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[22]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[21]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[21]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[20]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[20]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[9]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[9]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[8]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[8]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[7]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[7]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[6]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[6]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[3]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[3]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[2]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[2]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[1]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[1]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "s_axis_tdata[0]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "s_axis_tdata[0]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Constraints 18-8777] Unable to split tiles. All required files are not available.
+Post Restoration Checksum: NetGraph: afc672a3 | NumContArr: 35c0ed58 | Constraints: c2a8fa9d | Timing: c2a8fa9d
+Phase 1 Build RT Design | Checksum: 26ad95535
+
+Time (s): cpu = 00:00:40 ; elapsed = 00:00:25 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 3080 ; free virtual = 10237
+
+Phase 2 Router Initialization
+
+Phase 2.1 Fix Topology Constraints
+Phase 2.1 Fix Topology Constraints | Checksum: 26ad95535
+
+Time (s): cpu = 00:00:40 ; elapsed = 00:00:25 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 3075 ; free virtual = 10232
+
+Phase 2.2 Pre Route Cleanup
+Phase 2.2 Pre Route Cleanup | Checksum: 26ad95535
+
+Time (s): cpu = 00:00:40 ; elapsed = 00:00:25 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 3075 ; free virtual = 10232
+ Number of Nodes with overlaps = 0
+
+Phase 2.3 Update Timing
+Phase 2.3 Update Timing | Checksum: 244375f3a
+
+Time (s): cpu = 00:00:46 ; elapsed = 00:00:26 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2965 ; free virtual = 10109
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.859 | TNS=-424.083| WHS=-0.074 | THS=-3.571 |
+
+
+Phase 2.4 Soft Constraint Pins - Fast Budgeting
+Phase 2.4 Soft Constraint Pins - Fast Budgeting | Checksum: 23e4b281c
+
+Time (s): cpu = 00:00:47 ; elapsed = 00:00:26 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2915 ; free virtual = 10060
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0 %
+  Global Horizontal Routing Utilization  = 0 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 6897
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 6897
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+Phase 2 Router Initialization | Checksum: 327638d46
+
+Time (s): cpu = 00:00:49 ; elapsed = 00:00:27 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2823 ; free virtual = 9968
+
+Phase 3 Global Routing
+Phase 3 Global Routing | Checksum: 327638d46
+
+Time (s): cpu = 00:00:49 ; elapsed = 00:00:27 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2823 ; free virtual = 9968
+
+Phase 4 Initial Routing
+
+Phase 4.1 Initial Net Routing Pass
+Phase 4.1 Initial Net Routing Pass | Checksum: 28f80b8fe
+
+Time (s): cpu = 00:00:51 ; elapsed = 00:00:27 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2710 ; free virtual = 9855
+Phase 4 Initial Routing | Checksum: 28f80b8fe
+
+Time (s): cpu = 00:00:51 ; elapsed = 00:00:27 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2710 ; free virtual = 9855
+
+Phase 5 Rip-up And Reroute
+
+Phase 5.1 Global Iteration 0
+ Number of Nodes with overlaps = 364
+ Number of Nodes with overlaps = 25
+ Number of Nodes with overlaps = 7
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.794 | TNS=-509.944| WHS=N/A    | THS=N/A    |
+
+Phase 5.1 Global Iteration 0 | Checksum: 28eff12d1
+
+Time (s): cpu = 00:00:56 ; elapsed = 00:00:29 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2335 ; free virtual = 9480
+
+Phase 5.2 Global Iteration 1
+ Number of Nodes with overlaps = 8
+ Number of Nodes with overlaps = 5
+ Number of Nodes with overlaps = 4
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.832 | TNS=-508.666| WHS=N/A    | THS=N/A    |
+
+Phase 5.2 Global Iteration 1 | Checksum: 2f5979f0e
+
+Time (s): cpu = 00:00:57 ; elapsed = 00:00:30 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2234 ; free virtual = 9379
+Phase 5 Rip-up And Reroute | Checksum: 2f5979f0e
+
+Time (s): cpu = 00:00:57 ; elapsed = 00:00:30 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2234 ; free virtual = 9379
+
+Phase 6 Delay and Skew Optimization
+
+Phase 6.1 Delay CleanUp
+
+Phase 6.1.1 Update Timing
+Phase 6.1.1 Update Timing | Checksum: 2f5979f0e
+
+Time (s): cpu = 00:00:58 ; elapsed = 00:00:30 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2213 ; free virtual = 9358
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.794 | TNS=-509.944| WHS=N/A    | THS=N/A    |
+
+ Number of Nodes with overlaps = 0
+Phase 6.1 Delay CleanUp | Checksum: 30bd703fe
+
+Time (s): cpu = 00:01:00 ; elapsed = 00:00:31 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2077 ; free virtual = 9233
+
+Phase 6.2 Clock Skew Optimization
+Phase 6.2 Clock Skew Optimization | Checksum: 30bd703fe
+
+Time (s): cpu = 00:01:00 ; elapsed = 00:00:31 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2076 ; free virtual = 9232
+Phase 6 Delay and Skew Optimization | Checksum: 30bd703fe
+
+Time (s): cpu = 00:01:00 ; elapsed = 00:00:31 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2075 ; free virtual = 9231
+
+Phase 7 Post Hold Fix
+
+Phase 7.1 Hold Fix Iter
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.794 | TNS=-501.446| WHS=0.074  | THS=0.000  |
+
+Phase 7.1 Hold Fix Iter | Checksum: 272cb94cb
+
+Time (s): cpu = 00:01:00 ; elapsed = 00:00:31 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2051 ; free virtual = 9204
+Phase 7 Post Hold Fix | Checksum: 272cb94cb
+
+Time (s): cpu = 00:01:00 ; elapsed = 00:00:31 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2051 ; free virtual = 9204
+
+Phase 8 Route finalize
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0.421976 %
+  Global Horizontal Routing Utilization  = 0.530593 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 0
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 0
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+
+--GLOBAL Congestion:
+Utilization threshold used for congestion level computation: 0.85
+Congestion Report
+North Dir 1x1 Area, Max Cong = 60.3604%, No Congested Regions.
+South Dir 1x1 Area, Max Cong = 81.0811%, No Congested Regions.
+East Dir 1x1 Area, Max Cong = 76.4706%, No Congested Regions.
+West Dir 1x1 Area, Max Cong = 67.6471%, No Congested Regions.
+
+------------------------------
+Reporting congestion hotspots
+------------------------------
+Direction: North
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+Direction: South
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+Direction: East
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+Direction: West
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+
+Phase 8 Route finalize | Checksum: 272cb94cb
+
+Time (s): cpu = 00:01:01 ; elapsed = 00:00:31 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2051 ; free virtual = 9204
+
+Phase 9 Verifying routed nets
+
+ Verification completed successfully
+Phase 9 Verifying routed nets | Checksum: 272cb94cb
+
+Time (s): cpu = 00:01:01 ; elapsed = 00:00:31 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2051 ; free virtual = 9204
+
+Phase 10 Depositing Routes
+Phase 10 Depositing Routes | Checksum: 1b38c4fd5
+
+Time (s): cpu = 00:01:01 ; elapsed = 00:00:31 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2046 ; free virtual = 9200
+
+Phase 11 Post Process Routing
+Phase 11 Post Process Routing | Checksum: 1b38c4fd5
+
+Time (s): cpu = 00:01:01 ; elapsed = 00:00:31 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2045 ; free virtual = 9198
+
+Phase 12 Post Router Timing
+INFO: [Route 35-57] Estimated Timing Summary | WNS=-0.794 | TNS=-501.446| WHS=0.074  | THS=0.000  |
+
+WARNING: [Route 35-328] Router estimated timing not met.
+Resolution: For a complete and accurate timing signoff, report_timing_summary must be run after route_design. Alternatively, route_design can be run with the -timing_summary option to enable a complete timing signoff at the end of route_design.
+Phase 12 Post Router Timing | Checksum: 1b38c4fd5
+
+Time (s): cpu = 00:01:01 ; elapsed = 00:00:31 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2042 ; free virtual = 9195
+Total Elapsed time in route_design: 31.14 secs
+
+Phase 13 Post-Route Event Processing
+Phase 13 Post-Route Event Processing | Checksum: 13d9659ad
+
+Time (s): cpu = 00:01:01 ; elapsed = 00:00:31 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2041 ; free virtual = 9194
+INFO: [Route 35-16] Router Completed Successfully
+Ending Routing Task | Checksum: 13d9659ad
+
+Time (s): cpu = 00:01:01 ; elapsed = 00:00:31 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2041 ; free virtual = 9194
+
+Routing Is Done.
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+10 Infos, 63 Warnings, 0 Critical Warnings and 0 Errors encountered.
+route_design completed successfully
+route_design: Time (s): cpu = 00:01:02 ; elapsed = 00:00:31 . Memory (MB): peak = 3583.535 ; gain = 0.000 ; free physical = 2041 ; free virtual = 9194
+# report_utilization -file $outdir/utilization.txt
+# report_utilization -hierarchical -hierarchical_depth 4 -file $outdir/utilization_hier.txt
+# report_timing_summary -max_paths 5 -file $outdir/timing_summary.txt
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+# report_timing -max_paths 1 -nworst 1 -file $outdir/critical_path.txt
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 1 -nworst 1 -delay_type max -sort_by slack.
+# set_switching_activity -default_toggle_rate 12.5 -default_static_probability 0.5
+# report_power -file $outdir/power.txt
+Command: report_power -file synth/out/n256_scale_all/vivado/power.txt
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+# set wns [get_property SLACK [get_timing_paths -max_paths 1 -setup]]
+# set fh [open $outdir/summary.txt w]
+# puts $fh "part $part"
+# puts $fh "period_ns $period"
+# puts $fh "wns_ns $wns"
+# puts $fh "generics $generics"
+# puts $fh "vivado [version -short]"
+# close $fh
+INFO: [Common 17-206] Exiting Vivado at Mon Oct  5 20:51:47 2026...

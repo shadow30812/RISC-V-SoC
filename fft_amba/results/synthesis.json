@@ -1,0 +1,762 @@
+{
+ "part": "xc7k325tffg900-2",
+ "target_period_ns": 3.0,
+ "method": "Vivado non-project OOC: synth_design, opt, place, phys_opt, route; Fmax = 1/(T - WNS); power vectorless 12.5% toggle at T",
+ "points": [
+  {
+   "name": "n64",
+   "generics": {
+    "LOG2_N": 6
+   },
+   "yosys": {
+    "mul_count": 20,
+    "mul_widths": [
+     33,
+     34,
+     35,
+     36,
+     37
+    ],
+    "mem_count": 13,
+    "ff_bits": 2902,
+    "xc7_cells": {
+     "BUFG": 1,
+     "CARRY4": 332,
+     "DSP48E1": 20,
+     "FDRE": 1370,
+     "FDSE": 4,
+     "IBUF": 100,
+     "INV": 35,
+     "LUT1": 4,
+     "LUT2": 941,
+     "LUT3": 725,
+     "LUT4": 98,
+     "LUT5": 234,
+     "LUT6": 265,
+     "MUXF7": 6,
+     "MUXF8": 3,
+     "OBUF": 76,
+     "RAM32M": 44,
+     "RAM64M": 15,
+     "RAMB18E1": 5,
+     "SRL16E": 246
+    },
+    "xc7_lut": 2267,
+    "xc7_ff": 1374,
+    "xc7_dsp": 20,
+    "xc7_ramb18": 5,
+    "xc7_ramb36": 0,
+    "xc7_lutram": 59
+   },
+   "vivado": {
+    "period_ns": 3.0,
+    "wns_ns": -0.503,
+    "fmax_mhz": 285.46959748786753,
+    "lut": 2044.0,
+    "lut_as_memory": 240.0,
+    "ff": 2280.0,
+    "bram_tiles": 1.5,
+    "dsp": 20.0,
+    "power_total_w": 0.424,
+    "power_dynamic_w": 0.266,
+    "power_static_w": 0.158,
+    "vivado": "2026.1",
+    "scaler_lut": 71,
+    "scaler_ff": 159,
+    "critical_path": {
+     "from": "u_core/g_stage[0].u_stage/g_mul.u_cmul/ri_q_reg/CLK",
+     "to": "u_core/g_stage[0].u_stage/g_mul.u_cmul/p_im_reg/C[41]",
+     "logic_levels": 0
+    }
+   },
+   "wall_s": 127
+  },
+  {
+   "name": "n128",
+   "generics": {
+    "LOG2_N": 7
+   },
+   "yosys": {
+    "mul_count": 24,
+    "mul_widths": [
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "mem_count": 15,
+    "ff_bits": 3368,
+    "xc7_cells": {
+     "BUFG": 1,
+     "CARRY4": 405,
+     "DSP48E1": 24,
+     "FDRE": 1478,
+     "FDSE": 4,
+     "IBUF": 100,
+     "INV": 41,
+     "LUT1": 4,
+     "LUT2": 1104,
+     "LUT3": 885,
+     "LUT4": 100,
+     "LUT5": 229,
+     "LUT6": 282,
+     "MUXF7": 8,
+     "MUXF8": 4,
+     "OBUF": 76,
+     "RAM32M": 46,
+     "RAM64M": 12,
+     "RAMB18E1": 6,
+     "RAMB36E1": 1,
+     "SRL16E": 292
+    },
+    "xc7_lut": 2604,
+    "xc7_ff": 1482,
+    "xc7_dsp": 24,
+    "xc7_ramb18": 6,
+    "xc7_ramb36": 1,
+    "xc7_lutram": 58
+   },
+   "vivado": {
+    "period_ns": 3.0,
+    "wns_ns": -0.431,
+    "fmax_mhz": 291.4602156805596,
+    "lut": 2504.0,
+    "lut_as_memory": 327.0,
+    "ff": 2560.0,
+    "bram_tiles": 2.0,
+    "dsp": 24.0,
+    "power_total_w": 0.445,
+    "power_dynamic_w": 0.287,
+    "power_static_w": 0.158,
+    "vivado": "2026.1",
+    "scaler_lut": 70,
+    "scaler_ff": 159,
+    "critical_path": {
+     "from": "u_core/g_stage[1].u_stage/g_mul.u_cmul/ri_q_reg/CLK",
+     "to": "u_core/g_stage[1].u_stage/g_mul.u_cmul/p_im_reg/C[40]",
+     "logic_levels": 0
+    }
+   },
+   "wall_s": 148
+  },
+  {
+   "name": "n256",
+   "generics": {
+    "LOG2_N": 8
+   },
+   "yosys": {
+    "mul_count": 28,
+    "mul_widths": [
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "mem_count": 17,
+    "ff_bits": 3880,
+    "xc7_cells": {
+     "BUFG": 1,
+     "CARRY4": 474,
+     "DSP48E1": 28,
+     "FDRE": 1640,
+     "FDSE": 4,
+     "IBUF": 100,
+     "INV": 45,
+     "LUT1": 4,
+     "LUT2": 1263,
+     "LUT3": 1029,
+     "LUT4": 123,
+     "LUT5": 246,
+     "LUT6": 273,
+     "MUXF7": 8,
+     "MUXF8": 4,
+     "OBUF": 76,
+     "RAM32M": 47,
+     "RAM64M": 13,
+     "RAMB18E1": 8,
+     "RAMB36E1": 1,
+     "SRL16E": 338
+    },
+    "xc7_lut": 2938,
+    "xc7_ff": 1644,
+    "xc7_dsp": 28,
+    "xc7_ramb18": 8,
+    "xc7_ramb36": 1,
+    "xc7_lutram": 60
+   },
+   "vivado": {
+    "period_ns": 3.0,
+    "wns_ns": -0.617,
+    "fmax_mhz": 276.4722145424385,
+    "lut": 2862.0,
+    "lut_as_memory": 350.0,
+    "ff": 2662.0,
+    "bram_tiles": 3.0,
+    "dsp": 28.0,
+    "power_total_w": 0.494,
+    "power_dynamic_w": 0.335,
+    "power_static_w": 0.158,
+    "vivado": "2026.1",
+    "scaler_lut": 69,
+    "scaler_ff": 159,
+    "critical_path": {
+     "from": "u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/CLKARDCLK",
+     "to": "u_core/g_stage[0].u_stage/g_ram.u_mem/rr_q_reg_i_1__1_psdsp/D",
+     "logic_levels": 7
+    }
+   },
+   "wall_s": 121
+  },
+  {
+   "name": "n512",
+   "generics": {
+    "LOG2_N": 9
+   },
+   "yosys": {
+    "mul_count": 32,
+    "mul_widths": [
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "mem_count": 19,
+    "ff_bits": 4397,
+    "xc7_cells": {
+     "BUFG": 1,
+     "CARRY4": 548,
+     "DSP48E1": 32,
+     "FDRE": 1805,
+     "FDSE": 4,
+     "IBUF": 100,
+     "INV": 51,
+     "LUT1": 3,
+     "LUT2": 1423,
+     "LUT3": 1173,
+     "LUT4": 135,
+     "LUT5": 261,
+     "LUT6": 268,
+     "MUXF7": 6,
+     "MUXF8": 3,
+     "OBUF": 76,
+     "RAM32M": 48,
+     "RAM64M": 14,
+     "RAMB18E1": 9,
+     "RAMB36E1": 2,
+     "SRL16E": 384
+    },
+    "xc7_lut": 3263,
+    "xc7_ff": 1809,
+    "xc7_dsp": 32,
+    "xc7_ramb18": 9,
+    "xc7_ramb36": 2,
+    "xc7_lutram": 62
+   },
+   "vivado": {
+    "period_ns": 3.0,
+    "wns_ns": -0.913,
+    "fmax_mhz": 255.5583950932788,
+    "lut": 3253.0,
+    "lut_as_memory": 394.0,
+    "ff": 2951.0,
+    "bram_tiles": 4.5,
+    "dsp": 32.0,
+    "power_total_w": 0.566,
+    "power_dynamic_w": 0.407,
+    "power_static_w": 0.159,
+    "vivado": "2026.1",
+    "scaler_lut": 69,
+    "scaler_ff": 159,
+    "critical_path": {
+     "from": "u_core/g_stage[1].u_stage/g_ram.u_mem/g_block.mem_reg/CLKARDCLK",
+     "to": "u_core/g_stage[1].u_stage/b2_re_reg[18]_srl2_srlopt/D",
+     "logic_levels": 7
+    }
+   },
+   "wall_s": 149
+  },
+  {
+   "name": "n1024",
+   "generics": {
+    "LOG2_N": 10
+   },
+   "yosys": {
+    "mul_count": 36,
+    "mul_widths": [
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "mem_count": 21,
+    "ff_bits": 4919,
+    "xc7_cells": {
+     "BUFG": 1,
+     "CARRY4": 622,
+     "DSP48E1": 36,
+     "FDRE": 1973,
+     "FDSE": 4,
+     "IBUF": 100,
+     "INV": 56,
+     "LUT1": 4,
+     "LUT2": 1597,
+     "LUT3": 1320,
+     "LUT4": 153,
+     "LUT5": 256,
+     "LUT6": 287,
+     "MUXF7": 8,
+     "MUXF8": 4,
+     "OBUF": 76,
+     "RAM32M": 49,
+     "RAM64M": 14,
+     "RAMB18E1": 13,
+     "RAMB36E1": 2,
+     "SRL16E": 430
+    },
+    "xc7_lut": 3617,
+    "xc7_ff": 1977,
+    "xc7_dsp": 36,
+    "xc7_ramb18": 13,
+    "xc7_ramb36": 2,
+    "xc7_lutram": 63
+   },
+   "vivado": {
+    "period_ns": 3.0,
+    "wns_ns": -0.794,
+    "fmax_mhz": 263.5740643120717,
+    "lut": 3657.0,
+    "lut_as_memory": 431.0,
+    "ff": 3382.0,
+    "bram_tiles": 6.5,
+    "dsp": 36.0,
+    "power_total_w": 0.653,
+    "power_dynamic_w": 0.493,
+    "power_static_w": 0.16,
+    "vivado": "2026.1",
+    "scaler_lut": 69,
+    "scaler_ff": 159,
+    "critical_path": {
+     "from": "u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/CLKARDCLK",
+     "to": "u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_14_psdsp/D",
+     "logic_levels": 4
+    }
+   },
+   "wall_s": 175
+  },
+  {
+   "name": "n256_w17",
+   "generics": {
+    "LOG2_N": 8,
+    "W_INT": 17
+   },
+   "yosys": {
+    "mul_count": 28,
+    "mul_widths": [
+     33
+    ],
+    "mem_count": 17,
+    "ff_bits": 3494,
+    "xc7_cells": {
+     "BUFG": 1,
+     "CARRY4": 485,
+     "DSP48E1": 28,
+     "FDRE": 1473,
+     "FDSE": 3,
+     "IBUF": 100,
+     "INV": 45,
+     "LUT2": 1142,
+     "LUT3": 907,
+     "LUT4": 108,
+     "LUT5": 159,
+     "LUT6": 210,
+     "OBUF": 76,
+     "RAM32M": 36,
+     "RAM64M": 12,
+     "RAMB18E1": 9,
+     "SRL16E": 288
+    },
+    "xc7_lut": 2526,
+    "xc7_ff": 1476,
+    "xc7_dsp": 28,
+    "xc7_ramb18": 9,
+    "xc7_ramb36": 0,
+    "xc7_lutram": 48
+   },
+   "vivado": {
+    "period_ns": 3.0,
+    "wns_ns": -0.682,
+    "fmax_mhz": 271.59152634437805,
+    "lut": 2628.0,
+    "lut_as_memory": 301.0,
+    "ff": 2397.0,
+    "bram_tiles": 2.5,
+    "dsp": 28.0,
+    "power_total_w": 0.462,
+    "power_dynamic_w": 0.304,
+    "power_static_w": 0.158,
+    "vivado": "2026.1",
+    "scaler_lut": 100,
+    "scaler_ff": 139,
+    "critical_path": {
+     "from": "u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/CLKARDCLK",
+     "to": "u_core/g_stage[0].u_stage/b2_re_reg[17]_srl2_srlopt/D",
+     "logic_levels": 7
+    }
+   },
+   "wall_s": 122
+  },
+  {
+   "name": "n256_w20",
+   "generics": {
+    "LOG2_N": 8,
+    "W_INT": 20
+   },
+   "yosys": {
+    "mul_count": 28,
+    "mul_widths": [
+     33,
+     34,
+     35,
+     36
+    ],
+    "mem_count": 17,
+    "ff_bits": 3770,
+    "xc7_cells": {
+     "BUFG": 1,
+     "CARRY4": 487,
+     "DSP48E1": 28,
+     "FDRE": 1588,
+     "FDSE": 3,
+     "IBUF": 100,
+     "INV": 45,
+     "LUT1": 10,
+     "LUT2": 1232,
+     "LUT3": 988,
+     "LUT4": 109,
+     "LUT5": 223,
+     "LUT6": 233,
+     "MUXF7": 10,
+     "MUXF8": 5,
+     "OBUF": 76,
+     "RAM32M": 43,
+     "RAM64M": 13,
+     "RAMB18E1": 8,
+     "RAMB36E1": 1,
+     "SRL16E": 324
+    },
+    "xc7_lut": 2795,
+    "xc7_ff": 1591,
+    "xc7_dsp": 28,
+    "xc7_ramb18": 8,
+    "xc7_ramb36": 1,
+    "xc7_lutram": 56
+   },
+   "vivado": {
+    "period_ns": 3.0,
+    "wns_ns": -0.735,
+    "fmax_mhz": 267.73761713520753,
+    "lut": 2826.0,
+    "lut_as_memory": 344.0,
+    "ff": 2641.0,
+    "bram_tiles": 3.0,
+    "dsp": 28.0,
+    "power_total_w": 0.488,
+    "power_dynamic_w": 0.33,
+    "power_static_w": 0.158,
+    "vivado": "2026.1",
+    "scaler_lut": 62,
+    "scaler_ff": 151,
+    "critical_path": {
+     "from": "u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/CLKARDCLK",
+     "to": "u_core/g_stage[0].u_stage/b2_im_reg[14]_srl2_srlopt/D",
+     "logic_levels": 5
+    }
+   },
+   "wall_s": 147
+  },
+  {
+   "name": "n256_w25",
+   "generics": {
+    "LOG2_N": 8,
+    "W_INT": 25
+   },
+   "yosys": {
+    "mul_count": 28,
+    "mul_widths": [
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    "mem_count": 17,
+    "ff_bits": 3947,
+    "xc7_cells": {
+     "BUFG": 1,
+     "CARRY4": 446,
+     "DSP48E1": 28,
+     "FDRE": 1636,
+     "FDSE": 4,
+     "IBUF": 100,
+     "INV": 45,
+     "LUT1": 22,
+     "LUT2": 1266,
+     "LUT3": 1046,
+     "LUT4": 170,
+     "LUT5": 318,
+     "LUT6": 313,
+     "MUXF7": 23,
+     "MUXF8": 9,
+     "OBUF": 76,
+     "RAM32M": 48,
+     "RAM64M": 13,
+     "RAMB18E1": 8,
+     "RAMB36E1": 1,
+     "SRL16E": 344
+    },
+    "xc7_lut": 3135,
+    "xc7_ff": 1640,
+    "xc7_dsp": 28,
+    "xc7_ramb18": 8,
+    "xc7_ramb36": 1,
+    "xc7_lutram": 61
+   },
+   "vivado": {
+    "period_ns": 3.0,
+    "wns_ns": -0.657,
+    "fmax_mhz": 273.4481815695926,
+    "lut": 2894.0,
+    "lut_as_memory": 395.0,
+    "ff": 2762.0,
+    "bram_tiles": 3.0,
+    "dsp": 28.0,
+    "power_total_w": 0.495,
+    "power_dynamic_w": 0.337,
+    "power_static_w": 0.158,
+    "vivado": "2026.1",
+    "scaler_lut": 87,
+    "scaler_ff": 171,
+    "critical_path": {
+     "from": "u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/CLKARDCLK",
+     "to": "u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_6_psdsp_1/D",
+     "logic_levels": 6
+    }
+   },
+   "wall_s": 155
+  },
+  {
+   "name": "n256_scale_all",
+   "generics": {
+    "LOG2_N": 8,
+    "SCHEDULE": 1
+   },
+   "yosys": {
+    "mul_count": 28,
+    "mul_widths": [
+     38
+    ],
+    "mem_count": 17,
+    "ff_bits": 4090,
+    "xc7_cells": {
+     "BUFG": 1,
+     "CARRY4": 555,
+     "DSP48E1": 28,
+     "FDRE": 1705,
+     "FDSE": 4,
+     "IBUF": 100,
+     "INV": 46,
+     "LUT1": 3,
+     "LUT2": 1331,
+     "LUT3": 1091,
+     "LUT4": 131,
+     "LUT5": 230,
+     "LUT6": 285,
+     "MUXF7": 9,
+     "MUXF8": 3,
+     "OBUF": 76,
+     "RAM32M": 49,
+     "RAM64M": 16,
+     "RAMB18E1": 7,
+     "RAMB36E1": 2,
+     "SRL16E": 368
+    },
+    "xc7_lut": 3071,
+    "xc7_ff": 1709,
+    "xc7_dsp": 28,
+    "xc7_ramb18": 7,
+    "xc7_ramb36": 2,
+    "xc7_lutram": 65
+   },
+   "vivado": {
+    "period_ns": 3.0,
+    "wns_ns": -0.793,
+    "fmax_mhz": 263.6435539151068,
+    "lut": 3259.0,
+    "lut_as_memory": 371.0,
+    "ff": 2811.0,
+    "bram_tiles": 3.5,
+    "dsp": 28.0,
+    "power_total_w": 0.551,
+    "power_dynamic_w": 0.392,
+    "power_static_w": 0.159,
+    "vivado": "2026.1",
+    "scaler_lut": 70,
+    "scaler_ff": 159,
+    "critical_path": {
+     "from": "u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/CLKARDCLK",
+     "to": "u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_6_psdsp/D",
+     "logic_levels": 6
+    }
+   },
+   "wall_s": 143
+  },
+  {
+   "name": "n256_bitrev",
+   "generics": {
+    "LOG2_N": 8,
+    "NATURAL_ORDER": 0
+   },
+   "yosys": {
+    "mul_count": 28,
+    "mul_widths": [
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "mem_count": 16,
+    "ff_bits": 3868,
+    "xc7_cells": {
+     "BUFG": 1,
+     "CARRY4": 470,
+     "DSP48E1": 28,
+     "FDRE": 1628,
+     "FDSE": 4,
+     "IBUF": 100,
+     "INV": 44,
+     "LUT1": 4,
+     "LUT2": 1263,
+     "LUT3": 1020,
+     "LUT4": 107,
+     "LUT5": 231,
+     "LUT6": 279,
+     "MUXF7": 8,
+     "MUXF8": 4,
+     "OBUF": 76,
+     "RAM32M": 47,
+     "RAM64M": 13,
+     "RAMB18E1": 8,
+     "SRL16E": 338
+    },
+    "xc7_lut": 2904,
+    "xc7_ff": 1632,
+    "xc7_dsp": 28,
+    "xc7_ramb18": 8,
+    "xc7_ramb36": 0,
+    "xc7_lutram": 60
+   },
+   "vivado": {
+    "period_ns": 3.0,
+    "wns_ns": -0.828,
+    "fmax_mhz": 261.2330198537095,
+    "lut": 2829.0,
+    "lut_as_memory": 350.0,
+    "ff": 2763.0,
+    "bram_tiles": 2.0,
+    "dsp": 28.0,
+    "power_total_w": 0.486,
+    "power_dynamic_w": 0.328,
+    "power_static_w": 0.158,
+    "vivado": "2026.1",
+    "scaler_lut": 68,
+    "scaler_ff": 159,
+    "critical_path": {
+     "from": "u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/CLKARDCLK",
+     "to": "u_core/g_stage[0].u_stage/g_ram.u_mem/rr_q_reg_i_1__1_psdsp_1/D",
+     "logic_levels": 7
+    }
+   },
+   "wall_s": 116
+  },
+  {
+   "name": "n256_fixed_shift",
+   "generics": {
+    "LOG2_N": 8,
+    "FIXED_SHIFT": 4
+   },
+   "yosys": {
+    "mul_count": 28,
+    "mul_widths": [
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "mem_count": 16,
+    "ff_bits": 3880,
+    "xc7_cells": {
+     "BUFG": 1,
+     "CARRY4": 472,
+     "DSP48E1": 28,
+     "FDRE": 1623,
+     "FDSE": 4,
+     "IBUF": 100,
+     "INV": 47,
+     "LUT2": 1264,
+     "LUT3": 1015,
+     "LUT4": 113,
+     "LUT5": 166,
+     "LUT6": 216,
+     "OBUF": 76,
+     "RAM32M": 46,
+     "RAM64M": 13,
+     "RAMB18E1": 8,
+     "RAMB36E1": 1,
+     "SRL16E": 338
+    },
+    "xc7_lut": 2774,
+    "xc7_ff": 1627,
+    "xc7_dsp": 28,
+    "xc7_ramb18": 8,
+    "xc7_ramb36": 1,
+    "xc7_lutram": 59
+   },
+   "vivado": {
+    "period_ns": 3.0,
+    "wns_ns": -0.722,
+    "fmax_mhz": 268.6727565824825,
+    "lut": 2744.0,
+    "lut_as_memory": 346.0,
+    "ff": 2898.0,
+    "bram_tiles": 3.0,
+    "dsp": 28.0,
+    "power_total_w": 0.492,
+    "power_dynamic_w": 0.334,
+    "power_static_w": 0.158,
+    "vivado": "2026.1",
+    "scaler_lut": 89,
+    "scaler_ff": 159,
+    "critical_path": {
+     "from": "u_core/g_stage[0].u_stage/g_ram.u_mem/g_block.mem_reg/CLKARDCLK",
+     "to": "u_core/g_stage[0].u_stage/u_bfly/rr_q_reg_i_5__0_psdsp_1/D",
+     "logic_levels": 6
+    }
+   },
+   "wall_s": 109
+  }
+ ]
+}

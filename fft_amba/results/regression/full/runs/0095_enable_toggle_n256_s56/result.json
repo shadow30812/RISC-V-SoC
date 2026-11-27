@@ -1,0 +1,11 @@
+{
+  "schema": "rtl-regression-v1",
+  "project": "fft_amba",
+  "bench": "tb_fft",
+  "test": "enable_toggle",
+  "seed": 56,
+  "config": {"log2n": 8, "n": 256, "w_in": 16, "w_int": 22, "tw_width": 16, "out_width": 16, "round_mode": 2, "schedule": 0, "natural_order": 1, "p_in": 90, "p_out": 70, "reset": "none", "enable_toggle": 1, "tlast_ignore": 0, "regs": 0},
+  "counts": {"frames_in": 20, "frames_out": 20, "samples_in": 5120, "samples_out": 5120, "compared": 5120, "mismatches": 0, "unexpected": 0, "missing": 0, "skipped": 0, "tlast_errors": 0, "stat_checks": 20, "stat_mismatches": 0, "assert_failures": 0, "check_failures": 0, "axil_writes": 77, "axil_reads": 10, "scale_writes": 14},
+  "timing": {"cycles": 9370, "in_first": 20, "in_last": 7427, "out_first": 334, "out_last": 8052, "in_rate": 0.691103, "out_rate": 0.663255, "latency_first_min": 313, "latency_first_max": 774, "latency_first_mean": 654.600, "frame_latency_min": 881, "frame_latency_max": 1126, "drain_cycles": 625},
+  "result": "PASS"
+}

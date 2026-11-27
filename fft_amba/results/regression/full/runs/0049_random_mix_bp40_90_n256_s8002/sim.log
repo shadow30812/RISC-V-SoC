@@ -1,0 +1,7 @@
+/mnt/Windows/Well/Projects/EE Core/tmp/fft_amba/sim/build/tb_fft_a266d408/sim_tb +vec=vec +n_stim=6144 +n_exp=6144 +n_frames=24 +exp_early=0 +exp_missing=0 +exp_sat=343 +seed=8002 +test=random_mix_bp40_90 +json=result.json +out=rtl_out.hex +p_in=40 +p_out=90
+
+tb_fft PASS: test=random_mix_bp40_90 seed=8002 frames=24 compared=6144 mismatches=0 unexpected=0 missing=0 stat_mm=0 sva=0 checks=0
+- tb/tb_fft.sv:449: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.051 devel
+- Verilator: $finish at 172us; walltime 0.037 s; speed 4.627 ms/s
+- Verilator: cpu 0.036 s on 1 threads; allocated 20 MB
