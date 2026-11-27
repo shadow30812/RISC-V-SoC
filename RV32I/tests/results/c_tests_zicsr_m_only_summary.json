@@ -1,0 +1,58 @@
+{
+ "schema": "rtl-regression-summary-v1",
+ "project": "rv32i",
+ "suite": "c_tests_zicsr_m",
+ "ram_addr_width": 12,
+ "core": "zicsr_m",
+ "march": "rv32im_zicsr",
+ "wall_s": 21.6,
+ "tools": {
+  "iverilog": "Icarus Verilog version 13.0 (stable) (v13_0)",
+  "gcc": "riscv-none-elf-gcc (xPack GNU RISC-V Embedded GCC x86_64) 15.2.0",
+  "cflags": "-march=rv32im_zicsr -mabi=ilp32 -O2 -g -ffreestanding -Wall -DTRAPS"
+ },
+ "programs": {
+  "irqtest": {
+   "sizes": {
+    "text_bytes": 1672,
+    "data_bytes": 40,
+    "bss_bytes": 276,
+    "data_end": 316,
+    "min_ram_aw": 9,
+    "ram_aw": 12,
+    "ram_bytes": 16384,
+    "status": "ok",
+    "elf": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32im_zicsr/aw12/irqtest.elf",
+    "hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32im_zicsr/aw12/irqtest.hex",
+    "data_hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32im_zicsr/aw12/irqtest.data.hex",
+    "stack_bytes": 16068,
+    "march": "rv32im_zicsr",
+    "traps": true
+   },
+   "asm_crosscheck": {
+    "instructions": 418,
+    "reassembled": 416,
+    "compressed": 0,
+    "mismatches": 0,
+    "first_mismatch": null
+   },
+   "wait0": {
+    "instret": 40064,
+    "cycles": 59983,
+    "branches": 5756,
+    "mispredicts": 555
+   },
+   "passed": true
+  }
+ },
+ "totals": {
+  "programs": 1,
+  "programs_passed": 1,
+  "runs": 6,
+  "pass": 6,
+  "fail": 0,
+  "instret": 241733,
+  "trace_mismatches": 0
+ },
+ "failed_runs": []
+}

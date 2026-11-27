@@ -1,0 +1,38 @@
+{
+ "schema": "rtl-regression-summary-v1",
+ "project": "rv32i",
+ "suite": "riscv_tests_rv32ui",
+ "config": "rv32i",
+ "environment": "minimal (halt on ECALL)",
+ "wall_s": 0.9,
+ "source": {
+  "repo": "https://github.com/riscv-software-src/riscv-tests",
+  "commit": ""
+ },
+ "tools": {
+  "iverilog": "Icarus Verilog version 13.0 (stable) (v13_0)",
+  "gcc": "riscv-none-elf-gcc (xPack GNU RISC-V Embedded GCC x86_64) 15.2.0",
+  "python": "3.12.14"
+ },
+ "tests": 2,
+ "tests_passed": 2,
+ "per_suite": {
+  "rv32ui": {
+   "tests": 2,
+   "passed": 2
+  }
+ },
+ "out_of_scope": {},
+ "totals": {
+  "runs": 12,
+  "pass": 12,
+  "fail": 0,
+  "instret": 4044,
+  "trace_mismatches": 0,
+  "trap_events": 0,
+  "asm_words_checked": 515,
+  "asm_words_total": 517,
+  "asm_mismatches": 0
+ },
+ "failed_runs": []
+}

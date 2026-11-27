@@ -1,0 +1,95 @@
+regress_all 2026-10-19 00:41:23 JOBS=4 steps: lint legacy directed riscv random c rvfi rvc
+ok   lint (verilator)               1s  zicsr_mc  errors 0, warnings 40 {'DECLFILENAME': 2, 'PINCONNECTEMPTY': 1, 'WIDTHTRUNC': 13, 'WIDTHEXPAND': 4, 'UNUSEDSIGNAL': 19, 'UNUSEDPARAM': 1}
+ok   legacy tb_regress              1s  6 passed, 0 failed
+ok   directed rv32i                 1s  directed: 72/72 passed
+ok   directed rv32im                1s  directed_rv32im: 75/75 passed
+ok   directed zicsr                 1s  directed_zicsr: 40/40 passed
+ok   directed zicsr_m               0s  directed_zicsr_m: 50/50 passed
+ok   directed zicsr_mc              1s  directed_zicsr_mc: 46/46 passed
+ok   riscv-tests rv32i              4s  rv32i: 40/40 tests (rv32ui 40/40), 240/240 runs passed; 0 trace mismatches; asm.py reproduced 9408/9408 gas words; out of scope: rv32ui-fence_i, rv32ui-ma_data
+ok   riscv-tests rv32im             5s  rv32im: 48/48 tests (rv32ui 40/40, rv32um 8/8), 288/288 runs passed; 0 trace mismatches; asm.py reproduced 10957/10957 gas words; out of scope: rv32ui-fence_i, rv32ui-ma_data
+ok   riscv-tests zicsr              7s  zicsr: 54/54 tests (rv32ui 40/40, rv32mi 14/14), 324/324 runs passed; 0 trace mismatches; asm.py reproduced 15092/15092 gas words; out of scope: rv32ui-fence_i, rv32ui-ma_data, rv32mi-breakpoint, rv32mi-pmpaddr
+ok   riscv-tests zicsr_m            8s  zicsr_m: 62/62 tests (rv32ui 40/40, rv32um 8/8, rv32mi 14/14), 372/372 runs passed; 0 trace mismatches; asm.py reproduced 17340/17340 gas words; out of scope: rv32ui-fence_i, rv32ui-ma_data, rv32mi-breakpoint, rv32mi-pmpaddr
+ok   riscv-tests zicsr_mc           9s  zicsr_mc: 63/63 tests (rv32ui 40/40, rv32um 8/8, rv32uc 1/1, rv32mi 14/14), 378/378 runs passed; 0 trace mismatches; asm.py reproduced 19587/19587 gas words; out of scope: rv32ui-fence_i, rv32ui-ma_data, rv32mi-breakpoint, rv32mi-pmpaddr
+ok   random rv32i                   6s  random: 200/200 passed, 87353 instructions, 64638 register writes and 10383 stores compared, 784 JALR target mispredicts, 1683 back-to-back MMIO
+ok   random_v2 rv32im               7s  random rv32im: 200/200 passed, 92771 instructions, 72205 register writes, 9201 stores, 0 traps (0 interrupts) compared; 0 replayed values
+ok   random_v2 zicsr               10s  random zicsr: 200/200 passed, 112459 instructions, 74297 register writes, 12753 stores, 5100 traps (1983 interrupts) compared; 2410 replayed values
+ok   random_v2 zicsr_m             10s  random zicsr_m: 200/200 passed, 118104 instructions, 80913 register writes, 12828 stores, 4939 traps (1985 interrupts) compared; 999 replayed values
+ok   random_v2 zicsr_mc            11s  random zicsr_mc: 200/200 passed, 113178 instructions, 79423 register writes, 11337 stores, 4175 traps (2023 interrupts) compared; 628 replayed values
+ok   c_tests rv32i                210s  c_tests: 3/3 programs, 18/18 runs passed, 0 trace mismatches
+ok   c_tests rv32im                29s  c_tests_rv32im: 3/3 programs, 18/18 runs passed, 0 trace mismatches
+ok   c_tests zicsr                247s  c_tests_zicsr: 4/4 programs, 24/24 runs passed, 0 trace mismatches
+ok   c_tests zicsr_m               38s  c_tests_zicsr_m: 4/4 programs, 24/24 runs passed, 0 trace mismatches
+ok   c_tests zicsr_mc              44s  c_tests_zicsr_mc: 4/4 programs, 24/24 runs passed, 0 trace mismatches
+ok   rvfi_check                     5s  rvfi_check: 84/84 runs pass, 40749 RVFI records checked (838 traps, 1528 handler entries, 2734 loads, 4528 stores)
+ok   rvc_expand_check               1s  }
+ok   asm_rvc_crosscheck             1s  asm_rvc_crosscheck: 66 programs, 20383 instructions (8295 compressed, 20368 from mnemonics), 0 mismatches -> results/asm_rvc_crosscheck.json
+regress_all: 0 failing suite(s)
+regress_all 2026-10-19 07:46:25 JOBS=2 steps: lint directed random rvfi
+ok   lint (verilator)               1s  zicsr_mc  errors 0, warnings 40 {'DECLFILENAME': 2, 'PINCONNECTEMPTY': 1, 'WIDTHTRUNC': 13, 'WIDTHEXPAND': 4, 'UNUSEDSIGNAL': 19, 'UNUSEDPARAM': 1}
+ok   directed rv32i                 2s  directed: 72/72 passed
+ok   directed rv32im                2s  directed_rv32im: 75/75 passed
+ok   directed zicsr                 3s  directed_zicsr: 40/40 passed
+ok   directed zicsr_m               3s  directed_zicsr_m: 50/50 passed
+ok   directed zicsr_mc              3s  directed_zicsr_mc: 46/46 passed
+ok   random rv32i                  21s  random: 200/200 passed, 87353 instructions, 64638 register writes and 10383 stores compared, 784 JALR target mispredicts, 1683 back-to-back MMIO
+ok   random_v2 rv32im              23s  random rv32im: 200/200 passed, 92771 instructions, 72205 register writes, 9201 stores, 0 traps (0 interrupts) compared; 0 replayed values
+ok   random_v2 zicsr               35s  random zicsr: 200/200 passed, 112459 instructions, 74297 register writes, 12753 stores, 5100 traps (1983 interrupts) compared; 2410 replayed values
+ok   random_v2 zicsr_m             37s  random zicsr_m: 200/200 passed, 118104 instructions, 80913 register writes, 12828 stores, 4939 traps (1985 interrupts) compared; 999 replayed values
+ok   random_v2 zicsr_mc            38s  random zicsr_mc: 200/200 passed, 113178 instructions, 79423 register writes, 11337 stores, 4175 traps (2023 interrupts) compared; 628 replayed values
+ok   rvfi_check                    14s  rvfi_check: 84/84 runs pass, 40749 RVFI records checked (838 traps, 1528 handler entries, 2734 loads, 4528 stores)
+regress_all: 0 failing suite(s)
+regress_all 2026-10-19 09:34:36 JOBS=2 steps: lint legacy directed riscv random c rvfi rvc
+ok   lint (verilator)               2s  zicsr_mc  errors 0, warnings 40 {'DECLFILENAME': 2, 'PINCONNECTEMPTY': 1, 'WIDTHTRUNC': 13, 'WIDTHEXPAND': 4, 'UNUSEDSIGNAL': 19, 'UNUSEDPARAM': 1}
+ok   legacy tb_regress              1s  6 passed, 0 failed
+FAIL directed rv32i                 0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL directed rv32im                0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL directed zicsr                 0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL directed zicsr_m               0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL directed zicsr_mc              0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL riscv-tests rv32i              1s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL riscv-tests rv32im             0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL riscv-tests zicsr              0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL riscv-tests zicsr_m            0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL riscv-tests zicsr_mc           0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL random rv32i                   0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL random_v2 rv32im               0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL random_v2 zicsr                0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL random_v2 zicsr_m              1s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL random_v2 zicsr_mc             0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL c_tests rv32i                  0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL c_tests rv32im                 0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL c_tests zicsr                  0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL c_tests zicsr_m                0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL c_tests zicsr_mc               0s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+FAIL rvfi_check                     1s  /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:100: warning: Instantiating module rv32i_core with dangling input port 46 (s_axi_rready) floating.
+ok   rvc_expand_check               1s  }
+ok   asm_rvc_crosscheck             2s  asm_rvc_crosscheck: 66 programs, 20383 instructions (8295 compressed, 20368 from mnemonics), 0 mismatches -> results/asm_rvc_crosscheck.json
+regress_all: 21 failing suite(s)
+regress_all 2026-10-19 09:55:14 JOBS=2 steps: lint legacy directed riscv random c rvfi rvc
+ok   lint (verilator)               1s  zicsr_mc  errors 0, warnings 40 {'DECLFILENAME': 2, 'PINCONNECTEMPTY': 1, 'WIDTHTRUNC': 13, 'WIDTHEXPAND': 4, 'UNUSEDSIGNAL': 19, 'UNUSEDPARAM': 1}
+ok   legacy tb_regress              1s  6 passed, 0 failed
+ok   directed rv32i                 2s  directed: 72/72 passed
+ok   directed rv32im                2s  directed_rv32im: 75/75 passed
+ok   directed zicsr                 3s  directed_zicsr: 40/40 passed
+ok   directed zicsr_m               3s  directed_zicsr_m: 50/50 passed
+ok   directed zicsr_mc              3s  directed_zicsr_mc: 46/46 passed
+ok   riscv-tests rv32i             15s  rv32i: 40/40 tests (rv32ui 40/40), 240/240 runs passed; 0 trace mismatches; asm.py reproduced 9408/9408 gas words; out of scope: rv32ui-fence_i, rv32ui-ma_data
+ok   riscv-tests rv32im            19s  rv32im: 48/48 tests (rv32ui 40/40, rv32um 8/8), 288/288 runs passed; 0 trace mismatches; asm.py reproduced 10957/10957 gas words; out of scope: rv32ui-fence_i, rv32ui-ma_data
+ok   riscv-tests zicsr             27s  zicsr: 54/54 tests (rv32ui 40/40, rv32mi 14/14), 324/324 runs passed; 0 trace mismatches; asm.py reproduced 15092/15092 gas words; out of scope: rv32ui-fence_i, rv32ui-ma_data, rv32mi-breakpoint, rv32mi-pmpaddr
+ok   riscv-tests zicsr_m           32s  zicsr_m: 62/62 tests (rv32ui 40/40, rv32um 8/8, rv32mi 14/14), 372/372 runs passed; 0 trace mismatches; asm.py reproduced 17340/17340 gas words; out of scope: rv32ui-fence_i, rv32ui-ma_data, rv32mi-breakpoint, rv32mi-pmpaddr
+ok   riscv-tests zicsr_mc          32s  zicsr_mc: 63/63 tests (rv32ui 40/40, rv32um 8/8, rv32uc 1/1, rv32mi 14/14), 378/378 runs passed; 0 trace mismatches; asm.py reproduced 19587/19587 gas words; out of scope: rv32ui-fence_i, rv32ui-ma_data, rv32mi-breakpoint, rv32mi-pmpaddr
+ok   random rv32i                  22s  random: 200/200 passed, 87353 instructions, 64638 register writes and 10383 stores compared, 784 JALR target mispredicts, 1683 back-to-back MMIO
+ok   random_v2 rv32im              23s  random rv32im: 200/200 passed, 92771 instructions, 72205 register writes, 9201 stores, 0 traps (0 interrupts) compared; 0 replayed values
+ok   random_v2 zicsr               35s  random zicsr: 200/200 passed, 112459 instructions, 74297 register writes, 12753 stores, 5100 traps (1983 interrupts) compared; 2410 replayed values
+ok   random_v2 zicsr_m             37s  random zicsr_m: 200/200 passed, 118104 instructions, 80913 register writes, 12828 stores, 4939 traps (1985 interrupts) compared; 999 replayed values
+ok   random_v2 zicsr_mc            38s  random zicsr_mc: 200/200 passed, 113178 instructions, 79423 register writes, 11337 stores, 4175 traps (2023 interrupts) compared; 628 replayed values
+ok   c_tests rv32i                341s  c_tests: 3/3 programs, 18/18 runs passed, 0 trace mismatches
+ok   c_tests rv32im                77s  c_tests_rv32im: 3/3 programs, 18/18 runs passed, 0 trace mismatches
+ok   c_tests zicsr                451s  c_tests_zicsr: 4/4 programs, 24/24 runs passed, 0 trace mismatches
+ok   c_tests zicsr_m              130s  c_tests_zicsr_m: 4/4 programs, 24/24 runs passed, 0 trace mismatches
+ok   c_tests zicsr_mc             131s  c_tests_zicsr_mc: 4/4 programs, 24/24 runs passed, 0 trace mismatches
+ok   rvfi_check                    15s  rvfi_check: 84/84 runs pass, 40749 RVFI records checked (838 traps, 1528 handler entries, 2734 loads, 4528 stores)
+ok   rvc_expand_check               1s  }
+ok   asm_rvc_crosscheck             2s  asm_rvc_crosscheck: 66 programs, 20383 instructions (8295 compressed, 20368 from mnemonics), 0 mismatches -> results/asm_rvc_crosscheck.json
+regress_all: 0 failing suite(s)

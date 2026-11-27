@@ -1,0 +1,104 @@
+%Warning-DECLFILENAME: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/csr.v:302:8: Filename 'csr' does not match MODULE name: 'csr_map'
+  302 | module csr_map (
+      |        ^~~~~~~
+                       ... For warning description see https://verilator.org/warn/DECLFILENAME?v=5.030
+                       ... Use "/* verilator lint_off DECLFILENAME */" and lint_on around source to disable this message.
+%Warning-PINCONNECTEMPTY: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/fetch.v:125:52: Cell pin connected by name with empty reference: 'illegal'
+  125 |       rvc_expand u_rvc (.c(half0), .inst(c_inst), .illegal());
+      |                                                    ^~~~~~~
+%Warning-DECLFILENAME: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/muldiv.v:27:8: Filename 'muldiv' does not match MODULE name: 'mul_pp'
+   27 | module mul_pp (
+      |        ^~~~~~
+%Warning-WIDTHEXPAND: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/rv32i_core.v:175:35: Operator EQ expects 56 bits on the LHS, but LHS's VARREF 'TRAP_MODE' generates 32 bits.
+                                                                                          : ... note: In instance 'rv32i_core'
+  175 |   localparam PRECISE = (TRAP_MODE == "precise") ? 1 : 0;
+      |                                   ^~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/rv32i_core.v:93:24: Signal is not used: 'mtime'
+                                                                                          : ... note: In instance 'rv32i_core'
+   93 |     input  wire [63:0] mtime,
+      |                        ^~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/rv32i_core.v:212:58: Signal is not used: 'id_issue'
+                                                                                           : ... note: In instance 'rv32i_core'
+  212 |   wire id_is_ctrl, id_hazard_stall, wfi_stall, irq_wait, id_issue, data_hazard;
+      |                                                          ^~~~~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/rv32i_core.v:212:68: Signal is not used: 'data_hazard'
+                                                                                           : ... note: In instance 'rv32i_core'
+  212 |   wire id_is_ctrl, id_hazard_stall, wfi_stall, irq_wait, id_issue, data_hazard;
+      |                                                                    ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/rv32i_core.v:230:62: Signal is not used: 'ex_mem_tval'
+                                                                                           : ... note: In instance 'rv32i_core'
+  230 |   wire [31:0] ex_mem_pc, ex_mem_alu_result, ex_mem_rs2_data, ex_mem_tval;
+      |                                                              ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/rv32i_core.v:232:14: Signal is not used: 'ex_mem_cause'
+                                                                                           : ... note: In instance 'rv32i_core'
+  232 |   wire [3:0] ex_mem_cause;
+      |              ^~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/rv32i_core.v:235:15: Signal is not used: 'ex_mem_csr_addr'
+                                                                                           : ... note: In instance 'rv32i_core'
+  235 |   wire [11:0] ex_mem_csr_addr;
+      |               ^~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/rv32i_core.v:237:34: Signal is not used: 'ex_mem_intr'
+                                                                                           : ... note: In instance 'rv32i_core'
+  237 |   wire ex_mem_valid, ex_mem_exc, ex_mem_intr, ex_mem_csr, ex_mem_csr_wr, ex_mem_mret;
+      |                                  ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/rv32i_core.v:237:59: Signal is not used: 'ex_mem_csr_wr'
+                                                                                           : ... note: In instance 'rv32i_core'
+  237 |   wire ex_mem_valid, ex_mem_exc, ex_mem_intr, ex_mem_csr, ex_mem_csr_wr, ex_mem_mret;
+      |                                                           ^~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/rv32i_core.v:266:41: Signal is not used: 'mcycle_lo'
+                                                                                           : ... note: In instance 'rv32i_core'
+  266 |   wire [31:0] csr_rdata, redirect_pc_w, mcycle_lo;
+      |                                         ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/rv32i_core.v:267:72: Signal is not used: 'trap_taken'
+                                                                                           : ... note: In instance 'rv32i_core'
+  267 |   wire retire, redirect_w, fault_pending_w, irq_pend_en_w, wfi_wake_w, trap_taken;
+      |                                                                        ^~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/rv32i_core.v:275:15: Signal is not used: 'perf_cause'
+                                                                                           : ... note: In instance 'rv32i_core'
+  275 |   wire [11:3] perf_cause;
+      |               ^~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/fetch.v:103:28: Bits of signal are not used: 'current_bht'[0]
+                                                                                      : ... note: In instance 'rv32i_core.u_fetch'
+  103 |   wire [              1:0] current_bht = bht_table[fetch_idx];
+      |                            ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/hazard.v:40:23: Signal is not used: 'ex_alu_result'
+                                                                                      : ... note: In instance 'rv32i_core.u_hazard'
+   40 |     input wire [31:0] ex_alu_result,
+      |                       ^~~~~~~~~~~~~
+%Warning-UNUSEDPARAM: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/memory.v:33:15: Parameter is not used: 'MMIO_BASE_ADDR'
+                                                                                     : ... note: In instance 'rv32i_core.u_memory'
+   33 |     parameter MMIO_BASE_ADDR = 32'h8000_0000   
+      |               ^~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/regfile.v:10:16: Signal is not used: 'rst_n'
+                                                                                       : ... note: In instance 'rv32i_core.u_regfile'
+   10 |     input wire rst_n,
+      |                ^~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/writeback.v:11:31: Signal is not used: 'mem_wb_pc'
+                                                                                         : ... note: In instance 'rv32i_core.u_writeback'
+   11 |     input wire [PC_WIDTH-1:0] mem_wb_pc,
+      |                               ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/decode.v:437:15: Bits of signal are not used: 'jalr_sum'[0]
+                                                                                       : ... note: In instance 'rv32i_core.u_decode'
+  437 |   wire [31:0] jalr_sum = rs1_data_fwd + imm_val;
+      |               ^~~~~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/icache.v:39:24: Bits of signal are not used: 'addr'[1:0]
+                                                                                      : ... note: In instance 'rv32i_core.u_icache'
+   39 |     input  wire [31:0] addr,
+      |                        ^~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/icache.v:89:25: Signal is not used: 'issue_off'
+                                                                                      : ... note: In instance 'rv32i_core.u_icache'
+   89 |   wire [OW-1:0]         issue_off = miss_off + issue_cnt;
+      |                         ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/icache.v:103:15: Bits of signal are not used: 'fetch_word'[31:14]
+                                                                                       : ... note: In instance 'rv32i_core.u_icache'
+  103 |   wire [31:2] fetch_word;
+      |               ^~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/dcache.v:33:24: Bits of signal are not used: 'addr'[1:0]
+                                                                                      : ... note: In instance 'rv32i_core.u_dcache'
+   33 |     input wire  [31:0] addr,
+      |                        ^~~~
+%Warning-UNUSEDSIGNAL: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/src/muldiv.v:73:22: Bits of signal are not used: 'p'[65:64]
+                                                                                      : ... note: In instance 'rv32i_core.u_memory.u_mul_sum'
+   73 |   wire signed [65:0] p = ($signed({pp_hh, 32'b0})) + (mid <<< 16) + $signed({34'b0, pp_ll});
+      |                      ^
+%Error: Exiting due to 26 warning(s)

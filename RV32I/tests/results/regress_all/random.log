@@ -1,0 +1,10 @@
+=== random rv32i
+random: 200/200 passed, 87353 instructions, 64638 register writes and 10383 stores compared, 784 JALR target mispredicts, 1683 back-to-back MMIO
+=== random_v2 rv32im
+random rv32im: 200/200 passed, 92771 instructions, 72205 register writes, 9201 stores, 0 traps (0 interrupts) compared; 0 replayed values
+=== random_v2 zicsr
+random zicsr: 200/200 passed, 112459 instructions, 74297 register writes, 12753 stores, 5100 traps (1983 interrupts) compared; 2410 replayed values
+=== random_v2 zicsr_m
+random zicsr_m: 200/200 passed, 118104 instructions, 80913 register writes, 12828 stores, 4939 traps (1985 interrupts) compared; 999 replayed values
+=== random_v2 zicsr_mc
+random zicsr_mc: 200/200 passed, 113178 instructions, 79423 register writes, 11337 stores, 4175 traps (2023 interrupts) compared; 628 replayed values

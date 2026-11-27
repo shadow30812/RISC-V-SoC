@@ -1,0 +1,44 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Mon Oct 19 01:11:11 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file fpga/out/v2.0_rv32im/impl/utilization_hier.txt
+| Design       : system
+| Device       : xc7k325tfbv900-3
+| Speed File   : -3
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------+------------+------------+------------+---------+------+------+--------+--------+------------+
+|      Instance      |   Module   | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++--------------------+------------+------------+------------+---------+------+------+--------+--------+------------+
+| system             |      (top) |       3290 |       2746 |     544 |    0 | 1262 |      8 |      0 |          4 |
+|   (system)         |      (top) |          0 |          0 |       0 |    0 |    3 |      0 |      0 |          0 |
+|   spi_ctrl         |        top |         56 |         56 |       0 |    0 |  120 |      0 |      0 |          0 |
+|     tx_buffer      |       fifo |         30 |         30 |       0 |    0 |   80 |      0 |      0 |          0 |
+|   u_core           | rv32i_core |       3234 |       2690 |     544 |    0 | 1139 |      8 |      0 |          4 |
+|     u_memory       |     memory |        174 |        174 |       0 |    0 |   72 |      0 |      0 |          0 |
+|       (u_memory)   |     memory |        174 |        174 |       0 |    0 |   72 |      0 |      0 |          0 |
+|     u_dcache       |     dcache |        103 |         47 |      56 |    0 |  118 |      0 |      0 |          0 |
+|     u_decode       |     decode |        664 |        664 |       0 |    0 |  162 |      0 |      0 |          0 |
+|     u_execute      |    execute |        988 |        988 |       0 |    0 |  284 |      0 |      0 |          4 |
+|       (u_execute)  |    execute |        412 |        412 |       0 |    0 |   79 |      0 |      0 |          0 |
+|       g_m.u_div    |   div_unit |        459 |        459 |       0 |    0 |  205 |      0 |      0 |          0 |
+|       g_m.u_mul_pp |     mul_pp |        117 |        117 |       0 |    0 |    0 |      0 |      0 |          4 |
+|     u_fetch        |      fetch |        974 |        606 |     368 |    0 |  403 |      0 |      0 |          0 |
+|     u_icache       |     icache |        208 |        132 |      76 |    0 |   98 |      0 |      0 |          0 |
++--------------------+------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

@@ -1,0 +1,27 @@
+# v2.0 Zicsr: CSR read-modify-write, WARL fields, counters (see the .s header)
+CONFIG zicsr,zicsr_m
+MODES wait0,rand4
+x2  0
+x4  0x12345678
+x5  0x123456F8
+x6  0x12345608
+x7  0x1F
+x8  0x1F
+x9  0x1A
+x11 0xFFFFFFFC
+x12 0xFFFFFFFD
+x13 0x8000000F
+x14 0x1888
+x15 0x888
+x16 1
+x17 1
+x18 0
+x27 0xFFD
+x28 0
+x20 3
+x30 5
+x24 0
+x25 0
+x26 5
+T 1
+TRAPS 0

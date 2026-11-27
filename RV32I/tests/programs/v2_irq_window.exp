@@ -1,0 +1,9 @@
+# v2.0 one-instruction interrupt windows (see the .s header)
+CONFIG zicsr,zicsr_m,zicsr_mc
+x12 0
+x13 0
+x25 2
+x31 0x308
+TRAPS 2
+IRQS 2
+T 1

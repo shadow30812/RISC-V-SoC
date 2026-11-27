@@ -1,0 +1,55 @@
+%Warning-WIDTHEXPAND: RV32I.srcs/sources_1/imports/src/core.v:56:28: Operator EQ expects 32 or 3 bits on the LHS, but LHS's VARREF 'clk_cnt' generates 2 bits.
+                                                                   : ... note: In instance 'system.spi_ctrl.spi_engine'
+   56 |   wire clk_tick = (clk_cnt == CLK_DIV / 2 - 1);
+      |                            ^~
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=5.030
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: src/system.v:26:26: Bits of signal are not used: 'mmio_wdata'[31:8]
+                                         : ... note: In instance 'system'
+   26 |   wire [31:0] mmio_addr, mmio_wdata, mmio_rdata;
+      |                          ^~~~~~~~~~
+%Warning-UNUSEDSIGNAL: src/system.v:30:15: Signal is not used: 'halted'
+                                         : ... note: In instance 'system'
+   30 |   wire        halted;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: src/system.v:31:15: Signal is not used: 'halt_cause'
+                                         : ... note: In instance 'system'
+   31 |   wire [ 3:0] halt_cause;
+      |               ^~~~~~~~~~
+%Warning-UNUSEDSIGNAL: src/system.v:32:15: Signal is not used: 'halt_pc'
+                                         : ... note: In instance 'system'
+   32 |   wire [31:0] halt_pc, halt_inst;
+      |               ^~~~~~~
+%Warning-UNUSEDSIGNAL: src/system.v:32:24: Signal is not used: 'halt_inst'
+                                         : ... note: In instance 'system'
+   32 |   wire [31:0] halt_pc, halt_inst;
+      |                        ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: src/decode.v:314:15: Bits of signal are not used: 'jalr_sum'[0]
+                                          : ... note: In instance 'system.u_core.u_decode'
+  314 |   wire [31:0] jalr_sum = rs1_data_fwd + imm_val;
+      |               ^~~~~~~~
+%Warning-UNUSEDSIGNAL: src/fetch.v:66:28: Bits of signal are not used: 'current_bht'[0]
+                                        : ... note: In instance 'system.u_core.u_fetch'
+   66 |   wire [              1:0] current_bht = bht_table[fetch_idx];
+      |                            ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: src/hazard.v:25:23: Signal is not used: 'ex_alu_result'
+                                         : ... note: In instance 'system.u_core.u_hazard'
+   25 |     input wire [31:0] ex_alu_result,
+      |                       ^~~~~~~~~~~~~
+%Warning-UNUSEDPARAM: src/memory.v:23:15: Parameter is not used: 'MMIO_BASE_ADDR'
+                                        : ... note: In instance 'system.u_core.u_memory'
+   23 |     parameter MMIO_BASE_ADDR = 32'h8000_0000   
+      |               ^~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: src/regfile.v:10:16: Signal is not used: 'rst_n'
+                                          : ... note: In instance 'system.u_core.u_regfile'
+   10 |     input wire rst_n,
+      |                ^~~~~
+%Warning-UNUSEDSIGNAL: src/icache.v:18:24: Bits of signal are not used: 'addr'[1:0]
+                                         : ... note: In instance 'system.u_core.u_icache'
+   18 |     input  wire [31:0] addr,
+      |                        ^~~~
+%Warning-UNUSEDSIGNAL: src/dcache.v:19:24: Bits of signal are not used: 'addr'[1:0]
+                                         : ... note: In instance 'system.u_core.u_dcache'
+   19 |     input wire  [31:0] addr,
+      |                        ^~~~
+%Error: Exiting due to 13 warning(s)

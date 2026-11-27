@@ -1,0 +1,60 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv32i",
+ "bench": "tb_core",
+ "test": "rand_zicsr_3016",
+ "seed": 1,
+ "config": {
+  "mmio_mode": "rvfi",
+  "irq_rand": 150,
+  "trace": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/build/rvfi_check/rand_zicsr_3016.trace",
+  "rvfi": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/build/rvfi_check/rand_zicsr_3016.rvfi",
+  "max_cycles": 400000,
+  "ram_addr_width": 12,
+  "core": "zicsr"
+ },
+ "counts": {
+  "instret": 545,
+  "branches": 89,
+  "mispredicts": 41,
+  "target_mispredicts": 0,
+  "checks": 1,
+  "halt_assertions": 0,
+  "mmio_reads": 9,
+  "mmio_writes": 33,
+  "mmio_wait_cycles": 0,
+  "mmio_back_to_back": 0,
+  "mismatches": 0,
+  "assert_failures": 0,
+  "check_failures": 0,
+  "traps": 27,
+  "interrupts": 12,
+  "irq_raised": 12,
+  "mmio_errors": 3
+ },
+ "cycle_causes": {
+  "icache": 1079,
+  "dcache": 120,
+  "mmio": 0,
+  "hazard": 38,
+  "mispredict": 42,
+  "div": 0,
+  "trap": 218,
+  "wfi": 0,
+  "other": 3
+ },
+ "timing": {
+  "cycles": 2063
+ },
+ "halt": {
+  "halted": 0,
+  "cause": 0,
+  "pc": 0,
+  "tohost": 0
+ },
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "rand_zicsr_3016_rvfi",
+ "wall_s": 0.291,
+ "returncode": 0
+}

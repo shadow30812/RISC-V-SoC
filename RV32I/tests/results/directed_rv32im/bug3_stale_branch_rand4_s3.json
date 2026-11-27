@@ -1,0 +1,57 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv32i",
+ "bench": "tb_core",
+ "test": "bug3_stale_branch",
+ "seed": 3,
+ "config": {
+  "mmio_mode": "rand4",
+  "mmio_rand": 4,
+  "ram_addr_width": 12,
+  "core": "rv32im"
+ },
+ "counts": {
+  "instret": 47,
+  "branches": 12,
+  "mispredicts": 3,
+  "target_mispredicts": 0,
+  "checks": 7,
+  "halt_assertions": 0,
+  "mmio_reads": 0,
+  "mmio_writes": 0,
+  "mmio_wait_cycles": 0,
+  "mmio_back_to_back": 0,
+  "mismatches": 0,
+  "assert_failures": 0,
+  "check_failures": 0,
+  "traps": 0,
+  "interrupts": 0,
+  "irq_raised": 0,
+  "mmio_errors": 0
+ },
+ "cycle_causes": {
+  "icache": 45,
+  "dcache": 0,
+  "mmio": 0,
+  "hazard": 10,
+  "mispredict": 4,
+  "div": 0,
+  "trap": 0,
+  "wfi": 0,
+  "other": 3
+ },
+ "timing": {
+  "cycles": 127
+ },
+ "halt": {
+  "halted": 0,
+  "cause": 0,
+  "pc": 0,
+  "tohost": 0
+ },
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "bug3_stale_branch_rand4_s3",
+ "wall_s": 0.039,
+ "returncode": 0
+}

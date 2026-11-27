@@ -1,0 +1,63 @@
+{
+ "tool": "Verilator 5.030 2024-10-27 rev fedora-5.030",
+ "configs": {
+  "rv32i": {
+   "errors": 0,
+   "warnings": 26,
+   "by_type": {
+    "DECLFILENAME": 2,
+    "PINCONNECTEMPTY": 1,
+    "WIDTHEXPAND": 1,
+    "UNUSEDSIGNAL": 21,
+    "UNUSEDPARAM": 1
+   }
+  },
+  "rv32im": {
+   "errors": 0,
+   "warnings": 29,
+   "by_type": {
+    "DECLFILENAME": 2,
+    "PINCONNECTEMPTY": 1,
+    "WIDTHEXPAND": 1,
+    "WIDTHTRUNC": 2,
+    "UNUSEDSIGNAL": 22,
+    "UNUSEDPARAM": 1
+   }
+  },
+  "zicsr": {
+   "errors": 0,
+   "warnings": 24,
+   "by_type": {
+    "DECLFILENAME": 2,
+    "PINCONNECTEMPTY": 1,
+    "WIDTHEXPAND": 4,
+    "UNUSEDSIGNAL": 16,
+    "UNUSEDPARAM": 1
+   }
+  },
+  "zicsr_m": {
+   "errors": 0,
+   "warnings": 28,
+   "by_type": {
+    "DECLFILENAME": 2,
+    "PINCONNECTEMPTY": 1,
+    "WIDTHTRUNC": 3,
+    "WIDTHEXPAND": 4,
+    "UNUSEDSIGNAL": 17,
+    "UNUSEDPARAM": 1
+   }
+  },
+  "zicsr_mc": {
+   "errors": 0,
+   "warnings": 40,
+   "by_type": {
+    "DECLFILENAME": 2,
+    "PINCONNECTEMPTY": 1,
+    "WIDTHTRUNC": 13,
+    "WIDTHEXPAND": 4,
+    "UNUSEDSIGNAL": 19,
+    "UNUSEDPARAM": 1
+   }
+  }
+ }
+}

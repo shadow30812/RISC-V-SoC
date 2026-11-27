@@ -1,0 +1,8 @@
+# 7 single branches + 5 loop branches + 1 after the load = 13 resolutions
+MODES wait0
+x3  5
+x5  0x80000000
+x10 63          # 1+2+4+8+16+32: every check took the expected direction
+M 0x0 0x80000000
+B 13
+H 11

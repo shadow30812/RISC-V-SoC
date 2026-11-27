@@ -1,0 +1,57 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv32i",
+ "bench": "tb_core",
+ "test": "bug2_dcache_writethrough",
+ "seed": 1,
+ "config": {
+  "mmio_mode": "wait1",
+  "mmio_wait": 1,
+  "ram_addr_width": 12,
+  "core": "rv32im"
+ },
+ "counts": {
+  "instret": 9,
+  "branches": 0,
+  "mispredicts": 0,
+  "target_mispredicts": 0,
+  "checks": 9,
+  "halt_assertions": 0,
+  "mmio_reads": 0,
+  "mmio_writes": 0,
+  "mmio_wait_cycles": 0,
+  "mmio_back_to_back": 0,
+  "mismatches": 0,
+  "assert_failures": 0,
+  "check_failures": 0,
+  "traps": 0,
+  "interrupts": 0,
+  "irq_raised": 0,
+  "mmio_errors": 0
+ },
+ "cycle_causes": {
+  "icache": 25,
+  "dcache": 12,
+  "mmio": 0,
+  "hazard": 0,
+  "mispredict": 1,
+  "div": 0,
+  "trap": 0,
+  "wfi": 0,
+  "other": 3
+ },
+ "timing": {
+  "cycles": 68
+ },
+ "halt": {
+  "halted": 0,
+  "cause": 0,
+  "pc": 0,
+  "tohost": 0
+ },
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "bug2_dcache_writethrough_wait1",
+ "wall_s": 0.034,
+ "returncode": 0
+}

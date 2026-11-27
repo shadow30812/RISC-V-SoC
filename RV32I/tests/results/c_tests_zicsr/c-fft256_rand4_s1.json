@@ -1,0 +1,93 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv32i",
+ "bench": "tb_core",
+ "test": "c-fft256",
+ "seed": 1,
+ "config": {
+  "mmio_mode": "rand4",
+  "mmio_rand": 4,
+  "ram_addr_width": 12,
+  "core": "zicsr"
+ },
+ "counts": {
+  "instret": 571619,
+  "branches": 178215,
+  "mispredicts": 27763,
+  "target_mispredicts": 4095,
+  "checks": 1,
+  "halt_assertions": 0,
+  "mmio_reads": 0,
+  "mmio_writes": 15,
+  "mmio_wait_cycles": 24,
+  "mmio_back_to_back": 0,
+  "mismatches": 0,
+  "assert_failures": 0,
+  "check_failures": 0,
+  "traps": 0,
+  "interrupts": 0,
+  "irq_raised": 0,
+  "mmio_errors": 0,
+  "trace_reg_events": 391278,
+  "trace_store_events": 6230,
+  "trace_trap_events": 0,
+  "trace_nondet_values": 0,
+  "trace_mismatches": 0,
+  "iss_instret": 571619
+ },
+ "cycle_causes": {
+  "icache": 71402,
+  "dcache": 33486,
+  "mmio": 24,
+  "hazard": 81459,
+  "mispredict": 27764,
+  "div": 0,
+  "trap": 0,
+  "wfi": 0,
+  "other": 3
+ },
+ "timing": {
+  "cycles": 785775
+ },
+ "halt": {
+  "halted": 0,
+  "cause": 0,
+  "pc": 0,
+  "tohost": 1
+ },
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "c-fft256_rand4_s1",
+ "wall_s": 56.652,
+ "returncode": 0,
+ "iss": {
+  "halt_cause": null,
+  "tohost": 1,
+  "console": "fft256: PASS\n",
+  "traps": 0,
+  "interrupts": 0
+ },
+ "sizes": {
+  "text_bytes": 1868,
+  "data_bytes": 2632,
+  "bss_bytes": 1024,
+  "data_end": 3656,
+  "min_ram_aw": 11,
+  "ram_aw": 12,
+  "ram_bytes": 16384,
+  "status": "ok",
+  "elf": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32i_zicsr/aw12/fft256.elf",
+  "hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32i_zicsr/aw12/fft256.hex",
+  "data_hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/rv32i_zicsr/aw12/fft256.data.hex",
+  "stack_bytes": 12728,
+  "march": "rv32i_zicsr",
+  "traps": true
+ },
+ "asm_crosscheck": {
+  "instructions": 467,
+  "reassembled": 467,
+  "compressed": 0,
+  "mismatches": 0,
+  "first_mismatch": null
+ }
+}

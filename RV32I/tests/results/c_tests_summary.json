@@ -1,0 +1,114 @@
+{
+ "schema": "rtl-regression-summary-v1",
+ "project": "rv32i",
+ "suite": "c_tests",
+ "ram_addr_width": 12,
+ "wall_s": 340.7,
+ "tools": {
+  "iverilog": "Icarus Verilog version 13.0 (stable) (v13_0)",
+  "gcc": "riscv-none-elf-gcc (xPack GNU RISC-V Embedded GCC x86_64) 15.2.0",
+  "cflags": "-march=rv32i -mabi=ilp32 -O2 -g -ffreestanding -Wall"
+ },
+ "programs": {
+  "crc32": {
+   "sizes": {
+    "text_bytes": 1212,
+    "data_bytes": 40,
+    "bss_bytes": 1536,
+    "data_end": 1576,
+    "min_ram_aw": 10,
+    "ram_aw": 12,
+    "ram_bytes": 16384,
+    "status": "ok",
+    "elf": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/aw12/crc32.elf",
+    "hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/aw12/crc32.hex",
+    "data_hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/aw12/crc32.data.hex",
+    "stack_bytes": 14808
+   },
+   "asm_crosscheck": {
+    "instructions": 303,
+    "reassembled": 303,
+    "compressed": 0,
+    "mismatches": 0,
+    "first_mismatch": null
+   },
+   "wait0": {
+    "instret": 59202,
+    "cycles": 66045,
+    "branches": 8831,
+    "mispredicts": 813
+   },
+   "passed": true
+  },
+  "fft256": {
+   "sizes": {
+    "text_bytes": 1672,
+    "data_bytes": 2632,
+    "bss_bytes": 1024,
+    "data_end": 3656,
+    "min_ram_aw": 11,
+    "ram_aw": 12,
+    "ram_bytes": 16384,
+    "status": "ok",
+    "elf": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/aw12/fft256.elf",
+    "hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/aw12/fft256.hex",
+    "data_hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/aw12/fft256.data.hex",
+    "stack_bytes": 12728
+   },
+   "asm_crosscheck": {
+    "instructions": 418,
+    "reassembled": 418,
+    "compressed": 0,
+    "mismatches": 0,
+    "first_mismatch": null
+   },
+   "wait0": {
+    "instret": 571615,
+    "cycles": 785745,
+    "branches": 178215,
+    "mispredicts": 27763
+   },
+   "passed": true
+  },
+  "selftest": {
+   "sizes": {
+    "text_bytes": 3024,
+    "data_bytes": 124,
+    "bss_bytes": 0,
+    "data_end": 124,
+    "min_ram_aw": 10,
+    "ram_aw": 12,
+    "ram_bytes": 16384,
+    "status": "ok",
+    "elf": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/aw12/selftest.elf",
+    "hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/aw12/selftest.hex",
+    "data_hex": "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/aw12/selftest.data.hex",
+    "stack_bytes": 16260
+   },
+   "asm_crosscheck": {
+    "instructions": 756,
+    "reassembled": 756,
+    "compressed": 0,
+    "mismatches": 0,
+    "first_mismatch": null
+   },
+   "wait0": {
+    "instret": 17631,
+    "cycles": 56883,
+    "branches": 2448,
+    "mispredicts": 524
+   },
+   "passed": true
+  }
+ },
+ "totals": {
+  "programs": 3,
+  "programs_passed": 3,
+  "runs": 18,
+  "pass": 18,
+  "fail": 0,
+  "instret": 3890688,
+  "trace_mismatches": 0
+ },
+ "failed_runs": []
+}

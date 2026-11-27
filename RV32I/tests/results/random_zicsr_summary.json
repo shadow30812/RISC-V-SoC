@@ -1,0 +1,57 @@
+{
+ "schema": "rtl-regression-summary-v1",
+ "project": "rv32i",
+ "suite": "random_zicsr",
+ "config": "zicsr",
+ "wall_s": 34.9,
+ "ram_addr_width": 12,
+ "seeds": [
+  2000,
+  2199
+ ],
+ "tools": {
+  "iverilog": "Icarus Verilog version 13.0 (stable) (v13_0)",
+  "python": "3.12.14"
+ },
+ "totals": {
+  "instret": 112459,
+  "mmio_reads": 2121,
+  "mmio_writes": 7505,
+  "mmio_wait_cycles": 13809,
+  "trace_reg_events": 74297,
+  "trace_store_events": 12753,
+  "trace_trap_events": 5100,
+  "trace_nondet_values": 2410,
+  "trace_mismatches": 0,
+  "traps": 5100,
+  "interrupts": 1983,
+  "mmio_errors": 804,
+  "assert_failures": 0,
+  "check_failures": 0,
+  "cycles": 515788,
+  "runs": 200,
+  "pass": 200,
+  "fail": 0
+ },
+ "static_mix_v2": {
+  "h": 1800,
+  "csr_mscratch": 3485,
+  "csr_time": 1155,
+  "csr_mip": 775,
+  "wfi": 369,
+  "csr_minstret": 1503,
+  "csr_read": 992,
+  "ecall": 475,
+  "csr_mstatus_mie": 1987,
+  "ebreak": 239,
+  "misaligned_sw": 141,
+  "misaligned_lhu": 163,
+  "bus_error_store": 340,
+  "illegal": 336,
+  "misaligned_lh": 139,
+  "misaligned_sh": 161,
+  "bus_error_load": 280,
+  "misaligned_lw": 164
+ },
+ "failed_runs": []
+}

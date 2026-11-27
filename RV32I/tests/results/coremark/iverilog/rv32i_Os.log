@@ -1,0 +1,24 @@
+WARNING: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:140: $readmemh(/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/coremark/rv32i_Os_performance/coremark.hex): Not enough words in the file for the requested range [0:4095].
+WARNING: /mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:141: $readmemh(/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/sw/build/coremark/rv32i_Os_performance/coremark.data.hex): Not enough words in the file for the requested range [0:4095].
+MARK 1 cycle=32379 instret=19672 c_icache=5985 c_dcache=4200 c_mmio=0 c_hazard=1669 c_mispredict=850 c_div=0 c_trap=0 c_wfi=0 c_other=3
+MARK 2 cycle=14194606 instret=8195353 c_icache=3642083 c_dcache=590790 c_mmio=0 c_hazard=1208224 c_mispredict=558153 c_div=0 c_trap=0 c_wfi=0 c_other=3
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 14162206
+Total time (secs): 0
+ERROR! Must execute for at least 10 secs for a valid result!
+Iterations       : 10
+Compiler version : GCC15.2.0
+Compiler flags   : -march=rv32i -mabi=ilp32 -Os
+Memory location  : STATIC
+seedcrc          : 0xe9f5
+[0]crclist       : 0xe714
+[0]crcmatrix     : 0x1fd7
+[0]crcstate      : 0x8e3a
+[0]crcfinal      : 0xfcaf
+Errors detected
+PORT cycles 14162206
+[FAIL] unexpected halt: cause 11 at PC 0x00000040 (inst 0x00000073)
+STATS cycles=14219839 instret=8209453 branches=2567174 mispredicts=559035 target_mispredicts=90939 halted=1 cause=11 halt_pc=0x00000040 tohost=0x00000001 mmio_reads=2 mmio_writes=472 mmio_wait_cycles=0 mmio_b2b=0 checks=1 traps=0 interrupts=0 irq_raised=0 mmio_errors=0 c_icache=3650712 c_dcache=591489 c_mmio=0 c_hazard=1209127 c_mispredict=559035 c_div=0 c_trap=0 c_wfi=0 c_other=23
+RESULT: FAIL (1 errors)
+/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/tb_core.v:603: $finish called at 142198415000 (1ps)

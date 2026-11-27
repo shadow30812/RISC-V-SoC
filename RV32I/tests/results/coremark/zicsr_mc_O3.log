@@ -1,0 +1,35 @@
+MARK 1 cycle=21458 instret=12546 c_icache=3987 c_dcache=4050 c_mmio=0 c_hazard=518 c_mispredict=340 c_div=14 c_trap=0 c_wfi=0 c_other=3
+MARK 2 cycle=5550564 instret=2934565 c_icache=1660598 c_dcache=487089 c_mmio=0 c_hazard=425475 c_mispredict=42820 c_div=14 c_trap=0 c_wfi=0 c_other=3
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 5529089
+Total time (secs): 0
+ERROR! Must execute for at least 10 secs for a valid result!
+Iterations       : 10
+Compiler version : GCC15.2.0
+Compiler flags   : -march=rv32imc_zicsr -mabi=ilp32 -O3
+Memory location  : STATIC
+seedcrc          : 0xe9f5
+[0]crclist       : 0xe714
+[0]crcmatrix     : 0x1fd7
+[0]crcstate      : 0x8e3a
+[0]crcfinal      : 0xfcaf
+Errors detected
+PORT cycles 5529089
+PERF cycles 5529122
+PERF instret 2922024
+PERF icache 1656622
+PERF dcache 483039
+PERF mmio 0
+PERF hazard 424957
+PERF mispredict 42480
+PERF div 0
+PERF trap 0
+PERF wfi 0
+PERF other 0
+STATS cycles=5570796 instret=2944192 branches=598559 mispredicts=43142 target_mispredicts=1505 halted=0 cause=0 halt_pc=0x00000000 tohost=0x00000001 mmio_reads=0 mmio_writes=658 mmio_wait_cycles=0 mmio_b2b=0 checks=1 traps=0 interrupts=0 irq_raised=0 mmio_errors=0 c_icache=1668908 c_dcache=488304 c_mmio=0 c_hazard=426214 c_mispredict=43143 c_div=14 c_trap=0 c_wfi=0 c_other=3
+RESULT: PASS
+- tests/tb_core.v:625: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.030 2024-10-27
+- Verilator: $finish at 56ms; walltime 4.912 s; speed 11.423 ms/s
+- Verilator: cpu 4.877 s on 1 threads; alloced 121 MB

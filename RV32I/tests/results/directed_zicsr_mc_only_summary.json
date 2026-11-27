@@ -1,0 +1,35 @@
+{
+ "schema": "rtl-regression-summary-v1",
+ "project": "rv32i",
+ "suite": "directed_zicsr_mc",
+ "wall_s": 0.2,
+ "tools": {
+  "iverilog": "Icarus Verilog version 13.0 (stable) (v13_0)",
+  "python": "3.12.14"
+ },
+ "totals": {
+  "instret": 870,
+  "branches": 150,
+  "mispredicts": 102,
+  "target_mispredicts": 0,
+  "halt_assertions": 0,
+  "checks": 186,
+  "mmio_reads": 0,
+  "mmio_writes": 6,
+  "mmio_wait_cycles": 13,
+  "mmio_back_to_back": 0,
+  "mismatches": 0,
+  "assert_failures": 0,
+  "check_failures": 0,
+  "cycles": 2716,
+  "traps": 30,
+  "interrupts": 0,
+  "mmio_errors": 0,
+  "trace_mismatches": 0,
+  "trace_nondet_values": 0,
+  "runs": 6,
+  "pass": 6,
+  "fail": 0
+ },
+ "failed_runs": []
+}

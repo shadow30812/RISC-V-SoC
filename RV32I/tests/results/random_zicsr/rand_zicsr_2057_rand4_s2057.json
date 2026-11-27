@@ -1,0 +1,90 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv32i",
+ "bench": "tb_core",
+ "test": "random",
+ "seed": 2057,
+ "config": {
+  "mmio_mode": "rand4",
+  "mmio_rand": 4,
+  "irq_rand": 400,
+  "ram_addr_width": 12,
+  "core": "zicsr"
+ },
+ "counts": {
+  "instret": 591,
+  "branches": 101,
+  "mispredicts": 55,
+  "target_mispredicts": 6,
+  "checks": 1,
+  "halt_assertions": 0,
+  "mmio_reads": 10,
+  "mmio_writes": 39,
+  "mmio_wait_cycles": 110,
+  "mmio_back_to_back": 4,
+  "mismatches": 0,
+  "assert_failures": 0,
+  "check_failures": 0,
+  "traps": 28,
+  "interrupts": 10,
+  "irq_raised": 10,
+  "mmio_errors": 8,
+  "trace_reg_events": 395,
+  "trace_store_events": 63,
+  "trace_trap_events": 28,
+  "trace_nondet_values": 12,
+  "trace_mismatches": 0,
+  "iss_instret": 591
+ },
+ "cycle_causes": {
+  "icache": 1030,
+  "dcache": 144,
+  "mmio": 110,
+  "hazard": 40,
+  "mispredict": 56,
+  "div": 0,
+  "trap": 268,
+  "wfi": 3329,
+  "other": 3
+ },
+ "timing": {
+  "cycles": 5589
+ },
+ "halt": {
+  "halted": 0,
+  "cause": 0,
+  "pc": 0,
+  "tohost": 0
+ },
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "rand_zicsr_2057_rand4_s2057",
+ "wall_s": 0.505,
+ "returncode": 0,
+ "iss": {
+  "halt_cause": null,
+  "tohost": null,
+  "console": "",
+  "traps": 28,
+  "interrupts": 10
+ },
+ "mix": {
+  "h": 9,
+  "wfi": 5,
+  "csr_minstret": 9,
+  "csr_mscratch": 17,
+  "misaligned_sh": 2,
+  "misaligned_sw": 2,
+  "ecall": 1,
+  "bus_error_store": 5,
+  "csr_mip": 6,
+  "csr_mstatus_mie": 8,
+  "ebreak": 1,
+  "bus_error_load": 2,
+  "misaligned_lh": 2,
+  "csr_read": 2,
+  "misaligned_lw": 1,
+  "csr_time": 3,
+  "illegal": 1
+ }
+}

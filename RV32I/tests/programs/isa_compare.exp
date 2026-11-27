@@ -1,0 +1,22 @@
+# x1 = 0x80000000, x2 = 1, x9 = 0xFFFFFFFF
+MODES wait0
+x3  1   # -2^31 < 1 signed
+x4  0   # 2^31 < 1 unsigned: no
+x5  0
+x6  1
+x7  1   # negative < 0
+x8  1   # 0x80000000 <u 0xFFFFFFFF
+x10 0   # equal
+x11 1
+x12 0
+x13 0
+x14 1
+x15 0   # -1 < -1: no
+x16 1   # -1 < 0
+x17 1   # 1 <u 0x7FF
+x18 0   # 0xFFFFFFFF <u 0x7FF: no
+x19 0   # 0xFFFFFFFF <u 0x80000000: no
+x20 0   # -1 < -2^31: no
+x21 1   # -2^31 < -1
+B 0
+H 11

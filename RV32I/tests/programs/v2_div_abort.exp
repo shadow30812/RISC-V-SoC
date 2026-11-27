@@ -1,0 +1,15 @@
+# v2.0 divider abort (see the .s header); 0x7FFFF123 / 7 = 0x12492272 rem 5
+CONFIG zicsr_m,zicsr_mc
+x2  0
+x15 0x12492272
+x16 5
+x17 0x12492272
+x18 5
+x19 0x12492272
+x20 0x249244E4
+x21 5
+x30 4
+x22 1
+M 0x0 0
+TRAPS 4
+T 1

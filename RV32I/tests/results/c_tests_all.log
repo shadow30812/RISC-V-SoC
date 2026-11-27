@@ -1,0 +1,22 @@
+=== rv32i
+PASS  c-crc32     6 modes,  59202 instr,  66045 cycles, IPC 0.896 (wait0), branches 8831 / 813 mp, code 1212 B, data+bss 1576 B, asm.py 303/303 words 0 diff, console 'crc32: acd45bed\n'
+PASS  c-fft256    6 modes, 571615 instr, 785745 cycles, IPC 0.727 (wait0), branches 178215 / 27763 mp, code 1672 B, data+bss 3656 B, asm.py 418/418 words 0 diff, console 'fft256: PASS\n'
+PASS  c-selftest  6 modes,  17631 instr,  56883 cycles, IPC 0.310 (wait0), branches 2448 / 524 mp, code 3024 B, data+bss 124 B, asm.py 756/756 words 0 diff, console 'selftest: PASS\n'
+c_tests: 3/3 programs, 18/18 runs passed, 0 trace mismatches
+=== rv32im
+PASS  c-crc32     6 modes,  59202 instr,  66051 cycles, IPC 0.896 (wait0), branches 8831 / 813 mp, code 980 B, data+bss 1576 B, asm.py 245/245 words 0 diff, console 'crc32: acd45bed\n'
+PASS  c-fft256    6 modes,  69576 instr, 104204 cycles, IPC 0.668 (wait0), branches 6939 / 668 mp, code 1204 B, data+bss 3656 B, asm.py 301/301 words 0 diff, console 'fft256: PASS\n'
+PASS  c-selftest  6 modes,  16740 instr,  55808 cycles, IPC 0.300 (wait0), branches 2045 / 452 mp, code 2704 B, data+bss 124 B, asm.py 676/676 words 0 diff, console 'selftest: PASS\n'
+c_tests_rv32im: 3/3 programs, 18/18 runs passed, 0 trace mismatches
+=== zicsr
+PASS  c-crc32     6 modes,  59206 instr,  66060 cycles, IPC 0.896 (wait0), branches 8831 / 813 mp, code 1408 B, data+bss 1576 B, asm.py 352/352 words 0 diff, console 'crc32: acd45bed\n'
+PASS  c-fft256    6 modes, 571619 instr, 785757 cycles, IPC 0.727 (wait0), branches 178215 / 27763 mp, code 1868 B, data+bss 3656 B, asm.py 467/467 words 0 diff, console 'fft256: PASS\n'
+Traceback (most recent call last):
+  File "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/run_c_tests.py", line 115, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/mnt/Windows/Well/Projects/EE Core/tmp/RV32I/tests/run_c_tests.py", line 79, in main
+    f"{xc['mismatches']} diff, console {w0['iss']['console']!r}"
+                                        ~~~~~~~~~^^^^^^^^^^^
+KeyError: 'console'
+=== zicsr_m

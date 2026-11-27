@@ -1,0 +1,27 @@
+# Shifts. x1 = 0x80000001; the 33 in x2 shifts by 1, the -32 in x14 by 0.
+MODES wait0
+x1  0x80000001
+x2  0x00000021
+x3  0x00000002   # 0x80000001 << 1
+x4  0x40000000   # >> 1 logical
+x5  0xC0000000   # >> 1 arithmetic
+x6  0x80000000   # << 31
+x7  0x00000001   # >> 31 logical
+x8  0xFFFFFFFF   # >> 31 arithmetic
+x9  0x80000001   # << 0
+x10 0xF8000000   # >> 4 arithmetic
+x11 0x000007FF
+x12 0x000000FF   # positive: arithmetic = logical
+x13 0x000000FF
+x14 0xFFFFFFE0
+x15 0x80000001   # shift amount 0
+x16 0x0000001F
+x17 0xFFFFFFFF
+x18 0x00000001
+x19 0x00000004
+x20 0x00000040   # 4 << 4
+x21 0xFFFFF000
+x22 0xFFFFFFFF
+x23 0x000FFFFF
+B 0
+H 11

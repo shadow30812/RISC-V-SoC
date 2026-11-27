@@ -1,0 +1,31 @@
+MODES wait0
+x1  0x89ABCDEF
+x2  0xFFFFFFEF   # lb lane 0
+x3  0xFFFFFFCD   # lb lane 1
+x4  0xFFFFFFAB   # lb lane 2
+x5  0xFFFFFF89   # lb lane 3
+x6  0x00000089   # lbu lane 3
+x7  0xFFFFCDEF   # lh low
+x8  0xFFFF89AB   # lh high
+x9  0x000089AB   # lhu high
+x10 0x000000CD   # lbu lane 1
+x13 0x034512EF   # after sb 0x12 @1 and sh 0x0345 @2
+x15 0x0000007F   # positive byte: no sign extension
+x16 0xEF000000   # sb lane 3 into a fresh word
+x17 0xFFFFEF00   # lh @10
+x18 0x00000000
+x19 0x034512EF   # RAM got the write-through bytes
+x20 0x00000012
+x21 0x00000003
+x23 0x00000045
+x24 0x0000008A
+x26 0xFFFFFFFE
+x27 0x0000FFFE
+x29 0x005AFFFE   # sb 0x5A @14 over 0x0000FFFE
+x30 0
+M 0x0 0x034512EF
+M 0x4 0x0000007F
+M 0x8 0xEF000000
+M 0xC 0x005AFFFE
+B 1
+H 11

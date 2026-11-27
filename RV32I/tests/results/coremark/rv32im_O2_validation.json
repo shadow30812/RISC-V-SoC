@@ -1,0 +1,62 @@
+{
+ "config": "rv32im",
+ "march": "rv32im",
+ "opt": "O2",
+ "run": "validation",
+ "iterations": 10,
+ "flags": "-march=rv32im -mabi=ilp32 -O2",
+ "ram_aw": 12,
+ "validated_crc": true,
+ "eembc_valid": false,
+ "duration_error_only": true,
+ "crc_errors": [],
+ "type_errors": [],
+ "other_errors": [],
+ "seedcrc": "0x18f2",
+ "crcs": {
+  "crclist": "0xe3c1",
+  "crcmatrix": "0x0747",
+  "crcstate": "0x8d84",
+  "crcfinal": "0xc64e"
+ },
+ "cycles": 6384867,
+ "coremark_per_mhz": 1.5662,
+ "size": {
+  "text": 11700,
+  "data": 2020,
+  "bss": 2012
+ },
+ "cpi_stack_tb": {
+  "cycles": 6384888,
+  "instret": 2884112,
+  "cpi": 2.2138,
+  "causes": {
+   "icache": 2449080,
+   "dcache": 495297,
+   "mmio": 0,
+   "hazard": 511764,
+   "mispredict": 44635,
+   "div": 0,
+   "trap": 0,
+   "wfi": 0,
+   "other": 0
+  },
+  "cpi_by_cause": {
+   "base": 1.0,
+   "icache": 0.8492,
+   "dcache": 0.1717,
+   "mmio": 0.0,
+   "hazard": 0.1774,
+   "mispredict": 0.0155,
+   "div": 0.0,
+   "trap": 0.0,
+   "wfi": 0.0,
+   "other": 0.0
+  },
+  "identity_holds": true
+ },
+ "cpi_stack_hw": null,
+ "tb_pass": true,
+ "simulator": "verilator",
+ "wall_s": 4.1
+}

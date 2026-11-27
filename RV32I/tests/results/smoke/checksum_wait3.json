@@ -1,0 +1,39 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv32i",
+ "bench": "tb_core",
+ "test": "checksum",
+ "seed": 1,
+ "config": {
+  "mmio_mode": "wait3",
+  "mmio_wait": 3,
+  "ram_addr_width": 10
+ },
+ "counts": {
+  "instret": 219,
+  "branches": 43,
+  "mispredicts": 11,
+  "checks": 34,
+  "mmio_reads": 0,
+  "mmio_writes": 0,
+  "mmio_wait_cycles": 0,
+  "mmio_back_to_back": 0,
+  "mismatches": 0,
+  "assert_failures": 0,
+  "check_failures": 0
+ },
+ "timing": {
+  "cycles": 558
+ },
+ "halt": {
+  "halted": 0,
+  "cause": 0,
+  "pc": 0,
+  "tohost": 0
+ },
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "checksum_wait3",
+ "wall_s": 0.033,
+ "returncode": 0
+}

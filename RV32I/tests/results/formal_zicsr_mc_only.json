@@ -1,0 +1,53 @@
+{
+ "schema": "riscv-formal-v1",
+ "config": "zicsr_mc",
+ "isa": "rv32imc",
+ "depths": {
+  "insn": 20,
+  "reg_lo": 15,
+  "reg": 25,
+  "pc_lo": 10,
+  "pc": 30,
+  "live_lo": 10,
+  "live": 30,
+  "uniq_lo": 10,
+  "uniq": 30,
+  "caus_lo": 10,
+  "caus": 30,
+  "cover": 15
+ },
+ "framework": "riscv-formal c992aa6",
+ "solver": "boolector (yosys-smtbmc)",
+ "tools": {
+  "yosys": "Yosys 0.68+182 (git sha1 0bf55a858-dirty, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "sby": "SBY v0.68"
+ },
+ "defines": [
+  "RISCV_FORMAL_ALIGNED_MEM",
+  "RISCV_FORMAL_ALTOPS"
+ ],
+ "counts": {
+  "PASS": 2,
+  "FAIL": 0,
+  "ERROR": 0,
+  "TIMEOUT": 0,
+  "UNKNOWN": 0
+ },
+ "wall_s": 153.8,
+ "checks": [
+  {
+   "check": "cover",
+   "status": "PASS",
+   "seconds": 23.7,
+   "last_step": null,
+   "error": null
+  },
+  {
+   "check": "insn_add_ch0",
+   "status": "PASS",
+   "seconds": 152.9,
+   "last_step": 20,
+   "error": null
+  }
+ ]
+}

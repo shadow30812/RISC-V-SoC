@@ -1,0 +1,33 @@
+{
+ "schema": "rv32i-mutation-v2",
+ "project": "rv32i",
+ "wall_s": 0.5,
+ "random_seeds": 2,
+ "mmio_mode": "wait0",
+ "directed_programs": {
+  "zicsr_m": 6
+ },
+ "riscv_tests": null,
+ "functional_mutants": 1,
+ "functional_detected": 1,
+ "controls": 0,
+ "controls_undetected": 0,
+ "rows": [
+  {
+   "mutant": "div_no_abort",
+   "config": "zicsr_m",
+   "file": "muldiv.v",
+   "defect": "divider ignores the abort of a flushed division",
+   "control": false,
+   "detected": true,
+   "as_expected": true,
+   "directed_programs": 6,
+   "directed_failing": [
+    "v2_div_abort"
+   ],
+   "random_failing_seeds": [],
+   "riscv_tests": null,
+   "riscv_tests_failing": null
+  }
+ ]
+}

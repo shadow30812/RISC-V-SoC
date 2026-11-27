@@ -1,0 +1,1709 @@
+{
+ "schema": "riscv-formal-summary-v1",
+ "suite_depth_scale": 0.6,
+ "configs": {
+  "zicsr": {
+   "isa": "rv32i",
+   "checks": 44,
+   "counts": {
+    "PASS": 44,
+    "FAIL": 0,
+    "TIMEOUT": 0,
+    "ERROR": 0
+   },
+   "depths": {
+    "insn": 12,
+    "reg_lo": 9,
+    "reg": 15,
+    "pc_lo": 6,
+    "pc": 18,
+    "live_lo": 6,
+    "live": 18,
+    "uniq_lo": 6,
+    "uniq": 18,
+    "caus_lo": 6,
+    "caus": 18,
+    "cover": 9
+   },
+   "rows": [
+    {
+     "check": "causal_ch0",
+     "status": "PASS",
+     "seconds": 30.8,
+     "last_step": 18,
+     "error": null,
+     "depth": 18,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "cover",
+     "status": "PASS",
+     "seconds": 5.5,
+     "last_step": null,
+     "error": null,
+     "depth": 9,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_add_ch0",
+     "status": "PASS",
+     "seconds": 10.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_addi_ch0",
+     "status": "PASS",
+     "seconds": 12.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_and_ch0",
+     "status": "PASS",
+     "seconds": 7.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_andi_ch0",
+     "status": "PASS",
+     "seconds": 6.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_auipc_ch0",
+     "status": "PASS",
+     "seconds": 11.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_beq_ch0",
+     "status": "PASS",
+     "seconds": 30.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_bge_ch0",
+     "status": "PASS",
+     "seconds": 29.5,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_bgeu_ch0",
+     "status": "PASS",
+     "seconds": 30.0,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_blt_ch0",
+     "status": "PASS",
+     "seconds": 31.5,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_bltu_ch0",
+     "status": "PASS",
+     "seconds": 30.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_bne_ch0",
+     "status": "PASS",
+     "seconds": 34.0,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_jal_ch0",
+     "status": "PASS",
+     "seconds": 21.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_jalr_ch0",
+     "status": "PASS",
+     "seconds": 16.0,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_lb_ch0",
+     "status": "PASS",
+     "seconds": 17.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_lbu_ch0",
+     "status": "PASS",
+     "seconds": 18.3,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_lh_ch0",
+     "status": "PASS",
+     "seconds": 20.9,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_lhu_ch0",
+     "status": "PASS",
+     "seconds": 14.9,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_lui_ch0",
+     "status": "PASS",
+     "seconds": 7.3,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_lw_ch0",
+     "status": "PASS",
+     "seconds": 14.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_or_ch0",
+     "status": "PASS",
+     "seconds": 9.8,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_ori_ch0",
+     "status": "PASS",
+     "seconds": 13.7,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_sb_ch0",
+     "status": "PASS",
+     "seconds": 16.9,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_sh_ch0",
+     "status": "PASS",
+     "seconds": 19.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_sll_ch0",
+     "status": "PASS",
+     "seconds": 12.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_slli_ch0",
+     "status": "PASS",
+     "seconds": 14.9,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_slt_ch0",
+     "status": "PASS",
+     "seconds": 11.5,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_slti_ch0",
+     "status": "PASS",
+     "seconds": 12.5,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_sltiu_ch0",
+     "status": "PASS",
+     "seconds": 11.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_sltu_ch0",
+     "status": "PASS",
+     "seconds": 14.0,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_sra_ch0",
+     "status": "PASS",
+     "seconds": 12.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_srai_ch0",
+     "status": "PASS",
+     "seconds": 10.9,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_srl_ch0",
+     "status": "PASS",
+     "seconds": 13.0,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_srli_ch0",
+     "status": "PASS",
+     "seconds": 12.9,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_sub_ch0",
+     "status": "PASS",
+     "seconds": 14.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_sw_ch0",
+     "status": "PASS",
+     "seconds": 23.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_xor_ch0",
+     "status": "PASS",
+     "seconds": 12.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "insn_xori_ch0",
+     "status": "PASS",
+     "seconds": 13.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "liveness_ch0",
+     "status": "PASS",
+     "seconds": 5.4,
+     "last_step": 18,
+     "error": null,
+     "depth": 18,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "pc_bwd_ch0",
+     "status": "PASS",
+     "seconds": 6.0,
+     "last_step": 18,
+     "error": null,
+     "depth": 18,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "pc_fwd_ch0",
+     "status": "PASS",
+     "seconds": 58.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_x0.4_only.json",
+     "attempts": [
+      {
+       "status": "TIMEOUT",
+       "depth": 18,
+       "seconds": 1800.1,
+       "source": "formal_zicsr_x0.6.json"
+      },
+      {
+       "status": "PASS",
+       "depth": 12,
+       "seconds": 58.2,
+       "source": "formal_zicsr_x0.4_only.json"
+      },
+      {
+       "status": "TIMEOUT",
+       "depth": 15,
+       "seconds": 3600.0,
+       "source": "formal_zicsr_x0.5_only.json"
+      }
+     ]
+    },
+    {
+     "check": "reg_ch0",
+     "status": "PASS",
+     "seconds": 36.8,
+     "last_step": 15,
+     "error": null,
+     "depth": 15,
+     "source": "formal_zicsr_x0.6.json"
+    },
+    {
+     "check": "unique_ch0",
+     "status": "PASS",
+     "seconds": 5.2,
+     "last_step": 18,
+     "error": null,
+     "depth": 18,
+     "source": "formal_zicsr_x0.6.json"
+    }
+   ]
+  },
+  "zicsr_m": {
+   "isa": "rv32im",
+   "checks": 52,
+   "counts": {
+    "PASS": 52,
+    "FAIL": 0,
+    "TIMEOUT": 0,
+    "ERROR": 0
+   },
+   "depths": {
+    "insn": 12,
+    "reg_lo": 9,
+    "reg": 15,
+    "pc_lo": 6,
+    "pc": 18,
+    "live_lo": 6,
+    "live": 50,
+    "uniq_lo": 6,
+    "uniq": 18,
+    "caus_lo": 6,
+    "caus": 18,
+    "cover": 9
+   },
+   "rows": [
+    {
+     "check": "causal_ch0",
+     "status": "PASS",
+     "seconds": 15.8,
+     "last_step": 18,
+     "error": null,
+     "depth": 18,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "cover",
+     "status": "PASS",
+     "seconds": 6.0,
+     "last_step": null,
+     "error": null,
+     "depth": 9,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_add_ch0",
+     "status": "PASS",
+     "seconds": 13.0,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_addi_ch0",
+     "status": "PASS",
+     "seconds": 15.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_and_ch0",
+     "status": "PASS",
+     "seconds": 13.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_andi_ch0",
+     "status": "PASS",
+     "seconds": 7.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_auipc_ch0",
+     "status": "PASS",
+     "seconds": 11.0,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_beq_ch0",
+     "status": "PASS",
+     "seconds": 35.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_bge_ch0",
+     "status": "PASS",
+     "seconds": 37.5,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_bgeu_ch0",
+     "status": "PASS",
+     "seconds": 29.5,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_blt_ch0",
+     "status": "PASS",
+     "seconds": 32.3,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_bltu_ch0",
+     "status": "PASS",
+     "seconds": 35.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_bne_ch0",
+     "status": "PASS",
+     "seconds": 29.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_div_ch0",
+     "status": "PASS",
+     "seconds": 16.7,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_divu_ch0",
+     "status": "PASS",
+     "seconds": 15.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_jal_ch0",
+     "status": "PASS",
+     "seconds": 24.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_jalr_ch0",
+     "status": "PASS",
+     "seconds": 16.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_lb_ch0",
+     "status": "PASS",
+     "seconds": 16.5,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_lbu_ch0",
+     "status": "PASS",
+     "seconds": 19.0,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_lh_ch0",
+     "status": "PASS",
+     "seconds": 22.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_lhu_ch0",
+     "status": "PASS",
+     "seconds": 20.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_lui_ch0",
+     "status": "PASS",
+     "seconds": 12.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_lw_ch0",
+     "status": "PASS",
+     "seconds": 23.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_mul_ch0",
+     "status": "PASS",
+     "seconds": 14.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_mulh_ch0",
+     "status": "PASS",
+     "seconds": 14.5,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_mulhsu_ch0",
+     "status": "PASS",
+     "seconds": 11.5,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_mulhu_ch0",
+     "status": "PASS",
+     "seconds": 11.7,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_or_ch0",
+     "status": "PASS",
+     "seconds": 13.8,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_ori_ch0",
+     "status": "PASS",
+     "seconds": 11.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_rem_ch0",
+     "status": "PASS",
+     "seconds": 16.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_remu_ch0",
+     "status": "PASS",
+     "seconds": 17.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_sb_ch0",
+     "status": "PASS",
+     "seconds": 23.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_sh_ch0",
+     "status": "PASS",
+     "seconds": 21.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_sll_ch0",
+     "status": "PASS",
+     "seconds": 12.8,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_slli_ch0",
+     "status": "PASS",
+     "seconds": 11.0,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_slt_ch0",
+     "status": "PASS",
+     "seconds": 12.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_slti_ch0",
+     "status": "PASS",
+     "seconds": 10.0,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_sltiu_ch0",
+     "status": "PASS",
+     "seconds": 6.9,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_sltu_ch0",
+     "status": "PASS",
+     "seconds": 12.5,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_sra_ch0",
+     "status": "PASS",
+     "seconds": 11.3,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_srai_ch0",
+     "status": "PASS",
+     "seconds": 14.3,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_srl_ch0",
+     "status": "PASS",
+     "seconds": 14.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_srli_ch0",
+     "status": "PASS",
+     "seconds": 12.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_sub_ch0",
+     "status": "PASS",
+     "seconds": 14.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_sw_ch0",
+     "status": "PASS",
+     "seconds": 18.5,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_xor_ch0",
+     "status": "PASS",
+     "seconds": 12.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "insn_xori_ch0",
+     "status": "PASS",
+     "seconds": 12.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "liveness_ch0",
+     "status": "PASS",
+     "seconds": 20.7,
+     "last_step": 50,
+     "error": null,
+     "depth": 50,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "pc_bwd_ch0",
+     "status": "PASS",
+     "seconds": 10.6,
+     "last_step": 18,
+     "error": null,
+     "depth": 18,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "pc_fwd_ch0",
+     "status": "PASS",
+     "seconds": 2238.7,
+     "last_step": 14,
+     "error": null,
+     "depth": 14,
+     "source": "formal_zicsr_m_x0.45_only.json",
+     "attempts": [
+      {
+       "status": "TIMEOUT",
+       "depth": 18,
+       "seconds": 1800.1,
+       "source": "formal_zicsr_m_x0.6.json"
+      },
+      {
+       "status": "PASS",
+       "depth": 14,
+       "seconds": 2238.7,
+       "source": "formal_zicsr_m_x0.45_only.json"
+      },
+      {
+       "status": "PASS",
+       "depth": 12,
+       "seconds": 46.2,
+       "source": "formal_zicsr_m_x0.4_only.json"
+      }
+     ]
+    },
+    {
+     "check": "reg_ch0",
+     "status": "PASS",
+     "seconds": 41.4,
+     "last_step": 15,
+     "error": null,
+     "depth": 15,
+     "source": "formal_zicsr_m_x0.6.json"
+    },
+    {
+     "check": "unique_ch0",
+     "status": "PASS",
+     "seconds": 5.8,
+     "last_step": 18,
+     "error": null,
+     "depth": 18,
+     "source": "formal_zicsr_m_x0.6.json"
+    }
+   ]
+  },
+  "zicsr_mc": {
+   "isa": "rv32imc",
+   "checks": 77,
+   "counts": {
+    "PASS": 77,
+    "FAIL": 0,
+    "TIMEOUT": 0,
+    "ERROR": 0
+   },
+   "depths": {
+    "insn": 12,
+    "reg_lo": 9,
+    "reg": 15,
+    "pc_lo": 6,
+    "pc": 18,
+    "live_lo": 6,
+    "live": 18,
+    "uniq_lo": 6,
+    "uniq": 18,
+    "caus_lo": 6,
+    "caus": 18,
+    "cover": 9
+   },
+   "rows": [
+    {
+     "check": "causal_ch0",
+     "status": "PASS",
+     "seconds": 51.1,
+     "last_step": 18,
+     "error": null,
+     "depth": 18,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "cover",
+     "status": "PASS",
+     "seconds": 4.7,
+     "last_step": null,
+     "error": null,
+     "depth": 9,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_add_ch0",
+     "status": "PASS",
+     "seconds": 15.9,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_addi_ch0",
+     "status": "PASS",
+     "seconds": 17.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_and_ch0",
+     "status": "PASS",
+     "seconds": 14.3,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_andi_ch0",
+     "status": "PASS",
+     "seconds": 14.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_auipc_ch0",
+     "status": "PASS",
+     "seconds": 15.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_beq_ch0",
+     "status": "PASS",
+     "seconds": 35.9,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_bge_ch0",
+     "status": "PASS",
+     "seconds": 34.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_bgeu_ch0",
+     "status": "PASS",
+     "seconds": 35.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_blt_ch0",
+     "status": "PASS",
+     "seconds": 36.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_bltu_ch0",
+     "status": "PASS",
+     "seconds": 43.3,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_bne_ch0",
+     "status": "PASS",
+     "seconds": 37.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_add_ch0",
+     "status": "PASS",
+     "seconds": 13.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_addi16sp_ch0",
+     "status": "PASS",
+     "seconds": 20.9,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_addi4spn_ch0",
+     "status": "PASS",
+     "seconds": 18.7,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_addi_ch0",
+     "status": "PASS",
+     "seconds": 17.7,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_and_ch0",
+     "status": "PASS",
+     "seconds": 15.0,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_andi_ch0",
+     "status": "PASS",
+     "seconds": 17.7,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_beqz_ch0",
+     "status": "PASS",
+     "seconds": 45.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_bnez_ch0",
+     "status": "PASS",
+     "seconds": 37.3,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_j_ch0",
+     "status": "PASS",
+     "seconds": 24.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_jal_ch0",
+     "status": "PASS",
+     "seconds": 21.0,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_jalr_ch0",
+     "status": "PASS",
+     "seconds": 17.8,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_jr_ch0",
+     "status": "PASS",
+     "seconds": 16.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_li_ch0",
+     "status": "PASS",
+     "seconds": 17.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_lui_ch0",
+     "status": "PASS",
+     "seconds": 16.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_lw_ch0",
+     "status": "PASS",
+     "seconds": 24.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_lwsp_ch0",
+     "status": "PASS",
+     "seconds": 22.8,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_mv_ch0",
+     "status": "PASS",
+     "seconds": 19.3,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_or_ch0",
+     "status": "PASS",
+     "seconds": 17.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_slli_ch0",
+     "status": "PASS",
+     "seconds": 16.7,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_srai_ch0",
+     "status": "PASS",
+     "seconds": 15.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_srli_ch0",
+     "status": "PASS",
+     "seconds": 15.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_sub_ch0",
+     "status": "PASS",
+     "seconds": 18.8,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_sw_ch0",
+     "status": "PASS",
+     "seconds": 23.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_swsp_ch0",
+     "status": "PASS",
+     "seconds": 26.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_c_xor_ch0",
+     "status": "PASS",
+     "seconds": 15.3,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_div_ch0",
+     "status": "PASS",
+     "seconds": 19.9,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_divu_ch0",
+     "status": "PASS",
+     "seconds": 18.8,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_jal_ch0",
+     "status": "PASS",
+     "seconds": 30.5,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_jalr_ch0",
+     "status": "PASS",
+     "seconds": 17.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_lb_ch0",
+     "status": "PASS",
+     "seconds": 21.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_lbu_ch0",
+     "status": "PASS",
+     "seconds": 28.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_lh_ch0",
+     "status": "PASS",
+     "seconds": 24.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_lhu_ch0",
+     "status": "PASS",
+     "seconds": 26.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_lui_ch0",
+     "status": "PASS",
+     "seconds": 15.8,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_lw_ch0",
+     "status": "PASS",
+     "seconds": 26.9,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_mul_ch0",
+     "status": "PASS",
+     "seconds": 17.5,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_mulh_ch0",
+     "status": "PASS",
+     "seconds": 14.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_mulhsu_ch0",
+     "status": "PASS",
+     "seconds": 15.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_mulhu_ch0",
+     "status": "PASS",
+     "seconds": 14.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_or_ch0",
+     "status": "PASS",
+     "seconds": 13.0,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_ori_ch0",
+     "status": "PASS",
+     "seconds": 15.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_rem_ch0",
+     "status": "PASS",
+     "seconds": 19.3,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_remu_ch0",
+     "status": "PASS",
+     "seconds": 18.5,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_sb_ch0",
+     "status": "PASS",
+     "seconds": 23.9,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_sh_ch0",
+     "status": "PASS",
+     "seconds": 25.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_sll_ch0",
+     "status": "PASS",
+     "seconds": 13.6,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_slli_ch0",
+     "status": "PASS",
+     "seconds": 14.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_slt_ch0",
+     "status": "PASS",
+     "seconds": 14.9,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_slti_ch0",
+     "status": "PASS",
+     "seconds": 16.3,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_sltiu_ch0",
+     "status": "PASS",
+     "seconds": 12.8,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_sltu_ch0",
+     "status": "PASS",
+     "seconds": 13.7,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_sra_ch0",
+     "status": "PASS",
+     "seconds": 17.0,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_srai_ch0",
+     "status": "PASS",
+     "seconds": 14.3,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_srl_ch0",
+     "status": "PASS",
+     "seconds": 17.0,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_srli_ch0",
+     "status": "PASS",
+     "seconds": 14.5,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_sub_ch0",
+     "status": "PASS",
+     "seconds": 13.4,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_sw_ch0",
+     "status": "PASS",
+     "seconds": 21.1,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_xor_ch0",
+     "status": "PASS",
+     "seconds": 15.7,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "insn_xori_ch0",
+     "status": "PASS",
+     "seconds": 14.9,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "liveness_ch0",
+     "status": "PASS",
+     "seconds": 18.6,
+     "last_step": 50,
+     "error": null,
+     "depth": 50,
+     "source": "formal_zicsr_mc_x0.6_only.json",
+     "attempts": [
+      {
+       "status": "FAIL",
+       "depth": 18,
+       "seconds": 98.2,
+       "source": "formal_zicsr_mc_x0.6.json"
+      },
+      {
+       "status": "PASS",
+       "depth": 50,
+       "seconds": 18.6,
+       "source": "formal_zicsr_mc_x0.6_only.json"
+      }
+     ]
+    },
+    {
+     "check": "pc_bwd_ch0",
+     "status": "PASS",
+     "seconds": 7.5,
+     "last_step": 18,
+     "error": null,
+     "depth": 18,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "pc_fwd_ch0",
+     "status": "PASS",
+     "seconds": 147.2,
+     "last_step": 12,
+     "error": null,
+     "depth": 12,
+     "source": "formal_zicsr_mc_x0.4_only.json",
+     "attempts": [
+      {
+       "status": "TIMEOUT",
+       "depth": 18,
+       "seconds": 1800.1,
+       "source": "formal_zicsr_mc_x0.6.json"
+      },
+      {
+       "status": "PASS",
+       "depth": 12,
+       "seconds": 147.2,
+       "source": "formal_zicsr_mc_x0.4_only.json"
+      }
+     ]
+    },
+    {
+     "check": "reg_ch0",
+     "status": "PASS",
+     "seconds": 57.0,
+     "last_step": 15,
+     "error": null,
+     "depth": 15,
+     "source": "formal_zicsr_mc_x0.6.json"
+    },
+    {
+     "check": "unique_ch0",
+     "status": "PASS",
+     "seconds": 6.9,
+     "last_step": 18,
+     "error": null,
+     "depth": 18,
+     "source": "formal_zicsr_mc_x0.6.json"
+    }
+   ]
+  }
+ }
+}
