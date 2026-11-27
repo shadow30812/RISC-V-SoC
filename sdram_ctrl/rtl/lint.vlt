@@ -1,0 +1,7 @@
+`verilator_config
+// Project 2's axi_lite_slave (inside sdram_csr) resets synchronously; the controller's own flops use an
+// asynchronous reset. Both are driven by the SoC's rst_sync output (released synchronously to clk), so
+// mixing them is safe; Verilator reports the net once at the top.
+lint_off -rule SYNCASYNCNET -file "*sdram_ctrl_top.sv"
+// The -7E timing constant is used only when a build sets TIMING_RST to it (the testbench's -7E builds).
+lint_off -rule UNUSEDPARAM -file "*sdram_pkg.sv" -match "*TIMING_7E_125*"

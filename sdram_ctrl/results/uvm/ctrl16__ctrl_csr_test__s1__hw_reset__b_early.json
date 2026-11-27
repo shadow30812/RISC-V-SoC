@@ -1,0 +1,48 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "ctrl16",
+ "test": "ctrl_csr_test",
+ "seed": 1,
+ "config": {
+  "mutant": "b_early",
+  "plus": {
+   "UVM_TESTNAME": "ctrl_csr_test",
+   "seed": 1,
+   "csr": "hw_reset"
+  },
+  "build": "ctrl16__b_early"
+ },
+ "counts": {
+  "uvm_warning": 1,
+  "uvm_error": 74,
+  "uvm_fatal": 1,
+  "sva_failures": 42,
+  "rtl_asserts": 51
+ },
+ "backend": null,
+ "counters": null,
+ "smoke": null,
+ "predictor": null,
+ "placement": null,
+ "extra": null,
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[195988000] SVA FAIL sdram_ctrl: BVALID (BID 1) without a write whose AW and last W were accepted",
+ "killed_by": "AXI protocol SVA",
+ "crashed": false,
+ "result": "PASS",
+ "run_id": "ctrl16__ctrl_csr_test__s1__hw_reset__b_early",
+ "wall_s": 8.03,
+ "returncode": 0,
+ "peak_mb": 580,
+ "rss_mb": 677,
+ "licence_retries": 0,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ }
+}

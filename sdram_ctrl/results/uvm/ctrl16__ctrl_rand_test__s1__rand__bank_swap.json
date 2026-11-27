@@ -1,0 +1,48 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "ctrl16",
+ "test": "ctrl_rand_test",
+ "seed": 1,
+ "config": {
+  "mutant": "bank_swap",
+  "plus": {
+   "UVM_TESTNAME": "ctrl_rand_test",
+   "seed": 1,
+   "scale": 1
+  },
+  "build": "ctrl16__bank_swap"
+ },
+ "counts": {
+  "uvm_warning": 1,
+  "uvm_error": 9099,
+  "uvm_fatal": 1,
+  "sva_failures": 0,
+  "rtl_asserts": 0
+ },
+ "backend": null,
+ "counters": null,
+ "smoke": null,
+ "predictor": null,
+ "placement": null,
+ "extra": null,
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "UVM_ERROR /mnt/Windows/Well/Projects/EE Core/tmp/sdram_ctrl/dv/agents/sdram_agent/sdram_timing_checker.svh(108) @ 112556000: uvm_test_top.env.tchk [SDRAM_COL_CLOSED] @14069 SD_WRITE ba 2 row 0 col 0 ap 0 a 0000 dqm 0 data 00000000: WRITE to idle bank 2",
+ "killed_by": "timing checker",
+ "crashed": false,
+ "result": "PASS",
+ "run_id": "ctrl16__ctrl_rand_test__s1__rand__bank_swap",
+ "wall_s": 21.91,
+ "returncode": 0,
+ "peak_mb": 868,
+ "rss_mb": 686,
+ "licence_retries": 0,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ }
+}

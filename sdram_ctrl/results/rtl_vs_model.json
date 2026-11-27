@@ -1,0 +1,344 @@
+{
+ "x16": {
+  "model_published": {
+   "cycles": 19061,
+   "frames_per_s": 104926,
+   "rd_lat_p99": 69,
+   "row_hit": 0.982,
+   "violations": 0
+  },
+  "model_rtl_write_path": {
+   "cycles": 22036,
+   "frames_per_s": 90761,
+   "rd_lat_p99": 66,
+   "row_hit": 0.981,
+   "violations": 0
+  },
+  "model_b_rule_only": {
+   "cycles": 18872,
+   "frames_per_s": 105977,
+   "rd_lat_p99": 69,
+   "row_hit": 0.981,
+   "violations": 0
+  },
+  "rtl": {
+   "cycles": 23807,
+   "frames_per_s": 84009,
+   "rd_lat_p50": 31,
+   "rd_lat_p99": 71,
+   "wr_lat_p50": 33,
+   "wr_lat_max": 33,
+   "result": "PASS",
+   "timing_violations": 0,
+   "mismatches": 0,
+   "rd_first_lat": 18,
+   "wr_first_lat": 33
+  },
+  "model_first_lat": {
+   "R": 10,
+   "W": 32
+  },
+  "rd_pipeline_extra": 8,
+  "model_rtl_write_path_and_read_pipeline": {
+   "cycles": 23695,
+   "frames_per_s": 84406,
+   "rd_lat_p99": 74,
+   "row_hit": 0.981,
+   "violations": 0
+  }
+ },
+ "x32": {
+  "model_published": {
+   "cycles": 11215,
+   "frames_per_s": 178333,
+   "rd_lat_p99": 28,
+   "row_hit": 0.946,
+   "violations": 0
+  },
+  "model_rtl_write_path": {
+   "cycles": 12787,
+   "frames_per_s": 156409,
+   "rd_lat_p99": 28,
+   "row_hit": 0.947,
+   "violations": 0
+  },
+  "model_b_rule_only": {
+   "cycles": 11215,
+   "frames_per_s": 178333,
+   "rd_lat_p99": 28,
+   "row_hit": 0.946,
+   "violations": 0
+  },
+  "rtl": {
+   "cycles": 15165,
+   "frames_per_s": 131883,
+   "rd_lat_p50": 17,
+   "rd_lat_p99": 36,
+   "wr_lat_p50": 25,
+   "wr_lat_max": 25,
+   "result": "PASS",
+   "timing_violations": 0,
+   "mismatches": 0,
+   "rd_first_lat": 17,
+   "wr_first_lat": 25
+  },
+  "model_first_lat": {
+   "R": 10,
+   "W": 24
+  },
+  "rd_pipeline_extra": 7,
+  "model_rtl_write_path_and_read_pipeline": {
+   "cycles": 14412,
+   "frames_per_s": 138773,
+   "rd_lat_p99": 35,
+   "row_hit": 0.924,
+   "violations": 0
+  }
+ },
+ "traces": {
+  "x16": {
+   "fft_stream": {
+    "model_published": 19061,
+    "model_rtl_write_path": 22036,
+    "rd_pipeline_extra": 8,
+    "model_rtl_write_path_and_read_pipeline": 23695,
+    "rtl": 23807,
+    "rtl_result": "PASS",
+    "requests": 516
+   },
+   "fft_overlap": {
+    "model_published": 71990,
+    "model_rtl_write_path": 75109,
+    "rd_pipeline_extra": 8,
+    "model_rtl_write_path_and_read_pipeline": 75365,
+    "rtl": 75836,
+    "rtl_result": "PASS",
+    "requests": 516
+   },
+   "fft_single": {
+    "model_published": 12273,
+    "model_rtl_write_path": 12763,
+    "rd_pipeline_extra": 8,
+    "model_rtl_write_path_and_read_pipeline": 12787,
+    "rtl": 12870,
+    "rtl_result": "PASS",
+    "requests": 96
+   },
+   "kf_batch": {
+    "model_published": 67871,
+    "model_rtl_write_path": 68265,
+    "rd_pipeline_extra": 8,
+    "model_rtl_write_path_and_read_pipeline": 69861,
+    "rtl": 70474,
+    "rtl_result": "PASS",
+    "requests": 401
+   }
+  },
+  "x32": {
+   "fft_stream": {
+    "model_published": 11215,
+    "model_rtl_write_path": 12787,
+    "rd_pipeline_extra": 7,
+    "model_rtl_write_path_and_read_pipeline": 14412,
+    "rtl": 15165,
+    "rtl_result": "PASS",
+    "requests": 516
+   },
+   "fft_overlap": {
+    "model_published": 67195,
+    "model_rtl_write_path": 68732,
+    "rd_pipeline_extra": 7,
+    "model_rtl_write_path_and_read_pipeline": 69009,
+    "rtl": 69541,
+    "rtl_result": "PASS",
+    "requests": 516
+   },
+   "fft_single": {
+    "model_published": 11311,
+    "model_rtl_write_path": 11606,
+    "rd_pipeline_extra": 7,
+    "model_rtl_write_path_and_read_pipeline": 11627,
+    "rtl": 11718,
+    "rtl_result": "PASS",
+    "requests": 96
+   },
+   "kf_batch": {
+    "model_published": 67687,
+    "model_rtl_write_path": 67688,
+    "rd_pipeline_extra": 7,
+    "model_rtl_write_path_and_read_pipeline": 69084,
+    "rtl": 69689,
+    "rtl_result": "PASS",
+    "requests": 401
+   }
+  }
+ },
+ "ranking": {
+  "x16": {
+   "configs": 18,
+   "best_published": "frfcfs/open/rbc",
+   "best_corrected": "frfcfs/open/rbc",
+   "spearman": 0.922,
+   "shipped": "fcfs/open/xor",
+   "shipped_rank_published": 8,
+   "shipped_rank_corrected": 11,
+   "cycles": {
+    "fcfs/open/rbc": [
+     19061,
+     23695
+    ],
+    "fcfs/open/brc": [
+     21485,
+     25528
+    ],
+    "fcfs/open/xor": [
+     19061,
+     23695
+    ],
+    "fcfs/closed/rbc": [
+     19570,
+     24233
+    ],
+    "fcfs/closed/brc": [
+     20856,
+     25032
+    ],
+    "fcfs/closed/xor": [
+     19570,
+     24233
+    ],
+    "fcfs/adaptive/rbc": [
+     19707,
+     24200
+    ],
+    "fcfs/adaptive/brc": [
+     21485,
+     24994
+    ],
+    "fcfs/adaptive/xor": [
+     19707,
+     24200
+    ],
+    "frfcfs/open/rbc": [
+     17836,
+     20150
+    ],
+    "frfcfs/open/brc": [
+     19311,
+     21242
+    ],
+    "frfcfs/open/xor": [
+     17836,
+     20150
+    ],
+    "frfcfs/closed/rbc": [
+     18088,
+     20684
+    ],
+    "frfcfs/closed/brc": [
+     19306,
+     21519
+    ],
+    "frfcfs/closed/xor": [
+     18088,
+     20684
+    ],
+    "frfcfs/adaptive/rbc": [
+     18096,
+     20607
+    ],
+    "frfcfs/adaptive/brc": [
+     19311,
+     21235
+    ],
+    "frfcfs/adaptive/xor": [
+     18096,
+     20607
+    ]
+   }
+  },
+  "x32": {
+   "configs": 18,
+   "best_published": "frfcfs/open/rbc",
+   "best_corrected": "frfcfs/open/rbc",
+   "spearman": 0.924,
+   "shipped": "frfcfs/open/rbc",
+   "shipped_rank_published": 1,
+   "shipped_rank_corrected": 1,
+   "cycles": {
+    "fcfs/open/rbc": [
+     11792,
+     16427
+    ],
+    "fcfs/open/brc": [
+     13121,
+     17754
+    ],
+    "fcfs/open/xor": [
+     11792,
+     16427
+    ],
+    "fcfs/closed/rbc": [
+     12009,
+     16663
+    ],
+    "fcfs/closed/brc": [
+     12553,
+     17208
+    ],
+    "fcfs/closed/xor": [
+     12009,
+     16663
+    ],
+    "fcfs/adaptive/rbc": [
+     12272,
+     16645
+    ],
+    "fcfs/adaptive/brc": [
+     13121,
+     17190
+    ],
+    "fcfs/adaptive/xor": [
+     12272,
+     16645
+    ],
+    "frfcfs/open/rbc": [
+     11215,
+     14412
+    ],
+    "frfcfs/open/brc": [
+     11938,
+     14984
+    ],
+    "frfcfs/open/xor": [
+     11215,
+     14412
+    ],
+    "frfcfs/closed/rbc": [
+     11555,
+     14660
+    ],
+    "frfcfs/closed/brc": [
+     12057,
+     15201
+    ],
+    "frfcfs/closed/xor": [
+     11555,
+     14660
+    ],
+    "frfcfs/adaptive/rbc": [
+     11501,
+     14613
+    ],
+    "frfcfs/adaptive/brc": [
+     11938,
+     15113
+    ],
+    "frfcfs/adaptive/xor": [
+     11501,
+     14613
+    ]
+   }
+  }
+ }
+}

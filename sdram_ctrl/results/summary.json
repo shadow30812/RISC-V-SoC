@@ -1,0 +1,179 @@
+{
+ "ctrl_full": {
+  "runs": 212,
+  "passed": 212,
+  "reads": 359193,
+  "writes": 214539,
+  "read_beats": 6062456,
+  "bytes_checked": 24044388,
+  "bytes_alt": 119908,
+  "timing_commands": 13692741,
+  "placement_bytes": 22211294,
+  "predictor_exact": 2120,
+  "sim_cycles": 47468358,
+  "transactions": 573732
+ },
+ "ctrl_soak": {
+  "runs": 72,
+  "passed": 72,
+  "reads": 307129,
+  "writes": 201479,
+  "read_beats": 5203129,
+  "bytes_checked": 20812516,
+  "bytes_alt": 0,
+  "timing_commands": 6645715,
+  "placement_bytes": 7700158,
+  "predictor_exact": 720,
+  "sim_cycles": 19458349,
+  "transactions": 508608
+ },
+ "suites": {
+  "checker_selftest": {
+   "runs": 1,
+   "passed": 1,
+   "wall_s": 5.9
+  },
+  "ram_port": {
+   "runs": 6,
+   "passed": 6,
+   "wall_s": 88.2
+  },
+  "backend": {
+   "runs": 5,
+   "passed": 5,
+   "wall_s": 35.4
+  },
+  "ctrl_full": {
+   "runs": 212,
+   "passed": 212,
+   "wall_s": 1637.8
+  },
+  "ctrl_micron": {
+   "runs": 98,
+   "passed": 98,
+   "wall_s": 1116.3
+  },
+  "ctrl_soak": {
+   "runs": 72,
+   "passed": 72,
+   "wall_s": 748.6
+  },
+  "ctrl_mut": {
+   "runs": 182,
+   "passed": 78,
+   "wall_s": 1585.1
+  }
+ },
+ "combined": {
+  "transactions": 1082340,
+  "read_beats": 11265585,
+  "bytes_checked": 44856904,
+  "bytes_alt": 119908,
+  "timing_commands": 20338456,
+  "placement_bytes": 29911452,
+  "predictor_exact": 2840,
+  "sim_cycles": 66926707
+ },
+ "micron": {
+  "runs": 98,
+  "passed": 98,
+  "device_model_errors": 0,
+  "device_setup_hold": 0,
+  "timing_commands": 8493764,
+  "transactions": 224412,
+  "reruns": []
+ },
+ "mutation": {
+  "tras_short": {
+   "killed": true,
+   "layers": {
+    "timing checker": 7
+   }
+  },
+  "ref_overflow": {
+   "killed": true,
+   "layers": {
+    "counter predictor": 10,
+    "timing checker": 1
+   }
+  },
+  "raw_removed": {
+   "killed": true,
+   "layers": {
+    "scoreboard": 1
+   }
+  },
+  "bank_swap": {
+   "killed": true,
+   "layers": {
+    "timing checker": 12
+   }
+  },
+  "ap_wrong": {
+   "killed": true,
+   "layers": {
+    "RTL assertion": 3
+   }
+  },
+  "dqm_inverted": {
+   "killed": true,
+   "layers": {
+    "scoreboard": 13
+   }
+  },
+  "tag_early": {
+   "killed": true,
+   "layers": {
+    "RTL assertion": 2
+   }
+  },
+  "age_disabled": {
+   "killed": true,
+   "layers": {
+    "RTL assertion": 1
+   }
+  },
+  "split_mask": {
+   "killed": true,
+   "layers": {
+    "RTL assertion": 4,
+    "scoreboard": 2
+   }
+  },
+  "b_early": {
+   "killed": true,
+   "layers": {
+    "AXI protocol SVA": 13
+   }
+  },
+  "pres_ap": {
+   "killed": true,
+   "layers": {
+    "counter predictor": 3
+   }
+  },
+  "csr_age_reset": {
+   "killed": true,
+   "layers": {
+    "RAL": 1
+   }
+  },
+  "map_bank_swap": {
+   "killed": true,
+   "layers": {
+    "placement back door": 4
+   }
+  },
+  "prea_ap_ignored": {
+   "killed": true,
+   "layers": {
+    "timing checker": 1
+   }
+  }
+ },
+ "coverage": {
+  "runs": 212,
+  "defined": 371,
+  "hit": 371
+ }
+}

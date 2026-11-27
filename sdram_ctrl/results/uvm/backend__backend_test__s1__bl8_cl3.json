@@ -1,0 +1,57 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "backend",
+ "test": "backend_test",
+ "seed": 1,
+ "config": {
+  "mutant": null,
+  "plus": {
+   "UVM_TESTNAME": "backend_test",
+   "seed": 1,
+   "bl": 8,
+   "cl": 3
+  },
+  "build": "backend"
+ },
+ "counts": {
+  "uvm_warning": 0,
+  "uvm_error": 0,
+  "uvm_fatal": 0,
+  "sva_failures": -1,
+  "rtl_asserts": 0,
+  "timing_commands": 88,
+  "timing_violations": 0
+ },
+ "backend": {
+  "checked": 224,
+  "bad": 0,
+  "refs": 3,
+  "violations": 0,
+  "init_done": 1
+ },
+ "counters": null,
+ "smoke": null,
+ "predictor": null,
+ "placement": null,
+ "extra": null,
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "killed_by": null,
+ "crashed": false,
+ "result": "PASS",
+ "run_id": "backend__backend_test__s1__bl8_cl3",
+ "wall_s": 5.62,
+ "returncode": 0,
+ "peak_mb": 562,
+ "rss_mb": 671,
+ "licence_retries": 0,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ }
+}

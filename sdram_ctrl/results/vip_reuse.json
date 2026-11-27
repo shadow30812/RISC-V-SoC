@@ -1,0 +1,141 @@
+{
+ "units": {
+  "AXI4 agent": {
+   "lines": 946,
+   "files": 10,
+   "environments": [
+    "AXI4-Lite to AXI4 bridge (rv_fft_soc)",
+    "RV32I RAM port (Phase 3 validation)",
+    "controller (sdram_ctrl)",
+    "crossbar (rv_fft_soc)"
+   ]
+  },
+  "AXI4-Lite agent": {
+   "lines": 161,
+   "files": 2,
+   "environments": [
+    "AXI4-Lite to AXI4 bridge (rv_fft_soc)",
+    "controller (sdram_ctrl)"
+   ]
+  },
+  "SDRAM agent and timing checker": {
+   "lines": 528,
+   "files": 7,
+   "environments": [
+    "back end (sdram_ctrl)",
+    "controller (sdram_ctrl)",
+    "timing-checker self-test (sdram_ctrl)"
+   ]
+  },
+  "AXI scoreboard": {
+   "lines": 204,
+   "files": 1,
+   "environments": [
+    "AXI4-Lite to AXI4 bridge (rv_fft_soc)",
+    "RV32I RAM port (Phase 3 validation)",
+    "controller (sdram_ctrl)",
+    "crossbar (rv_fft_soc)"
+   ]
+  },
+  "common (RNG, coverage bins)": {
+   "lines": 142,
+   "files": 3,
+   "environments": [
+    "AXI4-Lite to AXI4 bridge (rv_fft_soc)",
+    "RV32I RAM port (Phase 3 validation)",
+    "back end (sdram_ctrl)",
+    "controller (sdram_ctrl)",
+    "crossbar (rv_fft_soc)",
+    "timing-checker self-test (sdram_ctrl)"
+   ]
+  }
+ },
+ "envs": {
+  "back end (sdram_ctrl)": {
+   "benches": [
+    "backend"
+   ],
+   "units": [
+    "SDRAM agent and timing checker",
+    "common (RNG, coverage bins)"
+   ],
+   "shared_lines": 670,
+   "own_lines": 361,
+   "shared_share": 0.65
+  },
+  "controller (sdram_ctrl)": {
+   "benches": [
+    "ctrl16",
+    "ctrl16_7e",
+    "ctrl16_7e_mic",
+    "ctrl16_mic",
+    "ctrl32",
+    "ctrl32_7e",
+    "ctrl32_7e_mic",
+    "ctrl32_mic"
+   ],
+   "units": [
+    "AXI scoreboard",
+    "AXI4 agent",
+    "AXI4-Lite agent",
+    "SDRAM agent and timing checker",
+    "common (RNG, coverage bins)"
+   ],
+   "shared_lines": 1981,
+   "own_lines": 2177,
+   "shared_share": 0.476
+  },
+  "timing-checker self-test (sdram_ctrl)": {
+   "benches": [
+    "checker_selftest"
+   ],
+   "units": [
+    "SDRAM agent and timing checker",
+    "common (RNG, coverage bins)"
+   ],
+   "shared_lines": 670,
+   "own_lines": 251,
+   "shared_share": 0.727
+  },
+  "RV32I RAM port (Phase 3 validation)": {
+   "benches": [
+    "ram_port"
+   ],
+   "units": [
+    "AXI scoreboard",
+    "AXI4 agent",
+    "common (RNG, coverage bins)"
+   ],
+   "shared_lines": 1292,
+   "own_lines": 133,
+   "shared_share": 0.907
+  },
+  "crossbar (rv_fft_soc)": {
+   "benches": [
+    "xbar"
+   ],
+   "units": [
+    "AXI scoreboard",
+    "AXI4 agent",
+    "common (RNG, coverage bins)"
+   ],
+   "shared_lines": 1292,
+   "own_lines": 495,
+   "shared_share": 0.723
+  },
+  "AXI4-Lite to AXI4 bridge (rv_fft_soc)": {
+   "benches": [
+    "bridge"
+   ],
+   "units": [
+    "AXI scoreboard",
+    "AXI4 agent",
+    "AXI4-Lite agent",
+    "common (RNG, coverage bins)"
+   ],
+   "shared_lines": 1453,
+   "own_lines": 203,
+   "shared_share": 0.877
+  }
+ }
+}

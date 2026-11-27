@@ -1,0 +1,172 @@
+// sdram_ctrl register map: the single source of truth (Project 7, plan section 2.6).
+//
+// scripts/gen_regs.py runs PeakRDL on this file and writes:
+//   dv/ral/sdram_ctrl_ral_pkg.sv   UVM register model (peakrdl-uvm)
+//   sw/sdram_regs.h                C header (peakrdl-cheader)
+//   docs/registers.md              register documentation (peakrdl-markdown)
+// The RTL register block (rtl/sdram_csr.sv) is written by hand; the RAL's built-in
+// sequences (hw_reset, bit_bash, access) prove that it matches this file.
+//
+// Reset values are those of the x16 build. The x32 build differs only in the
+// policy defaults chosen by the policy study (docs/policy_study.md 5.1): CONTROL.SCHED
+// and ADDR_MAP.MAP. The UVM environment applies the x32 reset values to the model
+// with set_reset() when it runs the x32 build (docs/uvm_architecture.md).
+// Timing reset values: MT48LC16M16A2-6A at 125 MHz (Micron 256Mb SDR Rev. W, Table 12),
+// the same numbers as rtl/sdram_pkg.sv and model/mc_model.py TIMING["sdr_6a"].
+
+addrmap sdram_ctrl_regs {
+    name = "sdram_ctrl control and status registers";
+    desc = "AXI4-Lite slave, 32-bit registers, word access only. SoC base 0x800A_0000.";
+    default regwidth = 32;
+    default accesswidth = 32;
+    default sw = r;
+    default hw = w;
+
+    reg {
+        name = "CONTROL";
+        desc = "Enable, run-time scheduler and page policy, and self-clearing actions.";
+        field {
+            name = "ENABLE"; sw = rw; hw = r;
+            desc = "1: accept AXI traffic once INIT_DONE. 0: stop accepting new AR/AW (masters stall), finish what is queued; STATUS.BUSY then falls to 0.";
+        } ENABLE[0:0] = 1;
+        field {
+            name = "SCHED"; sw = rw; hw = r;
+            desc = "0: FCFS (one queue in arrival order). 1: FR-FCFS with the POLICY.AGE_MAX cap. Takes effect immediately.";
+        } SCHED[1:1] = 0;
+        field {
+            name = "PAGE"; sw = rw; hw = r;
+            desc = "0: open page. 1: closed page (auto-precharge unless another queued request hits the row). 2: adaptive (open, rows idle for POLICY.PAGE_TIMEOUT cycles are closed). 3: reserved, behaves as 0.";
+        } PAGE[3:2] = 0;
+        field {
+            name = "RELOAD_MODE"; sw = rw; hw = r; singlepulse;
+            desc = "Write 1: when the controller is idle, precharge all banks and issue LOAD MODE REGISTER with the MODE register's CL and BL. STATUS.RELOAD_PENDING is 1 until it is done. Reads 0.";
+        } RELOAD_MODE[8:8] = 0;
+        field {
+            name = "SNAPSHOT"; sw = rw; hw = r; singlepulse;
+            desc = "Write 1: copy every performance counter into its readable shadow in the same cycle. Reads 0.";
+        } SNAPSHOT[9:9] = 0;
+        field {
+            name = "CLEAR_COUNTERS"; sw = rw; hw = r; singlepulse;
+            desc = "Write 1: clear every live performance counter. Reads 0.";
+        } CLEAR_COUNTERS[10:10] = 0;
+    } CONTROL @ 0x00;
+
+    reg {
+        name = "STATUS";
+        desc = "Initialisation and activity flags (read-only) and sticky error flags (write 1 to clear).";
+        field { name = "INIT_DONE"; desc = "Power-up wait, PRECHARGE ALL, two AUTO REFRESH and LOAD MODE REGISTER are complete."; } INIT_DONE[0:0] = 0;
+        field { name = "BUSY"; desc = "A request is queued, being split, or has data or a response still to return."; } BUSY[1:1] = 0;
+        field { name = "RELOAD_PENDING"; desc = "CONTROL.RELOAD_MODE was written and the LOAD MODE REGISTER has not been issued yet."; } RELOAD_PENDING[2:2] = 0;
+        field { name = "ERR_SLVERR"; sw = rw; onwrite = woclr; hw = na; hwset; desc = "Sticky: an SLVERR response was returned on R or B."; } ERR_SLVERR[8:8] = 0;
+        field { name = "ERR_BURST"; sw = rw; onwrite = woclr; hw = na; hwset; desc = "Sticky: a FIXED or WRAP burst, or AxSIZE other than 4 bytes, was answered with SLVERR."; } ERR_BURST[9:9] = 0;
+        field { name = "ERR_RANGE"; sw = rw; onwrite = woclr; hw = na; hwset; desc = "Sticky: an address beyond the device size was answered with SLVERR."; } ERR_RANGE[10:10] = 0;
+        field { name = "ERR_LOCKED"; sw = rw; onwrite = woclr; hw = na; hwset; desc = "Sticky: ADDR_MAP was written while BUSY; the write was ignored."; } ERR_LOCKED[11:11] = 0;
+    } STATUS @ 0x04;
+
+    reg {
+        name = "VERSION";
+        desc = "Hardware version: major in [31:16], minor in [15:8], patch in [7:0]. v1.0.0.";
+        field { name = "VALUE"; hw = na; } VALUE[31:0] = 0x00010000;
+    } VERSION @ 0x08;
+
+    reg {
+        name = "CAPABILITY";
+        desc = "Build parameters, read-only. The x16 build's values are the reset values here.";
+        field { name = "DQ_WIDTH"; hw = na; desc = "16 or 32."; } DQ_WIDTH[7:0] = 16;
+        field { name = "BANK_BITS"; hw = na; } BANK_BITS[11:8] = 2;
+        field { name = "ROW_BITS"; hw = na; } ROW_BITS[15:12] = 13;
+        field { name = "COL_BITS"; hw = na; } COL_BITS[19:16] = 9;
+        field { name = "RQ_LOG2"; hw = na; desc = "log2 of the read queue depth."; } RQ_LOG2[23:20] = 4;
+        field { name = "WQ_LOG2"; hw = na; desc = "log2 of the write queue depth."; } WQ_LOG2[27:24] = 4;
+        field { name = "R_ORDER"; hw = na; desc = "0: R data returns in acceptance order."; } R_ORDER[28:28] = 0;
+    } CAPABILITY @ 0x0C;
+
+    reg {
+        name = "MODE";
+        desc = "SDRAM mode register contents; applied to the device by CONTROL.RELOAD_MODE (and at initialisation).";
+        field { name = "CL"; sw = rw; hw = r; desc = "CAS latency in cycles: 2 or 3 (0 and 1 behave as 3). Must suit the part and clock: -6A at 125 MHz needs 3."; } CL[1:0] = 3;
+        field { name = "BL"; sw = rw; hw = r; desc = "Burst length: 0 = 1, 1 = 2, 2 = 4, 3 = 8 device beats."; } BL[5:4] = 1;
+    } MODE @ 0x10;
+
+    reg {
+        name = "TIMING0";
+        desc = "Device timing in clk_cpu cycles. Change only while STATUS.BUSY = 0.";
+        field { name = "TRCD"; sw = rw; hw = r; } TRCD[3:0] = 3;
+        field { name = "TRP";  sw = rw; hw = r; } TRP[7:4] = 3;
+        field { name = "TRAS"; sw = rw; hw = r; } TRAS[12:8] = 6;
+        field { name = "TRC";  sw = rw; hw = r; } TRC[20:16] = 8;
+        field { name = "TRRD"; sw = rw; hw = r; } TRRD[27:24] = 2;
+    } TIMING0 @ 0x14;
+
+    reg {
+        name = "TIMING1";
+        desc = "Device timing in clk_cpu cycles. Change only while STATUS.BUSY = 0.";
+        field { name = "TWR";  sw = rw; hw = r; desc = "Last write data to PRECHARGE."; } TWR[3:0] = 2;
+        field { name = "TMRD"; sw = rw; hw = r; } TMRD[7:4] = 2;
+        field { name = "TRFC"; sw = rw; hw = r; } TRFC[13:8] = 8;
+    } TIMING1 @ 0x18;
+
+    reg {
+        name = "TIMING2";
+        desc = "Refresh interval in clk_cpu cycles (64 ms / 8192 rows = 7.8125 us = 976 cycles at 125 MHz).";
+        field { name = "TREFI"; sw = rw; hw = r; } TREFI[15:0] = 976;
+    } TIMING2 @ 0x1C;
+
+    reg {
+        name = "POLICY";
+        desc = "Scheduler and refresh policy parameters (docs/design.md).";
+        field { name = "AGE_MAX"; sw = rw; hw = r; desc = "FR-FCFS: a queued request older than this many cycles is served first."; } AGE_MAX[9:0] = 256;
+        field { name = "WM_HI"; sw = rw; hw = r; desc = "FR-FCFS: write drain starts at this write-queue occupancy."; } WM_HI[14:10] = 12;
+        field { name = "WM_LO"; sw = rw; hw = r; desc = "FR-FCFS: write drain stops at this occupancy."; } WM_LO[19:15] = 4;
+        field { name = "PAGE_TIMEOUT"; sw = rw; hw = r; desc = "Adaptive page: idle cycles before an open row is closed."; } PAGE_TIMEOUT[27:20] = 16;
+        field { name = "REF_POSTPONE"; sw = rw; hw = r; desc = "Refresh credits pending traffic may postpone (0-14; 15 acts as 14, which keeps every row's open time under tRAS max)."; } REF_POSTPONE[31:28] = 8;
+    } POLICY @ 0x20;
+
+    reg {
+        name = "ADDR_MAP";
+        desc = "Byte address to bank/row/column mapping. A write while STATUS.BUSY = 1 is ignored and sets STATUS.ERR_LOCKED.";
+        field { name = "MAP"; sw = rw; hw = r; desc = "0: row-bank-column. 1: bank-row-column. 2: bank XOR (row-bank-column with bank ^= row[1:0]). 3: reserved, behaves as 0."; } MAP[1:0] = 2;
+    } ADDR_MAP @ 0x24;
+
+    // Performance counters: 32-bit live counters copied to these read-only shadows by CONTROL.SNAPSHOT.
+    regfile {
+        name = "Performance counters";
+        desc = "Read-only shadows of 32-bit live counters, loaded together by CONTROL.SNAPSHOT.
+            READS: AXI read bursts completed (last R beat).
+            WRITES: AXI write bursts completed (B sent).
+            ROW_HITS: Column bursts whose row was open when first served.
+            ROW_EMPTY: Column bursts whose bank was idle (ACTIVE needed).
+            ROW_CONFL: Column bursts whose bank had another row open (PRECHARGE needed).
+            ACTS: ACTIVE commands.
+            PRES: Precharges: PRECHARGE, PRECHARGE ALL and auto-precharge (READ/WRITE with A10).
+            REFS: AUTO REFRESH commands after initialisation.
+            REF_MAXOWED: Largest number of refresh credits owed at once.
+            DATA_CYC: Cycles with read or write data on DQ.
+            EN_CYC: Cycles with CONTROL.ENABLE = 1 after INIT_DONE.
+            TURNS: Data-bus direction changes (read to write and write to read).
+            RAW_HOLDS: Cycles in which the oldest serviceable read was held by the read-after-write check.
+            AGE_ESC: Commands issued for a request older than POLICY.AGE_MAX.
+            RLAT_SUM: Sum over read bursts of cycles from AR handshake to first R beat.
+            RLAT_MAX: Largest such latency.";
+        default hw = w;
+        reg ctr_t {
+            field { name = "VALUE"; sw = r; hw = w; } VALUE[31:0] = 0;
+        };
+        ctr_t READS      @ 0x00;
+        ctr_t WRITES     @ 0x04;
+        ctr_t ROW_HITS   @ 0x08;
+        ctr_t ROW_EMPTY  @ 0x0C;
+        ctr_t ROW_CONFL  @ 0x10;
+        ctr_t ACTS       @ 0x14;
+        ctr_t PRES       @ 0x18;
+        ctr_t REFS       @ 0x1C;
+        ctr_t REF_MAXOWED @ 0x20;
+        ctr_t DATA_CYC   @ 0x24;
+        ctr_t EN_CYC     @ 0x28;
+        ctr_t TURNS      @ 0x2C;
+        ctr_t RAW_HOLDS  @ 0x30;
+        ctr_t AGE_ESC    @ 0x34;
+        ctr_t RLAT_SUM   @ 0x38;
+        ctr_t RLAT_MAX   @ 0x3C;
+    } COUNTERS @ 0x40;
+};

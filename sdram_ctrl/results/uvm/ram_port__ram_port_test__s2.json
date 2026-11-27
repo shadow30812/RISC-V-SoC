@@ -1,0 +1,55 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "ram_port",
+ "test": "ram_port_test",
+ "seed": 2,
+ "config": {
+  "mutant": null,
+  "plus": {
+   "UVM_TESTNAME": "ram_port_test",
+   "seed": 2,
+   "scale": 5
+  },
+  "build": "ram_port"
+ },
+ "counts": {
+  "uvm_warning": 0,
+  "uvm_error": 0,
+  "uvm_fatal": 0,
+  "reads": 1724,
+  "writes": 876,
+  "beats": 30497,
+  "bytes_checked": 120944,
+  "bytes_alt": 0,
+  "bytes_unknown": 0,
+  "mismatches": 0,
+  "order_errors": 0,
+  "resp_errors": 0,
+  "sva_failures": 0,
+  "rtl_asserts": 0
+ },
+ "backend": null,
+ "counters": null,
+ "smoke": null,
+ "predictor": null,
+ "placement": null,
+ "extra": null,
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "killed_by": null,
+ "crashed": false,
+ "result": "PASS",
+ "run_id": "ram_port__ram_port_test__s2",
+ "wall_s": 5.95,
+ "returncode": 0,
+ "peak_mb": 672,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ }
+}

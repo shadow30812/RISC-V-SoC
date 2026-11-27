@@ -1,0 +1,87 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "ctrl32",
+ "test": "ctrl_scen_test",
+ "seed": 1,
+ "config": {
+  "mutant": "split_mask",
+  "plus": {
+   "UVM_TESTNAME": "ctrl_scen_test",
+   "seed": 1,
+   "scen": "raw"
+  },
+  "build": "ctrl32__split_mask"
+ },
+ "counts": {
+  "uvm_warning": 1,
+  "uvm_error": 28,
+  "uvm_fatal": 0,
+  "reads": 300,
+  "writes": 301,
+  "beats": 1392,
+  "bytes_checked": 5568,
+  "bytes_alt": 32,
+  "bytes_unknown": 0,
+  "mismatches": 443,
+  "order_errors": 0,
+  "resp_errors": 0,
+  "sva_failures": 0,
+  "rtl_asserts": 133,
+  "timing_commands": 1805,
+  "timing_violations": 0
+ },
+ "backend": null,
+ "counters": {
+  "READS": 300,
+  "WRITES": 301,
+  "ROW_HITS": 1792,
+  "ROW_EMPTY": 1,
+  "ROW_CONFL": 0,
+  "ACTS": 1,
+  "PRES": 1,
+  "REFS": 4,
+  "REF_MAXOWED": 6,
+  "DATA_CYC": 3586,
+  "EN_CYC": 6208,
+  "TURNS": 410,
+  "RAW_HOLDS": 1361,
+  "AGE_ESC": 0,
+  "RLAT_SUM": 11094,
+  "RLAT_MAX": 152
+ },
+ "smoke": null,
+ "predictor": {
+  "exact": 10,
+  "mismatches": 0,
+  "bound_failures": 0,
+  "snapshot": 18738,
+  "cleared_at": 0,
+  "snapshots": 1,
+  "clears": 0
+ },
+ "placement": {
+  "bytes": 1024,
+  "mismatches": 8
+ },
+ "extra": null,
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "UVM_ERROR /mnt/Windows/Well/Projects/EE Core/tmp/sdram_ctrl/dv/env/axi_sb_pkg.sv(75) @ 109660000: uvm_test_top.env.sb [SB_DATA] byte 90010070 read bc, expected 40 (or a value of a write in flight): RD id 14 addr 90010070 len 2 size 2 burst AXI_INCR resp AXI_OKAY t_req 13677 t_last 13699",
+ "killed_by": "scoreboard",
+ "crashed": false,
+ "result": "PASS",
+ "run_id": "ctrl32__ctrl_scen_test__s1__raw__split_mask",
+ "wall_s": 6.2,
+ "returncode": 0,
+ "peak_mb": 568,
+ "rss_mb": 677,
+ "licence_retries": 0,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ }
+}

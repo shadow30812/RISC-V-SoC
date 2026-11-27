@@ -1,0 +1,154 @@
+{
+ "part": "xc7k325tffg900-2",
+ "period_ns": 8.0,
+ "runs": {
+  "x16": {
+   "wns_ns": 0.391,
+   "whs_ns": 0.082,
+   "levels": 13,
+   "from": "u_backend/s1_reg[ba][0]/C",
+   "to": "u_sched/p_r_reg[6]/D",
+   "met": true,
+   "fmax_mhz": 131.4,
+   "util": {
+    "sdram_ctrl_top": {
+     "lut": 13772,
+     "ff": 7945,
+     "ramb36": 0,
+     "ramb18": 2
+    },
+    "u_backend": {
+     "lut": 1722,
+     "ff": 486,
+     "ramb36": 0,
+     "ramb18": 0
+    },
+    "u_phy": {
+     "lut": 34,
+     "ff": 69,
+     "ramb36": 0,
+     "ramb18": 0
+    },
+    "u_ref": {
+     "lut": 123,
+     "ff": 23,
+     "ramb36": 0,
+     "ramb18": 0
+    },
+    "u_timing": {
+     "lut": 1252,
+     "ff": 229,
+     "ramb36": 0,
+     "ramb18": 0
+    },
+    "u_csr": {
+     "lut": 500,
+     "ff": 193,
+     "ramb36": 0,
+     "ramb18": 0
+    },
+    "u_slv": {
+     "lut": 188,
+     "ff": 89,
+     "ramb36": 0,
+     "ramb18": 0
+    },
+    "u_front": {
+     "lut": 5432,
+     "ff": 2600,
+     "ramb36": 0,
+     "ramb18": 2
+    },
+    "u_perf": {
+     "lut": 558,
+     "ff": 938,
+     "ramb36": 0,
+     "ramb18": 0
+    },
+    "u_sched": {
+     "lut": 5780,
+     "ff": 3712,
+     "ramb36": 0,
+     "ramb18": 0
+    }
+   }
+  },
+  "x32": {
+   "wns_ns": 0.274,
+   "whs_ns": 0.081,
+   "levels": 17,
+   "from": "u_front/r_spl_reg[1]/C",
+   "to": "u_sched/rq_reg[0][bmask][7]/D",
+   "met": true,
+   "fmax_mhz": 129.4,
+   "util": {
+    "sdram_ctrl_top": {
+     "lut": 11429,
+     "ff": 5900,
+     "ramb36": 0,
+     "ramb18": 2
+    },
+    "u_backend": {
+     "lut": 4066,
+     "ff": 567,
+     "ramb36": 0,
+     "ramb18": 0
+    },
+    "u_init": {
+     "lut": 78,
+     "ff": 24,
+     "ramb36": 0,
+     "ramb18": 0
+    },
+    "u_phy": {
+     "lut": 54,
+     "ff": 119,
+     "ramb36": 0,
+     "ramb18": 0
+    },
+    "u_ref": {
+     "lut": 50,
+     "ff": 23,
+     "ramb36": 0,
+     "ramb18": 0
+    },
+    "u_timing": {
+     "lut": 880,
+     "ff": 229,
+     "ramb36": 0,
+     "ramb18": 0
+    },
+    "u_csr": {
+     "lut": 440,
+     "ff": 193,
+     "ramb36": 0,
+     "ramb18": 0
+    },
+    "u_slv": {
+     "lut": 193,
+     "ff": 89,
+     "ramb36": 0,
+     "ramb18": 0
+    },
+    "u_front": {
+     "lut": 5253,
+     "ff": 2323,
+     "ramb36": 0,
+     "ramb18": 2
+    },
+    "u_perf": {
+     "lut": 562,
+     "ff": 938,
+     "ramb36": 0,
+     "ramb18": 0
+    },
+    "u_sched": {
+     "lut": 2375,
+     "ff": 1863,
+     "ramb36": 0,
+     "ramb18": 0
+    }
+   }
+  }
+ }
+}

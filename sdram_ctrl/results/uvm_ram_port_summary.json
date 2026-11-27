@@ -1,0 +1,20 @@
+{
+ "schema": "uvm-suite-v1",
+ "suite": "ram_port",
+ "runs": 6,
+ "passed": 6,
+ "build_s": 75.9,
+ "wall_s": 88.2,
+ "records": [
+  "ram_port__ram_port_test__s1",
+  "ram_port__ram_port_test__s2",
+  "ram_port__ram_port_test__s3",
+  "ram_port__ram_port_test__s1__rp_strb_ignored",
+  "ram_port__ram_port_test__s1__rp_read_addr_step",
+  "ram_port__ram_port_test__s1__rp_write_addr_stuck"
+ ],
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ }
+}

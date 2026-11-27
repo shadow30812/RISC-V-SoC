@@ -1,0 +1,49 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "ctrl16",
+ "test": "ctrl_rand_test",
+ "seed": 1,
+ "config": {
+  "mutant": "tag_early",
+  "plus": {
+   "UVM_TESTNAME": "ctrl_rand_test",
+   "seed": 1,
+   "bl": 8,
+   "scale": 1
+  },
+  "build": "ctrl16__tag_early"
+ },
+ "counts": {
+  "uvm_warning": 1,
+  "uvm_error": 0,
+  "uvm_fatal": 1,
+  "sva_failures": 0,
+  "rtl_asserts": 18
+ },
+ "backend": null,
+ "counters": null,
+ "smoke": null,
+ "predictor": null,
+ "placement": null,
+ "extra": null,
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "Error: [ASSERT] front: reorder buffer word 13 overwritten before it was read",
+ "killed_by": "RTL assertion",
+ "crashed": false,
+ "result": "PASS",
+ "run_id": "ctrl16__ctrl_rand_test__s1__bl8__tag_early",
+ "wall_s": 10.69,
+ "returncode": 0,
+ "peak_mb": 644,
+ "rss_mb": 673,
+ "licence_retries": 0,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ }
+}

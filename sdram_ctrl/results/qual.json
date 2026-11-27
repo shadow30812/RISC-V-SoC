@@ -1,0 +1,143 @@
+{
+ "schema": "uvm-qual-v1",
+ "simulator": "Vivado xsim 2026.1",
+ "uvm": "1.2",
+ "build_s": 14.8,
+ "run_s": {
+  "s1a": 3.7,
+  "s1b": 3.8,
+  "s2": 3.8
+ },
+ "uvm_counts": {
+  "s1a": {
+   "UVM_WARNING": 1,
+   "UVM_ERROR": 0,
+   "UVM_FATAL": 0
+  },
+  "s1b": {
+   "UVM_WARNING": 1,
+   "UVM_ERROR": 0,
+   "UVM_FATAL": 0
+  },
+  "s2": {
+   "UVM_WARNING": 1,
+   "UVM_ERROR": 0,
+   "UVM_FATAL": 0
+  }
+ },
+ "checks": [
+  {
+   "feature": "rand_dist",
+   "status": "PASS",
+   "detail": "alone in a class: we=1 in 3027 of 4000 draws (expected 3000)"
+  },
+  {
+   "feature": "rand_dist",
+   "status": "GAP",
+   "detail": "beside other constraints: we=1 in 2027 of 4000 (expected 3000); distribution-critical choices use vip_rng (dv/common/vip_rng.sv), constraints keep legality only"
+  },
+  {
+   "feature": "rand_solve",
+   "status": "GAP",
+   "detail": "kind==0: 1205/4000 without solve-before (LRM: about 5), 1044/4000 with it (LRM: about 1000); the solver is not uniform over solutions, so the VIP never relies on solution-space weighting"
+  },
+  {
+   "feature": "randcase",
+   "status": "PASS",
+   "detail": "weights 6:3:1 gave 2337:1179:484 of 4000 (expected 2400:1200:400); same built-in stream as rng_urange"
+  },
+  {
+   "feature": "config_db",
+   "status": "PASS",
+   "detail": "vif   found, n_items=20"
+  },
+  {
+   "feature": "factory",
+   "status": "PASS",
+   "detail": "driver instance is 'alt' (instance override)"
+  },
+  {
+   "feature": "factory",
+   "status": "PASS",
+   "detail": "20 of 20 created items are bus_item_small (type override)"
+  },
+  {
+   "feature": "vseq",
+   "status": "PASS",
+   "detail": "driver completed 24 items"
+  },
+  {
+   "feature": "callback",
+   "status": "PASS",
+   "detail": "pre_drive called 24 times for 24 items"
+  },
+  {
+   "feature": "ral_front",
+   "status": "PASS",
+   "detail": "wrote A5, read a5"
+  },
+  {
+   "feature": "ral_back",
+   "status": "PASS",
+   "detail": "back-door read a5; back-door write 3C then front-door read 3c"
+  },
+  {
+   "feature": "ral_mirror",
+   "status": "PASS",
+   "detail": "mirrored ctrl = 3c"
+  },
+  {
+   "feature": "covergroup",
+   "status": "PASS",
+   "detail": "bus_cov.cg = 93.8%; cross we x addr: 3 of 4 bins hit (get_coverage(covered, total))"
+  },
+  {
+   "feature": "ral_builtin",
+   "status": "PASS",
+   "detail": "0 UVM_ERROR/FATAL in the run (hw_reset_seq + access_seq included)"
+  },
+  {
+   "feature": "seed",
+   "status": "PASS",
+   "detail": "-sv_seed 1 twice: identical streams (3027 2027 1205 1044 2337); -sv_seed 2: different (3021 1996 902 878 2385)"
+  },
+  {
+   "feature": "xcrg",
+   "status": "GAP",
+   "detail": "xcrg refuses to run at licence tier BASIC (needs PRO); coverage is kept in the environment's own named bin counters, dumped per run and merged by coverage_report.py, and each run checks them against the covergroups' get_coverage()"
+  },
+  {
+   "feature": "rng_urange",
+   "status": "GAP",
+   "detail": "seeds 1-5: 3 of 5 beyond the 99.9 % points (values 27.88, pairs 148.23); worst seed 2: values 18.1, pairs 3281.1; stimulus draws come from vip_rng instead"
+  },
+  {
+   "feature": "rng_umod",
+   "status": "GAP",
+   "detail": "seeds 1-5: 3 of 5 beyond the 99.9 % points (values 27.88, pairs 148.23); worst seed 2: values 19.6, pairs 3315.4; stimulus draws come from vip_rng instead"
+  },
+  {
+   "feature": "rng_stdrand",
+   "status": "PASS",
+   "detail": "seeds 1-5: 0 of 5 beyond the 99.9 % points (values 27.88, pairs 148.23); worst seed 3: values 8.4, pairs 115.1"
+  },
+  {
+   "feature": "rng_objrand",
+   "status": "GAP",
+   "detail": "seeds 1-5: 4 of 5 beyond the 99.9 % points (values 27.88, pairs 148.23); worst seed 2: values 3589.8, pairs 5455.3; stimulus draws come from vip_rng instead"
+  },
+  {
+   "feature": "rng_vip",
+   "status": "PASS",
+   "detail": "seeds 1-5: 0 of 5 beyond the 99.9 % points (values 27.88, pairs 148.23); worst seed 1: values 8.3, pairs 114.1; known answers match Python on every seed"
+  },
+  {
+   "feature": "cov_auto",
+   "status": "GAP",
+   "detail": "get_coverage(covered, total) with class members: 2/4 (expected 2/4); with automatic locals: kernel FATAL_ERROR. The environment passes class members only"
+  }
+ ],
+ "pass": 15,
+ "gap": 7,
+ "fail": 0
+}

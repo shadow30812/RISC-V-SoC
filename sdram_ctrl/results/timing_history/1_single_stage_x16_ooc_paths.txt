@@ -1,0 +1,1063 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Fri Oct 30 18:39:29 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_timing -max_paths 5 -nworst 1 -file /tmp/claude-1000/-mnt-Windows-Well-Projects-EE-Core-tmp/289bf716-8afa-43c8-9d8b-0a5c768e4de5/scratchpad/old/ooc/x16/paths.txt
+| Design       : sdram_ctrl_top
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (VIOLATED) :        -29.814ns  (required time - arrival time)
+  Source:                 u_backend/u_timing/row_q_reg[3][0]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.000ns period=8.000ns})
+  Destination:            u_sched/wq_reg[4][dep][3]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.000ns period=8.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            8.000ns  (clk rise@8.000ns - clk rise@0.000ns)
+  Data Path Delay:        37.785ns  (logic 4.106ns (10.867%)  route 33.679ns (89.133%))
+  Logic Levels:           81  (CARRY4=2 LUT2=2 LUT3=1 LUT4=2 LUT5=5 LUT6=69)
+  Clock Path Skew:        -0.027ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.510ns = ( 8.510 - 8.000 ) 
+    Source Clock Delay      (SCD):    0.537ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=6909, unset)         0.537     0.537    u_backend/u_timing/clk
+    SLICE_X93Y112        FDCE                                         r  u_backend/u_timing/row_q_reg[3][0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X93Y112        FDCE (Prop_fdce_C_Q)         0.223     0.760 f  u_backend/u_timing/row_q_reg[3][0]/Q
+                         net (fo=32, routed)          0.567     1.327    u_backend/u_timing/bank_row[3][0]
+    SLICE_X94Y110        LUT6 (Prop_lut6_I2_O)        0.043     1.370 r  u_backend/u_timing/wq[0][slot][1]_i_181/O
+                         net (fo=1, routed)           0.528     1.899    u_backend/u_timing/wq[0][slot][1]_i_181_n_0
+    SLICE_X93Y111        LUT6 (Prop_lut6_I5_O)        0.043     1.942 r  u_backend/u_timing/wq[0][slot][1]_i_140/O
+                         net (fo=1, routed)           0.000     1.942    u_backend/u_timing/wq[0][slot][1]_i_140_n_0
+    SLICE_X93Y111        CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.259     2.201 r  u_backend/u_timing/wq_reg[0][slot][1]_i_98/CO[3]
+                         net (fo=1, routed)           0.000     2.201    u_backend/u_timing/wq_reg[0][slot][1]_i_98_n_0
+    SLICE_X93Y112        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.139     2.340 f  u_backend/u_timing/wq_reg[0][slot][1]_i_61/CO[0]
+                         net (fo=8, routed)           0.556     2.896    u_sched/wq[1][slot][1]_i_133_1[0]
+    SLICE_X95Y109        LUT5 (Prop_lut5_I2_O)        0.131     3.027 r  u_sched/wq[1][slot][1]_i_211/O
+                         net (fo=2, routed)           0.196     3.223    u_sched/wq[1][slot][1]_i_211_n_0
+    SLICE_X99Y109        LUT6 (Prop_lut6_I5_O)        0.043     3.266 f  u_sched/wq[0][slot][1]_i_700/O
+                         net (fo=3, routed)           0.486     3.752    u_sched/wq[0][slot][1]_i_700_n_0
+    SLICE_X98Y109        LUT6 (Prop_lut6_I4_O)        0.043     3.795 f  u_sched/wq[0][slot][1]_i_695/O
+                         net (fo=1, routed)           0.244     4.039    u_sched/wq[0][slot][1]_i_695_n_0
+    SLICE_X98Y109        LUT6 (Prop_lut6_I1_O)        0.043     4.082 r  u_sched/wq[0][slot][1]_i_684/O
+                         net (fo=6, routed)           0.448     4.530    u_sched/wq[0][slot][1]_i_684_n_0
+    SLICE_X100Y113       LUT5 (Prop_lut5_I0_O)        0.043     4.573 r  u_sched/wq[0][slot][1]_i_672/O
+                         net (fo=2, routed)           0.455     5.028    u_sched/wq[0][slot][1]_i_672_n_0
+    SLICE_X100Y115       LUT6 (Prop_lut6_I5_O)        0.043     5.071 r  u_sched/wq[0][slot][1]_i_673/O
+                         net (fo=7, routed)           0.498     5.568    u_sched/wq[0][slot][1]_i_673_n_0
+    SLICE_X100Y114       LUT6 (Prop_lut6_I0_O)        0.043     5.611 r  u_sched/close_asap[3]_i_295/O
+                         net (fo=7, routed)           0.348     5.959    u_sched/close_asap[3]_i_295_n_0
+    SLICE_X102Y115       LUT5 (Prop_lut5_I4_O)        0.043     6.002 r  u_sched/wq[0][slot][1]_i_668/O
+                         net (fo=3, routed)           0.362     6.363    u_sched/wq[0][slot][1]_i_668_n_0
+    SLICE_X102Y116       LUT6 (Prop_lut6_I0_O)        0.043     6.406 r  u_sched/wq[0][slot][1]_i_662/O
+                         net (fo=3, routed)           0.362     6.768    u_sched/wq[0][slot][1]_i_662_n_0
+    SLICE_X103Y117       LUT6 (Prop_lut6_I0_O)        0.043     6.811 r  u_sched/wq[0][slot][1]_i_666/O
+                         net (fo=5, routed)           0.513     7.324    u_sched/wq[0][slot][1]_i_666_n_0
+    SLICE_X105Y117       LUT6 (Prop_lut6_I2_O)        0.043     7.367 f  u_sched/wq[0][slot][1]_i_648/O
+                         net (fo=5, routed)           0.459     7.826    u_sched/wq[0][slot][1]_i_648_n_0
+    SLICE_X107Y117       LUT6 (Prop_lut6_I4_O)        0.043     7.869 r  u_sched/wq[0][slot][1]_i_640/O
+                         net (fo=1, routed)           0.375     8.245    u_sched/wq[0][slot][1]_i_640_n_0
+    SLICE_X108Y117       LUT6 (Prop_lut6_I0_O)        0.043     8.288 r  u_sched/wq[0][slot][1]_i_625/O
+                         net (fo=14, routed)          0.489     8.777    u_sched/wq[0][slot][1]_i_625_n_0
+    SLICE_X109Y117       LUT6 (Prop_lut6_I1_O)        0.043     8.820 r  u_sched/wq[0][slot][1]_i_621/O
+                         net (fo=2, routed)           0.368     9.188    u_sched/wq[0][slot][1]_i_621_n_0
+    SLICE_X108Y117       LUT6 (Prop_lut6_I0_O)        0.043     9.231 r  u_sched/wq[0][slot][1]_i_599/O
+                         net (fo=12, routed)          0.594     9.825    u_sched/wq[0][slot][1]_i_599_n_0
+    SLICE_X110Y120       LUT6 (Prop_lut6_I3_O)        0.043     9.868 r  u_sched/wq[0][slot][1]_i_571/O
+                         net (fo=2, routed)           0.350    10.219    u_sched/wq[0][slot][1]_i_571_n_0
+    SLICE_X109Y121       LUT6 (Prop_lut6_I5_O)        0.043    10.262 r  u_sched/wq[0][slot][1]_i_569/O
+                         net (fo=12, routed)          0.483    10.745    u_sched/wq[0][slot][1]_i_569_n_0
+    SLICE_X107Y122       LUT6 (Prop_lut6_I2_O)        0.043    10.788 f  u_sched/wq[0][slot][1]_i_564/O
+                         net (fo=2, routed)           0.554    11.343    u_sched/wq[0][slot][1]_i_564_n_0
+    SLICE_X103Y123       LUT6 (Prop_lut6_I0_O)        0.043    11.386 r  u_sched/wq[0][slot][1]_i_541/O
+                         net (fo=12, routed)          0.480    11.866    u_sched/wq[0][slot][1]_i_541_n_0
+    SLICE_X100Y124       LUT6 (Prop_lut6_I1_O)        0.043    11.909 r  u_sched/wq[0][slot][1]_i_539/O
+                         net (fo=2, routed)           0.328    12.237    u_sched/wq[0][slot][1]_i_539_n_0
+    SLICE_X99Y124        LUT6 (Prop_lut6_I4_O)        0.043    12.280 f  u_sched/wq[0][slot][1]_i_519/O
+                         net (fo=12, routed)          0.498    12.778    u_sched/wq[0][slot][1]_i_519_n_0
+    SLICE_X97Y125        LUT6 (Prop_lut6_I1_O)        0.043    12.821 r  u_sched/wq[0][slot][1]_i_502/O
+                         net (fo=2, routed)           0.385    13.206    u_sched/wq[0][slot][1]_i_502_n_0
+    SLICE_X95Y124        LUT6 (Prop_lut6_I0_O)        0.043    13.249 r  u_sched/wq[0][slot][1]_i_497/O
+                         net (fo=12, routed)          0.573    13.822    u_sched/wq[0][slot][1]_i_497_n_0
+    SLICE_X89Y124        LUT6 (Prop_lut6_I2_O)        0.043    13.865 f  u_sched/wq[0][slot][1]_i_494/O
+                         net (fo=2, routed)           0.373    14.238    u_sched/wq[0][slot][1]_i_494_n_0
+    SLICE_X85Y124        LUT6 (Prop_lut6_I4_O)        0.043    14.281 r  u_sched/wq[0][slot][1]_i_476/O
+                         net (fo=12, routed)          0.456    14.736    u_sched/wq[0][slot][1]_i_476_n_0
+    SLICE_X83Y123        LUT6 (Prop_lut6_I1_O)        0.043    14.779 f  u_sched/wq[0][slot][1]_i_472/O
+                         net (fo=2, routed)           0.469    15.249    u_sched/wq[0][slot][1]_i_472_n_0
+    SLICE_X83Y122        LUT6 (Prop_lut6_I0_O)        0.043    15.292 r  u_sched/wq[0][slot][1]_i_458/O
+                         net (fo=12, routed)          0.424    15.716    u_sched/wq[0][slot][1]_i_458_n_0
+    SLICE_X79Y122        LUT6 (Prop_lut6_I1_O)        0.043    15.759 f  u_sched/wq[0][slot][1]_i_444/O
+                         net (fo=2, routed)           0.444    16.203    u_sched/wq[0][slot][1]_i_444_n_0
+    SLICE_X77Y122        LUT6 (Prop_lut6_I4_O)        0.043    16.246 f  u_sched/wq[0][slot][1]_i_439/O
+                         net (fo=12, routed)          0.452    16.698    u_sched/wq[0][slot][1]_i_439_n_0
+    SLICE_X74Y121        LUT6 (Prop_lut6_I2_O)        0.043    16.741 r  u_sched/wq[0][slot][1]_i_423/O
+                         net (fo=2, routed)           0.369    17.110    u_sched/wq[0][slot][1]_i_423_n_0
+    SLICE_X72Y120        LUT6 (Prop_lut6_I5_O)        0.043    17.153 r  u_sched/wq[0][slot][1]_i_421/O
+                         net (fo=17, routed)          0.480    17.633    u_sched/wq[0][slot][1]_i_421_n_0
+    SLICE_X71Y119        LUT6 (Prop_lut6_I2_O)        0.043    17.676 r  u_sched/s1[ba][0]_i_74/O
+                         net (fo=3, routed)           0.319    17.995    u_sched/s1[ba][0]_i_74_n_0
+    SLICE_X73Y119        LUT6 (Prop_lut6_I4_O)        0.043    18.038 f  u_sched/wq[0][slot][1]_i_400/O
+                         net (fo=16, routed)          0.372    18.410    u_sched/wq[0][slot][1]_i_400_n_0
+    SLICE_X71Y119        LUT6 (Prop_lut6_I3_O)        0.043    18.453 r  u_sched/close_asap[3]_i_274/O
+                         net (fo=2, routed)           0.439    18.891    u_sched/close_asap[3]_i_274_n_0
+    SLICE_X66Y119        LUT6 (Prop_lut6_I1_O)        0.043    18.934 f  u_sched/wq[0][slot][1]_i_375/O
+                         net (fo=16, routed)          0.394    19.329    u_sched/wq[0][slot][1]_i_375_n_0
+    SLICE_X63Y119        LUT6 (Prop_lut6_I1_O)        0.043    19.372 r  u_sched/wq[0][slot][1]_i_352/O
+                         net (fo=5, routed)           0.448    19.820    u_sched/wq[0][slot][1]_i_352_n_0
+    SLICE_X64Y118        LUT6 (Prop_lut6_I1_O)        0.043    19.863 r  u_sched/wq[0][slot][1]_i_345/O
+                         net (fo=13, routed)          0.495    20.358    u_sched/wq[0][slot][1]_i_345_n_0
+    SLICE_X60Y120        LUT6 (Prop_lut6_I2_O)        0.043    20.401 f  u_sched/wq[0][slot][1]_i_332/O
+                         net (fo=2, routed)           0.369    20.770    u_sched/wq[0][slot][1]_i_332_n_0
+    SLICE_X63Y121        LUT6 (Prop_lut6_I0_O)        0.043    20.813 r  u_sched/wq[0][slot][1]_i_325/O
+                         net (fo=13, routed)          0.460    21.273    u_sched/wq[0][slot][1]_i_325_n_0
+    SLICE_X64Y121        LUT6 (Prop_lut6_I3_O)        0.043    21.316 f  u_sched/wq[0][slot][1]_i_321/O
+                         net (fo=2, routed)           0.324    21.640    u_sched/wq[0][slot][1]_i_321_n_0
+    SLICE_X64Y122        LUT6 (Prop_lut6_I0_O)        0.043    21.683 r  u_sched/wq[0][slot][1]_i_298/O
+                         net (fo=15, routed)          0.515    22.198    u_sched/wq[0][slot][1]_i_298_n_0
+    SLICE_X64Y124        LUT6 (Prop_lut6_I2_O)        0.043    22.241 r  u_sched/wq[0][slot][1]_i_276/O
+                         net (fo=4, routed)           0.498    22.739    u_sched/wq[0][slot][1]_i_276_n_0
+    SLICE_X66Y124        LUT6 (Prop_lut6_I5_O)        0.043    22.782 r  u_sched/wq[0][slot][1]_i_279/O
+                         net (fo=12, routed)          0.407    23.188    u_sched/wq[0][slot][1]_i_279_n_0
+    SLICE_X67Y124        LUT6 (Prop_lut6_I3_O)        0.043    23.231 r  u_sched/wq[0][slot][1]_i_259/O
+                         net (fo=2, routed)           0.457    23.688    u_sched/wq[0][slot][1]_i_259_n_0
+    SLICE_X68Y125        LUT6 (Prop_lut6_I5_O)        0.043    23.731 r  u_sched/wq[0][slot][1]_i_256/O
+                         net (fo=17, routed)          0.460    24.191    u_sched/wq[0][slot][1]_i_256_n_0
+    SLICE_X68Y126        LUT6 (Prop_lut6_I2_O)        0.043    24.234 f  u_sched/wq[0][slot][1]_i_253/O
+                         net (fo=3, routed)           0.371    24.605    u_sched/wq[0][slot][1]_i_253_n_0
+    SLICE_X71Y126        LUT6 (Prop_lut6_I0_O)        0.043    24.648 r  u_sched/wq[0][slot][1]_i_233/O
+                         net (fo=12, routed)          0.503    25.151    u_sched/wq[0][slot][1]_i_233_n_0
+    SLICE_X72Y127        LUT6 (Prop_lut6_I1_O)        0.043    25.194 f  u_sched/wq[0][slot][1]_i_230/O
+                         net (fo=2, routed)           0.367    25.561    u_sched/wq[0][slot][1]_i_230_n_0
+    SLICE_X75Y126        LUT6 (Prop_lut6_I4_O)        0.043    25.604 r  u_sched/wq[0][slot][1]_i_207/O
+                         net (fo=15, routed)          0.564    26.167    u_sched/wq[0][slot][1]_i_207_n_0
+    SLICE_X79Y127        LUT6 (Prop_lut6_I2_O)        0.043    26.210 r  u_sched/wq[0][slot][1]_i_164/O
+                         net (fo=2, routed)           0.533    26.743    u_sched/wq[0][slot][1]_i_164_n_0
+    SLICE_X81Y128        LUT6 (Prop_lut6_I1_O)        0.043    26.786 r  u_sched/wq[0][slot][1]_i_157/O
+                         net (fo=18, routed)          0.401    27.187    u_sched/wq[0][slot][1]_i_157_n_0
+    SLICE_X85Y128        LUT6 (Prop_lut6_I2_O)        0.043    27.230 f  u_sched/close_asap[3]_i_251/O
+                         net (fo=5, routed)           0.386    27.616    u_sched/close_asap[3]_i_251_n_0
+    SLICE_X90Y128        LUT6 (Prop_lut6_I5_O)        0.043    27.659 r  u_sched/wq[0][slot][1]_i_116/O
+                         net (fo=14, routed)          0.538    28.197    u_sched/wq[0][slot][1]_i_116_n_0
+    SLICE_X95Y127        LUT6 (Prop_lut6_I1_O)        0.043    28.240 f  u_sched/close_asap[3]_i_198/O
+                         net (fo=3, routed)           0.362    28.602    u_sched/close_asap[3]_i_198_n_0
+    SLICE_X93Y128        LUT6 (Prop_lut6_I5_O)        0.043    28.645 r  u_sched/wq[0][slot][1]_i_83/O
+                         net (fo=17, routed)          0.553    29.198    u_sched/wq[0][slot][1]_i_83_n_0
+    SLICE_X97Y127        LUT6 (Prop_lut6_I2_O)        0.043    29.241 r  u_sched/s1[ba][0]_i_28/O
+                         net (fo=3, routed)           0.651    29.892    u_sched/s1[ba][0]_i_28_n_0
+    SLICE_X108Y128       LUT4 (Prop_lut4_I0_O)        0.043    29.935 r  u_sched/close_asap[3]_i_244/O
+                         net (fo=8, routed)           0.431    30.366    u_sched/close_asap[3]_i_244_n_0
+    SLICE_X108Y127       LUT6 (Prop_lut6_I1_O)        0.043    30.409 f  u_sched/wq[0][slot][1]_i_71/O
+                         net (fo=1, routed)           0.438    30.847    u_sched/wq[0][slot][1]_i_71_n_0
+    SLICE_X108Y127       LUT6 (Prop_lut6_I1_O)        0.043    30.890 r  u_sched/wq[0][slot][1]_i_42/O
+                         net (fo=3, routed)           0.339    31.229    u_sched/wq[0][slot][1]_i_42_n_0
+    SLICE_X112Y127       LUT4 (Prop_lut4_I0_O)        0.043    31.272 r  u_sched/s1[ba][0]_i_18/O
+                         net (fo=1, routed)           0.351    31.623    u_sched/s1[ba][0]_i_18_n_0
+    SLICE_X115Y126       LUT6 (Prop_lut6_I2_O)        0.043    31.666 r  u_sched/s1[ba][0]_i_10/O
+                         net (fo=7, routed)           0.450    32.116    u_sched/s1[ba][0]_i_10_n_0
+    SLICE_X111Y124       LUT6 (Prop_lut6_I2_O)        0.043    32.159 r  u_sched/close_asap[3]_i_42/O
+                         net (fo=2, routed)           0.520    32.679    u_sched/close_asap[3]_i_42_n_0
+    SLICE_X111Y122       LUT6 (Prop_lut6_I4_O)        0.043    32.722 r  u_sched/close_asap[3]_i_51/O
+                         net (fo=2, routed)           0.104    32.826    u_sched/close_asap[3]_i_51_n_0
+    SLICE_X111Y122       LUT5 (Prop_lut5_I4_O)        0.043    32.869 r  u_sched/row_q[0][12]_i_9/O
+                         net (fo=4, routed)           0.611    33.479    u_sched/close_asap[3]_i_51_0
+    SLICE_X95Y116        LUT6 (Prop_lut6_I5_O)        0.043    33.522 f  u_sched/wq[0][slot][1]_i_8/O
+                         net (fo=6, routed)           0.195    33.718    u_sched/sel
+    SLICE_X93Y115        LUT2 (Prop_lut2_I0_O)        0.043    33.761 f  u_sched/s1[cmd][2]_i_4/O
+                         net (fo=2, routed)           0.198    33.959    u_backend/u_init/s_valid
+    SLICE_X89Y115        LUT5 (Prop_lut5_I4_O)        0.043    34.002 r  u_backend/u_init/s1[cmd][2]_i_2/O
+                         net (fo=7, routed)           0.206    34.208    u_backend/u_timing/s1_reg[cmd][0]_0
+    SLICE_X89Y114        LUT6 (Prop_lut6_I0_O)        0.043    34.251 r  u_backend/u_timing/row_q[0][12]_i_7/O
+                         net (fo=47, routed)          0.406    34.657    u_sched/row_q_reg[3][2]_0
+    SLICE_X83Y109        LUT6 (Prop_lut6_I0_O)        0.043    34.700 f  u_sched/wq[0][slot][1]_i_4/O
+                         net (fo=32, routed)          0.340    35.040    u_sched/p_995_in
+    SLICE_X78Y110        LUT2 (Prop_lut2_I0_O)        0.043    35.083 f  u_sched/wq[15][slot][1]_i_2/O
+                         net (fo=190, routed)         0.553    35.636    u_sched/iss_wr
+    SLICE_X72Y107        LUT6 (Prop_lut6_I5_O)        0.043    35.679 f  u_sched/rq[15][dep][4]_i_43/O
+                         net (fo=2, routed)           0.113    35.792    u_front/rq[15][dep][4]_i_31_1
+    SLICE_X72Y107        LUT3 (Prop_lut3_I2_O)        0.043    35.835 r  u_front/wq[15][dep][4]_i_14/O
+                         net (fo=3, routed)           0.641    36.475    u_front/wq[15][dep][4]_i_14_n_0
+    SLICE_X72Y96         LUT6 (Prop_lut6_I2_O)        0.043    36.518 r  u_front/wq[15][dep][4]_i_5/O
+                         net (fo=7, routed)           0.566    37.085    u_front/wq[15][dep][4]_i_5_n_0
+    SLICE_X72Y96         LUT6 (Prop_lut6_I1_O)        0.043    37.128 r  u_front/wq[15][dep][4]_i_25_comp/O
+                         net (fo=2, routed)           0.329    37.457    u_front/wq[15][dep][4]_i_25_n_0
+    SLICE_X72Y98         LUT6 (Prop_lut6_I4_O)        0.043    37.500 r  u_front/wq[15][dep][4]_i_9/O
+                         net (fo=3, routed)           0.171    37.671    u_front/wq[15][dep][4]_i_9_n_0
+    SLICE_X72Y98         LUT6 (Prop_lut6_I4_O)        0.043    37.714 r  u_front/wq[15][dep][3]_i_2/O
+                         net (fo=16, routed)          0.565    38.279    u_sched/wq_reg[5][dep][3]_0
+    SLICE_X72Y97         LUT6 (Prop_lut6_I0_O)        0.043    38.322 r  u_sched/wq[4][dep][3]_i_1/O
+                         net (fo=1, routed)           0.000    38.322    u_sched/wq[4][dep][3]_i_1_n_0
+    SLICE_X72Y97         FDCE                                         r  u_sched/wq_reg[4][dep][3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        8.000     8.000 r  <hidden>
+                                                      0.000     8.000 r  clk
+                         net (fo=6909, unset)         0.510     8.510    u_sched/clk
+    SLICE_X72Y97         FDCE                                         r  u_sched/wq_reg[4][dep][3]/C
+                         clock pessimism              0.000     8.510    <hidden>
+                         clock uncertainty           -0.035     8.475    <hidden>
+    SLICE_X72Y97         FDCE (Setup_fdce_C_D)        0.034     8.509    u_sched/wq_reg[4][dep][3]
+  -------------------------------------------------------------------
+                         required time                          8.509    <hidden>
+                         arrival time                         -38.322    <hidden>
+  -------------------------------------------------------------------
+                         slack                                -29.814    <hidden>
+
+Slack (VIOLATED) :        -29.777ns  (required time - arrival time)
+  Source:                 u_backend/u_timing/row_q_reg[3][0]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.000ns period=8.000ns})
+  Destination:            u_sched/wq_reg[15][dep][4]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.000ns period=8.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            8.000ns  (clk rise@8.000ns - clk rise@0.000ns)
+  Data Path Delay:        37.773ns  (logic 4.113ns (10.889%)  route 33.660ns (89.111%))
+  Logic Levels:           81  (CARRY4=2 LUT2=2 LUT3=2 LUT4=2 LUT5=5 LUT6=68)
+  Clock Path Skew:        -0.027ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.510ns = ( 8.510 - 8.000 ) 
+    Source Clock Delay      (SCD):    0.537ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=6909, unset)         0.537     0.537    u_backend/u_timing/clk
+    SLICE_X93Y112        FDCE                                         r  u_backend/u_timing/row_q_reg[3][0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X93Y112        FDCE (Prop_fdce_C_Q)         0.223     0.760 f  u_backend/u_timing/row_q_reg[3][0]/Q
+                         net (fo=32, routed)          0.567     1.327    u_backend/u_timing/bank_row[3][0]
+    SLICE_X94Y110        LUT6 (Prop_lut6_I2_O)        0.043     1.370 r  u_backend/u_timing/wq[0][slot][1]_i_181/O
+                         net (fo=1, routed)           0.528     1.899    u_backend/u_timing/wq[0][slot][1]_i_181_n_0
+    SLICE_X93Y111        LUT6 (Prop_lut6_I5_O)        0.043     1.942 r  u_backend/u_timing/wq[0][slot][1]_i_140/O
+                         net (fo=1, routed)           0.000     1.942    u_backend/u_timing/wq[0][slot][1]_i_140_n_0
+    SLICE_X93Y111        CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.259     2.201 r  u_backend/u_timing/wq_reg[0][slot][1]_i_98/CO[3]
+                         net (fo=1, routed)           0.000     2.201    u_backend/u_timing/wq_reg[0][slot][1]_i_98_n_0
+    SLICE_X93Y112        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.139     2.340 f  u_backend/u_timing/wq_reg[0][slot][1]_i_61/CO[0]
+                         net (fo=8, routed)           0.556     2.896    u_sched/wq[1][slot][1]_i_133_1[0]
+    SLICE_X95Y109        LUT5 (Prop_lut5_I2_O)        0.131     3.027 r  u_sched/wq[1][slot][1]_i_211/O
+                         net (fo=2, routed)           0.196     3.223    u_sched/wq[1][slot][1]_i_211_n_0
+    SLICE_X99Y109        LUT6 (Prop_lut6_I5_O)        0.043     3.266 f  u_sched/wq[0][slot][1]_i_700/O
+                         net (fo=3, routed)           0.486     3.752    u_sched/wq[0][slot][1]_i_700_n_0
+    SLICE_X98Y109        LUT6 (Prop_lut6_I4_O)        0.043     3.795 f  u_sched/wq[0][slot][1]_i_695/O
+                         net (fo=1, routed)           0.244     4.039    u_sched/wq[0][slot][1]_i_695_n_0
+    SLICE_X98Y109        LUT6 (Prop_lut6_I1_O)        0.043     4.082 r  u_sched/wq[0][slot][1]_i_684/O
+                         net (fo=6, routed)           0.448     4.530    u_sched/wq[0][slot][1]_i_684_n_0
+    SLICE_X100Y113       LUT5 (Prop_lut5_I0_O)        0.043     4.573 r  u_sched/wq[0][slot][1]_i_672/O
+                         net (fo=2, routed)           0.455     5.028    u_sched/wq[0][slot][1]_i_672_n_0
+    SLICE_X100Y115       LUT6 (Prop_lut6_I5_O)        0.043     5.071 r  u_sched/wq[0][slot][1]_i_673/O
+                         net (fo=7, routed)           0.498     5.568    u_sched/wq[0][slot][1]_i_673_n_0
+    SLICE_X100Y114       LUT6 (Prop_lut6_I0_O)        0.043     5.611 r  u_sched/close_asap[3]_i_295/O
+                         net (fo=7, routed)           0.348     5.959    u_sched/close_asap[3]_i_295_n_0
+    SLICE_X102Y115       LUT5 (Prop_lut5_I4_O)        0.043     6.002 r  u_sched/wq[0][slot][1]_i_668/O
+                         net (fo=3, routed)           0.362     6.363    u_sched/wq[0][slot][1]_i_668_n_0
+    SLICE_X102Y116       LUT6 (Prop_lut6_I0_O)        0.043     6.406 r  u_sched/wq[0][slot][1]_i_662/O
+                         net (fo=3, routed)           0.362     6.768    u_sched/wq[0][slot][1]_i_662_n_0
+    SLICE_X103Y117       LUT6 (Prop_lut6_I0_O)        0.043     6.811 r  u_sched/wq[0][slot][1]_i_666/O
+                         net (fo=5, routed)           0.513     7.324    u_sched/wq[0][slot][1]_i_666_n_0
+    SLICE_X105Y117       LUT6 (Prop_lut6_I2_O)        0.043     7.367 f  u_sched/wq[0][slot][1]_i_648/O
+                         net (fo=5, routed)           0.459     7.826    u_sched/wq[0][slot][1]_i_648_n_0
+    SLICE_X107Y117       LUT6 (Prop_lut6_I4_O)        0.043     7.869 r  u_sched/wq[0][slot][1]_i_640/O
+                         net (fo=1, routed)           0.375     8.245    u_sched/wq[0][slot][1]_i_640_n_0
+    SLICE_X108Y117       LUT6 (Prop_lut6_I0_O)        0.043     8.288 r  u_sched/wq[0][slot][1]_i_625/O
+                         net (fo=14, routed)          0.489     8.777    u_sched/wq[0][slot][1]_i_625_n_0
+    SLICE_X109Y117       LUT6 (Prop_lut6_I1_O)        0.043     8.820 r  u_sched/wq[0][slot][1]_i_621/O
+                         net (fo=2, routed)           0.368     9.188    u_sched/wq[0][slot][1]_i_621_n_0
+    SLICE_X108Y117       LUT6 (Prop_lut6_I0_O)        0.043     9.231 r  u_sched/wq[0][slot][1]_i_599/O
+                         net (fo=12, routed)          0.594     9.825    u_sched/wq[0][slot][1]_i_599_n_0
+    SLICE_X110Y120       LUT6 (Prop_lut6_I3_O)        0.043     9.868 r  u_sched/wq[0][slot][1]_i_571/O
+                         net (fo=2, routed)           0.350    10.219    u_sched/wq[0][slot][1]_i_571_n_0
+    SLICE_X109Y121       LUT6 (Prop_lut6_I5_O)        0.043    10.262 r  u_sched/wq[0][slot][1]_i_569/O
+                         net (fo=12, routed)          0.483    10.745    u_sched/wq[0][slot][1]_i_569_n_0
+    SLICE_X107Y122       LUT6 (Prop_lut6_I2_O)        0.043    10.788 f  u_sched/wq[0][slot][1]_i_564/O
+                         net (fo=2, routed)           0.554    11.343    u_sched/wq[0][slot][1]_i_564_n_0
+    SLICE_X103Y123       LUT6 (Prop_lut6_I0_O)        0.043    11.386 r  u_sched/wq[0][slot][1]_i_541/O
+                         net (fo=12, routed)          0.480    11.866    u_sched/wq[0][slot][1]_i_541_n_0
+    SLICE_X100Y124       LUT6 (Prop_lut6_I1_O)        0.043    11.909 r  u_sched/wq[0][slot][1]_i_539/O
+                         net (fo=2, routed)           0.328    12.237    u_sched/wq[0][slot][1]_i_539_n_0
+    SLICE_X99Y124        LUT6 (Prop_lut6_I4_O)        0.043    12.280 f  u_sched/wq[0][slot][1]_i_519/O
+                         net (fo=12, routed)          0.498    12.778    u_sched/wq[0][slot][1]_i_519_n_0
+    SLICE_X97Y125        LUT6 (Prop_lut6_I1_O)        0.043    12.821 r  u_sched/wq[0][slot][1]_i_502/O
+                         net (fo=2, routed)           0.385    13.206    u_sched/wq[0][slot][1]_i_502_n_0
+    SLICE_X95Y124        LUT6 (Prop_lut6_I0_O)        0.043    13.249 r  u_sched/wq[0][slot][1]_i_497/O
+                         net (fo=12, routed)          0.573    13.822    u_sched/wq[0][slot][1]_i_497_n_0
+    SLICE_X89Y124        LUT6 (Prop_lut6_I2_O)        0.043    13.865 f  u_sched/wq[0][slot][1]_i_494/O
+                         net (fo=2, routed)           0.373    14.238    u_sched/wq[0][slot][1]_i_494_n_0
+    SLICE_X85Y124        LUT6 (Prop_lut6_I4_O)        0.043    14.281 r  u_sched/wq[0][slot][1]_i_476/O
+                         net (fo=12, routed)          0.456    14.736    u_sched/wq[0][slot][1]_i_476_n_0
+    SLICE_X83Y123        LUT6 (Prop_lut6_I1_O)        0.043    14.779 f  u_sched/wq[0][slot][1]_i_472/O
+                         net (fo=2, routed)           0.469    15.249    u_sched/wq[0][slot][1]_i_472_n_0
+    SLICE_X83Y122        LUT6 (Prop_lut6_I0_O)        0.043    15.292 r  u_sched/wq[0][slot][1]_i_458/O
+                         net (fo=12, routed)          0.424    15.716    u_sched/wq[0][slot][1]_i_458_n_0
+    SLICE_X79Y122        LUT6 (Prop_lut6_I1_O)        0.043    15.759 f  u_sched/wq[0][slot][1]_i_444/O
+                         net (fo=2, routed)           0.444    16.203    u_sched/wq[0][slot][1]_i_444_n_0
+    SLICE_X77Y122        LUT6 (Prop_lut6_I4_O)        0.043    16.246 f  u_sched/wq[0][slot][1]_i_439/O
+                         net (fo=12, routed)          0.452    16.698    u_sched/wq[0][slot][1]_i_439_n_0
+    SLICE_X74Y121        LUT6 (Prop_lut6_I2_O)        0.043    16.741 r  u_sched/wq[0][slot][1]_i_423/O
+                         net (fo=2, routed)           0.369    17.110    u_sched/wq[0][slot][1]_i_423_n_0
+    SLICE_X72Y120        LUT6 (Prop_lut6_I5_O)        0.043    17.153 r  u_sched/wq[0][slot][1]_i_421/O
+                         net (fo=17, routed)          0.480    17.633    u_sched/wq[0][slot][1]_i_421_n_0
+    SLICE_X71Y119        LUT6 (Prop_lut6_I2_O)        0.043    17.676 r  u_sched/s1[ba][0]_i_74/O
+                         net (fo=3, routed)           0.319    17.995    u_sched/s1[ba][0]_i_74_n_0
+    SLICE_X73Y119        LUT6 (Prop_lut6_I4_O)        0.043    18.038 f  u_sched/wq[0][slot][1]_i_400/O
+                         net (fo=16, routed)          0.372    18.410    u_sched/wq[0][slot][1]_i_400_n_0
+    SLICE_X71Y119        LUT6 (Prop_lut6_I3_O)        0.043    18.453 r  u_sched/close_asap[3]_i_274/O
+                         net (fo=2, routed)           0.439    18.891    u_sched/close_asap[3]_i_274_n_0
+    SLICE_X66Y119        LUT6 (Prop_lut6_I1_O)        0.043    18.934 f  u_sched/wq[0][slot][1]_i_375/O
+                         net (fo=16, routed)          0.394    19.329    u_sched/wq[0][slot][1]_i_375_n_0
+    SLICE_X63Y119        LUT6 (Prop_lut6_I1_O)        0.043    19.372 r  u_sched/wq[0][slot][1]_i_352/O
+                         net (fo=5, routed)           0.448    19.820    u_sched/wq[0][slot][1]_i_352_n_0
+    SLICE_X64Y118        LUT6 (Prop_lut6_I1_O)        0.043    19.863 r  u_sched/wq[0][slot][1]_i_345/O
+                         net (fo=13, routed)          0.495    20.358    u_sched/wq[0][slot][1]_i_345_n_0
+    SLICE_X60Y120        LUT6 (Prop_lut6_I2_O)        0.043    20.401 f  u_sched/wq[0][slot][1]_i_332/O
+                         net (fo=2, routed)           0.369    20.770    u_sched/wq[0][slot][1]_i_332_n_0
+    SLICE_X63Y121        LUT6 (Prop_lut6_I0_O)        0.043    20.813 r  u_sched/wq[0][slot][1]_i_325/O
+                         net (fo=13, routed)          0.460    21.273    u_sched/wq[0][slot][1]_i_325_n_0
+    SLICE_X64Y121        LUT6 (Prop_lut6_I3_O)        0.043    21.316 f  u_sched/wq[0][slot][1]_i_321/O
+                         net (fo=2, routed)           0.324    21.640    u_sched/wq[0][slot][1]_i_321_n_0
+    SLICE_X64Y122        LUT6 (Prop_lut6_I0_O)        0.043    21.683 r  u_sched/wq[0][slot][1]_i_298/O
+                         net (fo=15, routed)          0.515    22.198    u_sched/wq[0][slot][1]_i_298_n_0
+    SLICE_X64Y124        LUT6 (Prop_lut6_I2_O)        0.043    22.241 r  u_sched/wq[0][slot][1]_i_276/O
+                         net (fo=4, routed)           0.498    22.739    u_sched/wq[0][slot][1]_i_276_n_0
+    SLICE_X66Y124        LUT6 (Prop_lut6_I5_O)        0.043    22.782 r  u_sched/wq[0][slot][1]_i_279/O
+                         net (fo=12, routed)          0.407    23.188    u_sched/wq[0][slot][1]_i_279_n_0
+    SLICE_X67Y124        LUT6 (Prop_lut6_I3_O)        0.043    23.231 r  u_sched/wq[0][slot][1]_i_259/O
+                         net (fo=2, routed)           0.457    23.688    u_sched/wq[0][slot][1]_i_259_n_0
+    SLICE_X68Y125        LUT6 (Prop_lut6_I5_O)        0.043    23.731 r  u_sched/wq[0][slot][1]_i_256/O
+                         net (fo=17, routed)          0.460    24.191    u_sched/wq[0][slot][1]_i_256_n_0
+    SLICE_X68Y126        LUT6 (Prop_lut6_I2_O)        0.043    24.234 f  u_sched/wq[0][slot][1]_i_253/O
+                         net (fo=3, routed)           0.371    24.605    u_sched/wq[0][slot][1]_i_253_n_0
+    SLICE_X71Y126        LUT6 (Prop_lut6_I0_O)        0.043    24.648 r  u_sched/wq[0][slot][1]_i_233/O
+                         net (fo=12, routed)          0.503    25.151    u_sched/wq[0][slot][1]_i_233_n_0
+    SLICE_X72Y127        LUT6 (Prop_lut6_I1_O)        0.043    25.194 f  u_sched/wq[0][slot][1]_i_230/O
+                         net (fo=2, routed)           0.367    25.561    u_sched/wq[0][slot][1]_i_230_n_0
+    SLICE_X75Y126        LUT6 (Prop_lut6_I4_O)        0.043    25.604 r  u_sched/wq[0][slot][1]_i_207/O
+                         net (fo=15, routed)          0.564    26.167    u_sched/wq[0][slot][1]_i_207_n_0
+    SLICE_X79Y127        LUT6 (Prop_lut6_I2_O)        0.043    26.210 r  u_sched/wq[0][slot][1]_i_164/O
+                         net (fo=2, routed)           0.533    26.743    u_sched/wq[0][slot][1]_i_164_n_0
+    SLICE_X81Y128        LUT6 (Prop_lut6_I1_O)        0.043    26.786 r  u_sched/wq[0][slot][1]_i_157/O
+                         net (fo=18, routed)          0.401    27.187    u_sched/wq[0][slot][1]_i_157_n_0
+    SLICE_X85Y128        LUT6 (Prop_lut6_I2_O)        0.043    27.230 f  u_sched/close_asap[3]_i_251/O
+                         net (fo=5, routed)           0.386    27.616    u_sched/close_asap[3]_i_251_n_0
+    SLICE_X90Y128        LUT6 (Prop_lut6_I5_O)        0.043    27.659 r  u_sched/wq[0][slot][1]_i_116/O
+                         net (fo=14, routed)          0.538    28.197    u_sched/wq[0][slot][1]_i_116_n_0
+    SLICE_X95Y127        LUT6 (Prop_lut6_I1_O)        0.043    28.240 f  u_sched/close_asap[3]_i_198/O
+                         net (fo=3, routed)           0.362    28.602    u_sched/close_asap[3]_i_198_n_0
+    SLICE_X93Y128        LUT6 (Prop_lut6_I5_O)        0.043    28.645 r  u_sched/wq[0][slot][1]_i_83/O
+                         net (fo=17, routed)          0.553    29.198    u_sched/wq[0][slot][1]_i_83_n_0
+    SLICE_X97Y127        LUT6 (Prop_lut6_I2_O)        0.043    29.241 r  u_sched/s1[ba][0]_i_28/O
+                         net (fo=3, routed)           0.651    29.892    u_sched/s1[ba][0]_i_28_n_0
+    SLICE_X108Y128       LUT4 (Prop_lut4_I0_O)        0.043    29.935 r  u_sched/close_asap[3]_i_244/O
+                         net (fo=8, routed)           0.431    30.366    u_sched/close_asap[3]_i_244_n_0
+    SLICE_X108Y127       LUT6 (Prop_lut6_I1_O)        0.043    30.409 f  u_sched/wq[0][slot][1]_i_71/O
+                         net (fo=1, routed)           0.438    30.847    u_sched/wq[0][slot][1]_i_71_n_0
+    SLICE_X108Y127       LUT6 (Prop_lut6_I1_O)        0.043    30.890 r  u_sched/wq[0][slot][1]_i_42/O
+                         net (fo=3, routed)           0.339    31.229    u_sched/wq[0][slot][1]_i_42_n_0
+    SLICE_X112Y127       LUT4 (Prop_lut4_I0_O)        0.043    31.272 r  u_sched/s1[ba][0]_i_18/O
+                         net (fo=1, routed)           0.351    31.623    u_sched/s1[ba][0]_i_18_n_0
+    SLICE_X115Y126       LUT6 (Prop_lut6_I2_O)        0.043    31.666 r  u_sched/s1[ba][0]_i_10/O
+                         net (fo=7, routed)           0.450    32.116    u_sched/s1[ba][0]_i_10_n_0
+    SLICE_X111Y124       LUT6 (Prop_lut6_I2_O)        0.043    32.159 r  u_sched/close_asap[3]_i_42/O
+                         net (fo=2, routed)           0.520    32.679    u_sched/close_asap[3]_i_42_n_0
+    SLICE_X111Y122       LUT6 (Prop_lut6_I4_O)        0.043    32.722 r  u_sched/close_asap[3]_i_51/O
+                         net (fo=2, routed)           0.104    32.826    u_sched/close_asap[3]_i_51_n_0
+    SLICE_X111Y122       LUT5 (Prop_lut5_I4_O)        0.043    32.869 r  u_sched/row_q[0][12]_i_9/O
+                         net (fo=4, routed)           0.611    33.479    u_sched/close_asap[3]_i_51_0
+    SLICE_X95Y116        LUT6 (Prop_lut6_I5_O)        0.043    33.522 f  u_sched/wq[0][slot][1]_i_8/O
+                         net (fo=6, routed)           0.195    33.718    u_sched/sel
+    SLICE_X93Y115        LUT2 (Prop_lut2_I0_O)        0.043    33.761 f  u_sched/s1[cmd][2]_i_4/O
+                         net (fo=2, routed)           0.198    33.959    u_backend/u_init/s_valid
+    SLICE_X89Y115        LUT5 (Prop_lut5_I4_O)        0.043    34.002 r  u_backend/u_init/s1[cmd][2]_i_2/O
+                         net (fo=7, routed)           0.206    34.208    u_backend/u_timing/s1_reg[cmd][0]_0
+    SLICE_X89Y114        LUT6 (Prop_lut6_I0_O)        0.043    34.251 r  u_backend/u_timing/row_q[0][12]_i_7/O
+                         net (fo=47, routed)          0.406    34.657    u_sched/row_q_reg[3][2]_0
+    SLICE_X83Y109        LUT6 (Prop_lut6_I0_O)        0.043    34.700 f  u_sched/wq[0][slot][1]_i_4/O
+                         net (fo=32, routed)          0.340    35.040    u_sched/p_995_in
+    SLICE_X78Y110        LUT2 (Prop_lut2_I0_O)        0.043    35.083 f  u_sched/wq[15][slot][1]_i_2/O
+                         net (fo=190, routed)         0.553    35.636    u_sched/iss_wr
+    SLICE_X72Y107        LUT6 (Prop_lut6_I5_O)        0.043    35.679 f  u_sched/rq[15][dep][4]_i_43/O
+                         net (fo=2, routed)           0.113    35.792    u_front/rq[15][dep][4]_i_31_1
+    SLICE_X72Y107        LUT3 (Prop_lut3_I2_O)        0.043    35.835 r  u_front/wq[15][dep][4]_i_14/O
+                         net (fo=3, routed)           0.641    36.475    u_front/wq[15][dep][4]_i_14_n_0
+    SLICE_X72Y96         LUT6 (Prop_lut6_I2_O)        0.043    36.518 r  u_front/wq[15][dep][4]_i_5/O
+                         net (fo=7, routed)           0.566    37.085    u_front/wq[15][dep][4]_i_5_n_0
+    SLICE_X72Y96         LUT6 (Prop_lut6_I1_O)        0.043    37.128 r  u_front/wq[15][dep][4]_i_25_comp/O
+                         net (fo=2, routed)           0.329    37.457    u_front/wq[15][dep][4]_i_25_n_0
+    SLICE_X72Y98         LUT6 (Prop_lut6_I4_O)        0.043    37.500 f  u_front/wq[15][dep][4]_i_9/O
+                         net (fo=3, routed)           0.244    37.744    u_front/wq[15][dep][4]_i_9_n_0
+    SLICE_X73Y97         LUT6 (Prop_lut6_I4_O)        0.043    37.787 r  u_front/wq[15][dep][4]_i_2/O
+                         net (fo=16, routed)          0.473    38.260    u_sched/wq_reg[5][dep][4]_0
+    SLICE_X72Y97         LUT3 (Prop_lut3_I0_O)        0.050    38.310 r  u_sched/wq[15][dep][4]_i_1/O
+                         net (fo=1, routed)           0.000    38.310    u_sched/wq[15][dep][4]_i_1_n_0
+    SLICE_X72Y97         FDCE                                         r  u_sched/wq_reg[15][dep][4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        8.000     8.000 r  <hidden>
+                                                      0.000     8.000 r  clk
+                         net (fo=6909, unset)         0.510     8.510    u_sched/clk
+    SLICE_X72Y97         FDCE                                         r  u_sched/wq_reg[15][dep][4]/C
+                         clock pessimism              0.000     8.510    <hidden>
+                         clock uncertainty           -0.035     8.475    <hidden>
+    SLICE_X72Y97         FDCE (Setup_fdce_C_D)        0.058     8.533    u_sched/wq_reg[15][dep][4]
+  -------------------------------------------------------------------
+                         required time                          8.533    <hidden>
+                         arrival time                         -38.310    <hidden>
+  -------------------------------------------------------------------
+                         slack                                -29.777    <hidden>
+
+Slack (VIOLATED) :        -29.776ns  (required time - arrival time)
+  Source:                 u_backend/u_timing/row_q_reg[3][0]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.000ns period=8.000ns})
+  Destination:            u_sched/rq_reg[4][dep][4]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.000ns period=8.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            8.000ns  (clk rise@8.000ns - clk rise@0.000ns)
+  Data Path Delay:        37.747ns  (logic 4.106ns (10.878%)  route 33.641ns (89.122%))
+  Logic Levels:           81  (CARRY4=2 LUT2=2 LUT4=2 LUT5=5 LUT6=70)
+  Clock Path Skew:        -0.027ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.510ns = ( 8.510 - 8.000 ) 
+    Source Clock Delay      (SCD):    0.537ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=6909, unset)         0.537     0.537    u_backend/u_timing/clk
+    SLICE_X93Y112        FDCE                                         r  u_backend/u_timing/row_q_reg[3][0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X93Y112        FDCE (Prop_fdce_C_Q)         0.223     0.760 f  u_backend/u_timing/row_q_reg[3][0]/Q
+                         net (fo=32, routed)          0.567     1.327    u_backend/u_timing/bank_row[3][0]
+    SLICE_X94Y110        LUT6 (Prop_lut6_I2_O)        0.043     1.370 r  u_backend/u_timing/wq[0][slot][1]_i_181/O
+                         net (fo=1, routed)           0.528     1.899    u_backend/u_timing/wq[0][slot][1]_i_181_n_0
+    SLICE_X93Y111        LUT6 (Prop_lut6_I5_O)        0.043     1.942 r  u_backend/u_timing/wq[0][slot][1]_i_140/O
+                         net (fo=1, routed)           0.000     1.942    u_backend/u_timing/wq[0][slot][1]_i_140_n_0
+    SLICE_X93Y111        CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.259     2.201 r  u_backend/u_timing/wq_reg[0][slot][1]_i_98/CO[3]
+                         net (fo=1, routed)           0.000     2.201    u_backend/u_timing/wq_reg[0][slot][1]_i_98_n_0
+    SLICE_X93Y112        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.139     2.340 f  u_backend/u_timing/wq_reg[0][slot][1]_i_61/CO[0]
+                         net (fo=8, routed)           0.556     2.896    u_sched/wq[1][slot][1]_i_133_1[0]
+    SLICE_X95Y109        LUT5 (Prop_lut5_I2_O)        0.131     3.027 r  u_sched/wq[1][slot][1]_i_211/O
+                         net (fo=2, routed)           0.196     3.223    u_sched/wq[1][slot][1]_i_211_n_0
+    SLICE_X99Y109        LUT6 (Prop_lut6_I5_O)        0.043     3.266 f  u_sched/wq[0][slot][1]_i_700/O
+                         net (fo=3, routed)           0.486     3.752    u_sched/wq[0][slot][1]_i_700_n_0
+    SLICE_X98Y109        LUT6 (Prop_lut6_I4_O)        0.043     3.795 f  u_sched/wq[0][slot][1]_i_695/O
+                         net (fo=1, routed)           0.244     4.039    u_sched/wq[0][slot][1]_i_695_n_0
+    SLICE_X98Y109        LUT6 (Prop_lut6_I1_O)        0.043     4.082 r  u_sched/wq[0][slot][1]_i_684/O
+                         net (fo=6, routed)           0.448     4.530    u_sched/wq[0][slot][1]_i_684_n_0
+    SLICE_X100Y113       LUT5 (Prop_lut5_I0_O)        0.043     4.573 r  u_sched/wq[0][slot][1]_i_672/O
+                         net (fo=2, routed)           0.455     5.028    u_sched/wq[0][slot][1]_i_672_n_0
+    SLICE_X100Y115       LUT6 (Prop_lut6_I5_O)        0.043     5.071 r  u_sched/wq[0][slot][1]_i_673/O
+                         net (fo=7, routed)           0.498     5.568    u_sched/wq[0][slot][1]_i_673_n_0
+    SLICE_X100Y114       LUT6 (Prop_lut6_I0_O)        0.043     5.611 r  u_sched/close_asap[3]_i_295/O
+                         net (fo=7, routed)           0.348     5.959    u_sched/close_asap[3]_i_295_n_0
+    SLICE_X102Y115       LUT5 (Prop_lut5_I4_O)        0.043     6.002 r  u_sched/wq[0][slot][1]_i_668/O
+                         net (fo=3, routed)           0.362     6.363    u_sched/wq[0][slot][1]_i_668_n_0
+    SLICE_X102Y116       LUT6 (Prop_lut6_I0_O)        0.043     6.406 r  u_sched/wq[0][slot][1]_i_662/O
+                         net (fo=3, routed)           0.362     6.768    u_sched/wq[0][slot][1]_i_662_n_0
+    SLICE_X103Y117       LUT6 (Prop_lut6_I0_O)        0.043     6.811 r  u_sched/wq[0][slot][1]_i_666/O
+                         net (fo=5, routed)           0.513     7.324    u_sched/wq[0][slot][1]_i_666_n_0
+    SLICE_X105Y117       LUT6 (Prop_lut6_I2_O)        0.043     7.367 f  u_sched/wq[0][slot][1]_i_648/O
+                         net (fo=5, routed)           0.459     7.826    u_sched/wq[0][slot][1]_i_648_n_0
+    SLICE_X107Y117       LUT6 (Prop_lut6_I4_O)        0.043     7.869 r  u_sched/wq[0][slot][1]_i_640/O
+                         net (fo=1, routed)           0.375     8.245    u_sched/wq[0][slot][1]_i_640_n_0
+    SLICE_X108Y117       LUT6 (Prop_lut6_I0_O)        0.043     8.288 r  u_sched/wq[0][slot][1]_i_625/O
+                         net (fo=14, routed)          0.489     8.777    u_sched/wq[0][slot][1]_i_625_n_0
+    SLICE_X109Y117       LUT6 (Prop_lut6_I1_O)        0.043     8.820 r  u_sched/wq[0][slot][1]_i_621/O
+                         net (fo=2, routed)           0.368     9.188    u_sched/wq[0][slot][1]_i_621_n_0
+    SLICE_X108Y117       LUT6 (Prop_lut6_I0_O)        0.043     9.231 r  u_sched/wq[0][slot][1]_i_599/O
+                         net (fo=12, routed)          0.594     9.825    u_sched/wq[0][slot][1]_i_599_n_0
+    SLICE_X110Y120       LUT6 (Prop_lut6_I3_O)        0.043     9.868 r  u_sched/wq[0][slot][1]_i_571/O
+                         net (fo=2, routed)           0.350    10.219    u_sched/wq[0][slot][1]_i_571_n_0
+    SLICE_X109Y121       LUT6 (Prop_lut6_I5_O)        0.043    10.262 r  u_sched/wq[0][slot][1]_i_569/O
+                         net (fo=12, routed)          0.483    10.745    u_sched/wq[0][slot][1]_i_569_n_0
+    SLICE_X107Y122       LUT6 (Prop_lut6_I2_O)        0.043    10.788 f  u_sched/wq[0][slot][1]_i_564/O
+                         net (fo=2, routed)           0.554    11.343    u_sched/wq[0][slot][1]_i_564_n_0
+    SLICE_X103Y123       LUT6 (Prop_lut6_I0_O)        0.043    11.386 r  u_sched/wq[0][slot][1]_i_541/O
+                         net (fo=12, routed)          0.480    11.866    u_sched/wq[0][slot][1]_i_541_n_0
+    SLICE_X100Y124       LUT6 (Prop_lut6_I1_O)        0.043    11.909 r  u_sched/wq[0][slot][1]_i_539/O
+                         net (fo=2, routed)           0.328    12.237    u_sched/wq[0][slot][1]_i_539_n_0
+    SLICE_X99Y124        LUT6 (Prop_lut6_I4_O)        0.043    12.280 f  u_sched/wq[0][slot][1]_i_519/O
+                         net (fo=12, routed)          0.498    12.778    u_sched/wq[0][slot][1]_i_519_n_0
+    SLICE_X97Y125        LUT6 (Prop_lut6_I1_O)        0.043    12.821 r  u_sched/wq[0][slot][1]_i_502/O
+                         net (fo=2, routed)           0.385    13.206    u_sched/wq[0][slot][1]_i_502_n_0
+    SLICE_X95Y124        LUT6 (Prop_lut6_I0_O)        0.043    13.249 r  u_sched/wq[0][slot][1]_i_497/O
+                         net (fo=12, routed)          0.573    13.822    u_sched/wq[0][slot][1]_i_497_n_0
+    SLICE_X89Y124        LUT6 (Prop_lut6_I2_O)        0.043    13.865 f  u_sched/wq[0][slot][1]_i_494/O
+                         net (fo=2, routed)           0.373    14.238    u_sched/wq[0][slot][1]_i_494_n_0
+    SLICE_X85Y124        LUT6 (Prop_lut6_I4_O)        0.043    14.281 r  u_sched/wq[0][slot][1]_i_476/O
+                         net (fo=12, routed)          0.456    14.736    u_sched/wq[0][slot][1]_i_476_n_0
+    SLICE_X83Y123        LUT6 (Prop_lut6_I1_O)        0.043    14.779 f  u_sched/wq[0][slot][1]_i_472/O
+                         net (fo=2, routed)           0.469    15.249    u_sched/wq[0][slot][1]_i_472_n_0
+    SLICE_X83Y122        LUT6 (Prop_lut6_I0_O)        0.043    15.292 r  u_sched/wq[0][slot][1]_i_458/O
+                         net (fo=12, routed)          0.424    15.716    u_sched/wq[0][slot][1]_i_458_n_0
+    SLICE_X79Y122        LUT6 (Prop_lut6_I1_O)        0.043    15.759 f  u_sched/wq[0][slot][1]_i_444/O
+                         net (fo=2, routed)           0.444    16.203    u_sched/wq[0][slot][1]_i_444_n_0
+    SLICE_X77Y122        LUT6 (Prop_lut6_I4_O)        0.043    16.246 f  u_sched/wq[0][slot][1]_i_439/O
+                         net (fo=12, routed)          0.452    16.698    u_sched/wq[0][slot][1]_i_439_n_0
+    SLICE_X74Y121        LUT6 (Prop_lut6_I2_O)        0.043    16.741 r  u_sched/wq[0][slot][1]_i_423/O
+                         net (fo=2, routed)           0.369    17.110    u_sched/wq[0][slot][1]_i_423_n_0
+    SLICE_X72Y120        LUT6 (Prop_lut6_I5_O)        0.043    17.153 r  u_sched/wq[0][slot][1]_i_421/O
+                         net (fo=17, routed)          0.480    17.633    u_sched/wq[0][slot][1]_i_421_n_0
+    SLICE_X71Y119        LUT6 (Prop_lut6_I2_O)        0.043    17.676 r  u_sched/s1[ba][0]_i_74/O
+                         net (fo=3, routed)           0.319    17.995    u_sched/s1[ba][0]_i_74_n_0
+    SLICE_X73Y119        LUT6 (Prop_lut6_I4_O)        0.043    18.038 f  u_sched/wq[0][slot][1]_i_400/O
+                         net (fo=16, routed)          0.372    18.410    u_sched/wq[0][slot][1]_i_400_n_0
+    SLICE_X71Y119        LUT6 (Prop_lut6_I3_O)        0.043    18.453 r  u_sched/close_asap[3]_i_274/O
+                         net (fo=2, routed)           0.439    18.891    u_sched/close_asap[3]_i_274_n_0
+    SLICE_X66Y119        LUT6 (Prop_lut6_I1_O)        0.043    18.934 f  u_sched/wq[0][slot][1]_i_375/O
+                         net (fo=16, routed)          0.394    19.329    u_sched/wq[0][slot][1]_i_375_n_0
+    SLICE_X63Y119        LUT6 (Prop_lut6_I1_O)        0.043    19.372 r  u_sched/wq[0][slot][1]_i_352/O
+                         net (fo=5, routed)           0.448    19.820    u_sched/wq[0][slot][1]_i_352_n_0
+    SLICE_X64Y118        LUT6 (Prop_lut6_I1_O)        0.043    19.863 r  u_sched/wq[0][slot][1]_i_345/O
+                         net (fo=13, routed)          0.495    20.358    u_sched/wq[0][slot][1]_i_345_n_0
+    SLICE_X60Y120        LUT6 (Prop_lut6_I2_O)        0.043    20.401 f  u_sched/wq[0][slot][1]_i_332/O
+                         net (fo=2, routed)           0.369    20.770    u_sched/wq[0][slot][1]_i_332_n_0
+    SLICE_X63Y121        LUT6 (Prop_lut6_I0_O)        0.043    20.813 r  u_sched/wq[0][slot][1]_i_325/O
+                         net (fo=13, routed)          0.460    21.273    u_sched/wq[0][slot][1]_i_325_n_0
+    SLICE_X64Y121        LUT6 (Prop_lut6_I3_O)        0.043    21.316 f  u_sched/wq[0][slot][1]_i_321/O
+                         net (fo=2, routed)           0.324    21.640    u_sched/wq[0][slot][1]_i_321_n_0
+    SLICE_X64Y122        LUT6 (Prop_lut6_I0_O)        0.043    21.683 r  u_sched/wq[0][slot][1]_i_298/O
+                         net (fo=15, routed)          0.515    22.198    u_sched/wq[0][slot][1]_i_298_n_0
+    SLICE_X64Y124        LUT6 (Prop_lut6_I2_O)        0.043    22.241 r  u_sched/wq[0][slot][1]_i_276/O
+                         net (fo=4, routed)           0.498    22.739    u_sched/wq[0][slot][1]_i_276_n_0
+    SLICE_X66Y124        LUT6 (Prop_lut6_I5_O)        0.043    22.782 r  u_sched/wq[0][slot][1]_i_279/O
+                         net (fo=12, routed)          0.407    23.188    u_sched/wq[0][slot][1]_i_279_n_0
+    SLICE_X67Y124        LUT6 (Prop_lut6_I3_O)        0.043    23.231 r  u_sched/wq[0][slot][1]_i_259/O
+                         net (fo=2, routed)           0.457    23.688    u_sched/wq[0][slot][1]_i_259_n_0
+    SLICE_X68Y125        LUT6 (Prop_lut6_I5_O)        0.043    23.731 r  u_sched/wq[0][slot][1]_i_256/O
+                         net (fo=17, routed)          0.460    24.191    u_sched/wq[0][slot][1]_i_256_n_0
+    SLICE_X68Y126        LUT6 (Prop_lut6_I2_O)        0.043    24.234 f  u_sched/wq[0][slot][1]_i_253/O
+                         net (fo=3, routed)           0.371    24.605    u_sched/wq[0][slot][1]_i_253_n_0
+    SLICE_X71Y126        LUT6 (Prop_lut6_I0_O)        0.043    24.648 r  u_sched/wq[0][slot][1]_i_233/O
+                         net (fo=12, routed)          0.503    25.151    u_sched/wq[0][slot][1]_i_233_n_0
+    SLICE_X72Y127        LUT6 (Prop_lut6_I1_O)        0.043    25.194 f  u_sched/wq[0][slot][1]_i_230/O
+                         net (fo=2, routed)           0.367    25.561    u_sched/wq[0][slot][1]_i_230_n_0
+    SLICE_X75Y126        LUT6 (Prop_lut6_I4_O)        0.043    25.604 r  u_sched/wq[0][slot][1]_i_207/O
+                         net (fo=15, routed)          0.564    26.167    u_sched/wq[0][slot][1]_i_207_n_0
+    SLICE_X79Y127        LUT6 (Prop_lut6_I2_O)        0.043    26.210 r  u_sched/wq[0][slot][1]_i_164/O
+                         net (fo=2, routed)           0.533    26.743    u_sched/wq[0][slot][1]_i_164_n_0
+    SLICE_X81Y128        LUT6 (Prop_lut6_I1_O)        0.043    26.786 r  u_sched/wq[0][slot][1]_i_157/O
+                         net (fo=18, routed)          0.401    27.187    u_sched/wq[0][slot][1]_i_157_n_0
+    SLICE_X85Y128        LUT6 (Prop_lut6_I2_O)        0.043    27.230 f  u_sched/close_asap[3]_i_251/O
+                         net (fo=5, routed)           0.386    27.616    u_sched/close_asap[3]_i_251_n_0
+    SLICE_X90Y128        LUT6 (Prop_lut6_I5_O)        0.043    27.659 r  u_sched/wq[0][slot][1]_i_116/O
+                         net (fo=14, routed)          0.538    28.197    u_sched/wq[0][slot][1]_i_116_n_0
+    SLICE_X95Y127        LUT6 (Prop_lut6_I1_O)        0.043    28.240 f  u_sched/close_asap[3]_i_198/O
+                         net (fo=3, routed)           0.362    28.602    u_sched/close_asap[3]_i_198_n_0
+    SLICE_X93Y128        LUT6 (Prop_lut6_I5_O)        0.043    28.645 r  u_sched/wq[0][slot][1]_i_83/O
+                         net (fo=17, routed)          0.553    29.198    u_sched/wq[0][slot][1]_i_83_n_0
+    SLICE_X97Y127        LUT6 (Prop_lut6_I2_O)        0.043    29.241 r  u_sched/s1[ba][0]_i_28/O
+                         net (fo=3, routed)           0.651    29.892    u_sched/s1[ba][0]_i_28_n_0
+    SLICE_X108Y128       LUT4 (Prop_lut4_I0_O)        0.043    29.935 r  u_sched/close_asap[3]_i_244/O
+                         net (fo=8, routed)           0.431    30.366    u_sched/close_asap[3]_i_244_n_0
+    SLICE_X108Y127       LUT6 (Prop_lut6_I1_O)        0.043    30.409 f  u_sched/wq[0][slot][1]_i_71/O
+                         net (fo=1, routed)           0.438    30.847    u_sched/wq[0][slot][1]_i_71_n_0
+    SLICE_X108Y127       LUT6 (Prop_lut6_I1_O)        0.043    30.890 r  u_sched/wq[0][slot][1]_i_42/O
+                         net (fo=3, routed)           0.339    31.229    u_sched/wq[0][slot][1]_i_42_n_0
+    SLICE_X112Y127       LUT4 (Prop_lut4_I0_O)        0.043    31.272 r  u_sched/s1[ba][0]_i_18/O
+                         net (fo=1, routed)           0.351    31.623    u_sched/s1[ba][0]_i_18_n_0
+    SLICE_X115Y126       LUT6 (Prop_lut6_I2_O)        0.043    31.666 r  u_sched/s1[ba][0]_i_10/O
+                         net (fo=7, routed)           0.450    32.116    u_sched/s1[ba][0]_i_10_n_0
+    SLICE_X111Y124       LUT6 (Prop_lut6_I2_O)        0.043    32.159 r  u_sched/close_asap[3]_i_42/O
+                         net (fo=2, routed)           0.520    32.679    u_sched/close_asap[3]_i_42_n_0
+    SLICE_X111Y122       LUT6 (Prop_lut6_I4_O)        0.043    32.722 r  u_sched/close_asap[3]_i_51/O
+                         net (fo=2, routed)           0.104    32.826    u_sched/close_asap[3]_i_51_n_0
+    SLICE_X111Y122       LUT5 (Prop_lut5_I4_O)        0.043    32.869 r  u_sched/row_q[0][12]_i_9/O
+                         net (fo=4, routed)           0.611    33.479    u_sched/close_asap[3]_i_51_0
+    SLICE_X95Y116        LUT6 (Prop_lut6_I5_O)        0.043    33.522 f  u_sched/wq[0][slot][1]_i_8/O
+                         net (fo=6, routed)           0.195    33.718    u_sched/sel
+    SLICE_X93Y115        LUT2 (Prop_lut2_I0_O)        0.043    33.761 f  u_sched/s1[cmd][2]_i_4/O
+                         net (fo=2, routed)           0.198    33.959    u_backend/u_init/s_valid
+    SLICE_X89Y115        LUT5 (Prop_lut5_I4_O)        0.043    34.002 r  u_backend/u_init/s1[cmd][2]_i_2/O
+                         net (fo=7, routed)           0.206    34.208    u_backend/u_timing/s1_reg[cmd][0]_0
+    SLICE_X89Y114        LUT6 (Prop_lut6_I0_O)        0.043    34.251 r  u_backend/u_timing/row_q[0][12]_i_7/O
+                         net (fo=47, routed)          0.406    34.657    u_sched/row_q_reg[3][2]_0
+    SLICE_X83Y109        LUT6 (Prop_lut6_I0_O)        0.043    34.700 f  u_sched/wq[0][slot][1]_i_4/O
+                         net (fo=32, routed)          0.340    35.040    u_sched/p_995_in
+    SLICE_X78Y110        LUT2 (Prop_lut2_I0_O)        0.043    35.083 f  u_sched/wq[15][slot][1]_i_2/O
+                         net (fo=190, routed)         0.382    35.466    u_sched/iss_wr
+    SLICE_X74Y108        LUT6 (Prop_lut6_I3_O)        0.043    35.509 f  u_sched/rq[15][dep][4]_i_124/O
+                         net (fo=2, routed)           0.333    35.842    u_front/rq[15][dep][4]_i_73_0
+    SLICE_X74Y101        LUT6 (Prop_lut6_I5_O)        0.043    35.885 r  u_front/rq[15][dep][4]_i_63/O
+                         net (fo=1, routed)           0.334    36.219    u_front/rq[15][dep][4]_i_63_n_0
+    SLICE_X73Y102        LUT6 (Prop_lut6_I4_O)        0.043    36.262 r  u_front/rq[15][dep][4]_i_73/O
+                         net (fo=4, routed)           0.583    36.845    u_sched/rq[15][dep][4]_i_10_0
+    SLICE_X75Y101        LUT6 (Prop_lut6_I3_O)        0.043    36.888 r  u_sched/rq[15][dep][4]_i_29/O
+                         net (fo=2, routed)           0.325    37.213    u_sched/rq[15][dep][4]_i_29_n_0
+    SLICE_X77Y100        LUT6 (Prop_lut6_I0_O)        0.043    37.256 r  u_sched/rq[15][dep][4]_i_9/O
+                         net (fo=3, routed)           0.439    37.695    u_sched/rq[15][dep][4]_i_9_n_0
+    SLICE_X75Y100        LUT6 (Prop_lut6_I4_O)        0.043    37.738 r  u_sched/rq[15][dep][4]_i_2/O
+                         net (fo=16, routed)          0.503    38.241    u_sched/rq[15][dep][4]_i_2_n_0
+    SLICE_X79Y98         LUT6 (Prop_lut6_I0_O)        0.043    38.284 r  u_sched/rq[4][dep][4]_i_1/O
+                         net (fo=1, routed)           0.000    38.284    u_sched/rq[4][dep][4]_i_1_n_0
+    SLICE_X79Y98         FDCE                                         r  u_sched/rq_reg[4][dep][4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        8.000     8.000 r  <hidden>
+                                                      0.000     8.000 r  clk
+                         net (fo=6909, unset)         0.510     8.510    u_sched/clk
+    SLICE_X79Y98         FDCE                                         r  u_sched/rq_reg[4][dep][4]/C
+                         clock pessimism              0.000     8.510    <hidden>
+                         clock uncertainty           -0.035     8.475    <hidden>
+    SLICE_X79Y98         FDCE (Setup_fdce_C_D)        0.033     8.508    u_sched/rq_reg[4][dep][4]
+  -------------------------------------------------------------------
+                         required time                          8.508    <hidden>
+                         arrival time                         -38.284    <hidden>
+  -------------------------------------------------------------------
+                         slack                                -29.776    <hidden>
+
+Slack (VIOLATED) :        -29.774ns  (required time - arrival time)
+  Source:                 u_backend/u_timing/row_q_reg[3][0]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.000ns period=8.000ns})
+  Destination:            u_sched/rq_reg[5][dep][4]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.000ns period=8.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            8.000ns  (clk rise@8.000ns - clk rise@0.000ns)
+  Data Path Delay:        37.746ns  (logic 4.106ns (10.878%)  route 33.640ns (89.122%))
+  Logic Levels:           81  (CARRY4=2 LUT2=2 LUT4=2 LUT5=5 LUT6=70)
+  Clock Path Skew:        -0.027ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.510ns = ( 8.510 - 8.000 ) 
+    Source Clock Delay      (SCD):    0.537ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=6909, unset)         0.537     0.537    u_backend/u_timing/clk
+    SLICE_X93Y112        FDCE                                         r  u_backend/u_timing/row_q_reg[3][0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X93Y112        FDCE (Prop_fdce_C_Q)         0.223     0.760 f  u_backend/u_timing/row_q_reg[3][0]/Q
+                         net (fo=32, routed)          0.567     1.327    u_backend/u_timing/bank_row[3][0]
+    SLICE_X94Y110        LUT6 (Prop_lut6_I2_O)        0.043     1.370 r  u_backend/u_timing/wq[0][slot][1]_i_181/O
+                         net (fo=1, routed)           0.528     1.899    u_backend/u_timing/wq[0][slot][1]_i_181_n_0
+    SLICE_X93Y111        LUT6 (Prop_lut6_I5_O)        0.043     1.942 r  u_backend/u_timing/wq[0][slot][1]_i_140/O
+                         net (fo=1, routed)           0.000     1.942    u_backend/u_timing/wq[0][slot][1]_i_140_n_0
+    SLICE_X93Y111        CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.259     2.201 r  u_backend/u_timing/wq_reg[0][slot][1]_i_98/CO[3]
+                         net (fo=1, routed)           0.000     2.201    u_backend/u_timing/wq_reg[0][slot][1]_i_98_n_0
+    SLICE_X93Y112        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.139     2.340 f  u_backend/u_timing/wq_reg[0][slot][1]_i_61/CO[0]
+                         net (fo=8, routed)           0.556     2.896    u_sched/wq[1][slot][1]_i_133_1[0]
+    SLICE_X95Y109        LUT5 (Prop_lut5_I2_O)        0.131     3.027 r  u_sched/wq[1][slot][1]_i_211/O
+                         net (fo=2, routed)           0.196     3.223    u_sched/wq[1][slot][1]_i_211_n_0
+    SLICE_X99Y109        LUT6 (Prop_lut6_I5_O)        0.043     3.266 f  u_sched/wq[0][slot][1]_i_700/O
+                         net (fo=3, routed)           0.486     3.752    u_sched/wq[0][slot][1]_i_700_n_0
+    SLICE_X98Y109        LUT6 (Prop_lut6_I4_O)        0.043     3.795 f  u_sched/wq[0][slot][1]_i_695/O
+                         net (fo=1, routed)           0.244     4.039    u_sched/wq[0][slot][1]_i_695_n_0
+    SLICE_X98Y109        LUT6 (Prop_lut6_I1_O)        0.043     4.082 r  u_sched/wq[0][slot][1]_i_684/O
+                         net (fo=6, routed)           0.448     4.530    u_sched/wq[0][slot][1]_i_684_n_0
+    SLICE_X100Y113       LUT5 (Prop_lut5_I0_O)        0.043     4.573 r  u_sched/wq[0][slot][1]_i_672/O
+                         net (fo=2, routed)           0.455     5.028    u_sched/wq[0][slot][1]_i_672_n_0
+    SLICE_X100Y115       LUT6 (Prop_lut6_I5_O)        0.043     5.071 r  u_sched/wq[0][slot][1]_i_673/O
+                         net (fo=7, routed)           0.498     5.568    u_sched/wq[0][slot][1]_i_673_n_0
+    SLICE_X100Y114       LUT6 (Prop_lut6_I0_O)        0.043     5.611 r  u_sched/close_asap[3]_i_295/O
+                         net (fo=7, routed)           0.348     5.959    u_sched/close_asap[3]_i_295_n_0
+    SLICE_X102Y115       LUT5 (Prop_lut5_I4_O)        0.043     6.002 r  u_sched/wq[0][slot][1]_i_668/O
+                         net (fo=3, routed)           0.362     6.363    u_sched/wq[0][slot][1]_i_668_n_0
+    SLICE_X102Y116       LUT6 (Prop_lut6_I0_O)        0.043     6.406 r  u_sched/wq[0][slot][1]_i_662/O
+                         net (fo=3, routed)           0.362     6.768    u_sched/wq[0][slot][1]_i_662_n_0
+    SLICE_X103Y117       LUT6 (Prop_lut6_I0_O)        0.043     6.811 r  u_sched/wq[0][slot][1]_i_666/O
+                         net (fo=5, routed)           0.513     7.324    u_sched/wq[0][slot][1]_i_666_n_0
+    SLICE_X105Y117       LUT6 (Prop_lut6_I2_O)        0.043     7.367 f  u_sched/wq[0][slot][1]_i_648/O
+                         net (fo=5, routed)           0.459     7.826    u_sched/wq[0][slot][1]_i_648_n_0
+    SLICE_X107Y117       LUT6 (Prop_lut6_I4_O)        0.043     7.869 r  u_sched/wq[0][slot][1]_i_640/O
+                         net (fo=1, routed)           0.375     8.245    u_sched/wq[0][slot][1]_i_640_n_0
+    SLICE_X108Y117       LUT6 (Prop_lut6_I0_O)        0.043     8.288 r  u_sched/wq[0][slot][1]_i_625/O
+                         net (fo=14, routed)          0.489     8.777    u_sched/wq[0][slot][1]_i_625_n_0
+    SLICE_X109Y117       LUT6 (Prop_lut6_I1_O)        0.043     8.820 r  u_sched/wq[0][slot][1]_i_621/O
+                         net (fo=2, routed)           0.368     9.188    u_sched/wq[0][slot][1]_i_621_n_0
+    SLICE_X108Y117       LUT6 (Prop_lut6_I0_O)        0.043     9.231 r  u_sched/wq[0][slot][1]_i_599/O
+                         net (fo=12, routed)          0.594     9.825    u_sched/wq[0][slot][1]_i_599_n_0
+    SLICE_X110Y120       LUT6 (Prop_lut6_I3_O)        0.043     9.868 r  u_sched/wq[0][slot][1]_i_571/O
+                         net (fo=2, routed)           0.350    10.219    u_sched/wq[0][slot][1]_i_571_n_0
+    SLICE_X109Y121       LUT6 (Prop_lut6_I5_O)        0.043    10.262 r  u_sched/wq[0][slot][1]_i_569/O
+                         net (fo=12, routed)          0.483    10.745    u_sched/wq[0][slot][1]_i_569_n_0
+    SLICE_X107Y122       LUT6 (Prop_lut6_I2_O)        0.043    10.788 f  u_sched/wq[0][slot][1]_i_564/O
+                         net (fo=2, routed)           0.554    11.343    u_sched/wq[0][slot][1]_i_564_n_0
+    SLICE_X103Y123       LUT6 (Prop_lut6_I0_O)        0.043    11.386 r  u_sched/wq[0][slot][1]_i_541/O
+                         net (fo=12, routed)          0.480    11.866    u_sched/wq[0][slot][1]_i_541_n_0
+    SLICE_X100Y124       LUT6 (Prop_lut6_I1_O)        0.043    11.909 r  u_sched/wq[0][slot][1]_i_539/O
+                         net (fo=2, routed)           0.328    12.237    u_sched/wq[0][slot][1]_i_539_n_0
+    SLICE_X99Y124        LUT6 (Prop_lut6_I4_O)        0.043    12.280 f  u_sched/wq[0][slot][1]_i_519/O
+                         net (fo=12, routed)          0.498    12.778    u_sched/wq[0][slot][1]_i_519_n_0
+    SLICE_X97Y125        LUT6 (Prop_lut6_I1_O)        0.043    12.821 r  u_sched/wq[0][slot][1]_i_502/O
+                         net (fo=2, routed)           0.385    13.206    u_sched/wq[0][slot][1]_i_502_n_0
+    SLICE_X95Y124        LUT6 (Prop_lut6_I0_O)        0.043    13.249 r  u_sched/wq[0][slot][1]_i_497/O
+                         net (fo=12, routed)          0.573    13.822    u_sched/wq[0][slot][1]_i_497_n_0
+    SLICE_X89Y124        LUT6 (Prop_lut6_I2_O)        0.043    13.865 f  u_sched/wq[0][slot][1]_i_494/O
+                         net (fo=2, routed)           0.373    14.238    u_sched/wq[0][slot][1]_i_494_n_0
+    SLICE_X85Y124        LUT6 (Prop_lut6_I4_O)        0.043    14.281 r  u_sched/wq[0][slot][1]_i_476/O
+                         net (fo=12, routed)          0.456    14.736    u_sched/wq[0][slot][1]_i_476_n_0
+    SLICE_X83Y123        LUT6 (Prop_lut6_I1_O)        0.043    14.779 f  u_sched/wq[0][slot][1]_i_472/O
+                         net (fo=2, routed)           0.469    15.249    u_sched/wq[0][slot][1]_i_472_n_0
+    SLICE_X83Y122        LUT6 (Prop_lut6_I0_O)        0.043    15.292 r  u_sched/wq[0][slot][1]_i_458/O
+                         net (fo=12, routed)          0.424    15.716    u_sched/wq[0][slot][1]_i_458_n_0
+    SLICE_X79Y122        LUT6 (Prop_lut6_I1_O)        0.043    15.759 f  u_sched/wq[0][slot][1]_i_444/O
+                         net (fo=2, routed)           0.444    16.203    u_sched/wq[0][slot][1]_i_444_n_0
+    SLICE_X77Y122        LUT6 (Prop_lut6_I4_O)        0.043    16.246 f  u_sched/wq[0][slot][1]_i_439/O
+                         net (fo=12, routed)          0.452    16.698    u_sched/wq[0][slot][1]_i_439_n_0
+    SLICE_X74Y121        LUT6 (Prop_lut6_I2_O)        0.043    16.741 r  u_sched/wq[0][slot][1]_i_423/O
+                         net (fo=2, routed)           0.369    17.110    u_sched/wq[0][slot][1]_i_423_n_0
+    SLICE_X72Y120        LUT6 (Prop_lut6_I5_O)        0.043    17.153 r  u_sched/wq[0][slot][1]_i_421/O
+                         net (fo=17, routed)          0.480    17.633    u_sched/wq[0][slot][1]_i_421_n_0
+    SLICE_X71Y119        LUT6 (Prop_lut6_I2_O)        0.043    17.676 r  u_sched/s1[ba][0]_i_74/O
+                         net (fo=3, routed)           0.319    17.995    u_sched/s1[ba][0]_i_74_n_0
+    SLICE_X73Y119        LUT6 (Prop_lut6_I4_O)        0.043    18.038 f  u_sched/wq[0][slot][1]_i_400/O
+                         net (fo=16, routed)          0.372    18.410    u_sched/wq[0][slot][1]_i_400_n_0
+    SLICE_X71Y119        LUT6 (Prop_lut6_I3_O)        0.043    18.453 r  u_sched/close_asap[3]_i_274/O
+                         net (fo=2, routed)           0.439    18.891    u_sched/close_asap[3]_i_274_n_0
+    SLICE_X66Y119        LUT6 (Prop_lut6_I1_O)        0.043    18.934 f  u_sched/wq[0][slot][1]_i_375/O
+                         net (fo=16, routed)          0.394    19.329    u_sched/wq[0][slot][1]_i_375_n_0
+    SLICE_X63Y119        LUT6 (Prop_lut6_I1_O)        0.043    19.372 r  u_sched/wq[0][slot][1]_i_352/O
+                         net (fo=5, routed)           0.448    19.820    u_sched/wq[0][slot][1]_i_352_n_0
+    SLICE_X64Y118        LUT6 (Prop_lut6_I1_O)        0.043    19.863 r  u_sched/wq[0][slot][1]_i_345/O
+                         net (fo=13, routed)          0.495    20.358    u_sched/wq[0][slot][1]_i_345_n_0
+    SLICE_X60Y120        LUT6 (Prop_lut6_I2_O)        0.043    20.401 f  u_sched/wq[0][slot][1]_i_332/O
+                         net (fo=2, routed)           0.369    20.770    u_sched/wq[0][slot][1]_i_332_n_0
+    SLICE_X63Y121        LUT6 (Prop_lut6_I0_O)        0.043    20.813 r  u_sched/wq[0][slot][1]_i_325/O
+                         net (fo=13, routed)          0.460    21.273    u_sched/wq[0][slot][1]_i_325_n_0
+    SLICE_X64Y121        LUT6 (Prop_lut6_I3_O)        0.043    21.316 f  u_sched/wq[0][slot][1]_i_321/O
+                         net (fo=2, routed)           0.324    21.640    u_sched/wq[0][slot][1]_i_321_n_0
+    SLICE_X64Y122        LUT6 (Prop_lut6_I0_O)        0.043    21.683 r  u_sched/wq[0][slot][1]_i_298/O
+                         net (fo=15, routed)          0.515    22.198    u_sched/wq[0][slot][1]_i_298_n_0
+    SLICE_X64Y124        LUT6 (Prop_lut6_I2_O)        0.043    22.241 r  u_sched/wq[0][slot][1]_i_276/O
+                         net (fo=4, routed)           0.498    22.739    u_sched/wq[0][slot][1]_i_276_n_0
+    SLICE_X66Y124        LUT6 (Prop_lut6_I5_O)        0.043    22.782 r  u_sched/wq[0][slot][1]_i_279/O
+                         net (fo=12, routed)          0.407    23.188    u_sched/wq[0][slot][1]_i_279_n_0
+    SLICE_X67Y124        LUT6 (Prop_lut6_I3_O)        0.043    23.231 r  u_sched/wq[0][slot][1]_i_259/O
+                         net (fo=2, routed)           0.457    23.688    u_sched/wq[0][slot][1]_i_259_n_0
+    SLICE_X68Y125        LUT6 (Prop_lut6_I5_O)        0.043    23.731 r  u_sched/wq[0][slot][1]_i_256/O
+                         net (fo=17, routed)          0.460    24.191    u_sched/wq[0][slot][1]_i_256_n_0
+    SLICE_X68Y126        LUT6 (Prop_lut6_I2_O)        0.043    24.234 f  u_sched/wq[0][slot][1]_i_253/O
+                         net (fo=3, routed)           0.371    24.605    u_sched/wq[0][slot][1]_i_253_n_0
+    SLICE_X71Y126        LUT6 (Prop_lut6_I0_O)        0.043    24.648 r  u_sched/wq[0][slot][1]_i_233/O
+                         net (fo=12, routed)          0.503    25.151    u_sched/wq[0][slot][1]_i_233_n_0
+    SLICE_X72Y127        LUT6 (Prop_lut6_I1_O)        0.043    25.194 f  u_sched/wq[0][slot][1]_i_230/O
+                         net (fo=2, routed)           0.367    25.561    u_sched/wq[0][slot][1]_i_230_n_0
+    SLICE_X75Y126        LUT6 (Prop_lut6_I4_O)        0.043    25.604 r  u_sched/wq[0][slot][1]_i_207/O
+                         net (fo=15, routed)          0.564    26.167    u_sched/wq[0][slot][1]_i_207_n_0
+    SLICE_X79Y127        LUT6 (Prop_lut6_I2_O)        0.043    26.210 r  u_sched/wq[0][slot][1]_i_164/O
+                         net (fo=2, routed)           0.533    26.743    u_sched/wq[0][slot][1]_i_164_n_0
+    SLICE_X81Y128        LUT6 (Prop_lut6_I1_O)        0.043    26.786 r  u_sched/wq[0][slot][1]_i_157/O
+                         net (fo=18, routed)          0.401    27.187    u_sched/wq[0][slot][1]_i_157_n_0
+    SLICE_X85Y128        LUT6 (Prop_lut6_I2_O)        0.043    27.230 f  u_sched/close_asap[3]_i_251/O
+                         net (fo=5, routed)           0.386    27.616    u_sched/close_asap[3]_i_251_n_0
+    SLICE_X90Y128        LUT6 (Prop_lut6_I5_O)        0.043    27.659 r  u_sched/wq[0][slot][1]_i_116/O
+                         net (fo=14, routed)          0.538    28.197    u_sched/wq[0][slot][1]_i_116_n_0
+    SLICE_X95Y127        LUT6 (Prop_lut6_I1_O)        0.043    28.240 f  u_sched/close_asap[3]_i_198/O
+                         net (fo=3, routed)           0.362    28.602    u_sched/close_asap[3]_i_198_n_0
+    SLICE_X93Y128        LUT6 (Prop_lut6_I5_O)        0.043    28.645 r  u_sched/wq[0][slot][1]_i_83/O
+                         net (fo=17, routed)          0.553    29.198    u_sched/wq[0][slot][1]_i_83_n_0
+    SLICE_X97Y127        LUT6 (Prop_lut6_I2_O)        0.043    29.241 r  u_sched/s1[ba][0]_i_28/O
+                         net (fo=3, routed)           0.651    29.892    u_sched/s1[ba][0]_i_28_n_0
+    SLICE_X108Y128       LUT4 (Prop_lut4_I0_O)        0.043    29.935 r  u_sched/close_asap[3]_i_244/O
+                         net (fo=8, routed)           0.431    30.366    u_sched/close_asap[3]_i_244_n_0
+    SLICE_X108Y127       LUT6 (Prop_lut6_I1_O)        0.043    30.409 f  u_sched/wq[0][slot][1]_i_71/O
+                         net (fo=1, routed)           0.438    30.847    u_sched/wq[0][slot][1]_i_71_n_0
+    SLICE_X108Y127       LUT6 (Prop_lut6_I1_O)        0.043    30.890 r  u_sched/wq[0][slot][1]_i_42/O
+                         net (fo=3, routed)           0.339    31.229    u_sched/wq[0][slot][1]_i_42_n_0
+    SLICE_X112Y127       LUT4 (Prop_lut4_I0_O)        0.043    31.272 r  u_sched/s1[ba][0]_i_18/O
+                         net (fo=1, routed)           0.351    31.623    u_sched/s1[ba][0]_i_18_n_0
+    SLICE_X115Y126       LUT6 (Prop_lut6_I2_O)        0.043    31.666 r  u_sched/s1[ba][0]_i_10/O
+                         net (fo=7, routed)           0.450    32.116    u_sched/s1[ba][0]_i_10_n_0
+    SLICE_X111Y124       LUT6 (Prop_lut6_I2_O)        0.043    32.159 r  u_sched/close_asap[3]_i_42/O
+                         net (fo=2, routed)           0.520    32.679    u_sched/close_asap[3]_i_42_n_0
+    SLICE_X111Y122       LUT6 (Prop_lut6_I4_O)        0.043    32.722 r  u_sched/close_asap[3]_i_51/O
+                         net (fo=2, routed)           0.104    32.826    u_sched/close_asap[3]_i_51_n_0
+    SLICE_X111Y122       LUT5 (Prop_lut5_I4_O)        0.043    32.869 r  u_sched/row_q[0][12]_i_9/O
+                         net (fo=4, routed)           0.611    33.479    u_sched/close_asap[3]_i_51_0
+    SLICE_X95Y116        LUT6 (Prop_lut6_I5_O)        0.043    33.522 f  u_sched/wq[0][slot][1]_i_8/O
+                         net (fo=6, routed)           0.195    33.718    u_sched/sel
+    SLICE_X93Y115        LUT2 (Prop_lut2_I0_O)        0.043    33.761 f  u_sched/s1[cmd][2]_i_4/O
+                         net (fo=2, routed)           0.198    33.959    u_backend/u_init/s_valid
+    SLICE_X89Y115        LUT5 (Prop_lut5_I4_O)        0.043    34.002 r  u_backend/u_init/s1[cmd][2]_i_2/O
+                         net (fo=7, routed)           0.206    34.208    u_backend/u_timing/s1_reg[cmd][0]_0
+    SLICE_X89Y114        LUT6 (Prop_lut6_I0_O)        0.043    34.251 r  u_backend/u_timing/row_q[0][12]_i_7/O
+                         net (fo=47, routed)          0.406    34.657    u_sched/row_q_reg[3][2]_0
+    SLICE_X83Y109        LUT6 (Prop_lut6_I0_O)        0.043    34.700 f  u_sched/wq[0][slot][1]_i_4/O
+                         net (fo=32, routed)          0.340    35.040    u_sched/p_995_in
+    SLICE_X78Y110        LUT2 (Prop_lut2_I0_O)        0.043    35.083 f  u_sched/wq[15][slot][1]_i_2/O
+                         net (fo=190, routed)         0.382    35.466    u_sched/iss_wr
+    SLICE_X74Y108        LUT6 (Prop_lut6_I3_O)        0.043    35.509 f  u_sched/rq[15][dep][4]_i_124/O
+                         net (fo=2, routed)           0.333    35.842    u_front/rq[15][dep][4]_i_73_0
+    SLICE_X74Y101        LUT6 (Prop_lut6_I5_O)        0.043    35.885 r  u_front/rq[15][dep][4]_i_63/O
+                         net (fo=1, routed)           0.334    36.219    u_front/rq[15][dep][4]_i_63_n_0
+    SLICE_X73Y102        LUT6 (Prop_lut6_I4_O)        0.043    36.262 r  u_front/rq[15][dep][4]_i_73/O
+                         net (fo=4, routed)           0.583    36.845    u_sched/rq[15][dep][4]_i_10_0
+    SLICE_X75Y101        LUT6 (Prop_lut6_I3_O)        0.043    36.888 r  u_sched/rq[15][dep][4]_i_29/O
+                         net (fo=2, routed)           0.325    37.213    u_sched/rq[15][dep][4]_i_29_n_0
+    SLICE_X77Y100        LUT6 (Prop_lut6_I0_O)        0.043    37.256 r  u_sched/rq[15][dep][4]_i_9/O
+                         net (fo=3, routed)           0.439    37.695    u_sched/rq[15][dep][4]_i_9_n_0
+    SLICE_X75Y100        LUT6 (Prop_lut6_I4_O)        0.043    37.738 r  u_sched/rq[15][dep][4]_i_2/O
+                         net (fo=16, routed)          0.502    38.240    u_sched/rq[15][dep][4]_i_2_n_0
+    SLICE_X79Y98         LUT6 (Prop_lut6_I0_O)        0.043    38.283 r  u_sched/rq[5][dep][4]_i_1/O
+                         net (fo=1, routed)           0.000    38.283    u_sched/rq[5][dep][4]_i_1_n_0
+    SLICE_X79Y98         FDCE                                         r  u_sched/rq_reg[5][dep][4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        8.000     8.000 r  <hidden>
+                                                      0.000     8.000 r  clk
+                         net (fo=6909, unset)         0.510     8.510    u_sched/clk
+    SLICE_X79Y98         FDCE                                         r  u_sched/rq_reg[5][dep][4]/C
+                         clock pessimism              0.000     8.510    <hidden>
+                         clock uncertainty           -0.035     8.475    <hidden>
+    SLICE_X79Y98         FDCE (Setup_fdce_C_D)        0.034     8.509    u_sched/rq_reg[5][dep][4]
+  -------------------------------------------------------------------
+                         required time                          8.509    <hidden>
+                         arrival time                         -38.283    <hidden>
+  -------------------------------------------------------------------
+                         slack                                -29.774    <hidden>
+
+Slack (VIOLATED) :        -29.759ns  (required time - arrival time)
+  Source:                 u_backend/u_timing/row_q_reg[3][0]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.000ns period=8.000ns})
+  Destination:            u_sched/wq_reg[13][dep][2]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.000ns period=8.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            8.000ns  (clk rise@8.000ns - clk rise@0.000ns)
+  Data Path Delay:        37.731ns  (logic 4.106ns (10.882%)  route 33.625ns (89.118%))
+  Logic Levels:           81  (CARRY4=2 LUT2=2 LUT3=1 LUT4=2 LUT5=6 LUT6=68)
+  Clock Path Skew:        -0.027ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.510ns = ( 8.510 - 8.000 ) 
+    Source Clock Delay      (SCD):    0.537ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=6909, unset)         0.537     0.537    u_backend/u_timing/clk
+    SLICE_X93Y112        FDCE                                         r  u_backend/u_timing/row_q_reg[3][0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X93Y112        FDCE (Prop_fdce_C_Q)         0.223     0.760 f  u_backend/u_timing/row_q_reg[3][0]/Q
+                         net (fo=32, routed)          0.567     1.327    u_backend/u_timing/bank_row[3][0]
+    SLICE_X94Y110        LUT6 (Prop_lut6_I2_O)        0.043     1.370 r  u_backend/u_timing/wq[0][slot][1]_i_181/O
+                         net (fo=1, routed)           0.528     1.899    u_backend/u_timing/wq[0][slot][1]_i_181_n_0
+    SLICE_X93Y111        LUT6 (Prop_lut6_I5_O)        0.043     1.942 r  u_backend/u_timing/wq[0][slot][1]_i_140/O
+                         net (fo=1, routed)           0.000     1.942    u_backend/u_timing/wq[0][slot][1]_i_140_n_0
+    SLICE_X93Y111        CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.259     2.201 r  u_backend/u_timing/wq_reg[0][slot][1]_i_98/CO[3]
+                         net (fo=1, routed)           0.000     2.201    u_backend/u_timing/wq_reg[0][slot][1]_i_98_n_0
+    SLICE_X93Y112        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.139     2.340 f  u_backend/u_timing/wq_reg[0][slot][1]_i_61/CO[0]
+                         net (fo=8, routed)           0.556     2.896    u_sched/wq[1][slot][1]_i_133_1[0]
+    SLICE_X95Y109        LUT5 (Prop_lut5_I2_O)        0.131     3.027 r  u_sched/wq[1][slot][1]_i_211/O
+                         net (fo=2, routed)           0.196     3.223    u_sched/wq[1][slot][1]_i_211_n_0
+    SLICE_X99Y109        LUT6 (Prop_lut6_I5_O)        0.043     3.266 f  u_sched/wq[0][slot][1]_i_700/O
+                         net (fo=3, routed)           0.486     3.752    u_sched/wq[0][slot][1]_i_700_n_0
+    SLICE_X98Y109        LUT6 (Prop_lut6_I4_O)        0.043     3.795 f  u_sched/wq[0][slot][1]_i_695/O
+                         net (fo=1, routed)           0.244     4.039    u_sched/wq[0][slot][1]_i_695_n_0
+    SLICE_X98Y109        LUT6 (Prop_lut6_I1_O)        0.043     4.082 r  u_sched/wq[0][slot][1]_i_684/O
+                         net (fo=6, routed)           0.448     4.530    u_sched/wq[0][slot][1]_i_684_n_0
+    SLICE_X100Y113       LUT5 (Prop_lut5_I0_O)        0.043     4.573 r  u_sched/wq[0][slot][1]_i_672/O
+                         net (fo=2, routed)           0.455     5.028    u_sched/wq[0][slot][1]_i_672_n_0
+    SLICE_X100Y115       LUT6 (Prop_lut6_I5_O)        0.043     5.071 r  u_sched/wq[0][slot][1]_i_673/O
+                         net (fo=7, routed)           0.498     5.568    u_sched/wq[0][slot][1]_i_673_n_0
+    SLICE_X100Y114       LUT6 (Prop_lut6_I0_O)        0.043     5.611 r  u_sched/close_asap[3]_i_295/O
+                         net (fo=7, routed)           0.348     5.959    u_sched/close_asap[3]_i_295_n_0
+    SLICE_X102Y115       LUT5 (Prop_lut5_I4_O)        0.043     6.002 r  u_sched/wq[0][slot][1]_i_668/O
+                         net (fo=3, routed)           0.362     6.363    u_sched/wq[0][slot][1]_i_668_n_0
+    SLICE_X102Y116       LUT6 (Prop_lut6_I0_O)        0.043     6.406 r  u_sched/wq[0][slot][1]_i_662/O
+                         net (fo=3, routed)           0.362     6.768    u_sched/wq[0][slot][1]_i_662_n_0
+    SLICE_X103Y117       LUT6 (Prop_lut6_I0_O)        0.043     6.811 r  u_sched/wq[0][slot][1]_i_666/O
+                         net (fo=5, routed)           0.513     7.324    u_sched/wq[0][slot][1]_i_666_n_0
+    SLICE_X105Y117       LUT6 (Prop_lut6_I2_O)        0.043     7.367 f  u_sched/wq[0][slot][1]_i_648/O
+                         net (fo=5, routed)           0.459     7.826    u_sched/wq[0][slot][1]_i_648_n_0
+    SLICE_X107Y117       LUT6 (Prop_lut6_I4_O)        0.043     7.869 r  u_sched/wq[0][slot][1]_i_640/O
+                         net (fo=1, routed)           0.375     8.245    u_sched/wq[0][slot][1]_i_640_n_0
+    SLICE_X108Y117       LUT6 (Prop_lut6_I0_O)        0.043     8.288 r  u_sched/wq[0][slot][1]_i_625/O
+                         net (fo=14, routed)          0.489     8.777    u_sched/wq[0][slot][1]_i_625_n_0
+    SLICE_X109Y117       LUT6 (Prop_lut6_I1_O)        0.043     8.820 r  u_sched/wq[0][slot][1]_i_621/O
+                         net (fo=2, routed)           0.368     9.188    u_sched/wq[0][slot][1]_i_621_n_0
+    SLICE_X108Y117       LUT6 (Prop_lut6_I0_O)        0.043     9.231 r  u_sched/wq[0][slot][1]_i_599/O
+                         net (fo=12, routed)          0.594     9.825    u_sched/wq[0][slot][1]_i_599_n_0
+    SLICE_X110Y120       LUT6 (Prop_lut6_I3_O)        0.043     9.868 r  u_sched/wq[0][slot][1]_i_571/O
+                         net (fo=2, routed)           0.350    10.219    u_sched/wq[0][slot][1]_i_571_n_0
+    SLICE_X109Y121       LUT6 (Prop_lut6_I5_O)        0.043    10.262 r  u_sched/wq[0][slot][1]_i_569/O
+                         net (fo=12, routed)          0.483    10.745    u_sched/wq[0][slot][1]_i_569_n_0
+    SLICE_X107Y122       LUT6 (Prop_lut6_I2_O)        0.043    10.788 f  u_sched/wq[0][slot][1]_i_564/O
+                         net (fo=2, routed)           0.554    11.343    u_sched/wq[0][slot][1]_i_564_n_0
+    SLICE_X103Y123       LUT6 (Prop_lut6_I0_O)        0.043    11.386 r  u_sched/wq[0][slot][1]_i_541/O
+                         net (fo=12, routed)          0.480    11.866    u_sched/wq[0][slot][1]_i_541_n_0
+    SLICE_X100Y124       LUT6 (Prop_lut6_I1_O)        0.043    11.909 r  u_sched/wq[0][slot][1]_i_539/O
+                         net (fo=2, routed)           0.328    12.237    u_sched/wq[0][slot][1]_i_539_n_0
+    SLICE_X99Y124        LUT6 (Prop_lut6_I4_O)        0.043    12.280 f  u_sched/wq[0][slot][1]_i_519/O
+                         net (fo=12, routed)          0.498    12.778    u_sched/wq[0][slot][1]_i_519_n_0
+    SLICE_X97Y125        LUT6 (Prop_lut6_I1_O)        0.043    12.821 r  u_sched/wq[0][slot][1]_i_502/O
+                         net (fo=2, routed)           0.385    13.206    u_sched/wq[0][slot][1]_i_502_n_0
+    SLICE_X95Y124        LUT6 (Prop_lut6_I0_O)        0.043    13.249 r  u_sched/wq[0][slot][1]_i_497/O
+                         net (fo=12, routed)          0.573    13.822    u_sched/wq[0][slot][1]_i_497_n_0
+    SLICE_X89Y124        LUT6 (Prop_lut6_I2_O)        0.043    13.865 f  u_sched/wq[0][slot][1]_i_494/O
+                         net (fo=2, routed)           0.373    14.238    u_sched/wq[0][slot][1]_i_494_n_0
+    SLICE_X85Y124        LUT6 (Prop_lut6_I4_O)        0.043    14.281 r  u_sched/wq[0][slot][1]_i_476/O
+                         net (fo=12, routed)          0.456    14.736    u_sched/wq[0][slot][1]_i_476_n_0
+    SLICE_X83Y123        LUT6 (Prop_lut6_I1_O)        0.043    14.779 f  u_sched/wq[0][slot][1]_i_472/O
+                         net (fo=2, routed)           0.469    15.249    u_sched/wq[0][slot][1]_i_472_n_0
+    SLICE_X83Y122        LUT6 (Prop_lut6_I0_O)        0.043    15.292 r  u_sched/wq[0][slot][1]_i_458/O
+                         net (fo=12, routed)          0.424    15.716    u_sched/wq[0][slot][1]_i_458_n_0
+    SLICE_X79Y122        LUT6 (Prop_lut6_I1_O)        0.043    15.759 f  u_sched/wq[0][slot][1]_i_444/O
+                         net (fo=2, routed)           0.444    16.203    u_sched/wq[0][slot][1]_i_444_n_0
+    SLICE_X77Y122        LUT6 (Prop_lut6_I4_O)        0.043    16.246 f  u_sched/wq[0][slot][1]_i_439/O
+                         net (fo=12, routed)          0.452    16.698    u_sched/wq[0][slot][1]_i_439_n_0
+    SLICE_X74Y121        LUT6 (Prop_lut6_I2_O)        0.043    16.741 r  u_sched/wq[0][slot][1]_i_423/O
+                         net (fo=2, routed)           0.369    17.110    u_sched/wq[0][slot][1]_i_423_n_0
+    SLICE_X72Y120        LUT6 (Prop_lut6_I5_O)        0.043    17.153 r  u_sched/wq[0][slot][1]_i_421/O
+                         net (fo=17, routed)          0.480    17.633    u_sched/wq[0][slot][1]_i_421_n_0
+    SLICE_X71Y119        LUT6 (Prop_lut6_I2_O)        0.043    17.676 r  u_sched/s1[ba][0]_i_74/O
+                         net (fo=3, routed)           0.319    17.995    u_sched/s1[ba][0]_i_74_n_0
+    SLICE_X73Y119        LUT6 (Prop_lut6_I4_O)        0.043    18.038 f  u_sched/wq[0][slot][1]_i_400/O
+                         net (fo=16, routed)          0.372    18.410    u_sched/wq[0][slot][1]_i_400_n_0
+    SLICE_X71Y119        LUT6 (Prop_lut6_I3_O)        0.043    18.453 r  u_sched/close_asap[3]_i_274/O
+                         net (fo=2, routed)           0.439    18.891    u_sched/close_asap[3]_i_274_n_0
+    SLICE_X66Y119        LUT6 (Prop_lut6_I1_O)        0.043    18.934 f  u_sched/wq[0][slot][1]_i_375/O
+                         net (fo=16, routed)          0.394    19.329    u_sched/wq[0][slot][1]_i_375_n_0
+    SLICE_X63Y119        LUT6 (Prop_lut6_I1_O)        0.043    19.372 r  u_sched/wq[0][slot][1]_i_352/O
+                         net (fo=5, routed)           0.448    19.820    u_sched/wq[0][slot][1]_i_352_n_0
+    SLICE_X64Y118        LUT6 (Prop_lut6_I1_O)        0.043    19.863 r  u_sched/wq[0][slot][1]_i_345/O
+                         net (fo=13, routed)          0.495    20.358    u_sched/wq[0][slot][1]_i_345_n_0
+    SLICE_X60Y120        LUT6 (Prop_lut6_I2_O)        0.043    20.401 f  u_sched/wq[0][slot][1]_i_332/O
+                         net (fo=2, routed)           0.369    20.770    u_sched/wq[0][slot][1]_i_332_n_0
+    SLICE_X63Y121        LUT6 (Prop_lut6_I0_O)        0.043    20.813 r  u_sched/wq[0][slot][1]_i_325/O
+                         net (fo=13, routed)          0.460    21.273    u_sched/wq[0][slot][1]_i_325_n_0
+    SLICE_X64Y121        LUT6 (Prop_lut6_I3_O)        0.043    21.316 f  u_sched/wq[0][slot][1]_i_321/O
+                         net (fo=2, routed)           0.324    21.640    u_sched/wq[0][slot][1]_i_321_n_0
+    SLICE_X64Y122        LUT6 (Prop_lut6_I0_O)        0.043    21.683 r  u_sched/wq[0][slot][1]_i_298/O
+                         net (fo=15, routed)          0.515    22.198    u_sched/wq[0][slot][1]_i_298_n_0
+    SLICE_X64Y124        LUT6 (Prop_lut6_I2_O)        0.043    22.241 r  u_sched/wq[0][slot][1]_i_276/O
+                         net (fo=4, routed)           0.498    22.739    u_sched/wq[0][slot][1]_i_276_n_0
+    SLICE_X66Y124        LUT6 (Prop_lut6_I5_O)        0.043    22.782 r  u_sched/wq[0][slot][1]_i_279/O
+                         net (fo=12, routed)          0.407    23.188    u_sched/wq[0][slot][1]_i_279_n_0
+    SLICE_X67Y124        LUT6 (Prop_lut6_I3_O)        0.043    23.231 r  u_sched/wq[0][slot][1]_i_259/O
+                         net (fo=2, routed)           0.457    23.688    u_sched/wq[0][slot][1]_i_259_n_0
+    SLICE_X68Y125        LUT6 (Prop_lut6_I5_O)        0.043    23.731 r  u_sched/wq[0][slot][1]_i_256/O
+                         net (fo=17, routed)          0.460    24.191    u_sched/wq[0][slot][1]_i_256_n_0
+    SLICE_X68Y126        LUT6 (Prop_lut6_I2_O)        0.043    24.234 f  u_sched/wq[0][slot][1]_i_253/O
+                         net (fo=3, routed)           0.371    24.605    u_sched/wq[0][slot][1]_i_253_n_0
+    SLICE_X71Y126        LUT6 (Prop_lut6_I0_O)        0.043    24.648 r  u_sched/wq[0][slot][1]_i_233/O
+                         net (fo=12, routed)          0.503    25.151    u_sched/wq[0][slot][1]_i_233_n_0
+    SLICE_X72Y127        LUT6 (Prop_lut6_I1_O)        0.043    25.194 f  u_sched/wq[0][slot][1]_i_230/O
+                         net (fo=2, routed)           0.367    25.561    u_sched/wq[0][slot][1]_i_230_n_0
+    SLICE_X75Y126        LUT6 (Prop_lut6_I4_O)        0.043    25.604 r  u_sched/wq[0][slot][1]_i_207/O
+                         net (fo=15, routed)          0.564    26.167    u_sched/wq[0][slot][1]_i_207_n_0
+    SLICE_X79Y127        LUT6 (Prop_lut6_I2_O)        0.043    26.210 r  u_sched/wq[0][slot][1]_i_164/O
+                         net (fo=2, routed)           0.533    26.743    u_sched/wq[0][slot][1]_i_164_n_0
+    SLICE_X81Y128        LUT6 (Prop_lut6_I1_O)        0.043    26.786 r  u_sched/wq[0][slot][1]_i_157/O
+                         net (fo=18, routed)          0.401    27.187    u_sched/wq[0][slot][1]_i_157_n_0
+    SLICE_X85Y128        LUT6 (Prop_lut6_I2_O)        0.043    27.230 f  u_sched/close_asap[3]_i_251/O
+                         net (fo=5, routed)           0.386    27.616    u_sched/close_asap[3]_i_251_n_0
+    SLICE_X90Y128        LUT6 (Prop_lut6_I5_O)        0.043    27.659 r  u_sched/wq[0][slot][1]_i_116/O
+                         net (fo=14, routed)          0.538    28.197    u_sched/wq[0][slot][1]_i_116_n_0
+    SLICE_X95Y127        LUT6 (Prop_lut6_I1_O)        0.043    28.240 f  u_sched/close_asap[3]_i_198/O
+                         net (fo=3, routed)           0.362    28.602    u_sched/close_asap[3]_i_198_n_0
+    SLICE_X93Y128        LUT6 (Prop_lut6_I5_O)        0.043    28.645 r  u_sched/wq[0][slot][1]_i_83/O
+                         net (fo=17, routed)          0.553    29.198    u_sched/wq[0][slot][1]_i_83_n_0
+    SLICE_X97Y127        LUT6 (Prop_lut6_I2_O)        0.043    29.241 r  u_sched/s1[ba][0]_i_28/O
+                         net (fo=3, routed)           0.651    29.892    u_sched/s1[ba][0]_i_28_n_0
+    SLICE_X108Y128       LUT4 (Prop_lut4_I0_O)        0.043    29.935 r  u_sched/close_asap[3]_i_244/O
+                         net (fo=8, routed)           0.431    30.366    u_sched/close_asap[3]_i_244_n_0
+    SLICE_X108Y127       LUT6 (Prop_lut6_I1_O)        0.043    30.409 f  u_sched/wq[0][slot][1]_i_71/O
+                         net (fo=1, routed)           0.438    30.847    u_sched/wq[0][slot][1]_i_71_n_0
+    SLICE_X108Y127       LUT6 (Prop_lut6_I1_O)        0.043    30.890 r  u_sched/wq[0][slot][1]_i_42/O
+                         net (fo=3, routed)           0.339    31.229    u_sched/wq[0][slot][1]_i_42_n_0
+    SLICE_X112Y127       LUT4 (Prop_lut4_I0_O)        0.043    31.272 r  u_sched/s1[ba][0]_i_18/O
+                         net (fo=1, routed)           0.351    31.623    u_sched/s1[ba][0]_i_18_n_0
+    SLICE_X115Y126       LUT6 (Prop_lut6_I2_O)        0.043    31.666 r  u_sched/s1[ba][0]_i_10/O
+                         net (fo=7, routed)           0.450    32.116    u_sched/s1[ba][0]_i_10_n_0
+    SLICE_X111Y124       LUT6 (Prop_lut6_I2_O)        0.043    32.159 r  u_sched/close_asap[3]_i_42/O
+                         net (fo=2, routed)           0.520    32.679    u_sched/close_asap[3]_i_42_n_0
+    SLICE_X111Y122       LUT6 (Prop_lut6_I4_O)        0.043    32.722 r  u_sched/close_asap[3]_i_51/O
+                         net (fo=2, routed)           0.104    32.826    u_sched/close_asap[3]_i_51_n_0
+    SLICE_X111Y122       LUT5 (Prop_lut5_I4_O)        0.043    32.869 r  u_sched/row_q[0][12]_i_9/O
+                         net (fo=4, routed)           0.611    33.479    u_sched/close_asap[3]_i_51_0
+    SLICE_X95Y116        LUT6 (Prop_lut6_I5_O)        0.043    33.522 f  u_sched/wq[0][slot][1]_i_8/O
+                         net (fo=6, routed)           0.195    33.718    u_sched/sel
+    SLICE_X93Y115        LUT2 (Prop_lut2_I0_O)        0.043    33.761 f  u_sched/s1[cmd][2]_i_4/O
+                         net (fo=2, routed)           0.198    33.959    u_backend/u_init/s_valid
+    SLICE_X89Y115        LUT5 (Prop_lut5_I4_O)        0.043    34.002 r  u_backend/u_init/s1[cmd][2]_i_2/O
+                         net (fo=7, routed)           0.206    34.208    u_backend/u_timing/s1_reg[cmd][0]_0
+    SLICE_X89Y114        LUT6 (Prop_lut6_I0_O)        0.043    34.251 r  u_backend/u_timing/row_q[0][12]_i_7/O
+                         net (fo=47, routed)          0.406    34.657    u_sched/row_q_reg[3][2]_0
+    SLICE_X83Y109        LUT6 (Prop_lut6_I0_O)        0.043    34.700 f  u_sched/wq[0][slot][1]_i_4/O
+                         net (fo=32, routed)          0.340    35.040    u_sched/p_995_in
+    SLICE_X78Y110        LUT2 (Prop_lut2_I0_O)        0.043    35.083 f  u_sched/wq[15][slot][1]_i_2/O
+                         net (fo=190, routed)         0.553    35.636    u_sched/iss_wr
+    SLICE_X72Y107        LUT6 (Prop_lut6_I5_O)        0.043    35.679 f  u_sched/rq[15][dep][4]_i_43/O
+                         net (fo=2, routed)           0.113    35.792    u_front/rq[15][dep][4]_i_31_1
+    SLICE_X72Y107        LUT3 (Prop_lut3_I2_O)        0.043    35.835 r  u_front/wq[15][dep][4]_i_14/O
+                         net (fo=3, routed)           0.641    36.475    u_front/wq[15][dep][4]_i_14_n_0
+    SLICE_X72Y96         LUT6 (Prop_lut6_I2_O)        0.043    36.518 r  u_front/wq[15][dep][4]_i_5/O
+                         net (fo=7, routed)           0.566    37.085    u_front/wq[15][dep][4]_i_5_n_0
+    SLICE_X72Y96         LUT6 (Prop_lut6_I1_O)        0.043    37.128 r  u_front/wq[15][dep][4]_i_25_comp/O
+                         net (fo=2, routed)           0.329    37.457    u_front/wq[15][dep][4]_i_25_n_0
+    SLICE_X72Y98         LUT6 (Prop_lut6_I4_O)        0.043    37.500 r  u_front/wq[15][dep][4]_i_9/O
+                         net (fo=3, routed)           0.204    37.704    u_front/wq[15][dep][4]_i_9_n_0
+    SLICE_X71Y99         LUT5 (Prop_lut5_I4_O)        0.043    37.747 r  u_front/wq[15][dep][2]_i_2/O
+                         net (fo=16, routed)          0.478    38.225    u_sched/wq_reg[5][dep][2]_0
+    SLICE_X71Y100        LUT6 (Prop_lut6_I0_O)        0.043    38.268 r  u_sched/wq[13][dep][2]_i_1/O
+                         net (fo=1, routed)           0.000    38.268    u_sched/wq[13][dep][2]_i_1_n_0
+    SLICE_X71Y100        FDCE                                         r  u_sched/wq_reg[13][dep][2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        8.000     8.000 r  <hidden>
+                                                      0.000     8.000 r  clk
+                         net (fo=6909, unset)         0.510     8.510    u_sched/clk
+    SLICE_X71Y100        FDCE                                         r  u_sched/wq_reg[13][dep][2]/C
+                         clock pessimism              0.000     8.510    <hidden>
+                         clock uncertainty           -0.035     8.475    <hidden>
+    SLICE_X71Y100        FDCE (Setup_fdce_C_D)        0.034     8.509    u_sched/wq_reg[13][dep][2]
+  -------------------------------------------------------------------
+                         required time                          8.509    <hidden>
+                         arrival time                         -38.268    <hidden>
+  -------------------------------------------------------------------
+                         slack                                -29.759    <hidden>
+
+
+
+

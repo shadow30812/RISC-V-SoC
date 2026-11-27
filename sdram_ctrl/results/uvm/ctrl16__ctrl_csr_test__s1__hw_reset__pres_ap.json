@@ -1,0 +1,87 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "ctrl16",
+ "test": "ctrl_csr_test",
+ "seed": 1,
+ "config": {
+  "mutant": "pres_ap",
+  "plus": {
+   "UVM_TESTNAME": "ctrl_csr_test",
+   "seed": 1,
+   "csr": "hw_reset"
+  },
+  "build": "ctrl16__pres_ap"
+ },
+ "counts": {
+  "uvm_warning": 1,
+  "uvm_error": 0,
+  "uvm_fatal": 0,
+  "reads": 56,
+  "writes": 60,
+  "beats": 2774,
+  "bytes_checked": 11096,
+  "bytes_alt": 749,
+  "bytes_unknown": 0,
+  "mismatches": 0,
+  "order_errors": 0,
+  "resp_errors": 0,
+  "sva_failures": 0,
+  "rtl_asserts": 0,
+  "timing_commands": 9702,
+  "timing_violations": 0
+ },
+ "backend": null,
+ "counters": {
+  "READS": 56,
+  "WRITES": 60,
+  "ROW_HITS": 8303,
+  "ROW_EMPTY": 18,
+  "ROW_CONFL": 438,
+  "ACTS": 457,
+  "PRES": 443,
+  "REFS": 37,
+  "REF_MAXOWED": 9,
+  "DATA_CYC": 17518,
+  "EN_CYC": 38329,
+  "TURNS": 2016,
+  "RAW_HOLDS": 0,
+  "AGE_ESC": 0,
+  "RLAT_SUM": 90962,
+  "RLAT_MAX": 3672
+ },
+ "smoke": null,
+ "predictor": {
+  "exact": 10,
+  "mismatches": 0,
+  "bound_failures": 0,
+  "snapshot": 50859,
+  "cleared_at": 0,
+  "snapshots": 1,
+  "clears": 0
+ },
+ "placement": {
+  "bytes": 16384,
+  "mismatches": 0
+ },
+ "extra": null,
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "detect",
+ "detected": false,
+ "first_failure": null,
+ "killed_by": null,
+ "crashed": false,
+ "result": "FAIL",
+ "run_id": "ctrl16__ctrl_csr_test__s1__hw_reset__pres_ap",
+ "wall_s": 7.46,
+ "returncode": 0,
+ "peak_mb": 612,
+ "rss_mb": 673,
+ "licence_retries": 0,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ }
+}

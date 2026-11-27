@@ -1,0 +1,106 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "ctrl32",
+ "test": "ctrl_trace_test",
+ "seed": 1,
+ "config": {
+  "mutant": null,
+  "plus": {
+   "UVM_TESTNAME": "ctrl_trace_test",
+   "seed": 1,
+   "trace": "../../../../trace/fft_single_aligned_x32.stim"
+  },
+  "build": "ctrl32"
+ },
+ "counts": {
+  "uvm_warning": 1,
+  "uvm_error": 0,
+  "uvm_fatal": 0,
+  "reads": 48,
+  "writes": 48,
+  "beats": 768,
+  "bytes_checked": 0,
+  "bytes_alt": 0,
+  "bytes_unknown": 3072,
+  "mismatches": 0,
+  "order_errors": 0,
+  "resp_errors": 0,
+  "sva_failures": 0,
+  "rtl_asserts": 0,
+  "timing_commands": 795,
+  "timing_violations": 0
+ },
+ "backend": null,
+ "counters": {
+  "READS": 48,
+  "WRITES": 48,
+  "ROW_HITS": 762,
+  "ROW_EMPTY": 5,
+  "ROW_CONFL": 1,
+  "ACTS": 6,
+  "PRES": 5,
+  "REFS": 12,
+  "REF_MAXOWED": 1,
+  "DATA_CYC": 1536,
+  "EN_CYC": 11869,
+  "TURNS": 5,
+  "RAW_HOLDS": 0,
+  "AGE_ESC": 0,
+  "RLAT_SUM": 903,
+  "RLAT_MAX": 32
+ },
+ "smoke": null,
+ "predictor": {
+  "exact": 10,
+  "mismatches": 0,
+  "bound_failures": 0,
+  "snapshot": 24399,
+  "cleared_at": 0,
+  "snapshots": 1,
+  "clears": 0
+ },
+ "placement": {
+  "bytes": 1024,
+  "mismatches": 0
+ },
+ "extra": {
+  "TRACESTATS": {
+   "requests": 96,
+   "reads": 48,
+   "writes": 48,
+   "cycles": 11718,
+   "max_slip": 477,
+   "frames_per_s_16": 170678,
+   "rd_lat_avg": 19,
+   "rd_lat_p50": 17,
+   "rd_lat_p99": 32,
+   "rd_lat_max": 32,
+   "wr_lat_avg": 25,
+   "wr_lat_p50": 25,
+   "wr_lat_p99": 25,
+   "wr_lat_max": 25,
+   "rd_first_lat": 17,
+   "wr_first_lat": 25
+  }
+ },
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "killed_by": null,
+ "crashed": false,
+ "result": "PASS",
+ "run_id": "ctrl32__ctrl_trace_test__s1__fft_single",
+ "wall_s": 5.28,
+ "returncode": 0,
+ "peak_mb": 568,
+ "rss_mb": 677,
+ "licence_retries": 0,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ }
+}

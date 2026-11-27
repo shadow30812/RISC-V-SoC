@@ -1,0 +1,106 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "ctrl32",
+ "test": "ctrl_trace_test",
+ "seed": 1,
+ "config": {
+  "mutant": null,
+  "plus": {
+   "UVM_TESTNAME": "ctrl_trace_test",
+   "seed": 1,
+   "trace": "../../../../trace/fft_stream_aligned_x32.stim"
+  },
+  "build": "ctrl32"
+ },
+ "counts": {
+  "uvm_warning": 1,
+  "uvm_error": 0,
+  "uvm_fatal": 0,
+  "reads": 260,
+  "writes": 256,
+  "beats": 4096,
+  "bytes_checked": 0,
+  "bytes_alt": 0,
+  "bytes_unknown": 16384,
+  "mismatches": 0,
+  "order_errors": 0,
+  "resp_errors": 0,
+  "sva_failures": 0,
+  "rtl_asserts": 0,
+  "timing_commands": 4556,
+  "timing_violations": 0
+ },
+ "backend": null,
+ "counters": {
+  "READS": 260,
+  "WRITES": 256,
+  "ROW_HITS": 3892,
+  "ROW_EMPTY": 6,
+  "ROW_CONFL": 210,
+  "ACTS": 216,
+  "PRES": 213,
+  "REFS": 12,
+  "REF_MAXOWED": 9,
+  "DATA_CYC": 8216,
+  "EN_CYC": 15316,
+  "TURNS": 415,
+  "RAW_HOLDS": 0,
+  "AGE_ESC": 0,
+  "RLAT_SUM": 5018,
+  "RLAT_MAX": 37
+ },
+ "smoke": null,
+ "predictor": {
+  "exact": 10,
+  "mismatches": 0,
+  "bound_failures": 0,
+  "snapshot": 27846,
+  "cleared_at": 0,
+  "snapshots": 1,
+  "clears": 0
+ },
+ "placement": {
+  "bytes": 3072,
+  "mismatches": 0
+ },
+ "extra": {
+  "TRACESTATS": {
+   "requests": 516,
+   "reads": 260,
+   "writes": 256,
+   "cycles": 15165,
+   "max_slip": 5789,
+   "frames_per_s_16": 131883,
+   "rd_lat_avg": 19,
+   "rd_lat_p50": 17,
+   "rd_lat_p99": 36,
+   "rd_lat_max": 37,
+   "wr_lat_avg": 25,
+   "wr_lat_p50": 25,
+   "wr_lat_p99": 25,
+   "wr_lat_max": 25,
+   "rd_first_lat": 17,
+   "wr_first_lat": 25
+  }
+ },
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "killed_by": null,
+ "crashed": false,
+ "result": "PASS",
+ "run_id": "ctrl32__ctrl_trace_test__s1__fft_stream",
+ "wall_s": 7.11,
+ "returncode": 0,
+ "peak_mb": 572,
+ "rss_mb": 677,
+ "licence_retries": 0,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ }
+}

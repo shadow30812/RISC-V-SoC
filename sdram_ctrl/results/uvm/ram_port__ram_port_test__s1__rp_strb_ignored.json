@@ -1,0 +1,55 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "ram_port",
+ "test": "ram_port_test",
+ "seed": 1,
+ "config": {
+  "mutant": "rp_strb_ignored",
+  "plus": {
+   "UVM_TESTNAME": "ram_port_test",
+   "seed": 1,
+   "scale": 1
+  },
+  "build": "ram_port__rp_strb_ignored"
+ },
+ "counts": {
+  "uvm_warning": 0,
+  "uvm_error": 20,
+  "uvm_fatal": 0,
+  "reads": 355,
+  "writes": 165,
+  "beats": 6616,
+  "bytes_checked": 26144,
+  "bytes_alt": 0,
+  "bytes_unknown": 0,
+  "mismatches": 654,
+  "order_errors": 0,
+  "resp_errors": 0,
+  "sva_failures": 0,
+  "rtl_asserts": 0
+ },
+ "backend": null,
+ "counters": null,
+ "smoke": null,
+ "predictor": null,
+ "placement": null,
+ "extra": null,
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "UVM_ERROR /mnt/Windows/Well/Projects/EE Core/tmp/sdram_ctrl/dv/env/axi_sb_pkg.sv(75) @ 15116000: uvm_test_top.env.sb [SB_DATA] byte 000129b0 read 3e, expected 00 (or a value of a write in flight): RD id 1 addr 00012610 len 255 size 2 burst AXI_INCR resp AXI_OKAY t_req 1214 t_last 1881",
+ "killed_by": "scoreboard",
+ "crashed": false,
+ "result": "PASS",
+ "run_id": "ram_port__ram_port_test__s1__rp_strb_ignored",
+ "wall_s": 5.16,
+ "returncode": 0,
+ "peak_mb": 563,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ }
+}

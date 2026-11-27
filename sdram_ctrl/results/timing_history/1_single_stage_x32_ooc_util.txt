@@ -1,0 +1,42 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Fri Oct 30 18:47:09 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_utilization -hierarchical -hierarchical_depth 2 -file /tmp/claude-1000/-mnt-Windows-Well-Projects-EE-Core-tmp/289bf716-8afa-43c8-9d8b-0a5c768e4de5/scratchpad/old/ooc/x32/util.txt
+| Design       : sdram_ctrl_top
+| Device       : xc7k325tffg900-2
+| Speed File   : -2
+| Design State : Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------+----------------+------------+------------+---------+------+------+--------+--------+------------+
+|      Instance      |     Module     | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++--------------------+----------------+------------+------------+---------+------+------+--------+--------+------------+
+| sdram_ctrl_top     |          (top) |      12910 |      12905 |       0 |    5 | 5599 |      0 |      2 |          0 |
+|   (sdram_ctrl_top) |          (top) |          1 |          1 |       0 |    0 |   16 |      0 |      0 |          0 |
+|   u_backend        |  sdram_backend |       4266 |       4261 |       0 |    5 |  548 |      0 |      0 |          0 |
+|     (u_backend)    |  sdram_backend |       3000 |       2995 |       0 |    5 |  172 |      0 |      0 |          0 |
+|     u_init         |       init_seq |         50 |         50 |       0 |    0 |   24 |      0 |      0 |          0 |
+|     u_phy          |      sdram_phy |         38 |         38 |       0 |    0 |   88 |      0 |      0 |          0 |
+|     u_timing       |   sdram_timing |       1137 |       1137 |       0 |    0 |  241 |      0 |      0 |          0 |
+|   u_csr            |      sdram_csr |        431 |        431 |       0 |    0 |  193 |      0 |      0 |          0 |
+|     (u_csr)        |      sdram_csr |        238 |        238 |       0 |    0 |  104 |      0 |      0 |          0 |
+|     u_slv          | axi_lite_slave |        193 |        193 |       0 |    0 |   89 |      0 |      0 |          0 |
+|   u_front          |    sdram_front |       5534 |       5534 |       0 |    0 | 2323 |      0 |      2 |          0 |
+|   u_perf           |  perf_counters |        562 |        562 |       0 |    0 |  938 |      0 |      0 |          0 |
+|   u_sched          |    sdram_sched |       3395 |       3395 |       0 |    0 | 1581 |      0 |      0 |          0 |
++--------------------+----------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

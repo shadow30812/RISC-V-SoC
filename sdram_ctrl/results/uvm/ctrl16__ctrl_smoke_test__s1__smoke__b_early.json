@@ -1,0 +1,89 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "ctrl16",
+ "test": "ctrl_smoke_test",
+ "seed": 1,
+ "config": {
+  "mutant": "b_early",
+  "plus": {
+   "UVM_TESTNAME": "ctrl_smoke_test",
+   "seed": 1
+  },
+  "build": "ctrl16__b_early"
+ },
+ "counts": {
+  "uvm_warning": 1,
+  "uvm_error": 67,
+  "uvm_fatal": 0,
+  "reads": 75,
+  "writes": 58,
+  "beats": 473,
+  "bytes_checked": 184,
+  "bytes_alt": 16,
+  "bytes_unknown": 1388,
+  "mismatches": 20,
+  "order_errors": 54,
+  "resp_errors": 3,
+  "sva_failures": 12,
+  "rtl_asserts": 0,
+  "timing_commands": 885,
+  "timing_violations": 0
+ },
+ "backend": null,
+ "counters": {
+  "READS": 75,
+  "WRITES": 69,
+  "ROW_HITS": 625,
+  "ROW_EMPTY": 14,
+  "ROW_CONFL": 74,
+  "ACTS": 88,
+  "PRES": 77,
+  "REFS": 3,
+  "REF_MAXOWED": 1,
+  "DATA_CYC": 1426,
+  "EN_CYC": 3691,
+  "TURNS": 71,
+  "RAW_HOLDS": 5,
+  "AGE_ESC": 0,
+  "RLAT_SUM": 1475,
+  "RLAT_MAX": 51
+ },
+ "smoke": {
+  "reads": 15,
+  "min_read_latency": 15
+ },
+ "predictor": {
+  "exact": 10,
+  "mismatches": 1,
+  "bound_failures": 0,
+  "snapshot": 16221,
+  "cleared_at": 0,
+  "snapshots": 1,
+  "clears": 0
+ },
+ "placement": {
+  "bytes": 1508,
+  "mismatches": 1005
+ },
+ "extra": null,
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[101628000] SVA FAIL sdram_ctrl: BVALID (BID 8) without a write whose AW and last W were accepted",
+ "killed_by": "AXI protocol SVA",
+ "crashed": false,
+ "result": "PASS",
+ "run_id": "ctrl16__ctrl_smoke_test__s1__smoke__b_early",
+ "wall_s": 6.53,
+ "returncode": 0,
+ "peak_mb": 568,
+ "rss_mb": 677,
+ "licence_retries": 0,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ }
+}
