@@ -1,0 +1,2968 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.68+182 (git sha1 0bf55a858-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+[TCL: yosys -import] Command name collision: found pre-existing command `cd' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `eval' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `exec' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `read' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `trace' -> skip.
+
+1. Executing SLANG frontend.
+Top level design units:
+    rv_debug_top
+
+async_fifo/rtl/cdc_sync.sv:40:14: warning: finish argument must have value of 0, 1, or 2 [-Wfinish-num]
+      $fatal("[CDC_SYNC_ERR] Synchronizer depth STAGES must be >= 2. Current: %0d", STAGES);
+             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+async_fifo/rtl/fifo_mem.sv:52:32: warning: finish argument must have value of 0, 1, or 2 [-Wfinish-num]
+    if (ADDR_WIDTH < 1) $fatal("[FIFO_MEM_ERR] ADDR-WIDTH must be >= 1. Current: %0d", ADDR_WIDTH);
+                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+async_fifo/rtl/fifo_mem.sv:53:32: warning: finish argument must have value of 0, 1, or 2 [-Wfinish-num]
+    if (DATA_WIDTH < 1) $fatal("[FIFO_MEM_ERR] DATA_WIDTH must be >= 1. Current: %0d", DATA_WIDTH);
+                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+async_fifo/rtl/wptr_full.sv:64:32: warning: finish argument must have value of 0, 1, or 2 [-Wfinish-num]
+    if (ADDR_WIDTH < 1) $fatal("[WPTR_FULL_ERR] ADDR_WIDTH must be >= 1. Current: %0d", ADDR_WIDTH);
+                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+async_fifo/rtl/wptr_full.sv:66:14: warning: finish argument must have value of 0, 1, or 2 [-Wfinish-num]
+      $fatal("[WPTR_FULL_ERR] ADDR_WIDTH + 1 must be <= %0d. Current: %0d", gray_pkg::MAX_W,
+             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+async_fifo/rtl/rptr_empty.sv:65:32: warning: finish argument must have value of 0, 1, or 2 [-Wfinish-num]
+    if (ADDR_WIDTH < 1) $fatal("[RPTR_EMPTY_ERR] ADDR_WIDTH must be >=1. Current:%0d", ADDR_WIDTH);
+                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+async_fifo/rtl/rptr_empty.sv:67:14: warning: finish argument must have value of 0, 1, or 2 [-Wfinish-num]
+      $fatal("[RPTR_EMPTY_ERR] ADDR_WIDTH + 1 must be <= %0d. Current: %0d", gray_pkg::MAX_W,
+             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+async_fifo/rtl/async_fifo.sv:72:14: warning: finish argument must have value of 0, 1, or 2 [-Wfinish-num]
+      $fatal("[ASYNC_FIFO_ERR] DATA_WIDTH must be >= 1. Current: %0d", DATA_WIDTH);
+             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+async_fifo/rtl/async_fifo.sv:75:14: warning: finish argument must have value of 0, 1, or 2 [-Wfinish-num]
+      $fatal("[ASYNC_FIFO_ERR] ADDR_WIDTH must be >= 1. Current: %0d", ADDR_WIDTH);
+             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+async_fifo/rtl/async_fifo.sv:78:14: warning: finish argument must have value of 0, 1, or 2 [-Wfinish-num]
+      $fatal("[ASYNC_FIFO_ERR] SYNC_STAGES must be >= 2. Current: %0d", SYNC_STAGES);
+             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+async_fifo/rtl/async_fifo.sv:80:30: warning: finish argument must have value of 0, 1, or 2 [-Wfinish-num]
+    if (EN_LEVEL > 1) $fatal("[ASYNC_FIFO_ERR] EN_LEVEL must be 0 or 1. Current: %0d", EN_LEVEL);
+                             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+async_fifo/rtl/rst_sync.sv:43:14: warning: finish argument must have value of 0, 1, or 2 [-Wfinish-num]
+      $fatal("[RST_SYNC_ERR] Reset synchronizer depth STAGES must be >= 2. Current: %0d", STAGES);
+             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Build succeeded: 0 errors, 12 warnings
+
+1.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\rv_debug_top.$763'.
+Found and cleaned up 1 empty switch in `\rv_debug_top.$420'.
+Found and cleaned up 1 empty switch in `\rv_debug_top.$367'.
+Removing empty process `rv_debug_top.$291'.
+Removing empty process `rv_debug_top.$283'.
+Removing empty process `rv_debug_top.$272'.
+Removing empty process `rv_debug_top.$267'.
+Removing empty process `rv_debug_top.$250'.
+Removing empty process `rv_debug_top.$244'.
+Removing empty process `rv_debug_top.$202'.
+Removing empty process `rv_debug_top.$194'.
+Removing empty process `rv_debug_top.$183'.
+Removing empty process `rv_debug_top.$178'.
+Removing empty process `rv_debug_top.$161'.
+Removing empty process `rv_debug_top.$155'.
+Found and cleaned up 1 empty switch in `\rv_debug_top.$124'.
+Found and cleaned up 1 empty switch in `\rv_debug_top.$97'.
+Removing empty process `rv_debug_top.$40'.
+Found and cleaned up 1 empty switch in `\rv_debug_top.$29'.
+Found and cleaned up 1 empty switch in `\rv_debug_top.$9'.
+Removing empty process `rv_debug_top.$0'.
+Cleaned up 7 empty switches.
+
+1.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 56 switch rules as full_case in process $420 in module rv_debug_top.
+Marked 3 switch rules as full_case in process $367 in module rv_debug_top.
+Marked 8 switch rules as full_case in process $124 in module rv_debug_top.
+Marked 8 switch rules as full_case in process $97 in module rv_debug_top.
+Marked 3 switch rules as full_case in process $29 in module rv_debug_top.
+Removed 1 dead cases from process $9 in module rv_debug_top.
+Marked 17 switch rules as full_case in process $763 in module rv_debug_top.
+Removed a total of 1 dead cases.
+
+1.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 21 redundant assignments.
+Promoted 0 assignments to connections.
+
+1.4. Executing PROC_INIT pass (extract init attributes).
+
+1.5. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~153 debug messages>
+
+1.6. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\rv_debug_top.$420'.
+     1/177: $u_dm.abs_busy$640
+     2/177: $u_dm.sbdata0$654
+     3/177: $u_dm.sbaddress0$653
+     4/177: $u_dm.sberror$652
+     5/177: $u_dm.sbaccess$651
+     6/177: $u_dm.sbreadondata$650
+     7/177: $u_dm.sbautoincrement$649
+     8/177: $u_dm.sbreadonaddr$648
+     9/177: $u_dm.sbbusyerror$647
+    10/177: $u_dm.data0$646
+    11/177: $u_dm.cmderr$645
+    12/177: $u_dm.abs_busy$644
+    13/177: $u_dm.resume_pend$643
+    14/177: $u_dm.ndmreset$642
+    15/177: $u_dm.halt_req$641
+    16/177: $u_dm.sbbusyerror$623
+    17/177: $u_dm.sb_size_q$613
+    18/177: $u_dm.sberror$612
+    19/177: $u_dm.sb_busy$611
+    20/177: $u_dm.sb_wdata$610
+    21/177: $u_dm.sb_size$609
+    22/177: $u_dm.sb_addr$608
+    23/177: $u_dm.sb_we$607
+    24/177: $u_dm.sb_req$606
+    25/177: $u_dm.sberror$620
+    26/177: $u_dm.sb_size_q$621
+    27/177: $u_dm.sb_busy$619
+    28/177: $u_dm.sb_wdata$618
+    29/177: $u_dm.sb_size$617
+    30/177: $u_dm.sb_addr$616
+    31/177: $u_dm.sb_we$615
+    32/177: $u_dm.sb_req$614
+    33/177: $u_dm.sb_size_q$632
+    34/177: $u_dm.sberror$631
+    35/177: $u_dm.sbbusyerror$630
+    36/177: $u_dm.sb_busy$629
+    37/177: $u_dm.sb_wdata$628
+    38/177: $u_dm.sb_size$627
+    39/177: $u_dm.sb_addr$626
+    40/177: $u_dm.sb_we$625
+    41/177: $u_dm.sb_req$624
+    42/177: $u_dm.sbbusyerror$592
+    43/177: $u_dm.cmderr$591
+    44/177: $u_dm.sbdata0$551
+    45/177: $u_dm.sbbusyerror$550
+    46/177: $u_dm.sbaddress0$549
+    47/177: $u_dm.sbbusyerror$548
+    48/177: $u_dm.sbbusyerror$547
+    49/177: $u_dm.abs_write$504
+    50/177: $u_dm.cmderr$503
+    51/177: $u_dm.abs_wait$502
+    52/177: $u_dm.abs_busy$501
+    53/177: $u_dm.reg_wdata$500
+    54/177: $u_dm.reg_no$499
+    55/177: $u_dm.reg_we$498
+    56/177: $u_dm.reg_req$497
+    57/177: $u_dm.cmderr$511
+    58/177: $u_dm.abs_write$512
+    59/177: $u_dm.abs_wait$510
+    60/177: $u_dm.abs_busy$509
+    61/177: $u_dm.reg_wdata$508
+    62/177: $u_dm.reg_no$507
+    63/177: $u_dm.reg_we$506
+    64/177: $u_dm.reg_req$505
+    65/177: $u_dm.abs_busy$517
+    66/177: $u_dm.abs_write$520
+    67/177: $u_dm.cmderr$519
+    68/177: $u_dm.abs_wait$518
+    69/177: $u_dm.reg_wdata$516
+    70/177: $u_dm.reg_no$515
+    71/177: $u_dm.reg_we$514
+    72/177: $u_dm.reg_req$513
+    73/177: $u_dm.cmderr$527
+    74/177: $u_dm.abs_write$528
+    75/177: $u_dm.abs_wait$526
+    76/177: $u_dm.abs_busy$525
+    77/177: $u_dm.reg_wdata$524
+    78/177: $u_dm.reg_no$523
+    79/177: $u_dm.reg_we$522
+    80/177: $u_dm.reg_req$521
+    81/177: $u_dm.abs_write$536
+    82/177: $u_dm.cmderr$535
+    83/177: $u_dm.abs_wait$534
+    84/177: $u_dm.abs_busy$533
+    85/177: $u_dm.reg_wdata$532
+    86/177: $u_dm.reg_no$531
+    87/177: $u_dm.reg_we$530
+    88/177: $u_dm.reg_req$529
+    89/177: $u_dm.cmderr$543
+    90/177: $u_dm.cmderr$492
+    91/177: $u_dm.abs_write$544
+    92/177: $u_dm.abs_wait$542
+    93/177: $u_dm.abs_busy$541
+    94/177: $u_dm.reg_wdata$540
+    95/177: $u_dm.reg_no$539
+    96/177: $u_dm.reg_we$538
+    97/177: $u_dm.reg_req$537
+    98/177: $u_dm.cmderr$490
+    99/177: $u_dm.cmderr$487
+   100/177: $u_dm.cmderr$483
+   101/177: $u_dm.data0$485
+   102/177: $u_dm.cmderr$484
+   103/177: $u_dm.sbdata0$568
+   104/177: $u_dm.sbaddress0$567
+   105/177: $u_dm.sberror$566
+   106/177: $u_dm.sbaccess$565
+   107/177: $u_dm.sbreadondata$564
+   108/177: $u_dm.sbautoincrement$563
+   109/177: $u_dm.sbreadonaddr$562
+   110/177: $u_dm.sbbusyerror$561
+   111/177: $u_dm.data0$560
+   112/177: $u_dm.abs_write$559
+   113/177: $u_dm.cmderr$558
+   114/177: $u_dm.abs_wait$557
+   115/177: $u_dm.abs_busy$556
+   116/177: $u_dm.reg_wdata$555
+   117/177: $u_dm.reg_no$554
+   118/177: $u_dm.reg_we$553
+   119/177: $u_dm.reg_req$552
+   120/177: $u_dm.sbdata0$585
+   121/177: $u_dm.sbaddress0$584
+   122/177: $u_dm.sberror$583
+   123/177: $u_dm.sbaccess$582
+   124/177: $u_dm.sbreadondata$581
+   125/177: $u_dm.sbautoincrement$580
+   126/177: $u_dm.sbreadonaddr$579
+   127/177: $u_dm.sbbusyerror$578
+   128/177: $u_dm.data0$577
+   129/177: $u_dm.abs_write$576
+   130/177: $u_dm.cmderr$575
+   131/177: $u_dm.abs_wait$574
+   132/177: $u_dm.abs_busy$573
+   133/177: $u_dm.reg_wdata$572
+   134/177: $u_dm.reg_no$571
+   135/177: $u_dm.reg_we$570
+   136/177: $u_dm.reg_req$569
+   137/177: $u_dm.resume_pend$468
+   138/177: $u_dm.resume_pend$470
+   139/177: $u_dm.resumeack$469
+   140/177: $u_dm.havereset$465
+   141/177: $u_dm.resume_pend$475
+   142/177: $u_dm.resumeack$474
+   143/177: $u_dm.havereset$473
+   144/177: $u_dm.ndmreset$472
+   145/177: $u_dm.halt_req$471
+   146/177: $u_dm.resume_pend$481
+   147/177: $u_dm.resumeack$480
+   148/177: $u_dm.havereset$479
+   149/177: $u_dm.dmactive$478
+   150/177: $u_dm.ndmreset$477
+   151/177: $u_dm.halt_req$476
+   152/177: $u_dm.sbaddress0$452
+   153/177: $u_dm.sbdata0$449
+   154/177: $u_dm.sbdata0$455
+   155/177: $u_dm.sbaddress0$454
+   156/177: $u_dm.sberror$453
+   157/177: $u_dm.sbdata0$460
+   158/177: $u_dm.sbaddress0$459
+   159/177: $u_dm.sberror$458
+   160/177: $u_dm.sb_busy$457
+   161/177: $u_dm.sb_req$456
+   162/177: $u_dm.cmderr$441
+   163/177: $u_dm.abs_wait$440
+   164/177: $u_dm.abs_busy$439
+   165/177: $u_dm.cmderr$444
+   166/177: $u_dm.abs_wait$443
+   167/177: $u_dm.abs_busy$442
+   168/177: $u_dm.data0$435
+   169/177: $u_dm.data0$437
+   170/177: $u_dm.cmderr$436
+   171/177: $u_dm.data0$445
+   172/177: $u_dm.abs_busy$432
+   173/177: $u_dm.resume_req$427
+   174/177: $u_dm.resume_pend$429
+   175/177: $u_dm.resume_req$428
+   176/177: $u_dm.resumeack$424
+   177/177: $u_dm.havereset$423
+Creating decoders for process `\rv_debug_top.$210'.
+     1/1: $214
+Creating decoders for process `\rv_debug_top.$367'.
+     1/3: $u_dm.rdata$369
+     2/3: $u_dm.rdata$370
+     3/3: $u_dm.rdata$371
+Creating decoders for process `\rv_debug_top.$124'.
+     1/6: $u_dtm.sr$134
+     2/6: $u_dtm.sr$135
+     3/6: $u_dtm.sr$136
+     4/6: $u_dtm.sr$130
+     5/6: $u_dtm.sr$131
+     6/6: $u_dtm.sr$132
+Creating decoders for process `\rv_debug_top.$97'.
+     1/16: $u_dtm.discard$118
+     2/16: $u_dtm.pending$117
+     3/16: $u_dtm.sticky_busy$121
+     4/16: $u_dtm.discard$120
+     5/16: $u_dtm.pending$119
+     6/16: $u_dtm.sticky_busy$114
+     7/16: $u_dtm.last_addr$110
+     8/16: $u_dtm.sticky_busy$109
+     9/16: $u_dtm.pending$108
+    10/16: $u_dtm.last_addr$113
+    11/16: $u_dtm.sticky_busy$112
+    12/16: $u_dtm.pending$111
+    13/16: $u_dtm.sticky_busy$107
+    14/16: $u_dtm.last_data$102
+    15/16: $u_dtm.pending$101
+    16/16: $u_dtm.discard$100
+Creating decoders for process `\rv_debug_top.$299'.
+     1/1: $303
+Creating decoders for process `\rv_debug_top.$29'.
+     1/4: $u_dtm.u_tap.ir$39
+     2/4: $u_dtm.u_tap.ir_sh$37
+     3/4: $u_dtm.u_tap.ir_sh$35
+     4/4: $u_dtm.u_tap.ir$33
+Creating decoders for process `\rv_debug_top.$9'.
+     1/1: $u_dtm.u_tap.state$28
+Creating decoders for process `\rv_debug_top.$763'.
+     1/32: $u_router.err_q$830
+     2/32: $u_router.rdata_q$829
+     3/32: $u_router.st$828
+     4/32: $u_router.aw_done$823
+     5/32: $u_router.err_q$821
+     6/32: $u_router.st$820
+     7/32: $u_router.w_done$815
+     8/32: $u_router.aw_done$813
+     9/32: $u_router.err_q$811
+    10/32: $u_router.rdata_q$810
+    11/32: $u_router.st$809
+    12/32: $u_router.aw_done$799
+    13/32: $u_router.err_q$797
+    14/32: $u_router.st$796
+    15/32: $u_router.w_done$791
+    16/32: $u_router.aw_done$789
+    17/32: $u_router.st$831
+    18/32: $u_router.st$772
+    19/32: $u_router.err_q$773
+    20/32: $u_router.st$774
+    21/32: $u_router.err_q$775
+    22/32: $u_router.st$776
+    23/32: $u_router.err_q$777
+    24/32: $u_router.err_q$782
+    25/32: $u_router.rdata_q$781
+    26/32: $u_router.w_done$780
+    27/32: $u_router.aw_done$779
+    28/32: $u_router.st$778
+    29/32: $u_router.err_q$835
+    30/32: $u_router.rdata_q$834
+    31/32: $u_router.w_done$833
+    32/32: $u_router.aw_done$832
+
+1.7. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 83 empty switches in `\rv_debug_top.$420'.
+Removing empty process `rv_debug_top.$420'.
+Found and cleaned up 1 empty switch in `\rv_debug_top.$210'.
+Removing empty process `rv_debug_top.$210'.
+Found and cleaned up 5 empty switches in `\rv_debug_top.$367'.
+Removing empty process `rv_debug_top.$367'.
+Found and cleaned up 11 empty switches in `\rv_debug_top.$124'.
+Removing empty process `rv_debug_top.$124'.
+Found and cleaned up 15 empty switches in `\rv_debug_top.$97'.
+Removing empty process `rv_debug_top.$97'.
+Found and cleaned up 1 empty switch in `\rv_debug_top.$299'.
+Removing empty process `rv_debug_top.$299'.
+Found and cleaned up 7 empty switches in `\rv_debug_top.$29'.
+Removing empty process `rv_debug_top.$29'.
+Found and cleaned up 1 empty switch in `\rv_debug_top.$9'.
+Removing empty process `rv_debug_top.$9'.
+Found and cleaned up 29 empty switches in `\rv_debug_top.$763'.
+Removing empty process `rv_debug_top.$763'.
+Cleaned up 153 empty switches.
+
+1.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+<suppressed ~108 debug messages>
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \rv_debug_top
+
+2.2. Analyzing design hierarchy..
+Top module:  \rv_debug_top
+Removed 0 unused modules.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \rv_debug_top
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \rv_debug_top
+Removed 0 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+
+3.3. Executing CHECK pass (checking for obvious problems).
+Checking module rv_debug_top...
+Found and reported 0 problems.
+
+3.4. Executing FLATTEN pass (flatten design).
+
+3.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+<suppressed ~2 debug messages>
+
+3.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+Removed 22 unused cells and 849 unused wires.
+<suppressed ~341 debug messages>
+
+3.7. Executing CHECK pass (checking for obvious problems).
+Checking module rv_debug_top...
+Found and reported 0 problems.
+
+3.8. Executing OPT pass (performing simple optimizations).
+
+3.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+
+3.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 1103 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 921 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 915 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 914 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+<suppressed ~567 debug messages>
+Removed a total of 189 cells.
+
+3.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \rv_debug_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$670.
+    dead port 2/2 on $mux $procmux$668.
+    dead port 2/2 on $mux $procmux$1114.
+    dead port 1/2 on $mux $procmux$666.
+    dead port 2/2 on $mux $procmux$663.
+    dead port 1/2 on $mux $procmux$661.
+    dead port 2/2 on $mux $procmux$658.
+    dead port 2/2 on $mux $procmux$647.
+    dead port 2/2 on $mux $procmux$645.
+    dead port 2/2 on $mux $procmux$1213.
+    dead port 1/2 on $mux $procmux$643.
+    dead port 2/2 on $mux $procmux$640.
+    dead port 1/2 on $mux $procmux$638.
+    dead port 2/2 on $mux $procmux$635.
+    dead port 2/2 on $mux $procmux$624.
+    dead port 2/2 on $mux $procmux$622.
+    dead port 1/2 on $mux $procmux$620.
+    dead port 2/2 on $mux $procmux$617.
+    dead port 1/2 on $mux $procmux$615.
+    dead port 2/2 on $mux $procmux$612.
+    dead port 2/2 on $mux $procmux$601.
+    dead port 2/2 on $mux $procmux$599.
+    dead port 2/2 on $mux $procmux$1104.
+    dead port 1/2 on $mux $procmux$597.
+    dead port 2/2 on $mux $procmux$594.
+    dead port 1/2 on $mux $procmux$592.
+    dead port 2/2 on $mux $procmux$589.
+    dead port 2/2 on $mux $procmux$578.
+    dead port 2/2 on $mux $procmux$576.
+    dead port 2/2 on $mux $procmux$1102.
+    dead port 1/2 on $mux $procmux$574.
+    dead port 2/2 on $mux $procmux$571.
+    dead port 1/2 on $mux $procmux$569.
+    dead port 2/2 on $mux $procmux$566.
+    dead port 2/2 on $mux $procmux$555.
+    dead port 2/2 on $mux $procmux$553.
+    dead port 1/2 on $mux $procmux$551.
+    dead port 2/2 on $mux $procmux$548.
+    dead port 1/2 on $mux $procmux$546.
+    dead port 2/2 on $mux $procmux$543.
+    dead port 2/2 on $mux $procmux$532.
+    dead port 2/2 on $mux $procmux$530.
+    dead port 2/2 on $mux $procmux$1100.
+    dead port 1/2 on $mux $procmux$528.
+    dead port 2/2 on $mux $procmux$525.
+    dead port 1/2 on $mux $procmux$523.
+    dead port 2/2 on $mux $procmux$520.
+    dead port 2/2 on $mux $procmux$509.
+    dead port 2/2 on $mux $procmux$507.
+    dead port 1/2 on $mux $procmux$505.
+    dead port 2/2 on $mux $procmux$502.
+    dead port 1/2 on $mux $procmux$500.
+    dead port 2/2 on $mux $procmux$497.
+    dead port 2/2 on $mux $procmux$486.
+    dead port 2/2 on $mux $procmux$484.
+    dead port 2/2 on $mux $procmux$1091.
+    dead port 1/2 on $mux $procmux$482.
+    dead port 2/2 on $mux $procmux$479.
+    dead port 1/2 on $mux $procmux$477.
+    dead port 2/2 on $mux $procmux$474.
+    dead port 2/2 on $mux $procmux$471.
+    dead port 2/2 on $mux $procmux$461.
+    dead port 2/2 on $mux $procmux$459.
+    dead port 2/2 on $mux $procmux$1089.
+    dead port 1/2 on $mux $procmux$457.
+    dead port 2/2 on $mux $procmux$454.
+    dead port 1/2 on $mux $procmux$452.
+    dead port 2/2 on $mux $procmux$449.
+    dead port 2/2 on $mux $procmux$446.
+    dead port 2/2 on $mux $procmux$436.
+    dead port 2/2 on $mux $procmux$434.
+    dead port 2/2 on $mux $procmux$1188.
+    dead port 1/2 on $mux $procmux$432.
+    dead port 2/2 on $mux $procmux$429.
+    dead port 1/2 on $mux $procmux$427.
+    dead port 2/2 on $mux $procmux$424.
+    dead port 2/2 on $mux $procmux$421.
+    dead port 2/2 on $mux $procmux$411.
+    dead port 2/2 on $mux $procmux$409.
+    dead port 1/2 on $mux $procmux$407.
+    dead port 2/2 on $mux $procmux$404.
+    dead port 1/2 on $mux $procmux$402.
+    dead port 2/2 on $mux $procmux$399.
+    dead port 2/2 on $mux $procmux$396.
+    dead port 2/2 on $mux $procmux$386.
+    dead port 2/2 on $mux $procmux$384.
+    dead port 2/2 on $mux $procmux$1078.
+    dead port 1/2 on $mux $procmux$382.
+    dead port 2/2 on $mux $procmux$379.
+    dead port 1/2 on $mux $procmux$377.
+    dead port 2/2 on $mux $procmux$374.
+    dead port 2/2 on $mux $procmux$371.
+    dead port 2/2 on $mux $procmux$361.
+    dead port 2/2 on $mux $procmux$359.
+    dead port 2/2 on $mux $procmux$1076.
+    dead port 1/2 on $mux $procmux$357.
+    dead port 2/2 on $mux $procmux$354.
+    dead port 1/2 on $mux $procmux$352.
+    dead port 2/2 on $mux $procmux$349.
+    dead port 2/2 on $mux $procmux$346.
+    dead port 2/2 on $mux $procmux$336.
+    dead port 2/2 on $mux $procmux$334.
+    dead port 2/2 on $mux $procmux$1186.
+    dead port 1/2 on $mux $procmux$332.
+    dead port 2/2 on $mux $procmux$329.
+    dead port 1/2 on $mux $procmux$327.
+    dead port 2/2 on $mux $procmux$324.
+    dead port 2/2 on $mux $procmux$321.
+    dead port 2/2 on $mux $procmux$311.
+    dead port 2/2 on $mux $procmux$309.
+    dead port 1/2 on $mux $procmux$1074.
+    dead port 1/2 on $mux $procmux$307.
+    dead port 2/2 on $mux $procmux$304.
+    dead port 1/2 on $mux $procmux$302.
+    dead port 2/2 on $mux $procmux$299.
+    dead port 2/2 on $mux $procmux$296.
+    dead port 2/2 on $mux $procmux$286.
+    dead port 2/2 on $mux $procmux$284.
+    dead port 2/2 on $mux $procmux$277.
+    dead port 2/2 on $mux $procmux$275.
+    dead port 2/2 on $mux $procmux$268.
+    dead port 2/2 on $mux $procmux$266.
+    dead port 2/2 on $mux $procmux$259.
+    dead port 2/2 on $mux $procmux$257.
+    dead port 2/2 on $mux $procmux$251.
+    dead port 2/2 on $mux $procmux$249.
+    dead port 2/2 on $mux $procmux$1064.
+    dead port 2/2 on $mux $procmux$192.
+    dead port 2/2 on $mux $procmux$185.
+    dead port 2/2 on $mux $procmux$178.
+    dead port 2/2 on $mux $procmux$171.
+    dead port 2/2 on $mux $procmux$164.
+    dead port 2/2 on $mux $procmux$157.
+    dead port 2/2 on $mux $procmux$150.
+    dead port 2/2 on $mux $procmux$143.
+    dead port 2/2 on $mux $procmux$136.
+    dead port 1/2 on $mux $procmux$134.
+    dead port 2/2 on $mux $procmux$127.
+    dead port 1/2 on $mux $procmux$125.
+    dead port 2/2 on $mux $procmux$118.
+    dead port 1/2 on $mux $procmux$116.
+    dead port 2/2 on $mux $procmux$109.
+    dead port 1/2 on $mux $procmux$107.
+    dead port 2/2 on $mux $procmux$100.
+    dead port 1/2 on $mux $procmux$98.
+    dead port 2/2 on $mux $procmux$91.
+    dead port 1/2 on $mux $procmux$89.
+    dead port 2/2 on $mux $procmux$82.
+    dead port 1/2 on $mux $procmux$80.
+    dead port 2/2 on $mux $procmux$73.
+    dead port 1/2 on $mux $procmux$71.
+    dead port 1/2 on $mux $procmux$64.
+    dead port 2/2 on $mux $procmux$3.
+    dead port 2/2 on $mux $procmux$2150.
+    dead port 2/2 on $mux $procmux$2138.
+    dead port 2/2 on $mux $procmux$1062.
+    dead port 2/2 on $mux $procmux$2126.
+    dead port 2/2 on $mux $procmux$2114.
+    dead port 1/2 on $mux $procmux$1060.
+    dead port 2/2 on $mux $procmux$2102.
+    dead port 2/2 on $mux $procmux$2100.
+    dead port 2/2 on $mux $procmux$2087.
+    dead port 2/2 on $mux $procmux$1050.
+    dead port 2/2 on $mux $procmux$2085.
+    dead port 2/2 on $mux $procmux$2072.
+    dead port 2/2 on $mux $procmux$1048.
+    dead port 2/2 on $mux $procmux$2070.
+    dead port 1/2 on $mux $procmux$2068.
+    dead port 2/2 on $mux $procmux$2054.
+    dead port 2/2 on $mux $procmux$2052.
+    dead port 1/2 on $mux $procmux$2050.
+    dead port 2/2 on $mux $procmux$2036.
+    dead port 1/2 on $mux $procmux$1046.
+    dead port 2/2 on $mux $procmux$2034.
+    dead port 1/2 on $mux $procmux$2032.
+    dead port 1/2 on $mux $procmux$2029.
+    dead port 2/2 on $mux $procmux$2016.
+    dead port 2/2 on $mux $procmux$2014.
+    dead port 1/2 on $mux $procmux$2012.
+    dead port 1/2 on $mux $procmux$2009.
+    dead port 2/2 on $mux $procmux$1036.
+    dead port 2/2 on $mux $procmux$1982.
+    dead port 2/2 on $mux $procmux$1034.
+    dead port 2/2 on $mux $procmux$1176.
+    dead port 1/2 on $mux $procmux$1032.
+    dead port 2/2 on $mux $procmux$1215.
+    dead port 2/2 on $mux $procmux$1022.
+    dead port 2/2 on $mux $procmux$1973.
+    dead port 2/2 on $mux $procmux$1020.
+    dead port 2/2 on $mux $procmux$1174.
+    dead port 1/2 on $mux $procmux$1018.
+    dead port 2/2 on $mux $procmux$1963.
+    dead port 2/2 on $mux $procmux$1008.
+    dead port 2/2 on $mux $procmux$1006.
+    dead port 2/2 on $mux $procmux$1953.
+    dead port 1/2 on $mux $procmux$1004.
+    dead port 2/2 on $mux $procmux$1943.
+    dead port 2/2 on $mux $procmux$994.
+    dead port 2/2 on $mux $procmux$992.
+    dead port 1/2 on $mux $procmux$990.
+    dead port 2/2 on $mux $procmux$980.
+    dead port 2/2 on $mux $procmux$1935.
+    dead port 2/2 on $mux $procmux$978.
+    dead port 2/2 on $mux $procmux$1164.
+    dead port 1/2 on $mux $procmux$976.
+    dead port 2/2 on $mux $procmux$1926.
+    dead port 2/2 on $mux $procmux$1917.
+    dead port 2/2 on $mux $procmux$966.
+    dead port 2/2 on $mux $procmux$964.
+    dead port 2/2 on $mux $procmux$1908.
+    dead port 2/2 on $mux $procmux$2162.
+    dead port 2/2 on $mux $procmux$1162.
+    dead port 2/2 on $mux $procmux$1901.
+    dead port 1/2 on $mux $procmux$962.
+    dead port 2/2 on $mux $procmux$959.
+    dead port 2/2 on $mux $procmux$1893.
+    dead port 2/2 on $mux $procmux$949.
+    dead port 2/2 on $mux $procmux$947.
+    dead port 2/2 on $mux $procmux$1211.
+    dead port 2/2 on $mux $procmux$1885.
+    dead port 1/2 on $mux $procmux$945.
+    dead port 2/2 on $mux $procmux$942.
+    dead port 2/2 on $mux $procmux$1877.
+    dead port 2/2 on $mux $procmux$1871.
+    dead port 2/2 on $mux $procmux$932.
+    dead port 2/2 on $mux $procmux$1864.
+    dead port 2/2 on $mux $procmux$930.
+    dead port 2/2 on $mux $procmux$1857.
+    dead port 2/2 on $mux $procmux$1226.
+    dead port 1/2 on $mux $procmux$928.
+    dead port 2/2 on $mux $procmux$1228.
+    dead port 2/2 on $mux $procmux$925.
+    dead port 2/2 on $mux $procmux$915.
+    dead port 2/2 on $mux $procmux$913.
+    dead port 2/2 on $mux $procmux$690.
+    dead port 2/2 on $mux $procmux$1152.
+    dead port 2/2 on $mux $procmux$1230.
+    dead port 1/2 on $mux $procmux$911.
+    dead port 2/2 on $mux $procmux$908.
+    dead port 2/2 on $mux $procmux$688.
+    dead port 2/2 on $mux $procmux$898.
+    dead port 2/2 on $mux $procmux$896.
+    dead port 2/2 on $mux $procmux$1150.
+    dead port 2/2 on $mux $procmux$1797.
+    dead port 2/2 on $mux $procmux$1792.
+    dead port 2/2 on $mux $procmux$1787.
+    dead port 1/2 on $mux $procmux$894.
+    dead port 2/2 on $mux $procmux$1767.
+    dead port 2/2 on $mux $procmux$1763.
+    dead port 2/2 on $mux $procmux$891.
+    dead port 2/2 on $mux $procmux$1759.
+    dead port 2/2 on $mux $procmux$1750.
+    dead port 2/2 on $mux $procmux$1748.
+    dead port 2/2 on $mux $procmux$881.
+    dead port 2/2 on $mux $procmux$1740.
+    dead port 2/2 on $mux $procmux$1738.
+    dead port 2/2 on $mux $procmux$879.
+    dead port 1/2 on $mux $procmux$1736.
+    dead port 1/2 on $mux $procmux$1723.
+    dead port 1/2 on $mux $procmux$1717.
+    dead port 2/2 on $mux $procmux$1714.
+    dead port 1/2 on $mux $procmux$877.
+    dead port 2/2 on $mux $procmux$874.
+    dead port 1/2 on $mux $procmux$1704.
+    dead port 1/2 on $mux $procmux$1698.
+    dead port 2/2 on $mux $procmux$1695.
+    dead port 2/2 on $mux $procmux$864.
+    dead port 2/2 on $mux $procmux$862.
+    dead port 1/2 on $mux $procmux$860.
+    dead port 2/2 on $mux $procmux$1669.
+    dead port 2/2 on $mux $procmux$1657.
+    dead port 2/2 on $mux $procmux$1651.
+    dead port 2/2 on $mux $procmux$857.
+    dead port 2/2 on $mux $procmux$1241.
+    dead port 2/2 on $mux $procmux$1644.
+    dead port 1/2 on $mux $procmux$1642.
+    dead port 2/2 on $mux $procmux$1243.
+    dead port 1/2 on $mux $procmux$1621.
+    dead port 1/2 on $mux $procmux$1616.
+    dead port 1/2 on $mux $procmux$1611.
+    dead port 2/2 on $mux $procmux$847.
+    dead port 2/2 on $mux $procmux$845.
+    dead port 2/2 on $mux $procmux$1586.
+    dead port 2/2 on $mux $procmux$1581.
+    dead port 2/2 on $mux $procmux$1575.
+    dead port 2/2 on $mux $procmux$1569.
+    dead port 2/2 on $mux $procmux$1140.
+    dead port 1/2 on $mux $procmux$1567.
+    dead port 2/2 on $mux $procmux$1562.
+    dead port 1/2 on $mux $procmux$843.
+    dead port 1/2 on $mux $procmux$1560.
+    dead port 2/2 on $mux $procmux$1116.
+    dead port 2/2 on $mux $procmux$840.
+    dead port 2/2 on $mux $procmux$1530.
+    dead port 2/2 on $mux $procmux$1525.
+    dead port 2/2 on $mux $procmux$1520.
+    dead port 2/2 on $mux $procmux$1515.
+    dead port 2/2 on $mux $procmux$1510.
+    dead port 2/2 on $mux $procmux$1505.
+    dead port 2/2 on $mux $procmux$1503.
+    dead port 2/2 on $mux $procmux$1499.
+    dead port 2/2 on $mux $procmux$1497.
+    dead port 2/2 on $mux $procmux$1491.
+    dead port 2/2 on $mux $procmux$1489.
+    dead port 2/2 on $mux $procmux$1255.
+    dead port 2/2 on $mux $procmux$1483.
+    dead port 2/2 on $mux $procmux$1481.
+    dead port 2/2 on $mux $procmux$1479.
+    dead port 2/2 on $mux $procmux$830.
+    dead port 2/2 on $mux $procmux$1257.
+    dead port 2/2 on $mux $procmux$828.
+    dead port 2/2 on $mux $procmux$1138.
+    dead port 1/2 on $mux $procmux$826.
+    dead port 2/2 on $mux $procmux$1407.
+    dead port 2/2 on $mux $procmux$823.
+    dead port 1/2 on $mux $procmux$821.
+    dead port 2/2 on $mux $procmux$1398.
+    dead port 2/2 on $mux $procmux$810.
+    dead port 2/2 on $mux $procmux$1389.
+    dead port 1/2 on $mux $procmux$686.
+    dead port 2/2 on $mux $procmux$808.
+    dead port 2/2 on $mux $procmux$1201.
+    dead port 2/2 on $mux $procmux$1380.
+    dead port 1/2 on $mux $procmux$806.
+    dead port 2/2 on $mux $procmux$1371.
+    dead port 2/2 on $mux $procmux$803.
+    dead port 2/2 on $mux $procmux$1362.
+    dead port 1/2 on $mux $procmux$801.
+    dead port 2/2 on $mux $procmux$1353.
+    dead port 2/2 on $mux $procmux$790.
+    dead port 2/2 on $mux $procmux$1263.
+    dead port 2/2 on $mux $procmux$788.
+    dead port 1/2 on $mux $procmux$786.
+    dead port 2/2 on $mux $procmux$783.
+    dead port 1/2 on $mux $procmux$781.
+    dead port 2/2 on $mux $procmux$1340.
+    dead port 2/2 on $mux $procmux$683.
+    dead port 2/2 on $mux $procmux$770.
+    dead port 2/2 on $mux $procmux$768.
+    dead port 2/2 on $mux $procmux$1128.
+    dead port 2/2 on $mux $procmux$1331.
+    dead port 1/2 on $mux $procmux$766.
+    dead port 1/2 on $mux $procmux$681.
+    dead port 2/2 on $mux $procmux$763.
+    dead port 1/2 on $mux $procmux$761.
+    dead port 2/2 on $mux $procmux$1320.
+    dead port 2/2 on $mux $procmux$750.
+    dead port 2/2 on $mux $procmux$748.
+    dead port 2/2 on $mux $procmux$1126.
+    dead port 1/2 on $mux $procmux$746.
+    dead port 2/2 on $mux $procmux$743.
+    dead port 1/2 on $mux $procmux$741.
+    dead port 2/2 on $mux $procmux$1310.
+    dead port 2/2 on $mux $procmux$1302.
+    dead port 2/2 on $mux $procmux$730.
+    dead port 2/2 on $mux $procmux$1294.
+    dead port 2/2 on $mux $procmux$728.
+    dead port 2/2 on $mux $procmux$1199.
+    dead port 1/2 on $mux $procmux$726.
+    dead port 2/2 on $mux $procmux$723.
+    dead port 1/2 on $mux $procmux$721.
+    dead port 2/2 on $mux $procmux$710.
+    dead port 2/2 on $mux $procmux$708.
+    dead port 2/2 on $mux $procmux$1270.
+    dead port 1/2 on $mux $procmux$706.
+    dead port 2/2 on $mux $procmux$703.
+    dead port 2/2 on $mux $procmux$1286.
+    dead port 1/2 on $mux $procmux$701.
+    dead port 2/2 on $mux $procmux$1278.
+Removed 369 multiplexer ports.
+<suppressed ~1089 debug messages>
+
+3.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \rv_debug_top.
+    Consolidated identical input bits for $mux cell $304:
+      Old ports: A=34'0000000000000000000000000000000000, B=34'1111111111111111111111111111111111, Y=$304y
+      New ports: A=1'0, B=1'1, Y=$304y [0]
+      New connections: $304y [33:1] = { $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] $304y [0] }
+    Consolidated identical input bits for $mux cell $215:
+      Old ports: A=41'00000000000000000000000000000000000000000, B=41'11111111111111111111111111111111111111111, Y=$215y
+      New ports: A=1'0, B=1'1, Y=$215y [0]
+      New connections: $215y [40:1] = { $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] $215y [0] }
+  Optimizing cells in module \rv_debug_top.
+Performed a total of 2 changes.
+
+3.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 545 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 536 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+<suppressed ~27 debug messages>
+Removed a total of 9 cells.
+
+3.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+Changing const-value async load to async reset on $driver$u_rst_tck.sync_chain ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dtm.u_tap.state ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dtm.u_tap.ir ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dtm.u_tap.ir_sh ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dtm.u_tap.tdo ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dtm.pending ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dtm.discard ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dtm.sticky_busy ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dtm.last_addr ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dtm.last_data ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dtm.sr ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_req.u_wptr_full.wfull ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_req.u_wptr_full.wptr_bin ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_req.u_wptr_full.wptr_gray ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_req.u_rptr_empty.rempty ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_req.u_rptr_empty.rptr_bin ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_req.u_rptr_empty.rptr_gray ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_req.u_sync_w2r.sync_pipeline[0] ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_req.u_sync_w2r.sync_pipeline[1] ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_req.u_sync_r2w.sync_pipeline[0] ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_req.u_sync_r2w.sync_pipeline[1] ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_resp.u_wptr_full.wfull ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_resp.u_wptr_full.wptr_bin ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_resp.u_wptr_full.wptr_gray ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_router.st ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_router.aw_done ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_resp.u_rptr_empty.rempty ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_resp.u_rptr_empty.rptr_bin ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_resp.u_rptr_empty.rptr_gray ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_router.w_done ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_router.rdata_q ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_router.err_q ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_resp.u_sync_w2r.sync_pipeline[0] ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_resp.u_sync_w2r.sync_pipeline[1] ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_resp.u_sync_r2w.sync_pipeline[0] ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_cdc.u_resp.u_sync_r2w.sync_pipeline[1] ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.halt_req ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.resume_req ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.reg_req ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.reg_we ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.reg_no ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.reg_wdata ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.ndmreset ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.sb_req ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.sb_we ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.sb_addr ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.sb_size ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.sb_wdata ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.dmactive ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.havereset ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.resumeack ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.resume_pend ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.abs_busy ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.abs_wait ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.cmderr ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.abs_write ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.data0 ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.sb_busy ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.sbbusyerror ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.sbreadonaddr ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.sbautoincrement ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.sbreadondata ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.sbaccess ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.sberror ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.sbaddress0 ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.sbdata0 ($aldff) from module rv_debug_top.
+Changing const-value async load to async reset on $driver$u_dm.sb_size_q ($aldff) from module rv_debug_top.
+
+3.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+Removed 0 unused cells and 566 unused wires.
+<suppressed ~1 debug messages>
+
+3.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+<suppressed ~1 debug messages>
+
+3.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \rv_debug_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~581 debug messages>
+
+3.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \rv_debug_top.
+    New ctrl vector for $pmux cell $procmux$1835: { $auto$opt_reduce.cc:137:opt_pmux$2215 $procmux$1837_CMP $procmux$1838_CMP $procmux$1839_CMP $auto$opt_reduce.cc:137:opt_pmux$2213 $procmux$1842_CMP $procmux$1844_CMP $procmux$1845_CMP $procmux$1846_CMP $auto$opt_reduce.cc:137:opt_pmux$2211 $procmux$1849_CMP \u_dtm.tlr }
+    New ctrl vector for $pmux cell $procmux$1314: { $auto$opt_reduce.cc:137:opt_pmux$2217 $procmux$1277_CMP }
+  Optimizing cells in module \rv_debug_top.
+Performed a total of 2 changes.
+
+3.8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 539 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Removed a total of 0 cells.
+
+3.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+
+3.8.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.8.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \rv_debug_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~566 debug messages>
+
+3.8.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \rv_debug_top.
+Performed a total of 0 changes.
+
+3.8.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 539 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Removed a total of 0 cells.
+
+3.8.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.8.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+
+3.8.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+
+3.8.23. Finished fast OPT passes. (There is nothing left to do.)
+
+3.9. Executing FSM pass (extract and optimize FSM).
+
+3.9.1. Executing FSM_DETECT pass (finding FSMs in design).
+Not marking rv_debug_top.u_router.err_q as FSM state register:
+    Users of register don't seem to benefit from recoding.
+Found FSM state register rv_debug_top.u_router.st.
+Found FSM state register rv_debug_top.u_dtm.u_tap.state.
+
+3.9.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+Extracting FSM `\u_router.st' from module `\rv_debug_top'.
+  found $adff cell for state register: $driver$u_router.st
+  root of input selection tree: $procmux$1987_Y
+  found reset state: 3'000 (from async reset)
+  found ctrl input: \m_axil_rready
+  found ctrl input: \m_axil_bready
+  found ctrl input: \m_axi_rready
+  found ctrl input: \m_axi_bready
+  found ctrl input: $procmux$1995_CMP
+  found ctrl input: $718y
+  found ctrl input: \m_axil_rvalid
+  found state code: 3'110
+  found ctrl input: \m_axil_bvalid
+  found ctrl input: \m_axi_rvalid
+  found ctrl input: \m_axi_bvalid
+  found ctrl input: \u_dm.sb_req
+  found ctrl input: \u_router.in_imem
+  found ctrl input: \u_router.in_dmem
+  found ctrl input: $769y
+  found ctrl input: \u_dm.sb_we
+  found state code: 3'101
+  found state code: 3'100
+  found state code: 3'011
+  found state code: 3'010
+  found state code: 3'001
+  found ctrl output: \u_dm.sb_ack
+  found ctrl output: \m_axil_rready
+  found ctrl output: \m_axil_bready
+  found ctrl output: \m_axi_rready
+  found ctrl output: \m_axi_bready
+  found ctrl output: $procmux$1995_CMP
+  found ctrl output: $718y
+  ctrl inputs: { $769y \u_router.in_dmem \u_router.in_imem \u_dm.sb_we \u_dm.sb_req \m_axil_rvalid \m_axil_bvalid \m_axi_rvalid \m_axi_bvalid }
+  ctrl outputs: { $procmux$1995_CMP $procmux$1987_Y $718y \u_dm.sb_ack \m_axil_rready \m_axil_bready \m_axi_rready \m_axi_bready }
+  transition:      3'000 9'----0---- ->      3'000 10'0000100000
+  transition:      3'000 9'000-1---- ->      3'110 10'0110100000
+  transition:      3'000 9'10001---- ->      3'101 10'0101100000
+  transition:      3'000 9'10011---- ->      3'100 10'0100100000
+  transition:      3'000 9'-1001---- ->      3'011 10'0011100000
+  transition:      3'000 9'-1011---- ->      3'010 10'0010100000
+  transition:      3'000 9'--101---- ->      3'001 10'0001100000
+  transition:      3'000 9'--111---- ->      3'110 10'0110100000
+  transition:      3'100 9'------0-- ->      3'100 10'0100000100
+  transition:      3'100 9'------1-- ->      3'110 10'0110000100
+  transition:      3'010 9'--------0 ->      3'010 10'0010000001
+  transition:      3'010 9'--------1 ->      3'110 10'0110000001
+  transition:      3'110 9'--------- ->      3'000 10'0000010000
+  transition:      3'001 9'--------- ->      3'110 10'1110000000
+  transition:      3'101 9'-----0--- ->      3'101 10'0101001000
+  transition:      3'101 9'-----1--- ->      3'110 10'0110001000
+  transition:      3'011 9'-------0- ->      3'011 10'0011000010
+  transition:      3'011 9'-------1- ->      3'110 10'0110000010
+Extracting FSM `\u_dtm.u_tap.state' from module `\rv_debug_top'.
+  found $adff cell for state register: $driver$u_dtm.u_tap.state
+  root of input selection tree: $procmux$1835_Y
+  found reset state: 4'0000 (from async reset)
+  found ctrl input: \u_dtm.tlr
+  found ctrl input: $procmux$1849_CMP
+  found ctrl input: $auto$opt_reduce.cc:137:opt_pmux$2211
+  found ctrl input: $procmux$1846_CMP
+  found ctrl input: $procmux$1845_CMP
+  found ctrl input: $procmux$1844_CMP
+  found ctrl input: $procmux$1842_CMP
+  found ctrl input: $auto$opt_reduce.cc:137:opt_pmux$2213
+  found ctrl input: $procmux$1839_CMP
+  found ctrl input: $procmux$1838_CMP
+  found ctrl input: $procmux$1837_CMP
+  found ctrl input: $auto$opt_reduce.cc:137:opt_pmux$2215
+  found ctrl input: \tms
+  found state code: 4'0001
+  found state code: 4'0011
+  found state code: 4'1001
+  found state code: 4'0100
+  found state code: 4'0101
+  found state code: 4'0110
+  found state code: 4'1000
+  found state code: 4'0111
+  found state code: 4'1010
+  found state code: 4'1011
+  found state code: 4'1100
+  found state code: 4'1101
+  found state code: 4'1111
+  found state code: 4'1110
+  found state code: 4'0010
+  found ctrl output: $38y
+  found ctrl output: $procmux$1837_CMP
+  found ctrl output: $procmux$1838_CMP
+  found ctrl output: $procmux$1839_CMP
+  found ctrl output: $36y
+  found ctrl output: $34y
+  found ctrl output: $procmux$1842_CMP
+  found ctrl output: \u_dtm.upd_dr
+  found ctrl output: $procmux$1844_CMP
+  found ctrl output: $procmux$1845_CMP
+  found ctrl output: $procmux$1846_CMP
+  found ctrl output: $133y
+  found ctrl output: \u_dtm.cap_dr
+  found ctrl output: $procmux$1849_CMP
+  found ctrl output: $procmux$1850_CMP
+  found ctrl output: \u_dtm.tlr
+  ctrl inputs: { \tms $auto$opt_reduce.cc:137:opt_pmux$2211 $auto$opt_reduce.cc:137:opt_pmux$2213 $auto$opt_reduce.cc:137:opt_pmux$2215 }
+  ctrl outputs: { $procmux$1850_CMP $procmux$1849_CMP $procmux$1846_CMP $procmux$1845_CMP $procmux$1844_CMP $procmux$1842_CMP $procmux$1839_CMP $procmux$1838_CMP $procmux$1837_CMP $procmux$1835_Y $133y $38y $36y $34y \u_dtm.tlr \u_dtm.upd_dr \u_dtm.cap_dr }
+  transition:     4'0000 4'0--- ->     4'0001 20'00000000000010000100
+  transition:     4'0000 4'1--- ->     4'0000 20'00000000000000000100
+  transition:     4'1000 4'0--- ->     4'0001 20'00000000000010000010
+  transition:     4'1000 4'1--- ->     4'0010 20'00000000000100000010
+  transition:     4'0100 4'0-00 ->     4'0100 20'00000000001001000000
+  transition:     4'0100 4'1-00 ->     4'0101 20'00000000001011000000
+  transition:     4'1100 4'0--- ->     4'1101 20'00000010011010000000
+  transition:     4'1100 4'1--- ->     4'1111 20'00000010011110000000
+  transition:     4'0010 4'0--- ->     4'0011 20'01000000000110000000
+  transition:     4'0010 4'1--- ->     4'1001 20'01000000010010000000
+  transition:     4'1010 4'0--0 ->     4'1011 20'00000000010110001000
+  transition:     4'1010 4'1--0 ->     4'1100 20'00000000011000001000
+  transition:     4'0110 4'0--- ->     4'0110 20'00010000001100000000
+  transition:     4'0110 4'1--- ->     4'0111 20'00010000001110000000
+  transition:     4'1110 4'0--- ->     4'1011 20'00000000110110000000
+  transition:     4'1110 4'1--- ->     4'1111 20'00000000111110000000
+  transition:     4'0001 4'0--- ->     4'0001 20'10000000000010000000
+  transition:     4'0001 4'1--- ->     4'0010 20'10000000000100000000
+  transition:     4'1001 4'0--- ->     4'1010 20'00000100010100000000
+  transition:     4'1001 4'1--- ->     4'0000 20'00000100000000000000
+  transition:     4'0101 4'0--- ->     4'0110 20'00100000001100000000
+  transition:     4'0101 4'1--- ->     4'1000 20'00100000010000000000
+  transition:     4'1101 4'0--- ->     4'1101 20'00000001011010000000
+  transition:     4'1101 4'1--- ->     4'1110 20'00000001011100000000
+  transition:     4'0011 4'0-00 ->     4'0100 20'00000000001000000001
+  transition:     4'0011 4'1-00 ->     4'0101 20'00000000001010000001
+  transition:     4'1011 4'0--0 ->     4'1011 20'00000000010110010000
+  transition:     4'1011 4'1--0 ->     4'1100 20'00000000011000010000
+  transition:     4'0111 4'0--- ->     4'0100 20'00001000001000000000
+  transition:     4'0111 4'1--- ->     4'1000 20'00001000010000000000
+  transition:     4'1111 4'0--- ->     4'0001 20'00000000000010100000
+  transition:     4'1111 4'1--- ->     4'0010 20'00000000000100100000
+
+3.9.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\u_dtm.u_tap.state$2227' from module `\rv_debug_top'.
+  Removing unused input signal $auto$opt_reduce.cc:137:opt_pmux$2211.
+Optimizing FSM `$fsm$\u_router.st$2218' from module `\rv_debug_top'.
+
+3.9.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+Removed 51 unused cells and 52 unused wires.
+<suppressed ~53 debug messages>
+
+3.9.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\u_dtm.u_tap.state$2227' from module `\rv_debug_top'.
+  Removing unused output signal $procmux$1835_Y [0].
+  Removing unused output signal $procmux$1835_Y [1].
+  Removing unused output signal $procmux$1835_Y [2].
+  Removing unused output signal $procmux$1835_Y [3].
+  Removing unused output signal $procmux$1837_CMP.
+  Removing unused output signal $procmux$1838_CMP.
+  Removing unused output signal $procmux$1839_CMP.
+  Removing unused output signal $procmux$1842_CMP.
+  Removing unused output signal $procmux$1844_CMP.
+  Removing unused output signal $procmux$1845_CMP.
+  Removing unused output signal $procmux$1846_CMP.
+  Removing unused output signal $procmux$1849_CMP.
+Optimizing FSM `$fsm$\u_router.st$2218' from module `\rv_debug_top'.
+  Removing unused output signal $procmux$1987_Y [0].
+  Removing unused output signal $procmux$1987_Y [1].
+  Removing unused output signal $procmux$1987_Y [2].
+
+3.9.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+Recoding FSM `$fsm$\u_dtm.u_tap.state$2227' from module `\rv_debug_top' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  0000 -> ---------------1
+  1000 -> --------------1-
+  0100 -> -------------1--
+  1100 -> ------------1---
+  0010 -> -----------1----
+  1010 -> ----------1-----
+  0110 -> ---------1------
+  1110 -> --------1-------
+  0001 -> -------1--------
+  1001 -> ------1---------
+  0101 -> -----1----------
+  1101 -> ----1-----------
+  0011 -> ---1------------
+  1011 -> --1-------------
+  0111 -> -1--------------
+  1111 -> 1---------------
+Recoding FSM `$fsm$\u_router.st$2218' from module `\rv_debug_top' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  000 -> ------1
+  100 -> -----1-
+  010 -> ----1--
+  110 -> ---1---
+  001 -> --1----
+  101 -> -1-----
+  011 -> 1------
+
+3.9.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+FSM `$fsm$\u_dtm.u_tap.state$2227' from module `rv_debug_top':
+-------------------------------------
+
+  Information on FSM $fsm$\u_dtm.u_tap.state$2227 (\u_dtm.u_tap.state):
+
+  Number of input signals:    3
+  Number of output signals:   8
+  Number of state bits:      16
+
+  Input signals:
+    0: $auto$opt_reduce.cc:137:opt_pmux$2215
+    1: $auto$opt_reduce.cc:137:opt_pmux$2213
+    2: \tms
+
+  Output signals:
+    0: \u_dtm.cap_dr
+    1: \u_dtm.upd_dr
+    2: \u_dtm.tlr
+    3: $34y
+    4: $36y
+    5: $38y
+    6: $133y
+    7: $procmux$1850_CMP
+
+  State encoding:
+    0: 16'---------------1  <RESET STATE>
+    1: 16'--------------1-
+    2: 16'-------------1--
+    3: 16'------------1---
+    4: 16'-----------1----
+    5: 16'----------1-----
+    6: 16'---------1------
+    7: 16'--------1-------
+    8: 16'-------1--------
+    9: 16'------1---------
+   10: 16'-----1----------
+   11: 16'----1-----------
+   12: 16'---1------------
+   13: 16'--1-------------
+   14: 16'-1--------------
+   15: 16'1---------------
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 3'1--   ->     0 8'00000100
+      1:     0 3'0--   ->     8 8'00000100
+      2:     1 3'1--   ->     4 8'00000010
+      3:     1 3'0--   ->     8 8'00000010
+      4:     2 3'000   ->     2 8'01000000
+      5:     2 3'100   ->    10 8'01000000
+      6:     3 3'0--   ->    11 8'00000000
+      7:     3 3'1--   ->    15 8'00000000
+      8:     4 3'1--   ->     9 8'00000000
+      9:     4 3'0--   ->    12 8'00000000
+     10:     5 3'1-0   ->     3 8'00001000
+     11:     5 3'0-0   ->    13 8'00001000
+     12:     6 3'0--   ->     6 8'00000000
+     13:     6 3'1--   ->    14 8'00000000
+     14:     7 3'0--   ->    13 8'00000000
+     15:     7 3'1--   ->    15 8'00000000
+     16:     8 3'1--   ->     4 8'10000000
+     17:     8 3'0--   ->     8 8'10000000
+     18:     9 3'1--   ->     0 8'00000000
+     19:     9 3'0--   ->     5 8'00000000
+     20:    10 3'1--   ->     1 8'00000000
+     21:    10 3'0--   ->     6 8'00000000
+     22:    11 3'1--   ->     7 8'00000000
+     23:    11 3'0--   ->    11 8'00000000
+     24:    12 3'000   ->     2 8'00000001
+     25:    12 3'100   ->    10 8'00000001
+     26:    13 3'1-0   ->     3 8'00010000
+     27:    13 3'0-0   ->    13 8'00010000
+     28:    14 3'1--   ->     1 8'00000000
+     29:    14 3'0--   ->     2 8'00000000
+     30:    15 3'1--   ->     4 8'00100000
+     31:    15 3'0--   ->     8 8'00100000
+
+-------------------------------------
+
+FSM `$fsm$\u_router.st$2218' from module `rv_debug_top':
+-------------------------------------
+
+  Information on FSM $fsm$\u_router.st$2218 (\u_router.st):
+
+  Number of input signals:    9
+  Number of output signals:   7
+  Number of state bits:       7
+
+  Input signals:
+    0: \m_axi_bvalid
+    1: \m_axi_rvalid
+    2: \m_axil_bvalid
+    3: \m_axil_rvalid
+    4: \u_dm.sb_req
+    5: \u_dm.sb_we
+    6: \u_router.in_imem
+    7: \u_router.in_dmem
+    8: $769y
+
+  Output signals:
+    0: \m_axi_bready
+    1: \m_axi_rready
+    2: \m_axil_bready
+    3: \m_axil_rready
+    4: \u_dm.sb_ack
+    5: $718y
+    6: $procmux$1995_CMP
+
+  State encoding:
+    0:  7'------1  <RESET STATE>
+    1:  7'-----1-
+    2:  7'----1--
+    3:  7'---1---
+    4:  7'--1----
+    5:  7'-1-----
+    6:  7'1------
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 9'----0----   ->     0 7'0100000
+      1:     0 9'10011----   ->     1 7'0100000
+      2:     0 9'-1011----   ->     2 7'0100000
+      3:     0 9'--111----   ->     3 7'0100000
+      4:     0 9'000-1----   ->     3 7'0100000
+      5:     0 9'--101----   ->     4 7'0100000
+      6:     0 9'10001----   ->     5 7'0100000
+      7:     0 9'-1001----   ->     6 7'0100000
+      8:     1 9'------0--   ->     1 7'0000100
+      9:     1 9'------1--   ->     3 7'0000100
+     10:     2 9'--------0   ->     2 7'0000001
+     11:     2 9'--------1   ->     3 7'0000001
+     12:     3 9'---------   ->     0 7'0010000
+     13:     4 9'---------   ->     3 7'1000000
+     14:     5 9'-----1---   ->     3 7'0001000
+     15:     5 9'-----0---   ->     5 7'0001000
+     16:     6 9'-------1-   ->     3 7'0000010
+     17:     6 9'-------0-   ->     6 7'0000010
+
+-------------------------------------
+
+3.9.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+Mapping FSM `$fsm$\u_dtm.u_tap.state$2227' from module `\rv_debug_top'.
+Mapping FSM `$fsm$\u_router.st$2218' from module `\rv_debug_top'.
+
+3.10. Executing OPT pass (performing simple optimizations).
+
+3.10.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+<suppressed ~25 debug messages>
+
+3.10.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 566 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 556 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+<suppressed ~30 debug messages>
+Removed a total of 10 cells.
+
+3.10.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \rv_debug_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~539 debug messages>
+
+3.10.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \rv_debug_top.
+Performed a total of 0 changes.
+
+3.10.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 556 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Removed a total of 0 cells.
+
+3.10.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $driver$u_dtm.u_tap.ir ($adff) from module rv_debug_top (D = $procmux$1825_Y, Q = \u_dtm.u_tap.ir).
+Adding EN signal on $driver$u_dtm.u_tap.ir_sh ($adff) from module rv_debug_top (D = $procmux$1828_Y, Q = \u_dtm.u_tap.ir_sh).
+Adding EN signal on $driver$u_dtm.last_addr ($adff) from module rv_debug_top (D = \u_dtm.sr [40:34], Q = \u_dtm.last_addr).
+Adding EN signal on $driver$u_dtm.last_data ($adff) from module rv_debug_top (D = \u_dtm.resp_rdata [33:2], Q = \u_dtm.last_data).
+Adding EN signal on $driver$u_dtm.sr ($adff) from module rv_debug_top (D = $procmux$1728_Y, Q = \u_dtm.sr).
+Adding EN signal on $driver$u_dm.sb_size_q ($adff) from module rv_debug_top (D = \u_dm.sbaccess [1:0], Q = \u_dm.sb_size_q).
+Adding EN signal on $driver$u_router.aw_done ($adff) from module rv_debug_top (D = $procmux$2200_Y, Q = \u_router.aw_done).
+Adding EN signal on $driver$u_router.w_done ($adff) from module rv_debug_top (D = $procmux$2191_Y, Q = \u_router.w_done).
+Adding EN signal on $driver$u_router.rdata_q ($adff) from module rv_debug_top (D = $procmux$2180_Y, Q = \u_router.rdata_q).
+Adding EN signal on $driver$u_router.err_q ($adff) from module rv_debug_top (D = $procmux$2167_Y, Q = \u_router.err_q).
+Adding EN signal on $driver$u_dm.halt_req ($adff) from module rv_debug_top (D = $procmux$59_Y, Q = \u_dm.halt_req).
+Adding EN signal on $driver$u_dm.reg_we ($adff) from module rv_debug_top (D = \c_req_rdata [18], Q = \u_dm.reg_we).
+Adding EN signal on $driver$u_dm.reg_no ($adff) from module rv_debug_top (D = \c_req_rdata [17:2], Q = \u_dm.reg_no).
+Adding EN signal on $driver$u_dm.reg_wdata ($adff) from module rv_debug_top (D = \u_dm.data0, Q = \u_dm.reg_wdata).
+Adding EN signal on $driver$u_dm.ndmreset ($adff) from module rv_debug_top (D = $procmux$55_Y, Q = \u_dm.ndmreset).
+Adding EN signal on $driver$u_dm.sb_we ($adff) from module rv_debug_top (D = \u_dm.sb_trig_wdata, Q = \u_dm.sb_we).
+Adding EN signal on $driver$u_dm.sb_addr ($adff) from module rv_debug_top (D = \u_dm.sb_start_addr, Q = \u_dm.sb_addr).
+Adding EN signal on $driver$u_dm.sb_size ($adff) from module rv_debug_top (D = \u_dm.sbaccess [1:0], Q = \u_dm.sb_size).
+Adding EN signal on $driver$u_dm.sb_wdata ($adff) from module rv_debug_top (D = \c_req_rdata [33:2], Q = \u_dm.sb_wdata).
+Adding EN signal on $driver$u_dm.dmactive ($adff) from module rv_debug_top (D = \c_req_rdata [2], Q = \u_dm.dmactive).
+Adding EN signal on $driver$u_dm.abs_write ($adff) from module rv_debug_top (D = \c_req_rdata [18], Q = \u_dm.abs_write).
+Adding EN signal on $driver$u_dm.sbreadonaddr ($adff) from module rv_debug_top (D = $procmux$31_Y, Q = \u_dm.sbreadonaddr).
+Adding EN signal on $driver$u_dm.sbautoincrement ($adff) from module rv_debug_top (D = $procmux$27_Y, Q = \u_dm.sbautoincrement).
+Adding EN signal on $driver$u_dm.sbreadondata ($adff) from module rv_debug_top (D = $procmux$23_Y, Q = \u_dm.sbreadondata).
+Adding EN signal on $driver$u_dm.sbaccess ($adff) from module rv_debug_top (D = $procmux$19_Y, Q = \u_dm.sbaccess).
+
+3.10.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+Removed 51 unused cells and 93 unused wires.
+<suppressed ~52 debug messages>
+
+3.10.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+<suppressed ~19 debug messages>
+
+3.10.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.10.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \rv_debug_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~476 debug messages>
+
+3.10.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \rv_debug_top.
+Performed a total of 0 changes.
+
+3.10.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 579 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 550 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 539 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 537 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+<suppressed ~126 debug messages>
+Removed a total of 42 cells.
+
+3.10.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.10.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+Removed 0 unused cells and 40 unused wires.
+<suppressed ~1 debug messages>
+
+3.10.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+
+3.10.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.10.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \rv_debug_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~478 debug messages>
+
+3.10.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \rv_debug_top.
+Performed a total of 0 changes.
+
+3.10.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 537 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Removed a total of 0 cells.
+
+3.10.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.10.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+
+3.10.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+
+3.10.23. Finished fast OPT passes. (There is nothing left to do.)
+
+3.11. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from port B of cell rv_debug_top.$auto$simple.cc:190:make_patterns_logic$2464 ($ne).
+Removed top 1 bits (of 2) from port B of cell rv_debug_top.$auto$simple.cc:190:make_patterns_logic$2462 ($ne).
+Removed top 1 bits (of 2) from port B of cell rv_debug_top.$auto$simple.cc:190:make_patterns_logic$2453 ($ne).
+Removed top 1 bits (of 2) from port B of cell rv_debug_top.$auto$simple.cc:190:make_patterns_logic$2451 ($ne).
+Removed top 1 bits (of 2) from port B of cell rv_debug_top.$auto$simple.cc:190:make_patterns_logic$2449 ($ne).
+Removed top 1 bits (of 2) from port B of cell rv_debug_top.$auto$simple.cc:190:make_patterns_logic$2447 ($ne).
+Removed top 3 bits (of 4) from port B of cell rv_debug_top.$auto$fsm_map.cc:77:implement_pattern_cache$2393 ($eq).
+Removed top 1 bits (of 2) from port B of cell rv_debug_top.$65 ($eq).
+Removed top 1 bits (of 2) from port B of cell rv_debug_top.$151 ($add).
+Removed top 30 bits (of 32) from port A of cell rv_debug_top.$154 ($xor).
+Removed top 31 bits (of 32) from port B of cell rv_debug_top.$154 ($xor).
+Removed top 30 bits (of 32) from port Y of cell rv_debug_top.$154 ($xor).
+Removed top 1 bits (of 2) from port B of cell rv_debug_top.$174 ($add).
+Removed top 30 bits (of 32) from port A of cell rv_debug_top.$177 ($xor).
+Removed top 31 bits (of 32) from port B of cell rv_debug_top.$177 ($xor).
+Removed top 30 bits (of 32) from port Y of cell rv_debug_top.$177 ($xor).
+Removed top 1 bits (of 2) from port B of cell rv_debug_top.$240 ($add).
+Removed top 30 bits (of 32) from port A of cell rv_debug_top.$243 ($xor).
+Removed top 31 bits (of 32) from port B of cell rv_debug_top.$243 ($xor).
+Removed top 30 bits (of 32) from port Y of cell rv_debug_top.$243 ($xor).
+Removed top 1 bits (of 2) from port B of cell rv_debug_top.$263 ($add).
+Removed top 30 bits (of 32) from port A of cell rv_debug_top.$266 ($xor).
+Removed top 31 bits (of 32) from port B of cell rv_debug_top.$266 ($xor).
+Removed top 30 bits (of 32) from port Y of cell rv_debug_top.$266 ($xor).
+Removed top 1 bits (of 2) from port B of cell rv_debug_top.$348 ($eq).
+Removed top 1 bits (of 3) from port B of cell rv_debug_top.$385 ($ne).
+Removed top 4 bits (of 16) from port B of cell rv_debug_top.$389 ($le).
+Removed top 3 bits (of 16) from port B of cell rv_debug_top.$390 ($ge).
+Removed top 3 bits (of 16) from port B of cell rv_debug_top.$391 ($le).
+Removed top 31 bits (of 32) from port A of cell rv_debug_top.$450 ($shl).
+Removed top 4 bits (of 7) from port B of cell rv_debug_top.$586 ($eq).
+Removed top 1 bits (of 3) from port B of cell rv_debug_top.$599 ($gt).
+Removed top 2 bits (of 3) from port B of cell rv_debug_top.$600 ($eq).
+Removed top 1 bits (of 3) from port B of cell rv_debug_top.$602 ($eq).
+Removed top 2 bits (of 7) from port B of cell rv_debug_top.$634 ($eq).
+Removed top 17 bits (of 32) from port B of cell rv_debug_top.$686 ($lt).
+Removed top 15 bits (of 32) from port B of cell rv_debug_top.$689 ($ge).
+Removed top 15 bits (of 32) from port B of cell rv_debug_top.$690 ($sub).
+Removed top 17 bits (of 32) from port B of cell rv_debug_top.$691 ($lt).
+Removed top 3 bits (of 4) from port A of cell rv_debug_top.$698 ($shl).
+Removed top 2 bits (of 4) from port A of cell rv_debug_top.$700 ($shl).
+Removed top 1 bits (of 3) from mux cell rv_debug_top.$794 ($mux).
+Removed top 1 bits (of 3) from mux cell rv_debug_top.$802 ($mux).
+Removed top 1 bits (of 2) from port B of cell rv_debug_top.$806 ($eq).
+Removed top 1 bits (of 3) from mux cell rv_debug_top.$818 ($mux).
+Removed top 1 bits (of 3) from mux cell rv_debug_top.$826 ($mux).
+Removed top 1 bits (of 7) from port B of cell rv_debug_top.$procmux$258_CMP0 ($eq).
+Removed top 1 bits (of 7) from port B of cell rv_debug_top.$procmux$276_CMP0 ($eq).
+Removed top 1 bits (of 7) from port B of cell rv_debug_top.$procmux$285_CMP0 ($eq).
+Removed top 2 bits (of 7) from port B of cell rv_debug_top.$procmux$1187_CMP0 ($eq).
+Removed top 2 bits (of 7) from port B of cell rv_debug_top.$procmux$1214_CMP0 ($eq).
+Removed top 2 bits (of 7) from port B of cell rv_debug_top.$procmux$1693_CMP0 ($eq).
+Removed top 7 bits (of 41) from mux cell rv_debug_top.$procmux$1733 ($mux).
+Removed top 7 bits (of 41) from mux cell rv_debug_top.$procmux$1746 ($mux).
+Removed top 4 bits (of 5) from port B of cell rv_debug_top.$procmux$1758_CMP0 ($eq).
+Removed top 1 bits (of 3) from wire rv_debug_top.$826y.
+Removed top 1 bits (of 3) from wire rv_debug_top.$818y.
+Removed top 1 bits (of 3) from wire rv_debug_top.$802y.
+Removed top 1 bits (of 3) from wire rv_debug_top.$794y.
+
+3.12. Executing PEEPOPT pass (run peephole optimizers).
+
+3.13. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+Removed 0 unused cells and 8 unused wires.
+<suppressed ~1 debug messages>
+
+3.14. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module rv_debug_top:
+  creating $macc model for $690 ($sub).
+  creating $macc model for $451 ($add).
+  creating $macc model for $263 ($add).
+  creating $macc model for $240 ($add).
+  creating $macc model for $174 ($add).
+  creating $macc model for $151 ($add).
+  creating $alu model for $macc $151.
+  creating $alu model for $macc $174.
+  creating $alu model for $macc $240.
+  creating $alu model for $macc $263.
+  creating $alu model for $macc $451.
+  creating $alu model for $macc $690.
+  creating $alu model for $689 ($ge): merged with $690.
+  creating $alu model for $691 ($lt): new $alu
+  creating $alu model for $599 ($gt): new $alu
+  creating $alu model for $391 ($le): new $alu
+  creating $alu model for $390 ($ge): new $alu
+  creating $alu model for $389 ($le): new $alu
+  creating $alu model for $686 ($lt): new $alu
+  creating $alu model for $694 ($ge): new $alu
+  creating $alu model for $602 ($eq): merged with $599.
+  creating $alu cell for $694: $auto$alumacc.cc:548:replace_alu$2603
+  creating $alu cell for $686: $auto$alumacc.cc:548:replace_alu$2616
+  creating $alu cell for $389: $auto$alumacc.cc:548:replace_alu$2621
+  creating $alu cell for $390: $auto$alumacc.cc:548:replace_alu$2630
+  creating $alu cell for $391: $auto$alumacc.cc:548:replace_alu$2643
+  creating $alu cell for $599, $602: $auto$alumacc.cc:548:replace_alu$2652
+  creating $alu cell for $691: $auto$alumacc.cc:548:replace_alu$2663
+  creating $alu cell for $690, $689: $auto$alumacc.cc:548:replace_alu$2668
+  creating $alu cell for $451: $auto$alumacc.cc:548:replace_alu$2681
+  creating $alu cell for $263: $auto$alumacc.cc:548:replace_alu$2684
+  creating $alu cell for $240: $auto$alumacc.cc:548:replace_alu$2687
+  creating $alu cell for $174: $auto$alumacc.cc:548:replace_alu$2690
+  creating $alu cell for $151: $auto$alumacc.cc:548:replace_alu$2693
+  created 13 $alu and 0 $macc cells.
+
+3.15. Executing SHARE pass (SAT-based resource sharing).
+Found 3 cells in module rv_debug_top that may be considered for resource sharing.
+  Analyzing resource sharing options for $783 ($shr):
+    Found 1 activation_patterns using ctrl signal \u_router.st [4].
+    Found 1 candidates: $804
+    Analyzing resource sharing with $804 ($shr):
+      Found 1 activation_patterns using ctrl signal { \u_router.st [6] \m_axi_rvalid }.
+      Activation pattern for cell $783: \u_router.st [4] = 1'1
+      Activation pattern for cell $804: { \u_router.st [6] \m_axi_rvalid } = 2'11
+      Size of SAT problem: 0 cells, 23 variables, 84 clauses
+      According to the SAT solver this pair of cells can be shared.
+      Activation signal for $783: $auto$share.cc:1066:make_cell_activation_logic$2696
+      New cell: $auto$share.cc:667:make_supercell$2703 ($shr)
+  Analyzing resource sharing options for $auto$share.cc:667:make_supercell$2703 ($shr):
+    Found 2 activation_patterns using ctrl signal { \u_router.st [6] \u_router.st [4] \m_axi_rvalid }.
+    No candidates found.
+  Analyzing resource sharing options for $450 ($shl):
+    Found 3 activation_patterns using ctrl signal { $638y $447y $446y $400y \u_dm.dm_wr \u_dm.sbautoincrement \u_dm.sb_busy }.
+    No candidates found.
+Removing 2 cells in module rv_debug_top:
+  Removing cell $804 ($shr).
+  Removing cell $783 ($shr).
+
+3.16. Executing OPT pass (performing simple optimizations).
+
+3.16.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+<suppressed ~7 debug messages>
+
+3.16.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 563 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 562 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.16.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \rv_debug_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~480 debug messages>
+
+3.16.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \rv_debug_top.
+Performed a total of 0 changes.
+
+3.16.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 562 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 561 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 560 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+3.16.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.16.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+Removed 1 unused cells and 17 unused wires.
+<suppressed ~3 debug messages>
+
+3.16.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+
+3.16.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.16.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \rv_debug_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~483 debug messages>
+
+3.16.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \rv_debug_top.
+Performed a total of 0 changes.
+
+3.16.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 558 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Removed a total of 0 cells.
+
+3.16.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.16.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+
+3.16.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+
+3.16.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.17. Executing MEMORY pass.
+
+3.17.1. Executing OPT_MEM pass (optimize memories).
+rv_debug_top.u_cdc.u_resp.u_fifo_mem.mem: removing const-0 lane 0
+rv_debug_top.u_cdc.u_resp.u_fifo_mem.mem: removing const-0 lane 1
+Performed a total of 1 transformations.
+
+3.17.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.17.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+  Analyzing rv_debug_top.u_cdc.u_resp.u_fifo_mem.mem write port 0.
+  Analyzing rv_debug_top.u_cdc.u_req.u_fifo_mem.mem write port 0.
+
+3.17.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.17.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `\u_cdc.u_resp.u_fifo_mem.mem'[0] in module `\rv_debug_top': no output FF found.
+Checking read port `\u_cdc.u_req.u_fifo_mem.mem'[0] in module `\rv_debug_top': no output FF found.
+Checking read port address `\u_cdc.u_resp.u_fifo_mem.mem'[0] in module `\rv_debug_top': address FF has async set and/or reset, not supported.
+Checking read port address `\u_cdc.u_req.u_fifo_mem.mem'[0] in module `\rv_debug_top': address FF has async set and/or reset, not supported.
+
+3.17.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+
+3.17.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.17.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.17.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+
+3.17.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+
+4. Executing SYNTH pass.
+
+4.1. Executing OPT pass (performing simple optimizations).
+
+4.1.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+<suppressed ~85 debug messages>
+
+4.1.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 608 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 564 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+<suppressed ~132 debug messages>
+Removed a total of 44 cells.
+
+4.1.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.1.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+Removed 0 unused cells and 132 unused wires.
+<suppressed ~1 debug messages>
+
+4.1.5. Finished fast OPT passes.
+
+4.2. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory \u_cdc.u_resp.u_fifo_mem.mem in module \rv_debug_top:
+  created 2 $dff cells and 0 static cells of width 32.
+  read interface: 0 $dff and 1 $mux cells.
+  write interface: 2 write mux blocks.
+Mapping memory \u_cdc.u_req.u_fifo_mem.mem in module \rv_debug_top:
+  created 2 $dff cells and 0 static cells of width 41.
+  read interface: 0 $dff and 1 $mux cells.
+  write interface: 2 write mux blocks.
+
+4.3. Executing OPT pass (performing simple optimizations).
+
+4.3.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+<suppressed ~4 debug messages>
+
+4.3.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 578 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Removed a total of 0 cells.
+
+4.3.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \rv_debug_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~319 debug messages>
+
+4.3.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \rv_debug_top.
+    Consolidated identical input bits for $mux cell $procmux$1733:
+      Old ports: A={ \u_dtm.last_data \u_dtm.dtmcs_v [11:10] }, B={ \u_dtm.resp_rdata [33:2] \u_dtm.dtmcs_v [11:10] }, Y=$procmux$1733_Y [33:0]
+      New ports: A=\u_dtm.last_data, B=\u_dtm.resp_rdata [33:2], Y=$procmux$1733_Y [33:2]
+      New connections: $procmux$1733_Y [1:0] = \u_dtm.dtmcs_v [11:10]
+    Consolidated identical input bits for $mux cell $826:
+      Old ports: A=2'00, B=2'10, Y=$826y
+      New ports: A=1'0, B=1'1, Y=$826y [1]
+      New connections: $826y [0] = 1'0
+    New ctrl vector for $pmux cell $procmux$2180: { \u_router.st [5] $auto$opt_reduce.cc:137:opt_pmux$2937 }
+    Consolidated identical input bits for $mux cell $818:
+      Old ports: A=2'00, B=2'10, Y=$818y
+      New ports: A=1'0, B=1'1, Y=$818y [1]
+      New connections: $818y [0] = 1'0
+    Consolidated identical input bits for $mux cell $807:
+      Old ports: A=$783y, B={ 16'0000000000000000 $783y [15:0] }, Y=$786y
+      New ports: A=$783y [31:16], B=16'0000000000000000, Y=$786y [31:16]
+      New connections: $786y [15:0] = $783y [15:0]
+    Consolidated identical input bits for $mux cell $802:
+      Old ports: A=2'00, B=2'10, Y=$802y
+      New ports: A=1'0, B=1'1, Y=$802y [1]
+      New connections: $802y [0] = 1'0
+    Consolidated identical input bits for $mux cell $794:
+      Old ports: A=2'00, B=2'10, Y=$794y
+      New ports: A=1'0, B=1'1, Y=$794y [1]
+      New connections: $794y [0] = 1'0
+    New ctrl vector for $pmux cell $procmux$2191: $auto$opt_reduce.cc:137:opt_pmux$2939
+    Consolidated identical input bits for $mux cell $771:
+      Old ports: A=3'010, B=3'111, Y=$771y
+      New ports: A=1'0, B=1'1, Y=$771y [0]
+      New connections: $771y [2:1] = { $771y [0] 1'1 }
+    Consolidated identical input bits for $mux cell $129:
+      Old ports: A=2'00, B=2'11, Y=\u_dtm.dtmcs_v [11:10]
+      New ports: A=1'0, B=1'1, Y=\u_dtm.dtmcs_v [10]
+      New connections: \u_dtm.dtmcs_v [11] = \u_dtm.dtmcs_v [10]
+    New ctrl vector for $pmux cell $procmux$2200: $auto$opt_reduce.cc:137:opt_pmux$2941
+    Consolidated identical input bits for $mux cell $706:
+      Old ports: A=\u_dm.sb_wdata, B={ \u_dm.sb_wdata [15:0] \u_dm.sb_wdata [15:0] }, Y=$706y
+      New ports: A=\u_dm.sb_wdata [31:16], B=\u_dm.sb_wdata [15:0], Y=$706y [31:16]
+      New connections: $706y [15:0] = \u_dm.sb_wdata [15:0]
+  Optimizing cells in module \rv_debug_top.
+    Consolidated identical input bits for $mux cell $procmux$1746:
+      Old ports: A=$procmux$1733_Y [33:0], B={ \u_dtm.last_data 2'11 }, Y=$procmux$1746_Y [33:0]
+      New ports: A={ $procmux$1733_Y [33:2] \u_dtm.dtmcs_v [10] }, B={ \u_dtm.last_data 1'1 }, Y={ $procmux$1746_Y [33:2] $procmux$1746_Y [0] }
+      New connections: $procmux$1746_Y [1] = $procmux$1746_Y [0]
+    Consolidated identical input bits for $mux cell $procmux$2026:
+      Old ports: A=$771y, B=3'000, Y=$procmux$2026_Y
+      New ports: A={ 1'1 $771y [0] }, B=2'00, Y=$procmux$2026_Y [1:0]
+      New connections: $procmux$2026_Y [2] = $procmux$2026_Y [0]
+    Consolidated identical input bits for $mux cell $827:
+      Old ports: A={ 1'0 $826y }, B=3'111, Y=$827y
+      New ports: A={ $826y [1] 1'0 }, B=2'11, Y=$827y [1:0]
+      New connections: $827y [2] = $827y [0]
+    Consolidated identical input bits for $mux cell $819:
+      Old ports: A={ 1'0 $818y }, B=3'111, Y=$819y
+      New ports: A={ $818y [1] 1'0 }, B=2'11, Y=$819y [1:0]
+      New connections: $819y [2] = $819y [0]
+    Consolidated identical input bits for $mux cell $808:
+      Old ports: A=$786y, B={ 24'000000000000000000000000 $783y [7:0] }, Y=$787y
+      New ports: A={ $786y [31:16] $783y [15:8] }, B=24'000000000000000000000000, Y=$787y [31:8]
+      New connections: $787y [7:0] = $783y [7:0]
+    Consolidated identical input bits for $mux cell $803:
+      Old ports: A={ 1'0 $802y }, B=3'111, Y=$803y
+      New ports: A={ $802y [1] 1'0 }, B=2'11, Y=$803y [1:0]
+      New connections: $803y [2] = $803y [0]
+    Consolidated identical input bits for $mux cell $795:
+      Old ports: A={ 1'0 $794y }, B=3'111, Y=$795y
+      New ports: A={ $794y [1] 1'0 }, B=2'11, Y=$795y [1:0]
+      New connections: $795y [2] = $795y [0]
+    Consolidated identical input bits for $mux cell $707:
+      Old ports: A=$706y, B={ \u_dm.sb_wdata [7:0] \u_dm.sb_wdata [7:0] \u_dm.sb_wdata [7:0] \u_dm.sb_wdata [7:0] }, Y=\imem_wdata
+      New ports: A={ $706y [31:16] \u_dm.sb_wdata [15:8] }, B={ \u_dm.sb_wdata [7:0] \u_dm.sb_wdata [7:0] \u_dm.sb_wdata [7:0] }, Y=\imem_wdata [31:8]
+      New connections: \imem_wdata [7:0] = \u_dm.sb_wdata [7:0]
+  Optimizing cells in module \rv_debug_top.
+    Consolidated identical input bits for $mux cell $procmux$2065:
+      Old ports: A=$procmux$2026_Y, B=3'000, Y=$procmux$2065_Y
+      New ports: A=$procmux$2026_Y [1:0], B=2'00, Y=$procmux$2065_Y [1:0]
+      New connections: $procmux$2065_Y [2] = $procmux$2065_Y [0]
+  Optimizing cells in module \rv_debug_top.
+    Consolidated identical input bits for $mux cell $procmux$2098:
+      Old ports: A=3'000, B=$procmux$2065_Y, Y=$procmux$2098_Y
+      New ports: A=2'00, B=$procmux$2065_Y [1:0], Y=$procmux$2098_Y [1:0]
+      New connections: $procmux$2098_Y [2] = $procmux$2098_Y [0]
+  Optimizing cells in module \rv_debug_top.
+    Consolidated identical input bits for $pmux cell $procmux$2167:
+      Old ports: A=$procmux$2098_Y, B={ $795y $803y $819y $827y }, Y=$procmux$2167_Y
+      New ports: A=$procmux$2098_Y [1:0], B={ $795y [1:0] $803y [1:0] $819y [1:0] $827y [1:0] }, Y=$procmux$2167_Y [1:0]
+      New connections: $procmux$2167_Y [2] = $procmux$2167_Y [0]
+  Optimizing cells in module \rv_debug_top.
+Performed a total of 23 changes.
+
+4.3.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 581 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Removed a total of 0 cells.
+
+4.3.6. Executing OPT_SHARE pass.
+
+4.3.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.3.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+Removed 0 unused cells and 10 unused wires.
+<suppressed ~1 debug messages>
+
+4.3.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+<suppressed ~8 debug messages>
+
+4.3.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.3.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \rv_debug_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~300 debug messages>
+
+4.3.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \rv_debug_top.
+Performed a total of 0 changes.
+
+4.3.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 573 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Removed a total of 0 cells.
+
+4.3.14. Executing OPT_SHARE pass.
+
+4.3.15. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $memory\u_cdc.u_req.u_fifo_mem.mem[1]$2919 ($dff) from module rv_debug_top (D = \u_dtm.sr, Q = \u_cdc.u_req.u_fifo_mem.mem[1]).
+Adding EN signal on $memory\u_cdc.u_resp.u_fifo_mem.mem[0]$2898 ($dff) from module rv_debug_top (D = \u_cdc.u_resp.u_fifo_mem.wdata [33:2], Q = \u_cdc.u_resp.u_fifo_mem.mem[0]).
+Adding EN signal on $memory\u_cdc.u_resp.u_fifo_mem.mem[1]$2900 ($dff) from module rv_debug_top (D = \u_cdc.u_resp.u_fifo_mem.wdata [33:2], Q = \u_cdc.u_resp.u_fifo_mem.mem[1]).
+Adding EN signal on $memory\u_cdc.u_req.u_fifo_mem.mem[0]$2917 ($dff) from module rv_debug_top (D = \u_dtm.sr, Q = \u_cdc.u_req.u_fifo_mem.mem[0]).
+
+4.3.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+Removed 4 unused cells and 11 unused wires.
+<suppressed ~5 debug messages>
+
+4.3.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+
+4.3.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.3.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \rv_debug_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~284 debug messages>
+
+4.3.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \rv_debug_top.
+Performed a total of 0 changes.
+
+4.3.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 569 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Removed a total of 0 cells.
+
+4.3.22. Executing OPT_SHARE pass.
+
+4.3.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.3.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+
+4.3.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+
+4.3.26. Finished fast OPT passes. (There is nothing left to do.)
+
+4.4. Executing TECHMAP pass (map to technology primitives).
+
+4.4.1. Executing Verilog-2005 frontend: ~/eda/oss-cad-suite/lib/../share/yosys/techmap.v
+Parsing Verilog input from `~/eda/oss-cad-suite/lib/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+4.4.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod$constmap:1162b7083853f3373224b05485cc6d947075aea6$paramod$feecc7a0dbd012970970f2858f15e786e251f677\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using template $paramod$175e67c02b86e96b1288b9dc100122520d7240d8\_90_alu for cells of type $alu.
+Using template $paramod$constmap:cfdbaab9fd8ab6dc6c7e1b6ff25e0b7a3b4cbf35$paramod$02273e969e05ecbd93c17713e665c83b06ddd202\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$fbc7873bff55778c0b3173955b7e4bce1d9d6834\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$a1665ef28c749ebcdbe9aecd466e644647b56463\_90_alu for cells of type $alu.
+Using template $paramod$bc4de955eaa5a15b4733e1ebbba1279919eb6e1a\_90_alu for cells of type $alu.
+Using template $paramod$ba698a254f9a5947e85cbe7beae6b161eefc5386\_90_alu for cells of type $alu.
+Using template $paramod$8566e740d04f74bcf985006e358778bd42fe2a0e\_90_alu for cells of type $alu.
+Using template $paramod$8742280fdebca84e1c87f2a86ed84f62d558f4cc\_90_alu for cells of type $alu.
+Using template $paramod$a9c900cfac70fce03c31ed9e1b8decb8a10ccec8\_90_alu for cells of type $alu.
+Using template $paramod$fc972a7a46956c1788f3cb5257b53c8f1df2d0cc\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $adff.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $logic_or.
+Using template $paramod$constmap:574a95964644c704a7e64c257267b27c2c48aa52$paramod$77562a466236eb4a6d905351a0995599b75075cb\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$constmap:54b3c53efa885fa4235552c36974a86ebd849e43$paramod$cbc044d1bfac1f26bafb5691fcbb649e98f6b6fc\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using extmapper simplemap for cells of type $pmux.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~3099 debug messages>
+
+4.5. Executing OPT pass (performing simple optimizations).
+
+4.5.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+<suppressed ~1834 debug messages>
+
+4.5.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 3872 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 3689 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 3620 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 3588 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 3584 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 3583 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+<suppressed ~867 debug messages>
+Removed a total of 289 cells.
+
+4.5.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.5.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+Removed 166 unused cells and 1428 unused wires.
+<suppressed ~167 debug messages>
+
+4.5.5. Finished fast OPT passes.
+
+4.6. Executing ABC pass (technology mapping using ABC).
+
+4.6.1. Extracting gate netlist of module `\rv_debug_top' to `<abc-temp-dir>/input.blif'..
+
+4.6.1.1. Executed ABC.
+Extracted 2847 gates and 3508 wires to a netlist network with 659 inputs and 433 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep  3 2026 04:59:15)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+4.6.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:      446
+ABC RESULTS:            ANDNOT cells:       69
+ABC RESULTS:               MUX cells:      330
+ABC RESULTS:              NAND cells:      610
+ABC RESULTS:               NOR cells:       64
+ABC RESULTS:               NOT cells:       15
+ABC RESULTS:                OR cells:       96
+ABC RESULTS:             ORNOT cells:       46
+ABC RESULTS:              XNOR cells:       41
+ABC RESULTS:               XOR cells:        9
+ABC RESULTS:        internal signals:     2416
+ABC RESULTS:           input signals:      659
+ABC RESULTS:          output signals:      433
+Removing temp directory.
+Removing global temp directory.
+
+4.7. Executing OPT pass (performing simple optimizations).
+
+4.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rv_debug_top.
+<suppressed ~1 debug messages>
+
+4.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rv_debug_top'.
+Computing hashes of 2296 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+Computing hashes of 2295 cells of `\rv_debug_top'.
+Finding duplicate cells in `\rv_debug_top'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+4.7.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+Removed 0 unused cells and 2007 unused wires.
+<suppressed ~37 debug messages>
+
+4.7.5. Finished fast OPT passes.
+
+4.8. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `rv_debug_top'. Setting top module to rv_debug_top.
+
+4.8.1. Analyzing design hierarchy..
+Top module:  \rv_debug_top
+
+4.8.2. Analyzing design hierarchy..
+Top module:  \rv_debug_top
+Removed 0 unused modules.
+
+4.9. Printing statistics.
+
+=== rv_debug_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1912 wires
+     4484 wire bits
+      370 public wires
+     2940 public wire bits
+       61 ports
+      472 port bits
+     2295 cells
+       69   $_ANDNOT_
+      445   $_AND_
+      248   $_DFFE_PN0P_
+        3   $_DFFE_PN1P_
+      146   $_DFFE_PP_
+        1   $_DFF_NN0_
+      167   $_DFF_PN0_
+        5   $_DFF_PN1_
+      330   $_MUX_
+      610   $_NAND_
+       64   $_NOR_
+       15   $_NOT_
+       46   $_ORNOT_
+       96   $_OR_
+       41   $_XNOR_
+        9   $_XOR_
+
+4.10. Executing CHECK pass (checking for obvious problems).
+Checking module rv_debug_top...
+Found and reported 0 problems.
+
+5. Executing DFFLIBMAP pass (mapping DFF/DLATCH cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_1 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  cell sky130_fd_sc_hd__dlxtn_1 (noninv, pins=3, area=15.01) is a direct match for cell type $_DLATCH_N_.
+  cell sky130_fd_sc_hd__dlxtp_1 (noninv, pins=3, area=15.01) is a direct match for cell type $_DLATCH_P_.
+  cell sky130_fd_sc_hd__dlrtn_1 (noninv, pins=4, area=17.52) is a direct match for cell type $_DLATCH_NN0_.
+  cell sky130_fd_sc_hd__dlrtp_1 (noninv, pins=4, area=16.27) is a direct match for cell type $_DLATCH_PN0_.
+  final dff/dlatch cell mappings:
+    unmapped dff/dlatch cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DFF_NN1_
+    unmapped dff/dlatch cell: $_DFF_NP0_
+    unmapped dff/dlatch cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_1 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff/dlatch cell: $_DFF_PP0_
+    unmapped dff/dlatch cell: $_DFF_PP1_
+    unmapped dff/dlatch cell: $_DFFE_NN_
+    unmapped dff/dlatch cell: $_DFFE_NP_
+    unmapped dff/dlatch cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff/dlatch cell: $_DFFSR_NNP_
+    unmapped dff/dlatch cell: $_DFFSR_NPN_
+    unmapped dff/dlatch cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff/dlatch cell: $_DFFSR_PNP_
+    unmapped dff/dlatch cell: $_DFFSR_PPN_
+    unmapped dff/dlatch cell: $_DFFSR_PPP_
+    \sky130_fd_sc_hd__dlxtn_1 _DLATCH_N_ (.D( D), .GATE_N( E), .Q( Q));
+    \sky130_fd_sc_hd__dlxtp_1 _DLATCH_P_ (.D( D), .GATE( E), .Q( Q));
+    \sky130_fd_sc_hd__dlrtn_1 _DLATCH_NN0_ (.D( D), .GATE_N( E), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DLATCH_NN1_
+    unmapped dff/dlatch cell: $_DLATCH_NP0_
+    unmapped dff/dlatch cell: $_DLATCH_NP1_
+    \sky130_fd_sc_hd__dlrtp_1 _DLATCH_PN0_ (.D( D), .GATE( E), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DLATCH_PN1_
+    unmapped dff/dlatch cell: $_DLATCH_PP0_
+    unmapped dff/dlatch cell: $_DLATCH_PP1_
+    unmapped dff/dlatch cell: $_DLATCHSR_NNN_
+    unmapped dff/dlatch cell: $_DLATCHSR_NNP_
+    unmapped dff/dlatch cell: $_DLATCHSR_NPN_
+    unmapped dff/dlatch cell: $_DLATCHSR_NPP_
+    unmapped dff/dlatch cell: $_DLATCHSR_PNN_
+    unmapped dff/dlatch cell: $_DLATCHSR_PNP_
+    unmapped dff/dlatch cell: $_DLATCHSR_PPN_
+    unmapped dff/dlatch cell: $_DLATCHSR_PPP_
+
+5.1. Executing DFFLEGALIZE pass (convert FFs and LATCHes to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF/DLATCH cells in module `\rv_debug_top':
+  mapped 146 $_DFFE_PP_ cells to \sky130_fd_sc_hd__edfxtp_1 cells.
+  mapped 1 $_DFF_NN0_ cells to \sky130_fd_sc_hd__dfrtn_1 cells.
+  mapped 415 $_DFF_PN0_ cells to \sky130_fd_sc_hd__dfrtp_1 cells.
+  mapped 8 $_DFF_PN1_ cells to \sky130_fd_sc_hd__dfstp_1 cells.
+
+6. Executing ABC pass (technology mapping using ABC).
+
+6.1. Extracting gate netlist of module `\rv_debug_top' to `<abc-temp-dir>/input.blif'..
+
+6.1.1. Executed ABC.
+Extracted 1976 gates and 2684 wires to a netlist network with 708 inputs and 478 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep  3 2026 04:59:15)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_scl /tmp/yosys-liberty-scl-cache/yosys_merged_e95318f7.scl 
+ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + retime -o -D 15000 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf -D 15000 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+6.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a2111o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_1 cells:       16
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_0 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__a21o_1 cells:       33
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:      190
+ABC RESULTS:   sky130_fd_sc_hd__a221o_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__a221oi_1 cells:       42
+ABC RESULTS:   sky130_fd_sc_hd__a222oi_1 cells:       19
+ABC RESULTS:   sky130_fd_sc_hd__a22o_1 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:       21
+ABC RESULTS:   sky130_fd_sc_hd__a31o_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_1 cells:       29
+ABC RESULTS:   sky130_fd_sc_hd__a32o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a41oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and2_0 cells:       25
+ABC RESULTS:   sky130_fd_sc_hd__and3_1 cells:       15
+ABC RESULTS:   sky130_fd_sc_hd__and3b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and4_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__inv_1 cells:       43
+ABC RESULTS:   sky130_fd_sc_hd__mux2_1 cells:       76
+ABC RESULTS:   sky130_fd_sc_hd__mux2i_1 cells:      148
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:      353
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_1 cells:       13
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:       25
+ABC RESULTS:   sky130_fd_sc_hd__nand3b_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__nand4_1 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:      249
+ABC RESULTS:   sky130_fd_sc_hd__nor2b_1 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:       17
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__nor4_1 cells:       15
+ABC RESULTS:   sky130_fd_sc_hd__nor4b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o2111ai_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o211a_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o21a_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:      212
+ABC RESULTS:   sky130_fd_sc_hd__o21ba_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o221ai_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__o22a_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_1 cells:       18
+ABC RESULTS:   sky130_fd_sc_hd__o311a_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o311ai_0 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o32a_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or2_0 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__or3_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__or4_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_1 cells:       25
+ABC RESULTS:   sky130_fd_sc_hd__xor2_1 cells:       14
+ABC RESULTS:        internal signals:     1498
+ABC RESULTS:           input signals:      708
+ABC RESULTS:          output signals:      478
+Removing temp directory.
+Removing global temp directory.
+
+7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+Removed 0 unused cells and 2827 unused wires.
+<suppressed ~243 debug messages>
+
+8. Executing SETUNDEF pass (replace undef values with defined constants).
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing INSBUF pass (insert buffer cells for connected wires).
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14859: \m_axil_bready -> \u_router.st [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14860: \m_axi_bready -> \u_router.st [2]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14861: \m_axil_rready -> \u_router.st [5]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14862: \m_axi_rready -> \u_router.st [6]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14863: $auto$hilomap.cc:39:hilomap_worker$14855 -> \u_dm.sbcs_v [0]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14864: $auto$hilomap.cc:39:hilomap_worker$14855 -> \u_dm.sbcs_v [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14865: $auto$hilomap.cc:39:hilomap_worker$14855 -> \u_dm.sbcs_v [2]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14866: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.sbcs_v [3]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14867: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.sbcs_v [4]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14868: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.sbcs_v [5]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14869: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.sbcs_v [6]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14870: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.sbcs_v [7]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14871: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.sbcs_v [8]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14872: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.sbcs_v [9]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14873: $auto$hilomap.cc:39:hilomap_worker$14855 -> \u_dm.sbcs_v [10]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14874: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.sbcs_v [11]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14875: \u_dm.sbautoincrement -> \u_dm.sbcs_v [16]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14876: \u_dm.sbaccess [0] -> \u_dm.sbcs_v [17]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14877: \u_dm.sbaccess [1] -> \u_dm.sbcs_v [18]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14878: \u_dm.sbaccess [2] -> \u_dm.sbcs_v [19]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14879: \u_dm.sb_busy -> \u_dm.sbcs_v [21]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14880: \u_dm.sbbusyerror -> \u_dm.sbcs_v [22]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14881: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.sbcs_v [23]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14882: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.sbcs_v [24]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14883: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.sbcs_v [25]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14884: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.sbcs_v [26]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14885: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.sbcs_v [27]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14886: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.sbcs_v [28]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14887: $auto$hilomap.cc:39:hilomap_worker$14855 -> \u_dm.sbcs_v [29]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14888: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.sbcs_v [30]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14889: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.sbcs_v [31]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14890: $auto$hilomap.cc:39:hilomap_worker$14855 -> \u_dm.abstractcs_v [0]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14891: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14892: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [2]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14893: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [3]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14894: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [4]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14895: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [5]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14896: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [6]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14897: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [7]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14898: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [11]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14899: \u_dm.abs_busy -> \u_dm.abstractcs_v [12]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14900: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [13]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14901: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [14]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14902: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [15]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14903: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [16]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14904: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [17]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14905: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [18]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14906: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [19]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14907: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [20]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14908: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [21]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14909: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [22]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14910: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [23]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14911: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [24]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14912: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [25]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14913: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [26]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14914: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [27]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14915: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [28]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14916: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [29]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14917: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [30]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14918: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.abstractcs_v [31]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14919: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [0]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14920: $auto$hilomap.cc:39:hilomap_worker$14855 -> \u_dm.dmstatus_v [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14921: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [2]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14922: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [3]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14923: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [4]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14924: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [5]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14925: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [6]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14926: $auto$hilomap.cc:39:hilomap_worker$14855 -> \u_dm.dmstatus_v [7]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14927: \u_dm.dmstatus_v [8] -> \u_dm.dmstatus_v [9]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14928: \u_dm.dmstatus_v [10] -> \u_dm.dmstatus_v [11]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14929: \hart_unavail -> \u_dm.dmstatus_v [12]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14930: \hart_unavail -> \u_dm.dmstatus_v [13]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14931: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [14]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14932: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [15]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14933: \u_dm.dmstatus_v [16] -> \u_dm.dmstatus_v [17]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14934: \u_dm.dmstatus_v [18] -> \u_dm.dmstatus_v [19]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14935: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [20]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14936: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [21]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14937: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [22]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14938: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [23]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14939: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [24]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14940: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [25]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14941: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [26]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14942: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [27]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14943: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [28]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14944: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [29]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14945: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [30]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14946: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dm.dmstatus_v [31]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14947: \sb_err [0] -> \sb_err [2]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14948: \u_cdc.u_resp.u_rptr_empty.rptr_bin_next [1] -> \u_cdc.u_resp.u_rptr_empty.rptr_gray_next [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14949: \u_cdc.u_resp.u_wptr_full.wptr_bin_next [1] -> \u_cdc.u_resp.u_wptr_full.wptr_gray_next [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14950: \u_cdc.u_resp.rptr_bin [1] -> \u_cdc.u_resp.rptr_gray [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14951: \u_cdc.u_resp.raddr -> \u_cdc.u_resp.rptr_bin [0]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14952: \u_cdc.u_req.u_rptr_empty.rptr_bin_next [1] -> \u_cdc.u_req.u_rptr_empty.rptr_gray_next [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14953: \u_cdc.u_req.u_wptr_full.wptr_bin_next [1] -> \u_cdc.u_req.u_wptr_full.wptr_gray_next [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14954: \u_cdc.u_req.rptr_bin [1] -> \u_cdc.u_req.rptr_gray [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14955: \u_cdc.u_req.raddr -> \u_cdc.u_req.rptr_bin [0]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14956: $auto$hilomap.cc:39:hilomap_worker$14855 -> \u_dtm.dtmcs_v [0]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14957: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14958: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [2]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14959: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [3]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14960: $auto$hilomap.cc:39:hilomap_worker$14855 -> \u_dtm.dtmcs_v [4]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14961: $auto$hilomap.cc:39:hilomap_worker$14855 -> \u_dtm.dtmcs_v [5]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14962: $auto$hilomap.cc:39:hilomap_worker$14855 -> \u_dtm.dtmcs_v [6]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14963: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [7]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14964: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [8]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14965: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [9]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14966: \u_dtm.dtmcs_v [10] -> \u_dtm.dtmcs_v [11]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14967: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [12]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14968: $auto$hilomap.cc:39:hilomap_worker$14855 -> \u_dtm.dtmcs_v [13]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14969: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [14]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14970: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [15]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14971: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [16]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14972: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [17]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14973: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [18]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14974: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [19]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14975: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [20]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14976: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [21]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14977: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [22]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14978: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [23]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14979: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [24]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14980: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [25]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14981: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [26]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14982: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [27]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14983: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [28]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14984: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [29]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14985: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [30]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14986: $auto$hilomap.cc:47:hilomap_worker$14857 -> \u_dtm.dtmcs_v [31]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14987: $auto$hilomap.cc:47:hilomap_worker$14857 -> \c_resp_wdata [0]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14988: $auto$hilomap.cc:47:hilomap_worker$14857 -> \c_resp_wdata [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14989: \imem_addr [0] -> \m_axil_araddr [2]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14990: \imem_addr [1] -> \m_axil_araddr [3]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14991: \imem_addr [2] -> \m_axil_araddr [4]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14992: \imem_addr [3] -> \m_axil_araddr [5]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14993: \imem_addr [4] -> \m_axil_araddr [6]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14994: \imem_addr [5] -> \m_axil_araddr [7]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14995: \imem_addr [6] -> \m_axil_araddr [8]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14996: \imem_addr [7] -> \m_axil_araddr [9]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14997: \imem_addr [8] -> \m_axil_araddr [10]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14998: \imem_addr [9] -> \m_axil_araddr [11]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$14999: \imem_addr [10] -> \m_axil_araddr [12]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15000: \imem_addr [11] -> \m_axil_araddr [13]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15001: \m_axi_araddr [14] -> \m_axil_araddr [14]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15002: \m_axi_araddr [15] -> \m_axil_araddr [15]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15003: \m_axi_araddr [16] -> \m_axil_araddr [16]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15004: \m_axi_araddr [17] -> \m_axil_araddr [17]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15005: \m_axi_araddr [18] -> \m_axil_araddr [18]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15006: \m_axi_araddr [19] -> \m_axil_araddr [19]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15007: \m_axi_araddr [20] -> \m_axil_araddr [20]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15008: \m_axi_araddr [21] -> \m_axil_araddr [21]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15009: \m_axi_araddr [22] -> \m_axil_araddr [22]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15010: \m_axi_araddr [23] -> \m_axil_araddr [23]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15011: \m_axi_araddr [24] -> \m_axil_araddr [24]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15012: \m_axi_araddr [25] -> \m_axil_araddr [25]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15013: \m_axi_araddr [26] -> \m_axil_araddr [26]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15014: \m_axi_araddr [27] -> \m_axil_araddr [27]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15015: \m_axi_araddr [28] -> \m_axil_araddr [28]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15016: \m_axi_araddr [29] -> \m_axil_araddr [29]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15017: \m_axi_araddr [30] -> \m_axil_araddr [30]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15018: \m_axi_araddr [31] -> \m_axil_araddr [31]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15019: $auto$hilomap.cc:39:hilomap_worker$14855 -> \m_axil_wstrb [0]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15020: $auto$hilomap.cc:39:hilomap_worker$14855 -> \m_axil_wstrb [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15021: $auto$hilomap.cc:39:hilomap_worker$14855 -> \m_axil_wstrb [2]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15022: $auto$hilomap.cc:39:hilomap_worker$14855 -> \m_axil_wstrb [3]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15023: \imem_wdata [0] -> \m_axil_wdata [0]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15024: \imem_wdata [1] -> \m_axil_wdata [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15025: \imem_wdata [2] -> \m_axil_wdata [2]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15026: \imem_wdata [3] -> \m_axil_wdata [3]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15027: \imem_wdata [4] -> \m_axil_wdata [4]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15028: \imem_wdata [5] -> \m_axil_wdata [5]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15029: \imem_wdata [6] -> \m_axil_wdata [6]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15030: \imem_wdata [7] -> \m_axil_wdata [7]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15031: \m_axil_araddr [0] -> \m_axil_awaddr [0]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15032: \m_axil_araddr [1] -> \m_axil_awaddr [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15033: \imem_addr [0] -> \m_axil_awaddr [2]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15034: \imem_addr [1] -> \m_axil_awaddr [3]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15035: \imem_addr [2] -> \m_axil_awaddr [4]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15036: \imem_addr [3] -> \m_axil_awaddr [5]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15037: \imem_addr [4] -> \m_axil_awaddr [6]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15038: \imem_addr [5] -> \m_axil_awaddr [7]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15039: \imem_addr [6] -> \m_axil_awaddr [8]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15040: \imem_addr [7] -> \m_axil_awaddr [9]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15041: \imem_addr [8] -> \m_axil_awaddr [10]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15042: \imem_addr [9] -> \m_axil_awaddr [11]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15043: \imem_addr [10] -> \m_axil_awaddr [12]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15044: \imem_addr [11] -> \m_axil_awaddr [13]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15045: \m_axi_araddr [14] -> \m_axil_awaddr [14]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15046: \m_axi_araddr [15] -> \m_axil_awaddr [15]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15047: \m_axi_araddr [16] -> \m_axil_awaddr [16]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15048: \m_axi_araddr [17] -> \m_axil_awaddr [17]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15049: \m_axi_araddr [18] -> \m_axil_awaddr [18]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15050: \m_axi_araddr [19] -> \m_axil_awaddr [19]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15051: \m_axi_araddr [20] -> \m_axil_awaddr [20]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15052: \m_axi_araddr [21] -> \m_axil_awaddr [21]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15053: \m_axi_araddr [22] -> \m_axil_awaddr [22]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15054: \m_axi_araddr [23] -> \m_axil_awaddr [23]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15055: \m_axi_araddr [24] -> \m_axil_awaddr [24]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15056: \m_axi_araddr [25] -> \m_axil_awaddr [25]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15057: \m_axi_araddr [26] -> \m_axil_awaddr [26]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15058: \m_axi_araddr [27] -> \m_axil_awaddr [27]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15059: \m_axi_araddr [28] -> \m_axil_awaddr [28]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15060: \m_axi_araddr [29] -> \m_axil_awaddr [29]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15061: \m_axi_araddr [30] -> \m_axil_awaddr [30]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15062: \m_axi_araddr [31] -> \m_axil_awaddr [31]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15063: $auto$hilomap.cc:47:hilomap_worker$14857 -> \m_axi_araddr [0]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15064: $auto$hilomap.cc:47:hilomap_worker$14857 -> \m_axi_araddr [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15065: \imem_addr [0] -> \m_axi_araddr [2]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15066: \imem_addr [1] -> \m_axi_araddr [3]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15067: \imem_addr [2] -> \m_axi_araddr [4]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15068: \imem_addr [3] -> \m_axi_araddr [5]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15069: \imem_addr [4] -> \m_axi_araddr [6]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15070: \imem_addr [5] -> \m_axi_araddr [7]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15071: \imem_addr [6] -> \m_axi_araddr [8]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15072: \imem_addr [7] -> \m_axi_araddr [9]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15073: \imem_addr [8] -> \m_axi_araddr [10]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15074: \imem_addr [9] -> \m_axi_araddr [11]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15075: \imem_addr [10] -> \m_axi_araddr [12]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15076: \imem_addr [11] -> \m_axi_araddr [13]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15077: \imem_be [0] -> \m_axi_wstrb [0]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15078: \imem_be [1] -> \m_axi_wstrb [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15079: \imem_be [2] -> \m_axi_wstrb [2]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15080: \imem_be [3] -> \m_axi_wstrb [3]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15081: \imem_wdata [0] -> \m_axi_wdata [0]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15082: \imem_wdata [1] -> \m_axi_wdata [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15083: \imem_wdata [2] -> \m_axi_wdata [2]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15084: \imem_wdata [3] -> \m_axi_wdata [3]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15085: \imem_wdata [4] -> \m_axi_wdata [4]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15086: \imem_wdata [5] -> \m_axi_wdata [5]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15087: \imem_wdata [6] -> \m_axi_wdata [6]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15088: \imem_wdata [7] -> \m_axi_wdata [7]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15089: \imem_wdata [8] -> \m_axi_wdata [8]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15090: \imem_wdata [9] -> \m_axi_wdata [9]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15091: \imem_wdata [10] -> \m_axi_wdata [10]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15092: \imem_wdata [11] -> \m_axi_wdata [11]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15093: \imem_wdata [12] -> \m_axi_wdata [12]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15094: \imem_wdata [13] -> \m_axi_wdata [13]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15095: \imem_wdata [14] -> \m_axi_wdata [14]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15096: \imem_wdata [15] -> \m_axi_wdata [15]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15097: \imem_wdata [16] -> \m_axi_wdata [16]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15098: \imem_wdata [17] -> \m_axi_wdata [17]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15099: \imem_wdata [18] -> \m_axi_wdata [18]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15100: \imem_wdata [19] -> \m_axi_wdata [19]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15101: \imem_wdata [20] -> \m_axi_wdata [20]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15102: \imem_wdata [21] -> \m_axi_wdata [21]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15103: \imem_wdata [22] -> \m_axi_wdata [22]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15104: \imem_wdata [23] -> \m_axi_wdata [23]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15105: \imem_wdata [24] -> \m_axi_wdata [24]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15106: \imem_wdata [25] -> \m_axi_wdata [25]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15107: \imem_wdata [26] -> \m_axi_wdata [26]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15108: \imem_wdata [27] -> \m_axi_wdata [27]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15109: \imem_wdata [28] -> \m_axi_wdata [28]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15110: \imem_wdata [29] -> \m_axi_wdata [29]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15111: \imem_wdata [30] -> \m_axi_wdata [30]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15112: \imem_wdata [31] -> \m_axi_wdata [31]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15113: $auto$hilomap.cc:47:hilomap_worker$14857 -> \m_axi_awaddr [0]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15114: $auto$hilomap.cc:47:hilomap_worker$14857 -> \m_axi_awaddr [1]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15115: \imem_addr [0] -> \m_axi_awaddr [2]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15116: \imem_addr [1] -> \m_axi_awaddr [3]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15117: \imem_addr [2] -> \m_axi_awaddr [4]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15118: \imem_addr [3] -> \m_axi_awaddr [5]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15119: \imem_addr [4] -> \m_axi_awaddr [6]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15120: \imem_addr [5] -> \m_axi_awaddr [7]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15121: \imem_addr [6] -> \m_axi_awaddr [8]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15122: \imem_addr [7] -> \m_axi_awaddr [9]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15123: \imem_addr [8] -> \m_axi_awaddr [10]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15124: \imem_addr [9] -> \m_axi_awaddr [11]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15125: \imem_addr [10] -> \m_axi_awaddr [12]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15126: \imem_addr [11] -> \m_axi_awaddr [13]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15127: \m_axi_araddr [14] -> \m_axi_awaddr [14]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15128: \m_axi_araddr [15] -> \m_axi_awaddr [15]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15129: \m_axi_araddr [16] -> \m_axi_awaddr [16]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15130: \m_axi_araddr [17] -> \m_axi_awaddr [17]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15131: \m_axi_araddr [18] -> \m_axi_awaddr [18]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15132: \m_axi_araddr [19] -> \m_axi_awaddr [19]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15133: \m_axi_araddr [20] -> \m_axi_awaddr [20]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15134: \m_axi_araddr [21] -> \m_axi_awaddr [21]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15135: \m_axi_araddr [22] -> \m_axi_awaddr [22]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15136: \m_axi_araddr [23] -> \m_axi_awaddr [23]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15137: \m_axi_araddr [24] -> \m_axi_awaddr [24]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15138: \m_axi_araddr [25] -> \m_axi_awaddr [25]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15139: \m_axi_araddr [26] -> \m_axi_awaddr [26]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15140: \m_axi_araddr [27] -> \m_axi_awaddr [27]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15141: \m_axi_araddr [28] -> \m_axi_awaddr [28]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15142: \m_axi_araddr [29] -> \m_axi_awaddr [29]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15143: \m_axi_araddr [30] -> \m_axi_awaddr [30]
+Add rv_debug_top/$auto$insbuf.cc:97:execute$15144: \m_axi_araddr [31] -> \m_axi_awaddr [31]
+
+11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rv_debug_top..
+Removed 2 unused cells and 0 unused wires.
+<suppressed ~2 debug messages>
+
+12. Executing CHECK pass (checking for obvious problems).
+Checking module rv_debug_top...
+Warning: Wire rv_debug_top.\tdo is used but has no driver.
+Warning: Wire rv_debug_top.\halt_req is used but has no driver.
+Warning: Wire rv_debug_top.\resume_req is used but has no driver.
+Warning: Wire rv_debug_top.\reg_req is used but has no driver.
+Warning: Wire rv_debug_top.\reg_we is used but has no driver.
+Warning: Wire rv_debug_top.\reg_no [15] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_no [14] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_no [13] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_no [12] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_no [11] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_no [10] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_no [9] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_no [8] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_no [7] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_no [6] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_no [5] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_no [4] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_no [3] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_no [2] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_no [1] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_no [0] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [31] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [30] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [29] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [28] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [27] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [26] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [25] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [24] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [23] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [22] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [21] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [20] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [19] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [18] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [17] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [16] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [15] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [14] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [13] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [12] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [11] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [10] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [9] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [8] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [7] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [6] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [5] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [4] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [3] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [2] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [1] is used but has no driver.
+Warning: Wire rv_debug_top.\reg_wdata [0] is used but has no driver.
+Warning: Wire rv_debug_top.\ndmreset is used but has no driver.
+Warning: Wire rv_debug_top.\imem_en is used but has no driver.
+Warning: Wire rv_debug_top.\imem_we is used but has no driver.
+Warning: Wire rv_debug_top.\imem_be [3] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_be [2] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_be [1] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_be [0] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_addr [11] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_addr [10] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_addr [9] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_addr [8] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_addr [7] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_addr [6] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_addr [5] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_addr [4] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_addr [3] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_addr [2] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_addr [1] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_addr [0] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [31] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [30] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [29] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [28] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [27] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [26] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [25] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [24] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [23] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [22] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [21] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [20] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [19] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [18] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [17] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [16] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [15] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [14] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [13] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [12] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [11] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [10] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [9] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [8] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [7] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [6] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [5] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [4] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [3] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [2] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [1] is used but has no driver.
+Warning: Wire rv_debug_top.\imem_wdata [0] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [31] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [30] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [29] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [28] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [27] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [26] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [25] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [24] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [23] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [22] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [21] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [20] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [19] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [18] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [17] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [16] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [15] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [14] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [13] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [12] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [11] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [10] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [9] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [8] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [7] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [6] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [5] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [4] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [3] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [2] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [1] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awaddr [0] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_awvalid is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [31] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [30] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [29] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [28] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [27] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [26] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [25] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [24] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [23] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [22] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [21] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [20] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [19] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [18] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [17] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [16] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [15] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [14] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [13] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [12] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [11] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [10] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [9] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [8] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [7] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [6] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [5] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [4] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [3] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [2] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [1] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wdata [0] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wstrb [3] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wstrb [2] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wstrb [1] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wstrb [0] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_wvalid is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_bready is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [31] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [30] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [29] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [28] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [27] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [26] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [25] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [24] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [23] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [22] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [21] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [20] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [19] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [18] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [17] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [16] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [15] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [14] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [13] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [12] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [11] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [10] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [9] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [8] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [7] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [6] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [5] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [4] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [3] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [2] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [1] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_araddr [0] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_arvalid is used but has no driver.
+Warning: Wire rv_debug_top.\m_axi_rready is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [31] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [30] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [29] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [28] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [27] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [26] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [25] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [24] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [23] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [22] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [21] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [20] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [19] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [18] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [17] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [16] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [15] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [14] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [13] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [12] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [11] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [10] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [9] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [8] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [7] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [6] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [5] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [4] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [3] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [2] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [1] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awaddr [0] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_awvalid is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [31] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [30] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [29] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [28] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [27] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [26] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [25] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [24] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [23] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [22] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [21] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [20] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [19] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [18] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [17] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [16] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [15] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [14] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [13] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [12] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [11] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [10] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [9] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [8] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [7] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [6] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [5] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [4] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [3] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [2] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [1] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wdata [0] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wstrb [3] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wstrb [2] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wstrb [1] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wstrb [0] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_wvalid is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_bready is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [31] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [30] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [29] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [28] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [27] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [26] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [25] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [24] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [23] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [22] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [21] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [20] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [19] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [18] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [17] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [16] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [15] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [14] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [13] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [12] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [11] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [10] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [9] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [8] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [7] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [6] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [5] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [4] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [3] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [2] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [1] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_araddr [0] is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_arvalid is used but has no driver.
+Warning: Wire rv_debug_top.\m_axil_rready is used but has no driver.
+Found and reported 314 problems.
+14. Executing Verilog backend.
+Dumping module `\rv_debug_top'.
+
+Warnings: 314 unique messages, 314 total
+End of script. Logfile hash: 86cc8fc257, time: 2.20s, user: 1.00s, system: 0.07s, MEM: 64.71 MB peak
+Yosys 0.68+182 (git sha1 0bf55a858-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 52% 2x abc (1 sec), 9% 28x opt_clean (0 sec), ...

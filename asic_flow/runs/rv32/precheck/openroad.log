@@ -1,0 +1,1360 @@
+OpenROAD bazel-nostamp 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: ~/eda/OpenROAD/test/sky130hd/sky130hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: ~/eda/OpenROAD/test/sky130hd/sky130hd_std_cell.lef, created 437 library cells
+[INFO ORD-0030] Using 4 thread(s).
+STEP read 2.662 s
+[INFO IFP-0107] Defining die area using utilization: 40.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (10.000, 10.000) snapped to (10.120, 10.880).
+[INFO IFP-0001] Added 598 rows of 3541 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 1649.170 1649.170 ) um
+[INFO IFP-0101] Core BBox: ( 10.120 10.880 ) ( 1638.980 1637.440 ) um
+[INFO IFP-0102] Core area:                      2649438.522 um^2
+[INFO IFP-0103] Total instances area:           1061679.485 um^2
+[INFO IFP-0104] Effective utilization:                0.401
+[INFO IFP-0105] Number of instances:                  68785
+[INFO RSZ-0026] Removed 174 buffers.
+[INFO TAP-0005] Inserted 35400 tapcells.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING PDN-1051] No instances found for grid (CORE_macro_grid_1).
+[WARNING PDN-1051] No instances found for grid (CORE_macro_grid_2).
+[INFO PDN-0001] Inserting grid: grid
+[INFO PDN-0500] Runtime: 2.19s
+STEP floorplan 2.731 s
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 10.120 10.880 ) ( 1638.980 1637.440 ) um
+[INFO GPL-0016] Core area:                  2649438.522 um^2
+[INFO GPL-0036] Movable instances area:     1404192.982 um^2
+[INFO GPL-0037] Total instances area:       1448485.462 um^2
+[INFO GPL-0035] Pin density area adjust:    113972.195 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:            104011
+[INFO GPL-0007] Movable instances:               68611
+[INFO GPL-0008] Fixed instances:                 35400
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                  68948
+[INFO GPL-0011] Number of pins:                 286758
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 1649.170 1649.170 ) um
+[INFO GPL-0013] Placement BBox: ( 10.120 10.880 ) ( 1638.980 1637.440 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                2649438.522 um^2
+[INFO GPL-0017] Fixed instances area:        44292.480 um^2
+[INFO GPL-0018] Movable instances area:     1518165.178 um^2
+[INFO GPL-0019] Utilization:                    58.276 %
+[INFO GPL-0020] Standard cells area:        1518165.178 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 68611	Region center = 0
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[WARNING GPL-0302] Target density 0.5500 is too low for the available free area.
+Automatically adjusting to uniform density 0.5900.
+[INFO GPL-0023] Placement target density:       0.5900
+[INFO GPL-0024] Movable insts average area:     22.127 um^2
+[INFO GPL-0025] Ideal bin area:                 37.504 um^2
+[INFO GPL-0026] Ideal bin count:                 70644
+[INFO GPL-0027] Total bin area:             2649438.522 um^2
+[INFO GPL-0028] Bin count (X, Y):         256 ,    256
+[INFO GPL-0029] Bin size (W * H):       6.363 *  6.354 um
+[INFO GPL-0030] Number of bins:                  65536
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9997 |  1.744653e+05 |   +0.00% |  2.44e-16 |      
+       10 |   0.9997 |  6.454318e+04 |  -63.01% |  3.97e-16 |      
+       20 |   0.9997 |  6.288195e+04 |   -2.57% |  6.46e-16 |      
+       30 |   0.9997 |  6.238775e+04 |   -0.79% |  1.05e-15 |      
+       40 |   0.9997 |  6.225789e+04 |   -0.21% |  1.71e-15 |      
+       50 |   0.9997 |  6.217873e+04 |   -0.13% |  2.79e-15 |      
+       60 |   0.9997 |  6.229510e+04 |   +0.19% |  4.55e-15 |      
+       70 |   0.9996 |  6.313562e+04 |   +1.35% |  7.41e-15 |      
+       80 |   0.9996 |  6.593553e+04 |   +4.43% |  1.21e-14 |      
+       90 |   0.9994 |  7.343632e+04 |  +11.38% |  1.96e-14 |      
+      100 |   0.9991 |  8.924418e+04 |  +21.53% |  3.19e-14 |      
+      110 |   0.9985 |  1.141736e+05 |  +27.93% |  5.19e-14 |      
+      120 |   0.9973 |  1.488202e+05 |  +30.35% |  8.42e-14 |      
+      130 |   0.9955 |  1.874456e+05 |  +25.95% |  1.37e-13 |      
+      140 |   0.9936 |  2.286400e+05 |  +21.98% |  2.21e-13 |      
+      150 |   0.9907 |  2.797452e+05 |  +22.35% |  3.59e-13 |      
+      160 |   0.9866 |  3.453026e+05 |  +23.43% |  5.80e-13 |      
+      170 |   0.9801 |  4.277699e+05 |  +23.88% |  9.37e-13 |      
+      180 |   0.9708 |  5.307530e+05 |  +24.07% |  1.51e-12 |      
+      190 |   0.9582 |  6.549367e+05 |  +23.40% |  2.43e-12 |      
+      200 |   0.9421 |  8.098435e+05 |  +23.65% |  3.89e-12 |      
+      210 |   0.9212 |  9.856452e+05 |  +21.71% |  6.21e-12 |      
+      220 |   0.8945 |  1.165299e+06 |  +18.23% |  9.92e-12 |      
+      230 |   0.8631 |  1.339018e+06 |  +14.91% |  1.59e-11 |      
+      240 |   0.8287 |  1.495128e+06 |  +11.66% |  2.54e-11 |      
+      250 |   0.7907 |  1.626940e+06 |   +8.82% |  4.07e-11 |      
+      260 |   0.7541 |  1.746677e+06 |   +7.36% |  6.55e-11 |      
+      270 |   0.7186 |  1.877878e+06 |   +7.51% |  1.05e-10 |      
+      280 |   0.6827 |  1.980894e+06 |   +5.49% |  1.69e-10 |      
+      290 |   0.6459 |  2.030499e+06 |   +2.50% |  2.74e-10 |      
+      300 |   0.6097 |  2.091794e+06 |   +3.02% |  4.44e-10 |      
+      310 |   0.5754 |  2.128568e+06 |   +1.76% |  7.19e-10 |      
+      320 |   0.5367 |  2.127922e+06 |   -0.03% |  1.17e-09 |      
+      330 |   0.4964 |  2.146279e+06 |   +0.86% |  1.90e-09 |      
+      340 |   0.4610 |  2.140161e+06 |   -0.29% |  3.10e-09 |      
+      350 |   0.4197 |  2.122664e+06 |   -0.82% |  5.05e-09 |      
+      360 |   0.3825 |  2.113689e+06 |   -0.42% |  8.23e-09 |      
+      370 |   0.3459 |  2.102823e+06 |   -0.51% |  1.34e-08 |      
+      380 |   0.3145 |  2.093402e+06 |   -0.45% |  1.99e-08 |      
+      390 |   0.2854 |  2.089069e+06 |   -0.21% |  2.94e-08 |      
+      400 |   0.2588 |  2.087455e+06 |   -0.08% |  4.33e-08 |      
+      410 |   0.2314 |  2.089380e+06 |   +0.09% |  6.37e-08 |      
+      420 |   0.2065 |  2.093679e+06 |   +0.21% |  9.38e-08 |      
+      430 |   0.1828 |  2.099731e+06 |   +0.29% |  1.38e-07 |      
+      440 |   0.1598 |  2.106884e+06 |   +0.34% |  2.03e-07 |      
+      450 |   0.1382 |  2.115997e+06 |   +0.43% |  2.99e-07 |      
+      460 |   0.1196 |  2.126079e+06 |   +0.48% |  4.41e-07 |      
+      470 |   0.1029 |  2.136118e+06 |   +0.47% |  6.49e-07 |      
+      473 |   0.0993 |  2.135033e+06 |          |  7.57e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 473
+[INFO GPL-1002] Placed Cell Area            1518165.1775
+[INFO GPL-1003] Available Free Area         2605146.0416
+[INFO GPL-1004] Minimum Feasible Density        0.5900 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.6475
+[INFO GPL-1008]     - For 80% usage of free space: 0.7284
+[INFO GPL-1014] Final placement area: 1518165.18 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 2130588.52
+Found 0 macro blocks.
+[INFO PPL-0001] Number of available slots 6002
+[INFO PPL-0002] Number of I/O             632
+[INFO PPL-0003] Number of I/O w/sink      464
+[INFO PPL-0004] Number of I/O w/o sink    168
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 147468.09 um.
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 10.120 10.880 ) ( 1638.980 1637.440 ) um
+[INFO GPL-0016] Core area:                  2649438.522 um^2
+[INFO GPL-0036] Movable instances area:     1404192.982 um^2
+[INFO GPL-0037] Total instances area:       1448485.462 um^2
+[INFO GPL-0035] Pin density area adjust:    113972.195 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:            104011
+[INFO GPL-0007] Movable instances:               68611
+[INFO GPL-0008] Fixed instances:                 35400
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                  68948
+[INFO GPL-0011] Number of pins:                 287390
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 1649.170 1649.170 ) um
+[INFO GPL-0013] Placement BBox: ( 10.120 10.880 ) ( 1638.980 1637.440 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                2649438.522 um^2
+[INFO GPL-0017] Fixed instances area:        44292.480 um^2
+[INFO GPL-0018] Movable instances area:     1518165.178 um^2
+[INFO GPL-0019] Utilization:                    58.276 %
+[INFO GPL-0020] Standard cells area:        1518165.178 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 68611	Core center = 0	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00087127 HPWL: 2851717531
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00109904 HPWL: 1942855210
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00254077 HPWL: 1670511483
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00082875 HPWL: 1662606853
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00088338 HPWL: 1443979438
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00084255 HPWL: 1320165581
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.00063249 HPWL: 1233864766
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00049077 HPWL: 1161705465
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.00036356 HPWL: 1107964825
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.00025256 HPWL: 1068849052
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.00024843 HPWL: 1044987604
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.00025411 HPWL: 1032333241
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.00023944 HPWL: 1019327075
+[InitialPlace]  Iter: 14 conjugate gradient residual: 0.00024581 HPWL: 1008890634
+[InitialPlace]  Iter: 15 conjugate gradient residual: 0.00028963 HPWL: 1002189386
+[InitialPlace]  Iter: 16 conjugate gradient residual: 0.00027689 HPWL: 996638879
+[InitialPlace]  Iter: 17 conjugate gradient residual: 0.00033011 HPWL: 992515595
+[InitialPlace]  Iter: 18 conjugate gradient residual: 0.00026206 HPWL: 986920447
+[InitialPlace]  Iter: 19 conjugate gradient residual: 0.00036567 HPWL: 983596029
+[InitialPlace]  Iter: 20 conjugate gradient residual: 0.00032228 HPWL: 979340327
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[WARNING GPL-0302] Target density 0.5500 is too low for the available free area.
+Automatically adjusting to uniform density 0.5900.
+[INFO GPL-0023] Placement target density:       0.5900
+[INFO GPL-0024] Movable insts average area:     22.127 um^2
+[INFO GPL-0025] Ideal bin area:                 37.504 um^2
+[INFO GPL-0026] Ideal bin count:                 70644
+[INFO GPL-0027] Total bin area:             2649438.522 um^2
+[INFO GPL-0028] Bin count (X, Y):         256 ,    256
+[INFO GPL-0029] Bin size (W * H):       6.363 *  6.354 um
+[INFO GPL-0030] Number of bins:                  65536
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9933 |  4.145020e+05 |   +0.00% |  5.59e-17 |      
+       10 |   0.9767 |  6.206450e+05 |  +49.73% |  8.85e-17 |      
+       20 |   0.9692 |  6.406458e+05 |   +3.22% |  1.44e-16 |      
+       30 |   0.9663 |  6.488946e+05 |   +1.29% |  2.34e-16 |      
+       40 |   0.9650 |  6.506857e+05 |   +0.28% |  3.81e-16 |      
+       50 |   0.9647 |  6.460884e+05 |   -0.71% |  6.21e-16 |      
+       60 |   0.9649 |  6.347687e+05 |   -1.75% |  1.01e-15 |      
+       70 |   0.9653 |  6.228541e+05 |   -1.88% |  1.65e-15 |      
+       80 |   0.9654 |  6.150735e+05 |   -1.25% |  2.68e-15 |      
+       90 |   0.9653 |  6.104655e+05 |   -0.75% |  4.37e-15 |      
+      100 |   0.9651 |  6.058437e+05 |   -0.76% |  7.12e-15 |      
+      110 |   0.9655 |  5.998234e+05 |   -0.99% |  1.16e-14 |      
+      120 |   0.9659 |  5.933897e+05 |   -1.07% |  1.89e-14 |      
+      130 |   0.9665 |  5.879551e+05 |   -0.92% |  3.08e-14 |      
+      140 |   0.9670 |  5.851643e+05 |   -0.47% |  5.01e-14 |      
+      150 |   0.9672 |  5.869439e+05 |   +0.30% |  8.17e-14 |      
+      160 |   0.9671 |  5.933242e+05 |   +1.09% |  1.33e-13 |      
+      170 |   0.9667 |  6.017463e+05 |   +1.42% |  2.16e-13 |      
+      180 |   0.9658 |  6.131529e+05 |   +1.90% |  3.52e-13 |      
+      190 |   0.9641 |  6.330526e+05 |   +3.25% |  5.72e-13 |      
+      200 |   0.9605 |  6.681689e+05 |   +5.55% |  9.28e-13 |      
+      210 |   0.9546 |  7.231652e+05 |   +8.23% |  1.50e-12 |      
+      220 |   0.9451 |  8.003179e+05 |  +10.67% |  2.43e-12 |      
+      230 |   0.9308 |  9.034743e+05 |  +12.89% |  3.91e-12 |      
+      240 |   0.9108 |  1.043198e+06 |  +15.47% |  6.28e-12 |      
+      250 |   0.8852 |  1.272487e+06 |  +21.98% |  9.99e-12 |      
+      260 |   0.8548 |  1.530641e+06 |  +20.29% |  1.58e-11 |      
+      270 |   0.8209 |  1.764961e+06 |  +15.31% |  2.51e-11 |      
+      280 |   0.7853 |  1.916863e+06 |   +8.61% |  4.02e-11 |      
+      290 |   0.7517 |  1.966009e+06 |   +2.56% |  6.50e-11 |      
+      300 |   0.7168 |  2.051813e+06 |   +4.36% |  1.05e-10 |      
+      310 |   0.6796 |  2.263516e+06 |  +10.32% |  1.67e-10 |      
+      320 |   0.6443 |  2.373836e+06 |   +4.87% |  2.69e-10 |      
+[INFO GPL-0100] Timing-driven iteration 1/2, virtual: false.
+[INFO GPL-0101]    Iter: 324, overflow: 0.634, keep resizer changes at: 1, HPWL: 2356480295
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     68949
+    final |     +6.5% |    1311 |    3565 |          1393 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 1387 slew violations.
+[INFO RSZ-0036] Found 648 capacitance violations.
+[INFO RSZ-0037] Found 3 long wires.
+[INFO RSZ-0039] Resized 1311 instances.
+[INFO RSZ-0038] Inserted 3565 buffers in 1393 nets.
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |     68611
+     6800 |     +0.4% |     790 |     1741 |     61811
+    13600 |     +0.0% |    1137 |     2059 |     55011
+    20400 |     -0.2% |    1404 |     2285 |     48211
+    27200 |     -0.7% |    2317 |     2854 |     41411
+    34000 |     -1.0% |    2632 |     3041 |     34611
+    40800 |     -1.2% |    2784 |     3211 |     27811
+    47600 |     -1.9% |    3498 |     4021 |     21011
+    54400 |     -1.9% |    3498 |     4021 |     14211
+    61200 |     -1.9% |    3498 |     4021 |      7411
+    68000 |     -1.9% |    3498 |     4021 |       611
+    final |     -2.0% |    3564 |     4052 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack -2.9999998e-09
+[INFO GPL-0107] Timing-driven: repair_design delta area: 81197.547 um^2 (+5.35%)
+[INFO GPL-0108] Timing-driven: repair_design, gpl delta gcells: 4053 (+5.91%)
+[INFO GPL-0109] Timing-driven: repair_design, gcells created: 7617, deleted: 3564
+[INFO GPL-0110] Timing-driven: new target density: 0.6211681
+[INFO GPL-0038] Routability snapshot saved at iter = 327
+      326 |   0.5943 |  3.057191e+06 |          |           |      
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      330 |   0.5941 |  2.957289e+06 |  +24.58% |  4.05e-10 |      
+      340 |   0.5841 |  2.907736e+06 |   -1.68% |  6.59e-10 |      
+      350 |   0.5332 |  2.971574e+06 |   +2.20% |  1.07e-09 |      
+      360 |   0.4935 |  3.016592e+06 |   +1.51% |  1.73e-09 |      
+      370 |   0.4557 |  3.089439e+06 |   +2.41% |  2.79e-09 |      
+      380 |   0.4155 |  3.020573e+06 |   -2.23% |  4.54e-09 |      
+      390 |   0.3863 |  3.047725e+06 |   +0.90% |  7.38e-09 |      
+      400 |   0.3420 |  3.046033e+06 |   -0.06% |  1.20e-08 |      
+      410 |   0.3177 |  3.005246e+06 |   -1.34% |  1.77e-08 |      
+[INFO GPL-0040] Routability iteration: 1
+[WARNING GRT-0281] Net clk has a large fanout of 25143 terminals.
+[INFO GPL-0041] Total routing overflow: 23.8278
+[INFO GPL-0042] Number of overflowed tiles: 402 (0.70%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 1.0787
+[INFO GPL-0044] Average top 1.0% routing congestion: 1.0386
+[INFO GPL-0045] Average top 2.0% routing congestion: 0.9971
+[INFO GPL-0046] Average top 5.0% routing congestion: 0.9386
+[INFO GPL-0047] Routability iteration weighted routing congestion: 1.0586
+[INFO GPL-0048] Routing congestion (1.0586) lower than previous minimum (1e+30). Updating minimum.
+[INFO GPL-0086] Inflated area:               10330.986 um^2 (+0.66%)
+[INFO GPL-0052] Placement target density:       0.6212
+[INFO GPL-0076] Removing fillers, count: Before: 815, After: 369 (-54.72%)
+[INFO GPL-0077] Filler area (um^2)     : Before: 18870.816, After: 8538.557 (-54.75%)
+[INFO GPL-0078] Removed fillers count: 446, area removed: 10320.315 um^2. Remaining area to be compensated by modifying density: 10.671 um^2
+[INFO GPL-0058] White space area:           2605146.042 um^2 (+0.00%)
+[INFO GPL-0059] Movable instances area:     1618233.524 um^2 (+0.00%)
+[INFO GPL-0060] Total filler area:            8538.557 um^2 (-54.75%)
+[INFO GPL-0061] Total non-inflated area:    1580110.702 um^2 (-0.00%)
+[INFO GPL-0062] Total inflated area:        1590441.689 um^2 (-0.00%)
+[INFO GPL-0063] New Target Density:             0.6212
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      420 |   0.5956 |  2.953290e+06 |   -1.73% |  3.92e-10 |      
+      430 |   0.5926 |  2.900757e+06 |   -1.78% |  5.78e-10 |      
+      440 |   0.5536 |  2.939626e+06 |   +1.34% |  8.48e-10 |      
+      450 |   0.5192 |  2.969423e+06 |   +1.01% |  1.25e-09 |      
+      460 |   0.4905 |  3.022361e+06 |   +1.78% |  1.83e-09 |      
+      470 |   0.4543 |  3.011854e+06 |   -0.35% |  2.69e-09 |      
+      480 |   0.4268 |  3.006438e+06 |   -0.18% |  3.95e-09 |      
+      490 |   0.4041 |  3.018456e+06 |   +0.40% |  5.82e-09 |      
+      500 |   0.3648 |  3.015430e+06 |   -0.10% |  8.56e-09 |      
+      510 |   0.3411 |  2.997970e+06 |   -0.58% |  1.26e-08 |      
+      520 |   0.3094 |  2.997576e+06 |   -0.01% |  1.86e-08 |      
+[INFO GPL-0040] Routability iteration: 2
+[INFO GPL-0041] Total routing overflow: 10.2607
+[INFO GPL-0042] Number of overflowed tiles: 229 (0.40%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 1.0347
+[INFO GPL-0044] Average top 1.0% routing congestion: 1.0010
+[INFO GPL-0045] Average top 2.0% routing congestion: 0.9662
+[INFO GPL-0046] Average top 5.0% routing congestion: 0.9152
+[INFO GPL-0047] Routability iteration weighted routing congestion: 1.0178
+[INFO GPL-0048] Routing congestion (1.0178) lower than previous minimum (1.059). Updating minimum.
+[INFO GPL-0086] Inflated area:                4012.640 um^2 (+0.26%)
+[INFO GPL-0052] Placement target density:       0.6212
+[INFO GPL-0076] Removing fillers, count: Before: 369, After: 196 (-46.88%)
+[INFO GPL-0077] Filler area (um^2)     : Before: 8538.557, After: 4535.385 (-46.88%)
+[INFO GPL-0078] Removed fillers count: 173, area removed: 4003.172 um^2. Remaining area to be compensated by modifying density: 9.468 um^2
+[INFO GPL-0058] White space area:           2605146.042 um^2 (+0.00%)
+[INFO GPL-0059] Movable instances area:     1618233.524 um^2 (+0.00%)
+[INFO GPL-0060] Total filler area:            4535.385 um^2 (-46.88%)
+[INFO GPL-0061] Total non-inflated area:    1580120.170 um^2 (+0.00%)
+[INFO GPL-0062] Total inflated area:        1584132.810 um^2 (+0.00%)
+[INFO GPL-0063] New Target Density:             0.6212
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      530 |   0.6027 |  2.897110e+06 |   -3.35% |  4.41e-10 |      
+      540 |   0.5838 |  2.917532e+06 |   +0.70% |  6.48e-10 |      
+      550 |   0.5404 |  2.963253e+06 |   +1.57% |  9.51e-10 |      
+      560 |   0.5098 |  2.987723e+06 |   +0.83% |  1.40e-09 |      
+      570 |   0.4802 |  3.043080e+06 |   +1.85% |  2.05e-09 |      
+      580 |   0.4473 |  2.998977e+06 |   -1.45% |  3.02e-09 |      
+      590 |   0.4206 |  3.025478e+06 |   +0.88% |  4.43e-09 |      
+      600 |   0.3918 |  3.028459e+06 |   +0.10% |  6.53e-09 |      
+      610 |   0.3558 |  3.010161e+06 |   -0.60% |  9.61e-09 |      
+      620 |   0.3350 |  3.003482e+06 |   -0.22% |  1.42e-08 |      
+      630 |   0.2985 |  3.002208e+06 |   -0.04% |  2.09e-08 |      
+[INFO GPL-0040] Routability iteration: 3
+[INFO GPL-0041] Total routing overflow: 6.8731
+[INFO GPL-0042] Number of overflowed tiles: 193 (0.34%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 1.0208
+[INFO GPL-0044] Average top 1.0% routing congestion: 0.9918
+[INFO GPL-0045] Average top 2.0% routing congestion: 0.9603
+[INFO GPL-0046] Average top 5.0% routing congestion: 0.9114
+[INFO GPL-0047] Routability iteration weighted routing congestion: 1.0063
+[INFO GPL-0050] Weighted routing congestion is lower than target routing congestion(1.0100), end routability optimization.
+[INFO GPL-0090] Routability finished. Target routing congestion achieved succesfully.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      640 |   0.2755 |  2.992855e+06 |   -0.31% |  3.07e-08 |      
+      650 |   0.2430 |  2.994508e+06 |   +0.06% |  4.52e-08 |      
+      660 |   0.2185 |  2.995783e+06 |   +0.04% |  6.66e-08 |      
+[INFO GPL-0100] Timing-driven iteration 2/2, virtual: false.
+[INFO GPL-0101]    Iter: 670, overflow: 0.195, keep resizer changes at: 1, HPWL: 3000254425
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     73002
+    final |     +0.2% |     117 |     115 |           153 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 135 slew violations.
+[INFO RSZ-0036] Found 28 capacitance violations.
+[INFO RSZ-0039] Resized 117 instances.
+[INFO RSZ-0038] Inserted 115 buffers in 153 nets.
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |     68611
+     6800 |     -1.5% |    1744 |      493 |     61811
+    13600 |     -1.5% |    2075 |      826 |     55011
+    20400 |     -1.5% |    2315 |     1051 |     48211
+    27200 |     -1.5% |    2965 |     1718 |     41411
+    34000 |     -1.5% |    3156 |     1919 |     34611
+    40800 |     -1.5% |    3326 |     2109 |     27811
+    47600 |     -1.4% |    4136 |     3055 |     21011
+    54400 |     -1.4% |    4136 |     3055 |     14211
+    61200 |     -1.4% |    4136 |     3055 |      7411
+    68000 |     -1.4% |    4136 |     3055 |       611
+    final |     -1.4% |    4167 |     3089 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack -2.9999998e-09
+[INFO GPL-0107] Timing-driven: repair_design delta area: 1461.561 um^2 (+0.09%)
+[INFO GPL-0108] Timing-driven: repair_design, gpl delta gcells: -963 (-1.33%)
+[INFO GPL-0109] Timing-driven: repair_design, gcells created: 3204, deleted: 4167
+[INFO GPL-0110] Timing-driven: new target density: 0.6070991
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      670 |   0.2068 |  3.098986e+06 |   +3.44% |  9.81e-08 |      
+      680 |   0.1742 |  3.095071e+06 |   -0.13% |  1.43e-07 |      
+      690 |   0.1536 |  3.050388e+06 |   -1.44% |  2.10e-07 |      
+      700 |   0.1322 |  3.032670e+06 |   -0.58% |  3.09e-07 |      
+      710 |   0.1124 |  3.025696e+06 |   -0.23% |  4.56e-07 |      
+      717 |   0.0993 |  3.025388e+06 |          |  6.21e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 717
+[INFO GPL-1017] Routability mode iteration count: 301
+[INFO GPL-1005] Routability final weighted congestion: 0.9872
+[INFO GPL-1002] Placed Cell Area            1561010.9670
+[INFO GPL-1003] Available Free Area         2605146.0416
+[INFO GPL-1004] Minimum Feasible Density        0.5900 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.6658
+[INFO GPL-1008]     - For 80% usage of free space: 0.7490
+[INFO GPL-1011] Original area (um^2): 1518165.18
+[INFO GPL-1012] Total routability artificial inflation: 14343.63 (+0.94%)
+[INFO GPL-1013] Total timing-driven delta area: 82659.10 (+5.44%)
+[INFO GPL-1014] Final placement area: 1561010.97 (+2.82%)
+[INFO GPL-1018] Final HPWL (um): 3022330.85
+STEP global_place 278.685 s
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     72039
+    final |     +0.1% |      50 |      47 |            44 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 79 slew violations.
+[INFO RSZ-0036] Found 26 capacitance violations.
+[INFO RSZ-0039] Resized 50 instances.
+[INFO RSZ-0038] Inserted 47 buffers in 44 nets.
+[INFO RSZ-0504] Runtime: 12.99s
+[INFO RSZ-0042] Inserted 165 tie sky130_fd_sc_hd__conb_1 instances.
+[INFO DPL-0006] Core area: 2649438.52 um^2
+[INFO DPL-0007] Movable instances area: 1096357.74 um^2
+[INFO DPL-0008] Fixed instances area within core: 44292.48 um^2
+[INFO DPL-0009] Utilization: 43.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 107312 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |      13563 |      7581 |      5982
+        1 |       3333 |       983 |      2347
+        2 |       1788 |       376 |      1412
+        3 |        786 |       186 |       600
+        4 |        292 |        60 |       232
+        5 |        141 |        29 |       112
+        6 |         55 |        21 |        34
+        7 |         97 |        15 |        82
+        8 |          2 |         2 |         0
+        9 |          2 |         2 |         0
+       10 |          2 |         2 |         0
+       14 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 14.
+[INFO DPL-0500] Runtime: 13.28s
+Placement Analysis
+---------------------------------
+total displacement     225852.7 u
+average displacement        2.1 u
+max displacement           23.6 u
+original HPWL         3029087.8 u
+legalized HPWL        3171046.1 u
+delta HPWL                    5 %
+
+STEP repair_design 34.532 s
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_4
+                    sky130_fd_sc_hd__clkbuf_8
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0007] Net "clk" found for clock "clk".
+[INFO CTS-0010]  Clock net "clk" has 25141 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 2 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 25141.
+[INFO CTS-0059]  Register sinks will be clustered with maximum cluster diameter of 100.0 um and based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from max clustering size of 10 and clustering diameter of 100.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 3353.
+[INFO CTS-0024]  Normalized sink region: [(0.879937, 1.3261), (119.775, 119.824)].
+[INFO CTS-0025]     Width:  118.8951.
+[INFO CTS-0026]     Height: 118.4978.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 1677
+    Sub-region size: 59.4476 X 118.4978
+[INFO CTS-0034]     Segment length (rounded): 30.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 839
+    Sub-region size: 59.4476 X 59.2489
+[INFO CTS-0034]     Segment length (rounded): 30.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 420
+    Sub-region size: 29.7238 X 59.2489
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 210
+    Sub-region size: 29.7238 X 29.6244
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 5
+    Direction: Horizontal
+    Sinks per sub-region: 105
+    Sub-region size: 14.8619 X 29.6244
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 6
+    Direction: Vertical
+    Sinks per sub-region: 53
+    Sub-region size: 14.8619 X 14.8122
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 7
+    Direction: Horizontal
+    Sinks per sub-region: 27
+    Sub-region size: 7.4309 X 14.8122
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 8
+    Direction: Vertical
+    Sinks per sub-region: 14
+    Sub-region size: 7.4309 X 7.4061
+[INFO CTS-0034]     Segment length (rounded): 4.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2505.716 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 3353.
+[INFO CTS-0018]     Created 3632 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 6.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 6.
+[INFO CTS-0015]     Created 3632 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:7, 3:8, 4:14, 5:67, 6:407, 7:1080, 8:1320, 9:453, 10:47, 11:16, 12:32, 13:38, 14:27, 15:35, 16:28, 17:14, 18:7, 19:4, 20:1, 21:1, 22:1, 24:2..
+[INFO CTS-0017]     Max level of the clock tree: 8.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 28129
+[INFO CTS-0100]  Leaf buffers 3353
+[INFO CTS-0101]  Average sink wire length 2953.18 um
+[INFO CTS-0102]  Path depth 5 - 6
+[INFO CTS-0207]  Dummy loads inserted 2988
+[INFO CTS-0500] Runtime: 17.95s
+[INFO RSZ-0058] Using max wire length 2506um.
+[INFO DPL-0006] Core area: 2649438.52 um^2
+[INFO DPL-0007] Movable instances area: 1169192.60 um^2
+[INFO DPL-0008] Fixed instances area within core: 44292.48 um^2
+[INFO DPL-0009] Utilization: 45.8%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 113932 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |      12082 |      3348 |      8728
+        1 |        970 |       260 |       710
+        2 |        202 |        38 |       164
+        3 |        157 |        17 |       140
+        4 |         50 |        10 |        40
+        5 |        109 |        12 |        97
+        6 |          3 |         3 |         0
+        7 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 7.
+[INFO DPL-0500] Runtime: 3.88s
+Placement Analysis
+---------------------------------
+total displacement      35037.6 u
+average displacement        0.3 u
+max displacement           20.2 u
+original HPWL         3386608.8 u
+legalized HPWL        3392176.2 u
+delta HPWL                    0 %
+
+STEP cts 26.161 s
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0505] Runtime: 8.50s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 3.60s
+[INFO DPL-0006] Core area: 2649438.52 um^2
+[INFO DPL-0007] Movable instances area: 1169192.60 um^2
+[INFO DPL-0008] Fixed instances area within core: 44292.48 um^2
+[INFO DPL-0009] Utilization: 45.8%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 113932 cells
+[INFO DPL-0500] Runtime: 2.34s
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL         3392176.2 u
+legalized HPWL        3392176.2 u
+delta HPWL                    0 %
+
+STEP repair_timing 22.927 s
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     437
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+[WARNING DRT-0120] Large net net10668 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10658 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8062 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10067 has 110 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8129 has 128 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8151 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8363 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8740 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8652 has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8638 has 157 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8636 has 130 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8632 has 118 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8660 has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8725 has 124 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8734 has 108 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8764 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8754 has 127 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net9578 has 117 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net9466 has 158 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net9462 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10595 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net9587 has 107 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net9589 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net9986 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net9946 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net9944 has 119 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10016 has 123 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10021 has 118 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10039 has 113 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10042 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10122 has 113 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10376 has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10348 has 118 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10283 has 174 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10280 has 202 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10285 has 178 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10286 has 145 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10291 has 173 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10293 has 154 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10341 has 158 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10343 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10773 has 162 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10792 has 134 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10780 has 153 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10777 has 131 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10790 has 130 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10778 has 142 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10796 has 138 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10797 has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net7740 has 113 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10648 has 107 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8060 has 113 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net10147 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net9996 has 123 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8093 has 125 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8266 has 148 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net8268 has 115 pins which may impact routing performance. Consider optimization.
+
+Design:                   rv32i_core
+Die area:                 ( 0 0 ) ( 1649170 1649170 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     113932
+Number of terminals:      632
+Number of snets:          2
+Number of nets:           75881
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+  Complete 100000 instances.
+[INFO DRT-0164] Number of unique instances = 308.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0018]   Complete 100000 insts.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 3303685.
+[INFO DRT-0033] mcon shape region query size = 263223.
+[INFO DRT-0033] met1 shape region query size = 673360.
+[INFO DRT-0033] via shape region query size = 179700.
+[INFO DRT-0033] met2 shape region query size = 108217.
+[INFO DRT-0033] via2 shape region query size = 143760.
+[INFO DRT-0033] met3 shape region query size = 108055.
+[INFO DRT-0033] via3 shape region query size = 143760.
+[INFO DRT-0033] met4 shape region query size = 43200.
+[INFO DRT-0033] via4 shape region query size = 7140.
+[INFO DRT-0033] met5 shape region query size = 7259.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0078]   Complete 1915 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0079]   Complete 300 unique inst patterns.
+[INFO DRT-0081]   Complete 308 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0082]   Complete 20000 groups.
+[INFO DRT-0082]   Complete 30000 groups.
+[INFO DRT-0082]   Complete 40000 groups.
+[INFO DRT-0082]   Complete 50000 groups.
+[INFO DRT-0082]   Complete 60000 groups.
+[INFO DRT-0082]   Complete 70000 groups.
+[INFO DRT-0084]   Complete 78532 groups.
+#scanned instances     = 113932
+#unique  instances     = 308
+#stdCellGenAp          = 9858
+#stdCellValidPlanarAp  = 118
+#stdCellValidViaAp     = 7592
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 303448
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:01:16, elapsed time = 00:00:22, memory = 1665.33 (MB), peak = 1717.50 (MB)
+STEP global_route 57.179 s
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     79034
+[WARNING RSZ-0104] Net u_ram__doutc[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wvalid only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wstrb[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wstrb[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wstrb[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wstrb[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wlast only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_rready only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_bready only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awvalid only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awsize[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awsize[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awsize[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awlen[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awlen[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awlen[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awlen[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awlen[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awlen[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awlen[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awlen[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awid[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awid[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awburst[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awburst[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arvalid only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arsize[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arsize[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arsize[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arlen[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arlen[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arlen[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arlen[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arlen[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arlen[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arlen[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arlen[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arid[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arid[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arburst[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arburst[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[0] only has one pin. Check if it is intended to be dangling.
+    final |     +0.4% |     345 |     170 |           170 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 452 slew violations.
+[INFO RSZ-0036] Found 94 capacitance violations.
+[INFO RSZ-0039] Resized 345 instances.
+[INFO RSZ-0038] Inserted 170 buffers in 170 nets.
+[INFO RSZ-0504] Runtime: 93.53s
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove SplitLoadMove 
+[INFO RSZ-0094] Found 237 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 1 out of 237 (0.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.649 |     -509.0 |     -106.0 |    237 | _111720_/D
+      18* |       0 |      12 |        2 |      0 |     2 |    +0.0% |   -0.102 |     -504.2 |       -0.6 |    237 | _109641_/D
+    final |       0 |      14 |        2 |      0 |     2 |    +0.0% |   -0.102 |     -504.1 |       -0.3 |      6 | _109641_/D
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0045] Inserted 2 buffers, 1 to split loads.
+[INFO RSZ-0051] Resized 14 instances: 14 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 2 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0505] Runtime: 32.58s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 2.60s
+[INFO DPL-0006] Core area: 2649438.52 um^2
+[INFO DPL-0007] Movable instances area: 1173664.39 um^2
+[INFO DPL-0008] Fixed instances area within core: 44292.48 um^2
+[INFO DPL-0009] Utilization: 46.0%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 114104 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |        547 |       163 |       384
+        1 |        163 |        38 |       125
+        2 |         65 |        11 |        54
+        3 |         53 |         5 |        48
+        4 |          5 |         2 |         3
+        5 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 5.
+[INFO DPL-0500] Runtime: 3.31s
+Placement Analysis
+---------------------------------
+total displacement       1610.9 u
+average displacement        0.0 u
+max displacement           18.2 u
+original HPWL         3406487.2 u
+legalized HPWL        3407276.8 u
+delta HPWL                    0 %
+
+[INFO GRT-0012] Found 710 antenna violations.
+[INFO GRT-0302] Inserted 797 jumpers for 598 nets.
+[INFO GRT-0012] Found 135 antenna violations.
+[INFO DPL-0006] Core area: 2649438.52 um^2
+[INFO DPL-0007] Movable instances area: 1172585.85 um^2
+[INFO DPL-0008] Fixed instances area within core: 47002.58 um^2
+[INFO DPL-0009] Utilization: 46.0%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 114756 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |        472 |       220 |       252
+        1 |        647 |       131 |       516
+        2 |        630 |        88 |       542
+        3 |        414 |        62 |       352
+        4 |        181 |        23 |       158
+        5 |        102 |        14 |        88
+        6 |        138 |        14 |       124
+        7 |         36 |        10 |        26
+        8 |         92 |        12 |        80
+        9 |         42 |         6 |        36
+       10 |          3 |         3 |         0
+       13 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 13.
+[INFO DPL-0500] Runtime: 5.86s
+[INFO GRT-0015] Inserted 652 diodes.
+[INFO GRT-0012] Found 55 antenna violations.
+[INFO GRT-0302] Inserted 55 jumpers for 38 nets.
+[INFO GRT-0012] Found 18 antenna violations.
+[INFO DPL-0006] Core area: 2649438.52 um^2
+[INFO DPL-0007] Movable instances area: 1175149.56 um^2
+[INFO DPL-0008] Fixed instances area within core: 44619.04 um^2
+[INFO DPL-0009] Utilization: 46.0%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 114828 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |         49 |        49 |         0
+        1 |          3 |         3 |         0
+        2 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 2.
+[INFO DPL-0500] Runtime: 1.24s
+[INFO GRT-0015] Inserted 72 diodes.
+[INFO GRT-0012] Found 5 antenna violations.
+[INFO GRT-0302] Inserted 1 jumpers for 1 nets.
+[INFO GRT-0012] Found 4 antenna violations.
+[INFO DPL-0006] Core area: 2649438.52 um^2
+[INFO DPL-0007] Movable instances area: 1175436.09 um^2
+[INFO DPL-0008] Fixed instances area within core: 44405.09 um^2
+[INFO DPL-0009] Utilization: 46.0%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 114857 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |         38 |        38 |         0
+        1 |         29 |        15 |        14
+        2 |          3 |         3 |         0
+        3 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 3.
+[INFO DPL-0500] Runtime: 1.18s
+[INFO GRT-0015] Inserted 29 diodes.
+[INFO GRT-0012] Found 1 antenna violations.
+[INFO GRT-0302] Inserted 0 jumpers for 0 nets.
+[INFO GRT-0012] Found 1 antenna violations.
+[INFO DPL-0006] Core area: 2649438.52 um^2
+[INFO DPL-0007] Movable instances area: 1175543.69 um^2
+[INFO DPL-0008] Fixed instances area within core: 44302.49 um^2
+[INFO DPL-0009] Utilization: 46.0%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 114859 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |          3 |         3 |         0
+        1 |         24 |         4 |        20
+        2 |          1 |         1 |         0
+        3 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 3.
+[INFO DPL-0500] Runtime: 1.27s
+[INFO GRT-0015] Inserted 2 diodes.
+[INFO GRT-0012] Found 2 antenna violations.
+[INFO GRT-0302] Inserted 1 jumpers for 1 nets.
+[INFO GRT-0012] Found 1 antenna violations.
+[INFO DPL-0006] Core area: 2649438.52 um^2
+[INFO DPL-0007] Movable instances area: 1175543.69 um^2
+[INFO DPL-0008] Fixed instances area within core: 44322.51 um^2
+[INFO DPL-0009] Utilization: 46.0%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 114867 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |         13 |         5 |         8
+        1 |         38 |        10 |        28
+        2 |          2 |         2 |         0
+        3 |          9 |         3 |         6
+        4 |          1 |         1 |         0
+        5 |         21 |         3 |        18
+        6 |         36 |         2 |        34
+        7 |          4 |         2 |         2
+        8 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 8.
+[INFO DPL-0500] Runtime: 1.57s
+[INFO GRT-0015] Inserted 8 diodes.
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     79206
+[WARNING RSZ-0104] Net u_ram__doutc[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net u_ram__doutc[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wvalid only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wstrb[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wstrb[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wstrb[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wstrb[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wlast only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_wdata[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_rready only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_bready only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awvalid only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awsize[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awsize[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awsize[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awlen[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awlen[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awlen[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awlen[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awlen[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awlen[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awlen[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awlen[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awid[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awid[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awburst[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awburst[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_awaddr[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arvalid only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arsize[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arsize[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arsize[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arlen[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arlen[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arlen[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arlen[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arlen[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arlen[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arlen[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arlen[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arid[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arid[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arburst[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_arburst[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axi_araddr[0] only has one pin. Check if it is intended to be dangling.
+    final |     +0.0% |       9 |       4 |             4 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 13 slew violations.
+[INFO RSZ-0036] Found 1 capacitance violations.
+[INFO RSZ-0039] Resized 9 instances.
+[INFO RSZ-0038] Inserted 4 buffers in 4 nets.
+[INFO RSZ-0504] Runtime: 19.29s
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove SplitLoadMove 
+[INFO RSZ-0094] Found 11 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 1 out of 11 (0.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.136 |     -504.2 |       -0.6 |     11 | _109641_/D
+       3* |       0 |       2 |        0 |      0 |     0 |    +0.0% |   -0.093 |     -504.1 |       -1.3 |     11 | _111720_/D
+    final |       0 |       3 |        0 |      0 |     0 |    +0.0% |    0.085 |     -504.0 |        0.0 |      0 | _110380_/D
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0051] Resized 3 instances: 3 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0505] Runtime: 8.79s
+[INFO DPL-0006] Core area: 2649438.52 um^2
+[INFO DPL-0007] Movable instances area: 1175740.13 um^2
+[INFO DPL-0008] Fixed instances area within core: 44292.48 um^2
+[INFO DPL-0009] Utilization: 46.0%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 114871 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |         25 |         9 |        16
+        1 |         42 |         6 |        36
+        2 |          1 |         1 |         0
+        3 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 3.
+[INFO DPL-0500] Runtime: 1.30s
+Placement Analysis
+---------------------------------
+total displacement         98.1 u
+average displacement        0.0 u
+max displacement           16.9 u
+original HPWL         3412077.8 u
+legalized HPWL        3412113.0 u
+delta HPWL                    0 %
+
+[INFO GRT-0012] Found 8 antenna violations.
+[INFO GRT-0302] Inserted 9 jumpers for 8 nets.
+[INFO GRT-0012] Found 0 antenna violations.
+STEP post_grt_repair 590.028 s
+PRE_DR max_slew_violations 0 max_cap_violations 0 wns 0.08547651717254165 antennas 0
