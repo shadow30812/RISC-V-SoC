@@ -1,0 +1,43 @@
+ 0  30000000  IN    u
+ 1  10883000  GEMM  tx = A . x
+ 2  11900060  GEMM  x = tx + B . u
+ 3  12886000  GEMM  AP = A . P
+ 4  131429e8  GEMM  P = Q + AP . A^T   sym
+ 5  34000000  IN    z0
+ 6  1498a800  GEMM  ph = P . h0^T
+ 7  15a89320  GEMM  s = r0 + h0 . ph
+ 8  26ac0000  RECIP rinv = 1 / s
+ 9  1724d000  GEMM  k = ph . rinv
+10  17a83230  GEMM  inn = z0 - h0 . x
+11  11b8f0e0  GEMM  x = x + k . inn
+12  1838a470  GEMM  L = I - k . h0
+13  19406000  GEMM  T = L . P
+14  19b8c000  GEMM  kr = k . r0
+15  13490808  GEMM  P = T . L^T   sym
+16  134ce9a8  GEMM  P = P + kr . k^T   sym
+17  3a000000  IN    z1
+18  14995800  GEMM  ph = P . h1^T
+19  15d495a0  GEMM  s = r1 + h1 . ph
+20  26ac0000  RECIP rinv = 1 / s
+21  1724d000  GEMM  k = ph . rinv
+22  17d43530  GEMM  inn = z1 - h1 . x
+23  11b8f0e0  GEMM  x = x + k . inn
+24  18395470  GEMM  L = I - k . h1
+25  19406000  GEMM  T = L . P
+26  19b96000  GEMM  kr = k . r1
+27  13490808  GEMM  P = T . L^T   sym
+28  134ce9a8  GEMM  P = P + kr . k^T   sym
+29  3bc00000  IN    z2   last
+30  14998800  GEMM  ph = P . h2^T
+31  15e09660  GEMM  s = r2 + h2 . ph
+32  26ac0000  RECIP rinv = 1 / s
+33  1724d000  GEMM  k = ph . rinv
+34  17e035f0  GEMM  inn = z2 - h2 . x
+35  11b8f0e0  GEMM  x = x + k . inn
+36  18398470  GEMM  L = I - k . h2
+37  19406000  GEMM  T = L . P
+38  19b99000  GEMM  kr = k . r2
+39  13490808  GEMM  P = T . L^T   sym
+40  134ce9a8  GEMM  P = P + kr . k^T   sym
+41  400c0000  OUT   x
+42  00000000  HALT

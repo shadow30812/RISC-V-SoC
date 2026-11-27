@@ -1,0 +1,599 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.68+182 (git sha1 0bf55a858-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: kf_arith.sv
+Parsing formal SystemVerilog input from `kf_arith.sv' to AST representation.
+Generating RTLIL representation for module `\kf_blen'.
+Generating RTLIL representation for module `\kf_writeback'.
+Generating RTLIL representation for module `\kf_recip'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: round_sat_check.sv
+Parsing formal SystemVerilog input from `round_sat_check.sv' to AST representation.
+Generating RTLIL representation for module `\round_sat_check'.
+Successfully finished Verilog frontend.
+
+3. Executing PREP pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \round_sat_check
+Used module:     \kf_writeback
+Used module:         \kf_blen
+Parameter \WI = 40
+
+3.1.2. Executing AST frontend in derive mode using pre-parsed AST for module `\kf_blen'.
+Parameter \WI = 40
+Generating RTLIL representation for module `$paramod\kf_blen\WI=s32'00000000000000000000000000101000'.
+Parameter \W = 6
+Parameter \WACC = 16
+Parameter \SHW = 8
+
+3.1.3. Executing AST frontend in derive mode using pre-parsed AST for module `\kf_writeback'.
+Parameter \W = 6
+Parameter \WACC = 16
+Parameter \SHW = 8
+Generating RTLIL representation for module `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+
+3.1.4. Analyzing design hierarchy..
+Top module:  \round_sat_check
+Used module:     $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback
+Used module:         \kf_blen
+Parameter \WI = 16
+
+3.1.5. Executing AST frontend in derive mode using pre-parsed AST for module `\kf_blen'.
+Parameter \WI = 16
+Generating RTLIL representation for module `$paramod\kf_blen\WI=s32'00000000000000000000000000010000'.
+
+3.1.6. Analyzing design hierarchy..
+Top module:  \round_sat_check
+Used module:     $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback
+Used module:         $paramod\kf_blen\WI=s32'00000000000000000000000000010000
+
+3.1.7. Analyzing design hierarchy..
+Top module:  \round_sat_check
+Used module:     $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback
+Used module:         $paramod\kf_blen\WI=s32'00000000000000000000000000010000
+Removing unused module `$paramod\kf_blen\WI=s32'00000000000000000000000000101000'.
+Removing unused module `\kf_recip'.
+Removing unused module `\kf_writeback'.
+Removing unused module `\kf_blen'.
+Removed 4 unused modules.
+Module round_sat_check directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$kf_arith.sv:81$412 in module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.
+Marked 33 switch rules as full_case in process $proc$kf_arith.sv:62$312 in module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.
+Marked 16 switch rules as full_case in process $proc$kf_arith.sv:31$432 in module $paramod\kf_blen\WI=s32'00000000000000000000000000010000.
+Marked 1 switch rules as full_case in process $proc$round_sat_check.sv:25$277 in module round_sat_check.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 21 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~52 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$proc$kf_arith.sv:81$412'.
+     1/2: $1\v[5:0]
+     2/2: $1\sat[0:0]
+Creating decoders for process `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$proc$kf_arith.sv:62$312'.
+     1/33: $16\low[0:0]
+     2/33: $16\rbit[0:0]
+     3/33: $15\low[0:0]
+     4/33: $15\rbit[0:0]
+     5/33: $14\low[0:0]
+     6/33: $14\rbit[0:0]
+     7/33: $13\low[0:0]
+     8/33: $13\rbit[0:0]
+     9/33: $12\low[0:0]
+    10/33: $12\rbit[0:0]
+    11/33: $11\low[0:0]
+    12/33: $11\rbit[0:0]
+    13/33: $10\low[0:0]
+    14/33: $10\rbit[0:0]
+    15/33: $9\low[0:0]
+    16/33: $9\rbit[0:0]
+    17/33: $8\low[0:0]
+    18/33: $8\rbit[0:0]
+    19/33: $7\low[0:0]
+    20/33: $7\rbit[0:0]
+    21/33: $6\low[0:0]
+    22/33: $6\rbit[0:0]
+    23/33: $5\low[0:0]
+    24/33: $5\rbit[0:0]
+    25/33: $4\low[0:0]
+    26/33: $4\rbit[0:0]
+    27/33: $3\low[0:0]
+    28/33: $3\rbit[0:0]
+    29/33: $2\low[0:0]
+    30/33: $2\rbit[0:0]
+    31/33: $1\low[0:0]
+    32/33: $1\rbit[0:0]
+    33/33: $1$unnamed_block$5.s[31:0]$318
+Creating decoders for process `$paramod\kf_blen\WI=s32'00000000000000000000000000010000.$proc$kf_arith.sv:31$432'.
+     1/16: $16\bl[4:0]
+     2/16: $15\bl[4:0]
+     3/16: $14\bl[4:0]
+     4/16: $13\bl[4:0]
+     5/16: $12\bl[4:0]
+     6/16: $11\bl[4:0]
+     7/16: $10\bl[4:0]
+     8/16: $9\bl[4:0]
+     9/16: $8\bl[4:0]
+    10/16: $7\bl[4:0]
+    11/16: $6\bl[4:0]
+    12/16: $5\bl[4:0]
+    13/16: $4\bl[4:0]
+    14/16: $3\bl[4:0]
+    15/16: $2\bl[4:0]
+    16/16: $1\bl[4:0]
+Creating decoders for process `\round_sat_check.$proc$round_sat_check.sv:42$300'.
+     1/2: $assert$round_sat_check.sv:45$306_EN
+     2/2: $assert$round_sat_check.sv:44$304_EN
+Creating decoders for process `\round_sat_check.$proc$round_sat_check.sv:25$277'.
+     1/6: $1\two_rem[63:0]
+     2/6: $1\pw[63:0]
+     3/6: $1\rem[63:0]
+     4/6: $1\fl[63:0]
+     5/6: $1\up[0:0]
+     6/6: $1\r[63:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.\v' from process `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$proc$kf_arith.sv:81$412'.
+No latch inferred for signal `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.\sat' from process `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$proc$kf_arith.sv:81$412'.
+No latch inferred for signal `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.\q' from process `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$proc$kf_arith.sv:62$312'.
+No latch inferred for signal `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.\rnd' from process `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$proc$kf_arith.sv:62$312'.
+No latch inferred for signal `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.\up' from process `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$proc$kf_arith.sv:62$312'.
+No latch inferred for signal `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.\rbit' from process `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$proc$kf_arith.sv:62$312'.
+No latch inferred for signal `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.\low' from process `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$proc$kf_arith.sv:62$312'.
+No latch inferred for signal `$paramod\kf_blen\WI=s32'00000000000000000000000000010000.\bl' from process `$paramod\kf_blen\WI=s32'00000000000000000000000000010000.$proc$kf_arith.sv:31$432'.
+No latch inferred for signal `\round_sat_check.\up' from process `\round_sat_check.$proc$round_sat_check.sv:25$277'.
+No latch inferred for signal `\round_sat_check.\r' from process `\round_sat_check.$proc$round_sat_check.sv:25$277'.
+No latch inferred for signal `\round_sat_check.\a64' from process `\round_sat_check.$proc$round_sat_check.sv:25$277'.
+No latch inferred for signal `\round_sat_check.\fl' from process `\round_sat_check.$proc$round_sat_check.sv:25$277'.
+No latch inferred for signal `\round_sat_check.\rem' from process `\round_sat_check.$proc$round_sat_check.sv:25$277'.
+No latch inferred for signal `\round_sat_check.\two_rem' from process `\round_sat_check.$proc$round_sat_check.sv:25$277'.
+No latch inferred for signal `\round_sat_check.\pw' from process `\round_sat_check.$proc$round_sat_check.sv:25$277'.
+No latch inferred for signal `\round_sat_check.\spec_v' from process `\round_sat_check.$proc$round_sat_check.sv:25$277'.
+No latch inferred for signal `\round_sat_check.\spec_sat' from process `\round_sat_check.$proc$round_sat_check.sv:25$277'.
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$proc$kf_arith.sv:81$412'.
+Removing empty process `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$proc$kf_arith.sv:81$412'.
+Found and cleaned up 33 empty switches in `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$proc$kf_arith.sv:62$312'.
+Removing empty process `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$proc$kf_arith.sv:62$312'.
+Found and cleaned up 16 empty switches in `$paramod\kf_blen\WI=s32'00000000000000000000000000010000.$proc$kf_arith.sv:31$432'.
+Removing empty process `$paramod\kf_blen\WI=s32'00000000000000000000000000010000.$proc$kf_arith.sv:31$432'.
+Found and cleaned up 1 empty switch in `\round_sat_check.$proc$round_sat_check.sv:42$300'.
+Removing empty process `round_sat_check.$proc$round_sat_check.sv:42$300'.
+Found and cleaned up 1 empty switch in `\round_sat_check.$proc$round_sat_check.sv:25$277'.
+Removing empty process `round_sat_check.$proc$round_sat_check.sv:25$277'.
+Cleaned up 52 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.
+<suppressed ~4 debug messages>
+Optimizing module $paramod\kf_blen\WI=s32'00000000000000000000000000010000.
+Optimizing module round_sat_check.
+<suppressed ~1 debug messages>
+
+3.3. Executing FUTURE pass.
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.
+Optimizing module $paramod\kf_blen\WI=s32'00000000000000000000000000010000.
+Optimizing module round_sat_check.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback..
+Finding unused cells or wires in module $paramod\kf_blen\WI=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \round_sat_check..
+Removed 5 unused cells and 168 unused wires.
+<suppressed ~15 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback...
+Checking module $paramod\kf_blen\WI=s32'00000000000000000000000000010000...
+Checking module round_sat_check...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.
+Optimizing module $paramod\kf_blen\WI=s32'00000000000000000000000000010000.
+Optimizing module round_sat_check.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+Computing hashes of 145 cells of `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+Finding duplicate cells in `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+Computing hashes of 114 cells of `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+Finding duplicate cells in `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+<suppressed ~93 debug messages>
+Finding identical cells in module `$paramod\kf_blen\WI=s32'00000000000000000000000000010000'.
+Computing hashes of 18 cells of `$paramod\kf_blen\WI=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\kf_blen\WI=s32'00000000000000000000000000010000'.
+Finding identical cells in module `\round_sat_check'.
+Computing hashes of 32 cells of `\round_sat_check'.
+Finding duplicate cells in `\round_sat_check'.
+Removed a total of 31 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod\kf_blen\WI=s32'00000000000000000000000000010000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $ternary$kf_arith.sv:30$431: \v -> { 1'0 \v [14:0] }
+  Analyzing evaluation results.
+Running muxtree optimizer on module \round_sat_check..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~91 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.
+  Optimizing cells in module $paramod\kf_blen\WI=s32'00000000000000000000000000010000.
+  Optimizing cells in module \round_sat_check.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+Computing hashes of 114 cells of `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+Finding duplicate cells in `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+Finding identical cells in module `$paramod\kf_blen\WI=s32'00000000000000000000000000010000'.
+Computing hashes of 18 cells of `$paramod\kf_blen\WI=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\kf_blen\WI=s32'00000000000000000000000000010000'.
+Finding identical cells in module `\round_sat_check'.
+Computing hashes of 32 cells of `\round_sat_check'.
+Finding duplicate cells in `\round_sat_check'.
+Computing hashes of 31 cells of `\round_sat_check'.
+Finding duplicate cells in `\round_sat_check'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback..
+Finding unused cells or wires in module $paramod\kf_blen\WI=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \round_sat_check..
+Removed 0 unused cells and 32 unused wires.
+<suppressed ~2 debug messages>
+
+3.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.
+Optimizing module $paramod\kf_blen\WI=s32'00000000000000000000000000010000.
+Optimizing module round_sat_check.
+
+3.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod\kf_blen\WI=s32'00000000000000000000000000010000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \round_sat_check..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~89 debug messages>
+
+3.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.
+  Optimizing cells in module $paramod\kf_blen\WI=s32'00000000000000000000000000010000.
+  Optimizing cells in module \round_sat_check.
+Performed a total of 0 changes.
+
+3.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+Computing hashes of 114 cells of `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+Finding duplicate cells in `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+Finding identical cells in module `$paramod\kf_blen\WI=s32'00000000000000000000000000010000'.
+Computing hashes of 18 cells of `$paramod\kf_blen\WI=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\kf_blen\WI=s32'00000000000000000000000000010000'.
+Finding identical cells in module `\round_sat_check'.
+Computing hashes of 31 cells of `\round_sat_check'.
+Finding duplicate cells in `\round_sat_check'.
+Removed a total of 0 cells.
+
+3.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback..
+Finding unused cells or wires in module $paramod\kf_blen\WI=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \round_sat_check..
+
+3.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.
+Optimizing module $paramod\kf_blen\WI=s32'00000000000000000000000000010000.
+Optimizing module round_sat_check.
+
+3.7.14. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 31 bits (of 32) from port B of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$gt$kf_arith.sv:64$315 ($gt).
+Removed top 26 bits (of 32) from port B of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$gt$kf_arith.sv:65$317 ($gt).
+Removed top 31 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$lt$kf_arith.sv:71$323 ($lt).
+Removed top 30 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$eq$kf_arith.sv:70$326 ($eq).
+Removed top 30 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$lt$kf_arith.sv:71$328 ($lt).
+Removed top 29 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$eq$kf_arith.sv:70$331 ($eq).
+Removed top 29 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$lt$kf_arith.sv:71$333 ($lt).
+Removed top 29 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$eq$kf_arith.sv:70$336 ($eq).
+Removed top 29 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$lt$kf_arith.sv:71$338 ($lt).
+Removed top 28 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$eq$kf_arith.sv:70$341 ($eq).
+Removed top 28 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$lt$kf_arith.sv:71$343 ($lt).
+Removed top 28 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$eq$kf_arith.sv:70$346 ($eq).
+Removed top 28 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$lt$kf_arith.sv:71$348 ($lt).
+Removed top 28 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$eq$kf_arith.sv:70$351 ($eq).
+Removed top 28 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$lt$kf_arith.sv:71$353 ($lt).
+Removed top 28 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$eq$kf_arith.sv:70$356 ($eq).
+Removed top 28 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$lt$kf_arith.sv:71$358 ($lt).
+Removed top 27 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$eq$kf_arith.sv:70$361 ($eq).
+Removed top 27 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$lt$kf_arith.sv:71$363 ($lt).
+Removed top 27 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$eq$kf_arith.sv:70$366 ($eq).
+Removed top 27 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$lt$kf_arith.sv:71$368 ($lt).
+Removed top 27 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$eq$kf_arith.sv:70$371 ($eq).
+Removed top 27 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$lt$kf_arith.sv:71$373 ($lt).
+Removed top 27 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$eq$kf_arith.sv:70$376 ($eq).
+Removed top 27 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$lt$kf_arith.sv:71$378 ($lt).
+Removed top 27 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$eq$kf_arith.sv:70$381 ($eq).
+Removed top 27 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$lt$kf_arith.sv:71$383 ($lt).
+Removed top 27 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$eq$kf_arith.sv:70$386 ($eq).
+Removed top 27 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$lt$kf_arith.sv:71$388 ($lt).
+Removed top 27 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$eq$kf_arith.sv:70$391 ($eq).
+Removed top 27 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$lt$kf_arith.sv:71$393 ($lt).
+Removed top 27 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$eq$kf_arith.sv:70$396 ($eq).
+Removed top 30 bits (of 32) from port B of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$sub$kf_arith.sv:71$397 ($sub).
+Removed top 27 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$lt$kf_arith.sv:71$398 ($lt).
+Removed top 31 bits (of 32) from port B of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$gt$kf_arith.sv:73$401 ($gt).
+Removed top 16 bits (of 17) from port B of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$add$kf_arith.sv:74$407 ($add).
+Removed top 31 bits (of 32) from port B of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$lt$kf_arith.sv:83$414 ($lt).
+Removed top 24 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$neg$kf_arith.sv:83$415 ($neg).
+Removed top 31 bits (of 32) from port B of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$le$kf_arith.sv:84$417 ($le).
+Removed top 27 bits (of 32) from port A of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$add$kf_arith.sv:85$419 ($add).
+Removed top 29 bits (of 32) from port B of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$gt$kf_arith.sv:85$420 ($gt).
+Removed top 10 bits (of 16) from port Y of cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$sshl$kf_arith.sv:86$423 ($sshl).
+Removed top 10 bits (of 16) from mux cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$ternary$kf_arith.sv:86$425 ($mux).
+Removed top 11 bits (of 17) from mux cell $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$ternary$kf_arith.sv:89$429 ($mux).
+Removed top 11 bits (of 17) from wire $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$ternary$kf_arith.sv:89$429_Y.
+Removed top 10 bits (of 16) from wire $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$ternary$kf_arith.sv:86$425_Y.
+Removed top 10 bits (of 16) from wire $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.$sshl$kf_arith.sv:86$423_Y.
+Removed top 4 bits (of 5) from mux cell $paramod\kf_blen\WI=s32'00000000000000000000000000010000.$procmux$585 ($mux).
+Removed top 4 bits (of 5) from wire $paramod\kf_blen\WI=s32'00000000000000000000000000010000.$1\bl[4:0].
+Removed top 31 bits (of 32) from port B of cell round_sat_check.$le$round_sat_check.sv:27$278 ($le).
+Removed top 48 bits (of 64) from port A of cell round_sat_check.$sshl$round_sat_check.sv:28$280 ($sshl).
+Removed top 62 bits (of 64) from port A of cell round_sat_check.$sshl$round_sat_check.sv:31$281 ($sshl).
+Removed top 48 bits (of 64) from port A of cell round_sat_check.$sshr$round_sat_check.sv:32$282 ($sshr).
+Removed top 48 bits (of 64) from port A of cell round_sat_check.$sub$round_sat_check.sv:33$284 ($sub).
+Removed top 1 bits (of 64) from port Y of cell round_sat_check.$sub$round_sat_check.sv:33$284 ($sub).
+Removed top 1 bits (of 64) from port B of cell round_sat_check.$sub$round_sat_check.sv:33$284 ($sub).
+Removed top 63 bits (of 64) from port B of cell round_sat_check.$add$round_sat_check.sv:36$293 ($add).
+Removed top 58 bits (of 64) from port B of cell round_sat_check.$gt$round_sat_check.sv:38$294 ($gt).
+Removed top 58 bits (of 64) from port B of cell round_sat_check.$lt$round_sat_check.sv:38$295 ($lt).
+Removed top 31 bits (of 32) from port B of cell round_sat_check.$lt$round_sat_check.sv:39$297 ($lt).
+Removed top 27 bits (of 32) from port B of cell round_sat_check.$ge$round_sat_check.sv:43$301 ($ge).
+Removed top 26 bits (of 32) from port B of cell round_sat_check.$le$round_sat_check.sv:43$302 ($le).
+Removed top 58 bits (of 64) from port A of cell round_sat_check.$eq$round_sat_check.sv:45$307 ($eq).
+Removed top 1 bits (of 64) from port Y of cell round_sat_check.$mul$round_sat_check.sv:33$283 ($mul).
+Removed top 1 bits (of 64) from wire round_sat_check.$mul$round_sat_check.sv:33$283_Y.
+Removed top 1 bits (of 64) from wire round_sat_check.$sub$round_sat_check.sv:33$284_Y.
+
+3.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback..
+Finding unused cells or wires in module $paramod\kf_blen\WI=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \round_sat_check..
+Removed 0 unused cells and 8 unused wires.
+<suppressed ~3 debug messages>
+
+3.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.11. Executing OPT pass (performing simple optimizations).
+
+3.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.
+Optimizing module $paramod\kf_blen\WI=s32'00000000000000000000000000010000.
+Optimizing module round_sat_check.
+
+3.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+Computing hashes of 114 cells of `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+Finding duplicate cells in `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+Finding identical cells in module `$paramod\kf_blen\WI=s32'00000000000000000000000000010000'.
+Computing hashes of 18 cells of `$paramod\kf_blen\WI=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\kf_blen\WI=s32'00000000000000000000000000010000'.
+Finding identical cells in module `\round_sat_check'.
+Computing hashes of 31 cells of `\round_sat_check'.
+Finding duplicate cells in `\round_sat_check'.
+Removed a total of 0 cells.
+
+3.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback..
+Finding unused cells or wires in module $paramod\kf_blen\WI=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \round_sat_check..
+
+3.11.4. Finished fast OPT passes.
+
+3.12. Executing SORT pass.
+
+3.13. Printing statistics.
+
+=== $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      118 wires
+      423 wire bits
+       13 public wires
+       76 public wire bits
+        6 ports
+       33 port bits
+      113 cells
+        2   $add
+       15   $eq
+        4   $gt
+        1   $le
+        4   $logic_and
+        4   $logic_not
+        3   $logic_or
+       17   $lt
+       41   $mux
+        1   $neg
+       15   $or
+        1   $reduce_and
+        1   $reduce_bool
+        1   $reduce_or
+        1   $sshl
+        1   $sshr
+        1   $sub
+        1 submodules
+        1   $paramod\kf_blen\WI=s32'00000000000000000000000000010000
+
+=== $paramod\kf_blen\WI=s32'00000000000000000000000000010000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       19 wires
+      124 wire bits
+        3 public wires
+       37 public wire bits
+        2 ports
+       21 port bits
+       18 cells
+       17   $mux
+        1   $not
+
+=== round_sat_check ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       35 wires
+      699 wire bits
+       10 public wires
+      226 public wire bits
+        4 ports
+       26 port bits
+       30 cells
+        1   $add
+        2   $check
+        3   $eq
+        1   $ge
+        2   $gt
+        2   $le
+        3   $logic_and
+        1   $logic_not
+        3   $logic_or
+        2   $lt
+        1   $mul
+        4   $mux
+        1   $neg
+        2   $sshl
+        1   $sshr
+        1   $sub
+        1 submodules
+        1   $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+      161 round_sat_check
+      113 $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback
+       18   $paramod\kf_blen\WI=s32'00000000000000000000000000010000
+
+        +----------Count including submodules.
+        | 
+      172 wires
+     1246 wire bits
+       26 public wires
+      339 public wire bits
+       12 ports
+       80 port bits
+        - memories
+        - memory bits
+        - processes
+      161 cells
+        3   $add
+        2   $check
+       18   $eq
+        1   $ge
+        6   $gt
+        3   $le
+        7   $logic_and
+        5   $logic_not
+        6   $logic_or
+       19   $lt
+        1   $mul
+       62   $mux
+        2   $neg
+        1   $not
+       15   $or
+        1   $reduce_and
+        1   $reduce_bool
+        1   $reduce_or
+        3   $sshl
+        2   $sshr
+        2   $sub
+        1 submodules
+        1   $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback
+
+3.14. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback...
+Checking module $paramod\kf_blen\WI=s32'00000000000000000000000000010000...
+Checking module round_sat_check...
+Found and reported 0 problems.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `round_sat_check'. Setting top module to round_sat_check.
+
+4.1. Analyzing design hierarchy..
+Top module:  \round_sat_check
+Used module:     $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback
+Used module:         $paramod\kf_blen\WI=s32'00000000000000000000000000010000
+
+4.2. Analyzing design hierarchy..
+Top module:  \round_sat_check
+Used module:     $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback
+Used module:         $paramod\kf_blen\WI=s32'00000000000000000000000000010000
+Removed 0 unused modules.
+Module round_sat_check directly or indirectly contains formal properties -> setting "keep" attribute.
+
+5. Executing jny backend.
+
+6. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 8fc70ee8b6, time: 0.06s, user: 0.06s, system: 0.01s, MEM: 21.32 MB peak
+Yosys 0.68+182 (git sha1 0bf55a858-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 24% 4x read_verilog (0 sec), 22% 2x check (0 sec), ...

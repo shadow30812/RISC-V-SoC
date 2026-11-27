@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-10-19T17:24:39" hostname="localhost.localdomain" package="round_sat" id="0" name="default" tests="2" errors="0" failures="0" time="16" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in round_sat_check at round_sat_check.sv:44.7-44.31" time="0" type="ASSERT" location="round_sat_check.sv:44.7-44.31" id="_witness_.check_assert_round_sat_check_sv_44_304">
+</testcase>
+<testcase classname="default" name="Property ASSERT in round_sat_check at round_sat_check.sv:45.7-45.32" time="0" type="ASSERT" location="round_sat_check.sv:45.7-45.32" id="_witness_.check_assert_round_sat_check_sv_45_306">
+</testcase>
+<system-out>SBY 17:24:23 [round_sat] Removing directory '/mnt/Windows/Well/Projects/EE Core/tmp/kf_accel/formal/round_sat'.
+SBY 17:24:23 [round_sat] Copy '/mnt/Windows/Well/Projects/EE Core/tmp/kf_accel/formal/../rtl/kf_arith.sv' to '/mnt/Windows/Well/Projects/EE Core/tmp/kf_accel/formal/round_sat/src/kf_arith.sv'.
+SBY 17:24:23 [round_sat] Copy '/mnt/Windows/Well/Projects/EE Core/tmp/kf_accel/formal/round_sat_check.sv' to '/mnt/Windows/Well/Projects/EE Core/tmp/kf_accel/formal/round_sat/src/round_sat_check.sv'.
+SBY 17:24:23 [round_sat] engine_0: smtbmc boolector
+SBY 17:24:23 [round_sat] base: starting process &quot;cd round_sat/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 17:24:23 [round_sat] base: finished (returncode=0)
+SBY 17:24:23 [round_sat] prep: starting process &quot;cd round_sat/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 17:24:23 [round_sat] prep: finished (returncode=0)
+SBY 17:24:23 [round_sat] smt2: starting process &quot;cd round_sat/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 17:24:23 [round_sat] smt2: finished (returncode=0)
+SBY 17:24:23 [round_sat] engine_0.basecase: starting process &quot;cd round_sat; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 20  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY 17:24:23 [round_sat] engine_0.induction: starting process &quot;cd round_sat; yosys-smtbmc -s boolector --presat --unroll -i --noprogress -t 20  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2&quot;
+SBY 17:24:23 [round_sat] engine_0.induction: ##   0:00:00  Solver: boolector
+SBY 17:24:23 [round_sat] engine_0.basecase: ##   0:00:00  Solver: boolector
+SBY 17:24:23 [round_sat] engine_0.induction: ##   0:00:00  Trying induction in step 20..
+SBY 17:24:23 [round_sat] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 17:24:23 [round_sat] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 17:24:23 [round_sat] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 17:24:23 [round_sat] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 17:24:23 [round_sat] engine_0.induction: ##   0:00:00  Temporal induction successful.
+SBY 17:24:23 [round_sat] engine_0.induction: ##   0:00:00  Status: passed
+SBY 17:24:23 [round_sat] engine_0.induction: finished (returncode=0)
+SBY 17:24:23 [round_sat] engine_0.induction: Status returned by engine for induction: pass
+SBY 17:24:24 [round_sat] engine_0.basecase: ##   0:00:01  Checking assumptions in step 2..
+SBY 17:24:24 [round_sat] engine_0.basecase: ##   0:00:01  Checking assertions in step 2..
+SBY 17:24:25 [round_sat] engine_0.basecase: ##   0:00:01  Checking assumptions in step 3..
+SBY 17:24:25 [round_sat] engine_0.basecase: ##   0:00:01  Checking assertions in step 3..
+SBY 17:24:25 [round_sat] engine_0.basecase: ##   0:00:02  Checking assumptions in step 4..
+SBY 17:24:25 [round_sat] engine_0.basecase: ##   0:00:02  Checking assertions in step 4..
+SBY 17:24:26 [round_sat] engine_0.basecase: ##   0:00:03  Checking assumptions in step 5..
+SBY 17:24:26 [round_sat] engine_0.basecase: ##   0:00:03  Checking assertions in step 5..
+SBY 17:24:27 [round_sat] engine_0.basecase: ##   0:00:04  Checking assumptions in step 6..
+SBY 17:24:27 [round_sat] engine_0.basecase: ##   0:00:04  Checking assertions in step 6..
+SBY 17:24:28 [round_sat] engine_0.basecase: ##   0:00:05  Checking assumptions in step 7..
+SBY 17:24:28 [round_sat] engine_0.basecase: ##   0:00:05  Checking assertions in step 7..
+SBY 17:24:29 [round_sat] engine_0.basecase: ##   0:00:05  Checking assumptions in step 8..
+SBY 17:24:29 [round_sat] engine_0.basecase: ##   0:00:05  Checking assertions in step 8..
+SBY 17:24:29 [round_sat] engine_0.basecase: ##   0:00:06  Checking assumptions in step 9..
+SBY 17:24:29 [round_sat] engine_0.basecase: ##   0:00:06  Checking assertions in step 9..
+SBY 17:24:30 [round_sat] engine_0.basecase: ##   0:00:07  Checking assumptions in step 10..
+SBY 17:24:30 [round_sat] engine_0.basecase: ##   0:00:07  Checking assertions in step 10..
+SBY 17:24:31 [round_sat] engine_0.basecase: ##   0:00:07  Checking assumptions in step 11..
+SBY 17:24:31 [round_sat] engine_0.basecase: ##   0:00:07  Checking assertions in step 11..
+SBY 17:24:31 [round_sat] engine_0.basecase: ##   0:00:08  Checking assumptions in step 12..
+SBY 17:24:31 [round_sat] engine_0.basecase: ##   0:00:08  Checking assertions in step 12..
+SBY 17:24:32 [round_sat] engine_0.basecase: ##   0:00:09  Checking assumptions in step 13..
+SBY 17:24:32 [round_sat] engine_0.basecase: ##   0:00:09  Checking assertions in step 13..
+SBY 17:24:33 [round_sat] engine_0.basecase: ##   0:00:10  Checking assumptions in step 14..
+SBY 17:24:33 [round_sat] engine_0.basecase: ##   0:00:10  Checking assertions in step 14..
+SBY 17:24:35 [round_sat] engine_0.basecase: ##   0:00:12  Checking assumptions in step 15..
+SBY 17:24:36 [round_sat] engine_0.basecase: ##   0:00:12  Checking assertions in step 15..
+SBY 17:24:36 [round_sat] engine_0.basecase: ##   0:00:13  Checking assumptions in step 16..
+SBY 17:24:36 [round_sat] engine_0.basecase: ##   0:00:13  Checking assertions in step 16..
+SBY 17:24:37 [round_sat] engine_0.basecase: ##   0:00:14  Checking assumptions in step 17..
+SBY 17:24:37 [round_sat] engine_0.basecase: ##   0:00:14  Checking assertions in step 17..
+SBY 17:24:38 [round_sat] engine_0.basecase: ##   0:00:14  Checking assumptions in step 18..
+SBY 17:24:38 [round_sat] engine_0.basecase: ##   0:00:14  Checking assertions in step 18..
+SBY 17:24:38 [round_sat] engine_0.basecase: ##   0:00:15  Checking assumptions in step 19..
+SBY 17:24:39 [round_sat] engine_0.basecase: ##   0:00:15  Checking assertions in step 19..
+SBY 17:24:39 [round_sat] engine_0.basecase: ##   0:00:16  Status: passed
+SBY 17:24:39 [round_sat] engine_0.basecase: finished (returncode=0)
+SBY 17:24:39 [round_sat] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 17:24:39 [round_sat] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:16 (16)
+SBY 17:24:39 [round_sat] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:16 (16)
+SBY 17:24:39 [round_sat] summary: engine_0 (smtbmc boolector) returned pass for basecase
+SBY 17:24:39 [round_sat] summary: engine_0 (smtbmc boolector) returned pass for induction
+SBY 17:24:39 [round_sat] summary: engine_0 did not produce any traces
+SBY 17:24:39 [round_sat] summary: successful proof by k-induction.
+SBY 17:24:39 [round_sat] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

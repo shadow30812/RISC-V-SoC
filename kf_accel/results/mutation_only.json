@@ -1,0 +1,33 @@
+{
+ "schema": "kf-mutation-v1",
+ "files": [
+  "rtl/kf_core.sv",
+  "rtl/kf_top.sv"
+ ],
+ "runs": {
+  "kf_core": [
+   "core_cartpole_l4",
+   "core_rand_n8_nominal_l4",
+   "core_directed"
+  ],
+  "kf_top": [
+   "core_cartpole_l4",
+   "core_directed",
+   "core_batch_cartpole_l4"
+  ]
+ },
+ "control": "pass",
+ "mutants": 1,
+ "detected": 1,
+ "results": [
+  {
+   "mutant": "chk_valid_a",
+   "what": "operand a's descriptor need not be valid",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 2.9
+  }
+ ]
+}

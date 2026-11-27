@@ -1,0 +1,258 @@
+{
+ "schema": "kf-mutation-v1",
+ "files": [
+  "rtl/kf_core.sv",
+  "rtl/kf_top.sv"
+ ],
+ "runs": {
+  "kf_core": [
+   "core_random_l4",
+   "core_random_l4"
+  ],
+  "kf_top": [
+   "core_cartpole_l4",
+   "core_directed",
+   "core_batch_cartpole_l4"
+  ]
+ },
+ "control": "pass",
+ "mutants": 25,
+ "detected": 20,
+ "results": [
+  {
+   "mutant": "bank_no_skew",
+   "what": "bank = i mod LANES instead of (i + k) mod LANES",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 19.7
+  },
+  {
+   "mutant": "no_reflection",
+   "what": "upper-stored matrices read without reflection",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 16.3
+  },
+  {
+   "mutant": "sym_mask_strict",
+   "what": "upper-triangle mask drops the diagonal",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 19.7
+  },
+  {
+   "mutant": "first_product_not_negated",
+   "what": "neg ignored on the first product of a dot product",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 19.1
+  },
+  {
+   "mutant": "product_truncated",
+   "what": "the product sum is truncated, not rounded, when aligned",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 19.6
+  },
+  {
+   "mutant": "addend_shift_off_by_one",
+   "what": "the addend is aligned one bit short",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 16.5
+  },
+  {
+   "mutant": "addend_cap",
+   "what": "the addend alignment cap is W + 2 instead of W + 3",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 19.6
+  },
+  {
+   "mutant": "bmax_unmasked",
+   "what": "masked lanes count in the block exponent",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 19.3
+  },
+  {
+   "mutant": "wb_shift_off_by_one",
+   "what": "the BFP exponent leaves one magnitude bit unused",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 19.3
+  },
+  {
+   "mutant": "exp_overflow_bound",
+   "what": "an exponent of 128 is not an overflow",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 19.3
+  },
+  {
+   "mutant": "recip_no_sticky",
+   "what": "the divider's remainder is not used in rounding",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 16.2
+  },
+  {
+   "mutant": "recip_exponent",
+   "what": "the reciprocal's exponent is off by one",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 17.0
+  },
+  {
+   "mutant": "recip_bad_not_saturated",
+   "what": "1/s for s <= 0 is not forced to the largest mantissa",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 14.5
+  },
+  {
+   "mutant": "no_diag_check",
+   "what": "a negative diagonal of P is not flagged",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 15.5
+  },
+  {
+   "mutant": "early_tlast_not_starved",
+   "what": "after an early TLAST the core waits for more words",
+   "detected": false,
+   "by": [],
+   "seconds": 17.9
+  },
+  {
+   "mutant": "desc_write_while_busy",
+   "what": "descriptor writes are accepted while busy",
+   "detected": false,
+   "by": [],
+   "seconds": 16.8
+  },
+  {
+   "mutant": "ucode_write_keeps_checked",
+   "what": "a microcode write does not force a new program check",
+   "detected": false,
+   "by": [],
+   "seconds": 18.5
+  },
+  {
+   "mutant": "check_inner_dim",
+   "what": "the program check ignores the inner dimension",
+   "detected": false,
+   "by": [],
+   "seconds": 17.4
+  },
+  {
+   "mutant": "out_no_tlast",
+   "what": "the output stream never carries TLAST",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 19.3
+  },
+  {
+   "mutant": "sat_count_unmasked",
+   "what": "saturations of masked lanes are counted",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 19.4
+  },
+  {
+   "mutant": "starved_input_not_zero",
+   "what": "missing inputs keep the stale stream data",
+   "detected": false,
+   "by": [],
+   "seconds": 18.5
+  },
+  {
+   "mutant": "addend_rotation",
+   "what": "the addend is rotated by k instead of c",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 19.0
+  },
+  {
+   "mutant": "broadcast_no_transpose",
+   "what": "tb is ignored for the broadcast operand",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 18.1
+  },
+  {
+   "mutant": "exponent_not_updated",
+   "what": "the result keeps the pre-shift exponent",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 19.4
+  },
+  {
+   "mutant": "div_cause_overwritten",
+   "what": "DIV_CAUSE records the last event, not the first",
+   "detected": true,
+   "by": [
+    "core_random_l4",
+    "core_random_l4"
+   ],
+   "seconds": 21.0
+  }
+ ]
+}

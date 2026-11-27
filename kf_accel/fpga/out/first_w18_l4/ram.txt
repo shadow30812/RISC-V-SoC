@@ -1,0 +1,171 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Mon Oct 19 17:10:05 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_ram_utilization -file fpga/out/w18_l4/ram.txt
+| Design       : kf_top
+| Device       : xc7k325tffg900-2
+| Speed File   : -2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+RAM Usage Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Memory Description
+3. Memory Utilization - Inferred
+4. Memory Performance - Inferred
+5. Block Ram / URAM Memory Power - Inferred
+
+1. Summary
+----------
+
++--------------------------+------------+-----------+-------+-----------+
+| Memory Type              | Total Used | Available | Util% | Inferred% |
++--------------------------+------------+-----------+-------+-----------+
+| BlockRAM                 |          6 |       445 |  1.35 |    100.00 |
+|  RAMB18E1                |         12 |           |       |    100.00 |
+| LUTMs as Distributed RAM |         61 |     64000 |  0.10 |    100.00 |
+|  LUTMs as RAM64X1S       |          3 |           |       |    100.00 |
+|  LUTMs as RAM64X1D       |         58 |           |       |    100.00 |
++--------------------------+------------+-----------+-------+-----------+
+*  Each RAMB18 is calculated as 0.5 BlockRAM
+**  Tables 2, 3, 4 and 5 cover RAMs inferred by Vivado Synthesis using XPMs or RTL inference
+***  XRAMs are not reported for detailed tables
+
+
+2. Memory Description
+---------------------
+
++-------------------------------------+------------+-----------+-------------+------------------------+------------------------+
+| Memory Name                         | Array Size | RAM_STYLE | Memory Type | Port 1 Dimension / Map | Port 2 Dimension / Map |
++-------------------------------------+------------+-----------+-------------+------------------------+------------------------+
+| u_core/g_copy[0].g_bank[0].mem      |      18432 |           | RAM_SDP     | 1024x18                | 1024x18                |
+|  u_core/g_copy[0].g_bank[0].mem_reg |      18432 |      AUTO |             |  A:A:256x18            |  B:B:256x18            |
+| u_core/g_copy[0].g_bank[1].mem      |      18432 |           | RAM_SDP     | 1024x18                | 1024x18                |
+|  u_core/g_copy[0].g_bank[1].mem_reg |      18432 |      AUTO |             |  A:A:256x18            |  B:B:256x18            |
+| u_core/g_copy[0].g_bank[2].mem      |      18432 |           | RAM_SDP     | 1024x18                | 1024x18                |
+|  u_core/g_copy[0].g_bank[2].mem_reg |      18432 |      AUTO |             |  A:A:256x18            |  B:B:256x18            |
+| u_core/g_copy[0].g_bank[3].mem      |      18432 |           | RAM_SDP     | 1024x18                | 1024x18                |
+|  u_core/g_copy[0].g_bank[3].mem_reg |      18432 |      AUTO |             |  A:A:256x18            |  B:B:256x18            |
+| u_core/g_copy[1].g_bank[0].mem      |      18432 |           | RAM_SDP     | 1024x18                | 1024x18                |
+|  u_core/g_copy[1].g_bank[0].mem_reg |      18432 |      AUTO |             |  A:A:256x18            |  B:B:256x18            |
+| u_core/g_copy[1].g_bank[1].mem      |      18432 |           | RAM_SDP     | 1024x18                | 1024x18                |
+|  u_core/g_copy[1].g_bank[1].mem_reg |      18432 |      AUTO |             |  A:A:256x18            |  B:B:256x18            |
+| u_core/g_copy[1].g_bank[2].mem      |      18432 |           | RAM_SDP     | 1024x18                | 1024x18                |
+|  u_core/g_copy[1].g_bank[2].mem_reg |      18432 |      AUTO |             |  A:A:256x18            |  B:B:256x18            |
+| u_core/g_copy[1].g_bank[3].mem      |      18432 |           | RAM_SDP     | 1024x18                | 1024x18                |
+|  u_core/g_copy[1].g_bank[3].mem_reg |      18432 |      AUTO |             |  A:A:256x18            |  B:B:256x18            |
+| u_core/g_copy[2].g_bank[0].mem      |      18432 |           | RAM_SDP     | 1024x18                | 1024x18                |
+|  u_core/g_copy[2].g_bank[0].mem_reg |      18432 |      AUTO |             |  A:A:256x18            |  B:B:256x18            |
+| u_core/g_copy[2].g_bank[1].mem      |      18432 |           | RAM_SDP     | 1024x18                | 1024x18                |
+|  u_core/g_copy[2].g_bank[1].mem_reg |      18432 |      AUTO |             |  A:A:256x18            |  B:B:256x18            |
+| u_core/g_copy[2].g_bank[2].mem      |      18432 |           | RAM_SDP     | 1024x18                | 1024x18                |
+|  u_core/g_copy[2].g_bank[2].mem_reg |      18432 |      AUTO |             |  A:A:256x18            |  B:B:256x18            |
+| u_core/g_copy[2].g_bank[3].mem      |      18432 |           | RAM_SDP     | 1024x18                | 1024x18                |
+|  u_core/g_copy[2].g_bank[3].mem_reg |      18432 |      AUTO |             |  A:A:256x18            |  B:B:256x18            |
++-------------------------------------+------------+-----------+-------------+------------------------+------------------------+
+
+
+3. Memory Utilization - Inferred
+--------------------------------
+
++-------------------------------------+-----------+-----------+----------------+-----------+-----------+---------+---------------+---------------+---------+---------------+---------------+---------+---------------+---------------+---------+---------------+---------------+
+| Memory Name                         | Primitive | RAM STYLE | Available Bits | Used Bits | Bit Util% | A Depth | A Depth Avail | A Depth Util% | A Width | A Width Avail | A Width Util% | B Depth | B Depth Avail | B Depth Util% | B Width | B Width Avail | B Width Util% |
++-------------------------------------+-----------+-----------+----------------+-----------+-----------+---------+---------------+---------------+---------+---------------+---------------+---------+---------------+---------------+---------+---------------+---------------+
+| u_core/g_copy[0].g_bank[0].mem      |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  u_core/g_copy[0].g_bank[0].mem_reg | RAMB18E1  |      AUTO |          18432 |      4608 |     25.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |
+| u_core/g_copy[0].g_bank[1].mem      |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  u_core/g_copy[0].g_bank[1].mem_reg | RAMB18E1  |      AUTO |          18432 |      4608 |     25.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |
+| u_core/g_copy[0].g_bank[2].mem      |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  u_core/g_copy[0].g_bank[2].mem_reg | RAMB18E1  |      AUTO |          18432 |      4608 |     25.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |
+| u_core/g_copy[0].g_bank[3].mem      |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  u_core/g_copy[0].g_bank[3].mem_reg | RAMB18E1  |      AUTO |          18432 |      4608 |     25.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |
+| u_core/g_copy[1].g_bank[0].mem      |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  u_core/g_copy[1].g_bank[0].mem_reg | RAMB18E1  |      AUTO |          18432 |      4608 |     25.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |
+| u_core/g_copy[1].g_bank[1].mem      |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  u_core/g_copy[1].g_bank[1].mem_reg | RAMB18E1  |      AUTO |          18432 |      4608 |     25.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |
+| u_core/g_copy[1].g_bank[2].mem      |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  u_core/g_copy[1].g_bank[2].mem_reg | RAMB18E1  |      AUTO |          18432 |      4608 |     25.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |
+| u_core/g_copy[1].g_bank[3].mem      |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  u_core/g_copy[1].g_bank[3].mem_reg | RAMB18E1  |      AUTO |          18432 |      4608 |     25.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |
+| u_core/g_copy[2].g_bank[0].mem      |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  u_core/g_copy[2].g_bank[0].mem_reg | RAMB18E1  |      AUTO |          18432 |      4608 |     25.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |
+| u_core/g_copy[2].g_bank[1].mem      |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  u_core/g_copy[2].g_bank[1].mem_reg | RAMB18E1  |      AUTO |          18432 |      4608 |     25.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |
+| u_core/g_copy[2].g_bank[2].mem      |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  u_core/g_copy[2].g_bank[2].mem_reg | RAMB18E1  |      AUTO |          18432 |      4608 |     25.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |
+| u_core/g_copy[2].g_bank[3].mem      |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  u_core/g_copy[2].g_bank[3].mem_reg | RAMB18E1  |      AUTO |          18432 |      4608 |     25.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |     256 |          1024 |         25.00 |      18 |            18 |        100.00 |
++-------------------------------------+-----------+-----------+----------------+-----------+-----------+---------+---------------+---------------+---------+---------------+---------------+---------+---------------+---------------+---------+---------------+---------------+
+
+
+4. Memory Performance - Inferred
+--------------------------------
+
++-------------------------------------+-----------+------------------------+------------------------+-------------+-------------------------+-------------+-------------------------+-----------+--------+--------+---------+-----------+--------+--------+---------+
+| Memory Name                         | Primitive | Port 1 Dimension / Map | Port 2 Dimension / Map | Port A Type | Port A Requirement (ns) | Port B Type | Port B Requirement (ns) | A Cascade | IREG_A | OREG_A | DOA_REG | B Cascade | IREG_B | OREG_B | DOB_REG |
++-------------------------------------+-----------+------------------------+------------------------+-------------+-------------------------+-------------+-------------------------+-----------+--------+--------+---------+-----------+--------+--------+---------+
+| u_core/g_copy[0].g_bank[0].mem      |           | 1024x18                | 1024x18                |             |                         |             |                         |           |        |        |         |           |        |        |         |
+|  u_core/g_copy[0].g_bank[0].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |       Write |                     8.0 |        Read |                     8.0 |           |        |        |       0 |           |        |        |       0 |
+| u_core/g_copy[0].g_bank[1].mem      |           | 1024x18                | 1024x18                |             |                         |             |                         |           |        |        |         |           |        |        |         |
+|  u_core/g_copy[0].g_bank[1].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |       Write |                     8.0 |        Read |                     8.0 |           |        |        |       0 |           |        |        |       0 |
+| u_core/g_copy[0].g_bank[2].mem      |           | 1024x18                | 1024x18                |             |                         |             |                         |           |        |        |         |           |        |        |         |
+|  u_core/g_copy[0].g_bank[2].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |       Write |                     8.0 |        Read |                     8.0 |           |        |        |       0 |           |        |        |       0 |
+| u_core/g_copy[0].g_bank[3].mem      |           | 1024x18                | 1024x18                |             |                         |             |                         |           |        |        |         |           |        |        |         |
+|  u_core/g_copy[0].g_bank[3].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |       Write |                     8.0 |        Read |                     8.0 |           |        |        |       0 |           |        |        |       0 |
+| u_core/g_copy[1].g_bank[0].mem      |           | 1024x18                | 1024x18                |             |                         |             |                         |           |        |        |         |           |        |        |         |
+|  u_core/g_copy[1].g_bank[0].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |       Write |                     8.0 |        Read |                     8.0 |           |        |        |       0 |           |        |        |       0 |
+| u_core/g_copy[1].g_bank[1].mem      |           | 1024x18                | 1024x18                |             |                         |             |                         |           |        |        |         |           |        |        |         |
+|  u_core/g_copy[1].g_bank[1].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |       Write |                     8.0 |        Read |                     8.0 |           |        |        |       0 |           |        |        |       0 |
+| u_core/g_copy[1].g_bank[2].mem      |           | 1024x18                | 1024x18                |             |                         |             |                         |           |        |        |         |           |        |        |         |
+|  u_core/g_copy[1].g_bank[2].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |       Write |                     8.0 |        Read |                     8.0 |           |        |        |       0 |           |        |        |       0 |
+| u_core/g_copy[1].g_bank[3].mem      |           | 1024x18                | 1024x18                |             |                         |             |                         |           |        |        |         |           |        |        |         |
+|  u_core/g_copy[1].g_bank[3].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |       Write |                     8.0 |        Read |                     8.0 |           |        |        |       0 |           |        |        |       0 |
+| u_core/g_copy[2].g_bank[0].mem      |           | 1024x18                | 1024x18                |             |                         |             |                         |           |        |        |         |           |        |        |         |
+|  u_core/g_copy[2].g_bank[0].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |       Write |                     8.0 |        Read |                     8.0 |           |        |        |       0 |           |        |        |       0 |
+| u_core/g_copy[2].g_bank[1].mem      |           | 1024x18                | 1024x18                |             |                         |             |                         |           |        |        |         |           |        |        |         |
+|  u_core/g_copy[2].g_bank[1].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |       Write |                     8.0 |        Read |                     8.0 |           |        |        |       0 |           |        |        |       0 |
+| u_core/g_copy[2].g_bank[2].mem      |           | 1024x18                | 1024x18                |             |                         |             |                         |           |        |        |         |           |        |        |         |
+|  u_core/g_copy[2].g_bank[2].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |       Write |                     8.0 |        Read |                     8.0 |           |        |        |       0 |           |        |        |       0 |
+| u_core/g_copy[2].g_bank[3].mem      |           | 1024x18                | 1024x18                |             |                         |             |                         |           |        |        |         |           |        |        |         |
+|  u_core/g_copy[2].g_bank[3].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |       Write |                     8.0 |        Read |                     8.0 |           |        |        |       0 |           |        |        |       0 |
++-------------------------------------+-----------+------------------------+------------------------+-------------+-------------------------+-------------+-------------------------+-----------+--------+--------+---------+-----------+--------+--------+---------+
+
+
+5. Block Ram / URAM Memory Power - Inferred
+-------------------------------------------
+
++-------------------------------------+-----------+------------------------+------------------------+--------------------+---------------+-------------------+-----------+--------------------+---------------+-------------------+-----------+
+| Memory Name                         | Primitive | Port 1 Dimension / Map | Port 2 Dimension / Map | Port A Power Gated | Port A Enable | Port A WRITE_MODE | A Cascade | Port B Power Gated | Port B Enable | Port B WRITE_MODE | B Cascade |
++-------------------------------------+-----------+------------------------+------------------------+--------------------+---------------+-------------------+-----------+--------------------+---------------+-------------------+-----------+
+| u_core/g_copy[0].g_bank[0].mem      |           | 1024x18                | 1024x18                |                    |               |                   |           |                    |               |                   |           |
+|  u_core/g_copy[0].g_bank[0].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |                    |        SIGNAL |        READ_FIRST |           |                    |         POWER |       WRITE_FIRST |           |
+| u_core/g_copy[0].g_bank[1].mem      |           | 1024x18                | 1024x18                |                    |               |                   |           |                    |               |                   |           |
+|  u_core/g_copy[0].g_bank[1].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |                    |        SIGNAL |        READ_FIRST |           |                    |         POWER |       WRITE_FIRST |           |
+| u_core/g_copy[0].g_bank[2].mem      |           | 1024x18                | 1024x18                |                    |               |                   |           |                    |               |                   |           |
+|  u_core/g_copy[0].g_bank[2].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |                    |        SIGNAL |        READ_FIRST |           |                    |         POWER |       WRITE_FIRST |           |
+| u_core/g_copy[0].g_bank[3].mem      |           | 1024x18                | 1024x18                |                    |               |                   |           |                    |               |                   |           |
+|  u_core/g_copy[0].g_bank[3].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |                    |        SIGNAL |        READ_FIRST |           |                    |         POWER |       WRITE_FIRST |           |
+| u_core/g_copy[1].g_bank[0].mem      |           | 1024x18                | 1024x18                |                    |               |                   |           |                    |               |                   |           |
+|  u_core/g_copy[1].g_bank[0].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |                    |        SIGNAL |        READ_FIRST |           |                    |         POWER |       WRITE_FIRST |           |
+| u_core/g_copy[1].g_bank[1].mem      |           | 1024x18                | 1024x18                |                    |               |                   |           |                    |               |                   |           |
+|  u_core/g_copy[1].g_bank[1].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |                    |        SIGNAL |        READ_FIRST |           |                    |         POWER |       WRITE_FIRST |           |
+| u_core/g_copy[1].g_bank[2].mem      |           | 1024x18                | 1024x18                |                    |               |                   |           |                    |               |                   |           |
+|  u_core/g_copy[1].g_bank[2].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |                    |        SIGNAL |        READ_FIRST |           |                    |         POWER |       WRITE_FIRST |           |
+| u_core/g_copy[1].g_bank[3].mem      |           | 1024x18                | 1024x18                |                    |               |                   |           |                    |               |                   |           |
+|  u_core/g_copy[1].g_bank[3].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |                    |        SIGNAL |        READ_FIRST |           |                    |         POWER |       WRITE_FIRST |           |
+| u_core/g_copy[2].g_bank[0].mem      |           | 1024x18                | 1024x18                |                    |               |                   |           |                    |               |                   |           |
+|  u_core/g_copy[2].g_bank[0].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |                    |        SIGNAL |        READ_FIRST |           |                    |         POWER |       WRITE_FIRST |           |
+| u_core/g_copy[2].g_bank[1].mem      |           | 1024x18                | 1024x18                |                    |               |                   |           |                    |               |                   |           |
+|  u_core/g_copy[2].g_bank[1].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |                    |        SIGNAL |        READ_FIRST |           |                    |         POWER |       WRITE_FIRST |           |
+| u_core/g_copy[2].g_bank[2].mem      |           | 1024x18                | 1024x18                |                    |               |                   |           |                    |               |                   |           |
+|  u_core/g_copy[2].g_bank[2].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |                    |        SIGNAL |        READ_FIRST |           |                    |         POWER |       WRITE_FIRST |           |
+| u_core/g_copy[2].g_bank[3].mem      |           | 1024x18                | 1024x18                |                    |               |                   |           |                    |               |                   |           |
+|  u_core/g_copy[2].g_bank[3].mem_reg | RAMB18E1  |  A:A:256x18            |  B:B:256x18            |                    |        SIGNAL |        READ_FIRST |           |                    |         POWER |       WRITE_FIRST |           |
++-------------------------------------+-----------+------------------------+------------------------+--------------------+---------------+-------------------+-----------+--------------------+---------------+-------------------+-----------+
+
+

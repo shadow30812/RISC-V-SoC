@@ -1,0 +1,9 @@
+# running in round_sat/src/
+read_verilog -sv -formal kf_arith.sv
+read_verilog -sv -formal round_sat_check.sv
+prep -top round_sat_check
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

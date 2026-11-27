@@ -1,0 +1,35 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Mon Oct 19 17:41:29 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file fpga/out/w18_l8/utilization_hier.txt
+| Design       : kf_top
+| Device       : xc7k325tffg900-2
+| Speed File   : -2
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------+----------------+------------+------------+---------+------+------+--------+--------+------------+
+|   Instance   |     Module     | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++--------------+----------------+------------+------------+---------+------+------+--------+--------+------------+
+| kf_top       |          (top) |      15995 |      15862 |      61 |   72 | 6852 |      0 |     24 |          8 |
+|   (kf_top)   |          (top) |          1 |          1 |       0 |    0 |   65 |      0 |      0 |          0 |
+|   u_axil     | axi_lite_slave |         82 |         82 |       0 |    0 |   95 |      0 |      0 |          0 |
+|   u_core     |        kf_core |      15912 |      15779 |      61 |   72 | 6692 |      0 |     24 |          8 |
+|     (u_core) |        kf_core |      15665 |      15532 |      61 |   72 | 6621 |      0 |     24 |          8 |
+|     u_recip  |       kf_recip |        231 |        231 |       0 |    0 |   71 |      0 |      0 |          0 |
++--------------+----------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

@@ -1,0 +1,463 @@
+{
+ "schema": "kf-mutation-v1",
+ "files": [
+  "rtl/kf_core.sv",
+  "rtl/kf_top.sv"
+ ],
+ "runs": {
+  "kf_core": [
+   "core_cartpole_l4",
+   "core_rand_n8_nominal_l4",
+   "core_directed"
+  ],
+  "kf_top": [
+   "core_cartpole_l4",
+   "core_directed",
+   "core_batch_cartpole_l4"
+  ]
+ },
+ "control": "pass",
+ "mutants": 45,
+ "detected": 45,
+ "results": [
+  {
+   "mutant": "bank_no_skew",
+   "what": "bank = i mod LANES instead of (i + k) mod LANES",
+   "detected": true,
+   "by": [
+    "core_cartpole_l4",
+    "core_rand_n8_nominal_l4",
+    "core_directed"
+   ],
+   "seconds": 30.7
+  },
+  {
+   "mutant": "no_reflection",
+   "what": "upper-stored matrices read without reflection",
+   "detected": true,
+   "by": [
+    "core_cartpole_l4",
+    "core_rand_n8_nominal_l4",
+    "core_directed"
+   ],
+   "seconds": 29.6
+  },
+  {
+   "mutant": "sym_mask_strict",
+   "what": "upper-triangle mask drops the diagonal",
+   "detected": true,
+   "by": [
+    "core_cartpole_l4",
+    "core_rand_n8_nominal_l4",
+    "core_directed"
+   ],
+   "seconds": 18.2
+  },
+  {
+   "mutant": "first_product_not_negated",
+   "what": "neg ignored on the first product of a dot product",
+   "detected": true,
+   "by": [
+    "core_cartpole_l4",
+    "core_rand_n8_nominal_l4",
+    "core_directed"
+   ],
+   "seconds": 17.8
+  },
+  {
+   "mutant": "product_truncated",
+   "what": "the product sum is truncated, not rounded, when aligned",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 28.7
+  },
+  {
+   "mutant": "addend_shift_off_by_one",
+   "what": "the addend is aligned one bit short",
+   "detected": true,
+   "by": [
+    "core_cartpole_l4",
+    "core_rand_n8_nominal_l4",
+    "core_directed"
+   ],
+   "seconds": 21.5
+  },
+  {
+   "mutant": "addend_cap",
+   "what": "the addend alignment cap is W + 2 instead of W + 3",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 17.3
+  },
+  {
+   "mutant": "bmax_unmasked",
+   "what": "masked lanes count in the block exponent",
+   "detected": true,
+   "by": [
+    "core_cartpole_l4",
+    "core_rand_n8_nominal_l4",
+    "core_directed"
+   ],
+   "seconds": 21.0
+  },
+  {
+   "mutant": "wb_shift_off_by_one",
+   "what": "the BFP exponent leaves one magnitude bit unused",
+   "detected": true,
+   "by": [
+    "core_cartpole_l4",
+    "core_rand_n8_nominal_l4",
+    "core_directed"
+   ],
+   "seconds": 21.5
+  },
+  {
+   "mutant": "exp_overflow_bound",
+   "what": "an exponent of 128 is not an overflow",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 16.9
+  },
+  {
+   "mutant": "recip_no_sticky",
+   "what": "the divider's remainder is not used in rounding",
+   "detected": true,
+   "by": [
+    "core_rand_n8_nominal_l4"
+   ],
+   "seconds": 29.6
+  },
+  {
+   "mutant": "recip_exponent",
+   "what": "the reciprocal's exponent is off by one",
+   "detected": true,
+   "by": [
+    "core_cartpole_l4",
+    "core_rand_n8_nominal_l4",
+    "core_directed"
+   ],
+   "seconds": 18.5
+  },
+  {
+   "mutant": "recip_bad_not_saturated",
+   "what": "1/s for s <= 0 is not forced to the largest mantissa",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 15.5
+  },
+  {
+   "mutant": "no_diag_check",
+   "what": "a negative diagonal of P is not flagged",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 31.0
+  },
+  {
+   "mutant": "early_tlast_not_starved",
+   "what": "after an early TLAST the core waits for more words",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 16.2
+  },
+  {
+   "mutant": "desc_write_while_busy",
+   "what": "descriptor writes are accepted while busy",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 20.1
+  },
+  {
+   "mutant": "ucode_write_keeps_checked",
+   "what": "a microcode write does not force a new program check",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 16.7
+  },
+  {
+   "mutant": "check_inner_dim",
+   "what": "the program check ignores the inner dimension",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 23.3
+  },
+  {
+   "mutant": "out_no_tlast",
+   "what": "the output stream never carries TLAST",
+   "detected": true,
+   "by": [
+    "core_cartpole_l4",
+    "core_rand_n8_nominal_l4",
+    "core_directed"
+   ],
+   "seconds": 23.1
+  },
+  {
+   "mutant": "sat_count_unmasked",
+   "what": "saturations of masked lanes are counted",
+   "detected": true,
+   "by": [
+    "core_cartpole_l4",
+    "core_rand_n8_nominal_l4",
+    "core_directed"
+   ],
+   "seconds": 17.7
+  },
+  {
+   "mutant": "starved_input_not_zero",
+   "what": "missing inputs keep the stale stream data",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 28.5
+  },
+  {
+   "mutant": "addend_rotation",
+   "what": "the addend is rotated by k instead of c",
+   "detected": true,
+   "by": [
+    "core_cartpole_l4",
+    "core_rand_n8_nominal_l4",
+    "core_directed"
+   ],
+   "seconds": 18.3
+  },
+  {
+   "mutant": "broadcast_no_transpose",
+   "what": "tb is ignored for the broadcast operand",
+   "detected": true,
+   "by": [
+    "core_cartpole_l4",
+    "core_rand_n8_nominal_l4",
+    "core_directed"
+   ],
+   "seconds": 8.3
+  },
+  {
+   "mutant": "exponent_not_updated",
+   "what": "the result keeps the pre-shift exponent",
+   "detected": true,
+   "by": [
+    "core_cartpole_l4",
+    "core_rand_n8_nominal_l4",
+    "core_directed"
+   ],
+   "seconds": 28.9
+  },
+  {
+   "mutant": "div_cause_overwritten",
+   "what": "DIV_CAUSE records the last event, not the first",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 17.3
+  },
+  {
+   "mutant": "chk_upper_needs_sym",
+   "what": "a non-sym GEMM may write an UPPER matrix (rule 6)",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 7.3
+  },
+  {
+   "mutant": "chk_ta",
+   "what": "ta = 1 is accepted",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 9.1
+  },
+  {
+   "mutant": "chk_valid_a",
+   "what": "operand a's descriptor need not be valid",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 9.5
+  },
+  {
+   "mutant": "chk_addend_shape",
+   "what": "the addend's shape is not checked",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 9.8
+  },
+  {
+   "mutant": "chk_dst_b",
+   "what": "dst may equal b",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 9.3
+  },
+  {
+   "mutant": "chk_recip_src_scalar",
+   "what": "RECIP accepts a non-scalar source",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 8.7
+  },
+  {
+   "mutant": "chk_in_upper",
+   "what": "IN may target an UPPER matrix",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 8.6
+  },
+  {
+   "mutant": "chk_out_valid",
+   "what": "OUT may name an unused id",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 8.5
+  },
+  {
+   "mutant": "top_done_not_sticky",
+   "what": "DONE follows the one-cycle done pulse",
+   "detected": true,
+   "by": [
+    "core_cartpole_l4",
+    "core_directed",
+    "core_batch_cartpole_l4"
+   ],
+   "seconds": 23.5
+  },
+  {
+   "mutant": "top_irq_ignores_en",
+   "what": "the interrupt ignores IRQ_EN",
+   "detected": true,
+   "by": [
+    "core_batch_cartpole_l4"
+   ],
+   "seconds": 20.3
+  },
+  {
+   "mutant": "top_done_w1c_bit",
+   "what": "DONE is cleared by bit 2 instead of bit 1",
+   "detected": true,
+   "by": [
+    "core_cartpole_l4",
+    "core_directed",
+    "core_batch_cartpole_l4"
+   ],
+   "seconds": 20.9
+  },
+  {
+   "mutant": "top_flags_swapped",
+   "what": "BAD_PROGRAM and BAD_INPUT clear each other",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 20.6
+  },
+  {
+   "mutant": "top_sat_w1c_ignored",
+   "what": "STATUS.SAT does not clear SAT_COUNT",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 24.4
+  },
+  {
+   "mutant": "top_version_writable",
+   "what": "a write to VERSION answers OKAY",
+   "detected": true,
+   "by": [
+    "core_batch_cartpole_l4"
+   ],
+   "seconds": 23.5
+  },
+  {
+   "mutant": "top_step_bit",
+   "what": "CONTROL.STEP is bit 1",
+   "detected": true,
+   "by": [
+    "core_cartpole_l4",
+    "core_directed"
+   ],
+   "seconds": 23.5
+  },
+  {
+   "mutant": "top_out_exp_unsigned",
+   "what": "OUT_EXP reads back without sign extension",
+   "detected": true,
+   "by": [
+    "core_batch_cartpole_l4"
+   ],
+   "seconds": 21.8
+  },
+  {
+   "mutant": "top_busy_bit",
+   "what": "STATUS.BUSY reads 0",
+   "detected": true,
+   "by": [
+    "core_directed"
+   ],
+   "seconds": 21.0
+  },
+  {
+   "mutant": "top_read_addr",
+   "what": "a core read is sent with the write address",
+   "detected": true,
+   "by": [
+    "core_cartpole_l4",
+    "core_directed",
+    "core_batch_cartpole_l4"
+   ],
+   "seconds": 19.4
+  },
+  {
+   "mutant": "top_core_err_dropped",
+   "what": "SLVERR from the core is lost",
+   "detected": true,
+   "by": [
+    "core_directed",
+    "core_batch_cartpole_l4"
+   ],
+   "seconds": 17.5
+  },
+  {
+   "mutant": "top_batch_off",
+   "what": "BATCH never starts a step",
+   "detected": true,
+   "by": [
+    "core_batch_cartpole_l4"
+   ],
+   "seconds": 315.6
+  }
+ ]
+}

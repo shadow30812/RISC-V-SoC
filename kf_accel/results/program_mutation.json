@@ -1,0 +1,164 @@
+{
+ "schema": "kf-program-mutation-v1",
+ "steps": 300,
+ "seeds": 2,
+ "tolerance": 1e-09,
+ "mutants": 14,
+ "detected": 14,
+ "results": [
+  {
+   "mutant": "predict_no_transpose",
+   "form": "standard",
+   "what": "P = A P A instead of A P A^T",
+   "detected": true,
+   "by": [
+    "float vs long double"
+   ],
+   "worst_rel_diff": 0.3055562085388126,
+   "assembler": null
+  },
+  {
+   "mutant": "predict_no_q",
+   "form": "standard",
+   "what": "the process noise Q is not added",
+   "detected": true,
+   "by": [
+    "float vs long double"
+   ],
+   "worst_rel_diff": 0.0010401077345880646,
+   "assembler": null
+  },
+  {
+   "mutant": "predict_no_input",
+   "form": "standard",
+   "what": "x = A x (B u dropped)",
+   "detected": true,
+   "by": [
+    "float vs long double"
+   ],
+   "worst_rel_diff": 0.5039065771743622,
+   "assembler": null
+  },
+  {
+   "mutant": "innovation_sign",
+   "form": "standard",
+   "what": "inn = z + h x",
+   "detected": true,
+   "by": [
+    "float vs long double"
+   ],
+   "worst_rel_diff": 0.5451024727655174,
+   "assembler": null
+  },
+  {
+   "mutant": "gain_uses_s",
+   "form": "standard",
+   "what": "k = ph . s instead of ph / s",
+   "detected": true,
+   "by": [
+    "float vs long double"
+   ],
+   "worst_rel_diff": 0.8983219305539559,
+   "assembler": null
+  },
+  {
+   "mutant": "s_without_r",
+   "form": "standard",
+   "what": "s = h P h^T without r",
+   "detected": true,
+   "by": [
+    "float vs long double"
+   ],
+   "worst_rel_diff": 0.0908347864200637,
+   "assembler": null
+  },
+  {
+   "mutant": "x_update_replaces",
+   "form": "standard",
+   "what": "x = k inn (the old x dropped)",
+   "detected": true,
+   "by": [
+    "float vs long double"
+   ],
+   "worst_rel_diff": 1.102582293217461,
+   "assembler": null
+  },
+  {
+   "mutant": "standard_update_sign",
+   "form": "standard",
+   "what": "P = P + k ph^T",
+   "detected": true,
+   "by": [
+    "float vs long double"
+   ],
+   "worst_rel_diff": 1.818694090491754,
+   "assembler": null
+  },
+  {
+   "mutant": "standard_update_no_sym",
+   "form": "standard",
+   "what": "the update writes the full product (no mirror)",
+   "detected": true,
+   "by": [
+    "assembler"
+   ],
+   "worst_rel_diff": 3.098477535900168e-13,
+   "assembler": "('gemm', 'P', 'k', False, 'ph', True, 'P', True, False): an UPPER matrix is written by sym operations only (rule 6)"
+  },
+  {
+   "mutant": "joseph_L_sign",
+   "form": "joseph",
+   "what": "L = I + k h",
+   "detected": true,
+   "by": [
+    "float vs long double"
+   ],
+   "worst_rel_diff": 3.6373881665386167,
+   "assembler": null
+  },
+  {
+   "mutant": "joseph_L_transpose",
+   "form": "joseph",
+   "what": "P = T L instead of T L^T",
+   "detected": true,
+   "by": [
+    "float vs long double"
+   ],
+   "worst_rel_diff": 0.0008249494766533895,
+   "assembler": null
+  },
+  {
+   "mutant": "joseph_no_krk",
+   "form": "joseph",
+   "what": "the k r k^T term is dropped",
+   "detected": true,
+   "by": [
+    "float vs long double"
+   ],
+   "worst_rel_diff": 0.08258532803863647,
+   "assembler": null
+  },
+  {
+   "mutant": "joseph_krk_sign",
+   "form": "joseph",
+   "what": "P = T L^T - k r k^T",
+   "detected": true,
+   "by": [
+    "float vs long double"
+   ],
+   "worst_rel_diff": 0.16517065610705814,
+   "assembler": null
+  },
+  {
+   "mutant": "joseph_kr_wrong_noise",
+   "form": "joseph",
+   "what": "kr = k . s instead of k . r",
+   "detected": true,
+   "by": [
+    "float vs long double"
+   ],
+   "worst_rel_diff": 0.8267617193408165,
+   "assembler": null
+  }
+ ]
+}

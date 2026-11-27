@@ -1,0 +1,19 @@
+ 0  30000000  IN    u
+ 1  10883000  GEMM  tx = A . x
+ 2  11900060  GEMM  x = tx + B . u
+ 3  12886000  GEMM  AP = A . P
+ 4  131429e8  GEMM  P = Q + AP . A^T   sym
+ 5  34400000  IN    z0   last
+ 6  1498a800  GEMM  ph = P . h0^T
+ 7  15a89320  GEMM  s = r0 + h0 . ph
+ 8  26ac0000  RECIP rinv = 1 / s
+ 9  1724d000  GEMM  k = ph . rinv
+10  17a83230  GEMM  inn = z0 - h0 . x
+11  11b8f0e0  GEMM  x = x + k . inn
+12  1838a470  GEMM  L = I - k . h0
+13  19406000  GEMM  T = L . P
+14  19b8c000  GEMM  kr = k . r0
+15  13490808  GEMM  P = T . L^T   sym
+16  134ce9a8  GEMM  P = P + kr . k^T   sym
+17  400c0000  OUT   x
+18  00000000  HALT

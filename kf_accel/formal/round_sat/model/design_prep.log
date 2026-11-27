@@ -1,0 +1,88 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.68+182 (git sha1 0bf55a858-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `design_prep.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design.il
+
+2. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.
+Found 0 SCCs in module $paramod\kf_blen\WI=s32'00000000000000000000000000010000.
+Found 0 SCCs in module round_sat_check.
+Found 0 SCCs.
+
+3. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+4. Executing MEMORY_NORDFF pass (extracting $dff cells from memories).
+
+5. Executing ASYNC2SYNC pass.
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback..
+Finding unused cells or wires in module $paramod\kf_blen\WI=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \round_sat_check..
+Removed 4 unused cells and 4 unused wires.
+<suppressed ~5 debug messages>
+
+7. Executing FORMALFF pass.
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback..
+Finding unused cells or wires in module $paramod\kf_blen\WI=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \round_sat_check..
+
+9. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback...
+Checking module $paramod\kf_blen\WI=s32'00000000000000000000000000010000...
+Checking module round_sat_check...
+Found and reported 0 problems.
+
+10. Executing SETUNDEF pass (replace undef values with defined constants).
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.
+Optimizing module $paramod\kf_blen\WI=s32'00000000000000000000000000010000.
+Optimizing module round_sat_check.
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+Computing hashes of 122 cells of `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+Finding duplicate cells in `$paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback'.
+Finding identical cells in module `$paramod\kf_blen\WI=s32'00000000000000000000000000010000'.
+Computing hashes of 18 cells of `$paramod\kf_blen\WI=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\kf_blen\WI=s32'00000000000000000000000000010000'.
+Finding identical cells in module `\round_sat_check'.
+Computing hashes of 33 cells of `\round_sat_check'.
+Finding duplicate cells in `\round_sat_check'.
+Removed a total of 0 cells.
+
+11.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback..
+Finding unused cells or wires in module $paramod\kf_blen\WI=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \round_sat_check..
+Removed 10 unused cells and 10 unused wires.
+<suppressed ~12 debug messages>
+
+11.5. Finished fast OPT passes.
+
+12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback..
+Finding unused cells or wires in module $paramod\kf_blen\WI=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \round_sat_check..
+
+13. Executing RTLIL backend.
+Output filename: ../model/design_prep.il
+
+End of script. Logfile hash: 52a2963551, time: 0.02s, user: 0.02s, system: 0.01s, MEM: 17.64 MB peak
+Yosys 0.68+182 (git sha1 0bf55a858-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 40% 1x check (0 sec), 26% 4x opt_clean (0 sec), ...

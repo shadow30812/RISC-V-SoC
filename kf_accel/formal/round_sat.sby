@@ -1,0 +1,16 @@
+# Exhaustive formal check of the rounding / saturation writeback (kf_accel Phase 3).
+#   sby -f formal/round_sat.sby      (from kf_accel/)
+[options]
+mode prove
+
+[engines]
+smtbmc boolector
+
+[script]
+read_verilog -sv -formal kf_arith.sv
+read_verilog -sv -formal round_sat_check.sv
+prep -top round_sat_check
+
+[files]
+../rtl/kf_arith.sv
+round_sat_check.sv

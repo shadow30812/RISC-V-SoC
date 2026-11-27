@@ -1,0 +1,269 @@
+{
+ "schema": "kf-cycles-v1",
+ "source": "kf_program.cost_rtl",
+ "mhz": 125.0,
+ "rows": [
+  {
+   "n": 1,
+   "m": 1,
+   "p": 1,
+   "form": "standard",
+   "macs": 10,
+   "ops": 15,
+   "cycles": {
+    "1": 148,
+    "2": 148,
+    "4": 148,
+    "8": 148
+   },
+   "us_at_125mhz_l4": 1.18,
+   "w22_cycles_l4": 152
+  },
+  {
+   "n": 1,
+   "m": 1,
+   "p": 1,
+   "form": "joseph",
+   "macs": 14,
+   "ops": 19,
+   "cycles": {
+    "1": 192,
+    "2": 192,
+    "4": 192,
+    "8": 192
+   },
+   "us_at_125mhz_l4": 1.54,
+   "w22_cycles_l4": 196
+  },
+  {
+   "n": 2,
+   "m": 1,
+   "p": 1,
+   "form": "standard",
+   "macs": 35,
+   "ops": 15,
+   "cycles": {
+    "1": 189,
+    "2": 166,
+    "4": 166,
+    "8": 166
+   },
+   "us_at_125mhz_l4": 1.33,
+   "w22_cycles_l4": 170
+  },
+  {
+   "n": 2,
+   "m": 1,
+   "p": 1,
+   "form": "joseph",
+   "macs": 55,
+   "ops": 19,
+   "cycles": {
+    "1": 258,
+    "2": 220,
+    "4": 220,
+    "8": 220
+   },
+   "us_at_125mhz_l4": 1.76,
+   "w22_cycles_l4": 224
+  },
+  {
+   "n": 3,
+   "m": 1,
+   "p": 1,
+   "form": "standard",
+   "macs": 84,
+   "ops": 15,
+   "cycles": {
+    "1": 258,
+    "2": 220,
+    "4": 188,
+    "8": 188
+   },
+   "us_at_125mhz_l4": 1.5,
+   "w22_cycles_l4": 192
+  },
+  {
+   "n": 3,
+   "m": 1,
+   "p": 1,
+   "form": "joseph",
+   "macs": 141,
+   "ops": 19,
+   "cycles": {
+    "1": 378,
+    "2": 312,
+    "4": 256,
+    "8": 256
+   },
+   "us_at_125mhz_l4": 2.05,
+   "w22_cycles_l4": 260
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "p": 1,
+   "form": "standard",
+   "macs": 208,
+   "ops": 23,
+   "cycles": {
+    "1": 514,
+    "2": 388,
+    "4": 325,
+    "8": 325
+   },
+   "us_at_125mhz_l4": 2.6,
+   "w22_cycles_l4": 333
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "p": 1,
+   "form": "joseph",
+   "macs": 456,
+   "ops": 31,
+   "cycles": {
+    "1": 926,
+    "2": 640,
+    "4": 497,
+    "8": 497
+   },
+   "us_at_125mhz_l4": 3.98,
+   "w22_cycles_l4": 505
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "p": 2,
+   "form": "standard",
+   "macs": 212,
+   "ops": 23,
+   "cycles": {
+    "1": 519,
+    "2": 391,
+    "4": 327,
+    "8": 327
+   },
+   "us_at_125mhz_l4": 2.62,
+   "w22_cycles_l4": 335
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "p": 2,
+   "form": "joseph",
+   "macs": 460,
+   "ops": 31,
+   "cycles": {
+    "1": 931,
+    "2": 643,
+    "4": 499,
+    "8": 499
+   },
+   "us_at_125mhz_l4": 3.99,
+   "w22_cycles_l4": 507
+  },
+  {
+   "n": 6,
+   "m": 3,
+   "p": 2,
+   "form": "standard",
+   "macs": 633,
+   "ops": 31,
+   "cycles": {
+    "1": 1142,
+    "2": 770,
+    "4": 633,
+    "8": 522
+   },
+   "us_at_125mhz_l4": 5.06,
+   "w22_cycles_l4": 645
+  },
+  {
+   "n": 6,
+   "m": 3,
+   "p": 2,
+   "form": "joseph",
+   "macs": 1785,
+   "ops": 43,
+   "cycles": {
+    "1": 2699,
+    "2": 1634,
+    "4": 1245,
+    "8": 924
+   },
+   "us_at_125mhz_l4": 9.96,
+   "w22_cycles_l4": 1257
+  },
+  {
+   "n": 8,
+   "m": 4,
+   "p": 2,
+   "form": "standard",
+   "macs": 1408,
+   "ops": 39,
+   "cycles": {
+    "1": 2181,
+    "2": 1365,
+    "4": 957,
+    "8": 753
+   },
+   "us_at_125mhz_l4": 7.66,
+   "w22_cycles_l4": 973
+  },
+  {
+   "n": 8,
+   "m": 4,
+   "p": 2,
+   "form": "joseph",
+   "macs": 4896,
+   "ops": 55,
+   "cycles": {
+    "1": 6501,
+    "2": 3669,
+    "4": 2253,
+    "8": 1545
+   },
+   "us_at_125mhz_l4": 18.02,
+   "w22_cycles_l4": 2269
+  }
+ ],
+ "cartpole_breakdown": {
+  "1": {
+   "fetch": 23,
+   "mac_issue": 208,
+   "pipeline_drain": 112,
+   "writeback_pass": 98,
+   "reciprocal": 54,
+   "input": 3,
+   "output": 16
+  },
+  "2": {
+   "fetch": 23,
+   "mac_issue": 118,
+   "pipeline_drain": 112,
+   "writeback_pass": 62,
+   "reciprocal": 54,
+   "input": 3,
+   "output": 16
+  },
+  "4": {
+   "fetch": 23,
+   "mac_issue": 73,
+   "pipeline_drain": 112,
+   "writeback_pass": 44,
+   "reciprocal": 54,
+   "input": 3,
+   "output": 16
+  },
+  "8": {
+   "fetch": 23,
+   "mac_issue": 73,
+   "pipeline_drain": 112,
+   "writeback_pass": 44,
+   "reciprocal": 54,
+   "input": 3,
+   "output": 16
+  }
+ }
+}

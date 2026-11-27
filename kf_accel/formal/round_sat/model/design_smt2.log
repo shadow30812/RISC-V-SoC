@@ -1,0 +1,165 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.68+182 (git sha1 0bf55a858-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `round_sat_check'. Setting top module to round_sat_check.
+
+2.1. Analyzing design hierarchy..
+Top module:  \round_sat_check
+Used module:     $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback
+Used module:         $paramod\kf_blen\WI=s32'00000000000000000000000000010000
+
+2.2. Analyzing design hierarchy..
+Top module:  \round_sat_check
+Used module:     $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback
+Used module:         $paramod\kf_blen\WI=s32'00000000000000000000000000010000
+Removed 0 unused modules.
+Module round_sat_check directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      118 wires
+      423 wire bits
+       13 public wires
+       76 public wire bits
+        6 ports
+       33 port bits
+      113 cells
+        2   $add
+       15   $eq
+        4   $gt
+        1   $le
+        4   $logic_and
+        4   $logic_not
+        3   $logic_or
+       17   $lt
+       41   $mux
+        1   $neg
+       15   $or
+        1   $reduce_and
+        1   $reduce_bool
+        1   $reduce_or
+        1   $sshl
+        1   $sshr
+        1   $sub
+        1 submodules
+        1   $paramod\kf_blen\WI=s32'00000000000000000000000000010000
+
+=== $paramod\kf_blen\WI=s32'00000000000000000000000000010000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       19 wires
+      124 wire bits
+        3 public wires
+       37 public wire bits
+        2 ports
+       21 port bits
+       18 cells
+       17   $mux
+        1   $not
+
+=== round_sat_check ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       35 wires
+      699 wire bits
+       10 public wires
+      226 public wire bits
+        4 ports
+       26 port bits
+       30 cells
+        1   $add
+        2   $assert
+        3   $eq
+        1   $ge
+        2   $gt
+        2   $le
+        3   $logic_and
+        1   $logic_not
+        3   $logic_or
+        2   $lt
+        1   $mul
+        4   $mux
+        1   $neg
+        2   $sshl
+        1   $sshr
+        1   $sub
+        1 submodules
+        1   $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+      161 round_sat_check
+      113 $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback
+       18   $paramod\kf_blen\WI=s32'00000000000000000000000000010000
+
+        +----------Count including submodules.
+        | 
+      172 wires
+     1246 wire bits
+       26 public wires
+      339 public wire bits
+       12 ports
+       80 port bits
+        - memories
+        - memory bits
+        - processes
+      161 cells
+        3   $add
+        2   $assert
+       18   $eq
+        1   $ge
+        6   $gt
+        3   $le
+        7   $logic_and
+        5   $logic_not
+        6   $logic_or
+       19   $lt
+        1   $mul
+       62   $mux
+        2   $neg
+        1   $not
+       15   $or
+        1   $reduce_and
+        1   $reduce_bool
+        1   $reduce_or
+        3   $sshl
+        2   $sshr
+        2   $sub
+        1 submodules
+        1   $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module $paramod\kf_blen\WI=s32'00000000000000000000000000010000.
+Creating SMT-LIBv2 representation of module $paramod$054a6ac7ce3a4323aa015b02f3bb8f944ac0a366\kf_writeback.
+Creating SMT-LIBv2 representation of module round_sat_check.
+
+End of script. Logfile hash: 19d9065bbd, time: 0.01s, user: 0.01s, system: 0.01s, MEM: 16.88 MB peak
+Yosys 0.68+182 (git sha1 0bf55a858-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 65% 2x write_smt2 (0 sec), 17% 2x read_rtlil (0 sec), ...
