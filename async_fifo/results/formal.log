@@ -1,0 +1,14 @@
+main    bmc_a2                   PASS   steps 31 failed [] 116.0 s
+main    bmc_a3                   PASS   steps 27 failed [] 36.3 s
+main    cover_a2                 PASS   steps None failed [] 1.3 s
+solver  yices                    PASS   steps 23 failed [] 18.9 s
+solver  bitwuzla                 PASS   steps 23 failed [] 40.2 s
+mutant  M1_full_no_msb_invert    FAIL   steps 11 failed ['p1_occupancy', 'p3_data_matches'] 1.2 s
+mutant  M2_full_binary_style     FAIL   steps 11 failed ['p1_occupancy'] 0.8 s
+mutant  M3_empty_current_ptr     FAIL   steps 10 failed ['p3_read_after_write'] 0.8 s
+mutant  M4_gray_shift_left       FAIL   steps 3 failed ['p2_wgray_onebit'] 0.7 s
+mutant  M5_sync_width_n          PASS   steps 23 failed [] 21.9 s
+mutant  M6_no_synchronizer       PASS   steps 23 failed [] 22.9 s
+mutant  M7_inc_ignores_full      FAIL   steps 11 failed ['p1_occupancy'] 1.0 s
+mutant  M9_waddr_from_gray       FAIL   steps 12 failed ['p3_data_matches'] 1.0 s
+mutant  M11_mem_write_ungated    FAIL   steps 11 failed ['p3_data_matches'] 0.9 s

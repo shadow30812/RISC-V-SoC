@@ -1,0 +1,207 @@
+{
+ "schema": "rtl-mutation-v1",
+ "project": "async_fifo",
+ "config": {
+  "DATA_WIDTH": 32,
+  "ADDR_WIDTH": 4,
+  "SYNC_STAGES": 2,
+  "EN_LEVEL": 1,
+  "DUT_KIND": 0
+ },
+ "matrix": [
+  {
+   "clock": "w5_r11",
+   "profile": "mix"
+  },
+  {
+   "clock": "w5_r11",
+   "profile": "fill_drain"
+  },
+  {
+   "clock": "w5_r11",
+   "profile": "random_reset"
+  },
+  {
+   "clock": "w11_r7",
+   "profile": "mix"
+  },
+  {
+   "clock": "w11_r7",
+   "profile": "fill_drain"
+  },
+  {
+   "clock": "w11_r7",
+   "profile": "random_reset"
+  },
+  {
+   "clock": "w100M_r99M5",
+   "profile": "mix"
+  },
+  {
+   "clock": "w100M_r99M5",
+   "profile": "fill_drain"
+  },
+  {
+   "clock": "w100M_r99M5",
+   "profile": "random_reset"
+  }
+ ],
+ "mutants": 11,
+ "detected": 11,
+ "results": {
+  "M1_full_no_msb_invert": {
+   "description": "wrong full detection: full compare without inverting the two Gray MSBs",
+   "file": "rtl/wptr_full.sv",
+   "runs": 9,
+   "detected_runs": 9,
+   "by_layer": {
+    "scoreboard": 7,
+    "assertion": 9,
+    "watchdog": 0,
+    "monitor": 0
+   },
+   "first_detect_ns": 124.555,
+   "status": "DETECTED"
+  },
+  "M2_full_binary_style": {
+   "description": "wrong full detection: binary-style rule (invert only the MSB) applied to Gray",
+   "file": "rtl/wptr_full.sv",
+   "runs": 9,
+   "detected_runs": 9,
+   "by_layer": {
+    "scoreboard": 9,
+    "assertion": 9,
+    "watchdog": 0,
+    "monitor": 0
+   },
+   "first_detect_ns": 130.081,
+   "status": "DETECTED"
+  },
+  "M3_empty_current_ptr": {
+   "description": "wrong empty detection: compares the current instead of the next read pointer",
+   "file": "rtl/rptr_empty.sv",
+   "runs": 9,
+   "detected_runs": 9,
+   "by_layer": {
+    "scoreboard": 9,
+    "assertion": 9,
+    "watchdog": 0,
+    "monitor": 0
+   },
+   "first_detect_ns": 100.414,
+   "status": "DETECTED"
+  },
+  "M4_gray_shift_left": {
+   "description": "wrong Gray conversion: b ^ (b << 1)",
+   "file": "rtl/gray_pkg.sv",
+   "runs": 9,
+   "detected_runs": 9,
+   "by_layer": {
+    "scoreboard": 6,
+    "assertion": 9,
+    "watchdog": 0,
+    "monitor": 0
+   },
+   "first_detect_ns": 56.289,
+   "status": "DETECTED"
+  },
+  "M5_sync_width_n": {
+   "description": "wrong pointer width: write-pointer synchronizer drops the wrap MSB",
+   "file": "rtl/async_fifo.sv",
+   "runs": 9,
+   "detected_runs": 9,
+   "by_layer": {
+    "scoreboard": 9,
+    "assertion": 9,
+    "watchdog": 0,
+    "monitor": 0
+   },
+   "first_detect_ns": 212.977,
+   "status": "DETECTED"
+  },
+  "M6_no_synchronizer": {
+   "description": "bad synchronizer: the pointer crosses with no flops at all",
+   "file": "rtl/cdc_sync.sv",
+   "runs": 9,
+   "detected_runs": 9,
+   "by_layer": {
+    "scoreboard": 6,
+    "assertion": 9,
+    "watchdog": 0,
+    "monitor": 0
+   },
+   "first_detect_ns": 63.75,
+   "status": "DETECTED"
+  },
+  "M7_inc_ignores_full": {
+   "description": "increment under the wrong condition: write pointer advances while full",
+   "file": "rtl/wptr_full.sv",
+   "runs": 9,
+   "detected_runs": 9,
+   "by_layer": {
+    "scoreboard": 9,
+    "assertion": 9,
+    "watchdog": 0,
+    "monitor": 9
+   },
+   "first_detect_ns": 128.113,
+   "status": "DETECTED"
+  },
+  "M8_rempty_reset_0": {
+   "description": "reset sequencing: empty flag resets to 0",
+   "file": "rtl/rptr_empty.sv",
+   "runs": 9,
+   "detected_runs": 9,
+   "by_layer": {
+    "scoreboard": 4,
+    "assertion": 9,
+    "watchdog": 0,
+    "monitor": 0
+   },
+   "first_detect_ns": 4.928,
+   "status": "DETECTED"
+  },
+  "M9_waddr_from_gray": {
+   "description": "address extraction: write address taken from the Gray pointer",
+   "file": "rtl/wptr_full.sv",
+   "runs": 9,
+   "detected_runs": 9,
+   "by_layer": {
+    "scoreboard": 9,
+    "assertion": 9,
+    "watchdog": 0,
+    "monitor": 0
+   },
+   "first_detect_ns": 53.909,
+   "status": "DETECTED"
+  },
+  "M10_rd_level_plus1": {
+   "description": "off-by-one occupancy: rd_level overstates available data by one",
+   "file": "rtl/async_fifo.sv",
+   "runs": 9,
+   "detected_runs": 9,
+   "by_layer": {
+    "scoreboard": 8,
+    "assertion": 9,
+    "watchdog": 0,
+    "monitor": 0
+   },
+   "first_detect_ns": 53.675,
+   "status": "DETECTED"
+  },
+  "M11_mem_write_ungated": {
+   "description": "memory write not gated by full: a rejected write overwrites the oldest word",
+   "file": "rtl/fifo_mem.sv",
+   "runs": 9,
+   "detected_runs": 9,
+   "by_layer": {
+    "scoreboard": 9,
+    "assertion": 0,
+    "watchdog": 0,
+    "monitor": 0
+   },
+   "first_detect_ns": 160.71,
+   "status": "DETECTED"
+  }
+ }
+}

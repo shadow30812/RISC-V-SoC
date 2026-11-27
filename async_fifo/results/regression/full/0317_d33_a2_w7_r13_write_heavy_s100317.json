@@ -1,0 +1,97 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "async_fifo",
+ "bench": "tb_async_fifo",
+ "test": "write_heavy",
+ "seed": 100317,
+ "config": {
+  "dut": "async_fifo",
+  "data_width": 33,
+  "addr_width": 2,
+  "depth": 4,
+  "sync_stages": 2,
+  "en_level": 1,
+  "profile": 3,
+  "wper_ps": 7000,
+  "rper_ps": 13000,
+  "jitter_ppm": 10000,
+  "wphase_ps": 4298,
+  "rphase_ps": 11667,
+  "target_writes": 1500
+ },
+ "counts": {
+  "wr_attempted": 13262,
+  "wr_accepted": 1500,
+  "wr_rejected_full": 11762,
+  "rd_attempted": 1522,
+  "rd_accepted": 1500,
+  "rd_rejected_empty": 22,
+  "compared": 1500,
+  "mismatches": 0,
+  "overflows": 0,
+  "underflows": 0,
+  "missing": 0,
+  "flushed": 0,
+  "resets": 1,
+  "occ_max": 4,
+  "occ_min": 0,
+  "assert_failures": 0,
+  "check_failures": 0,
+  "deadlock": 0,
+  "monitor_inconsistent": 0
+ },
+ "coverage": {
+  "full_asserted": 1426,
+  "empty_asserted": 15,
+  "write_while_full": 11762,
+  "read_while_empty": 22,
+  "simultaneous": 172,
+  "wrap_w": 375,
+  "wrap_r": 375,
+  "reset_during_traffic": 0,
+  "occupancy_hist": [
+   2,
+   31,
+   366,
+   1469,
+   1133
+  ],
+  "bins_hit": 12,
+  "bins_defined": 13
+ },
+ "sva": {
+  "properties": 30,
+  "evaluations": 278841,
+  "failures": 0,
+  "gray_transitions": 5934,
+  "gray_src_transitions": 3000,
+  "gray_violations": 0,
+  "gray_multistep": 65
+ },
+ "timing": {
+  "sim_time_ns": 97651.964,
+  "wclk_cycles": 13944,
+  "rclk_cycles": 7508,
+  "first_fail_ns": -1.0,
+  "first_sva_fail_ns": -1.0,
+  "release_ns": 49.24
+ },
+ "first_failure": {
+  "valid": 0,
+  "kind": "",
+  "expected": "0",
+  "actual": "0",
+  "wr_index": 0,
+  "rd_index": 0
+ },
+ "txn_hash": "67528e16ac1542b3",
+ "result": "PASS",
+ "wall_s": 0.093,
+ "returncode": 0,
+ "run_id": "0317_d33_a2_w7_r13_write_heavy_s100317",
+ "matrix": {
+  "param_config": "d33_a2",
+  "clock_config": "w7_r13",
+  "profile": 3
+ }
+}

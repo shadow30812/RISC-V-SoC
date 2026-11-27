@@ -1,0 +1,203 @@
+{
+ "schema": "rtl-vendor-compare-v1",
+ "project": "async_fifo",
+ "part": "xc7k325tffg900-2",
+ "period_ns": 2.0,
+ "xpm_config": "READ_MODE fwft, FIFO_READ_LATENCY 0, FIFO_MEMORY_TYPE distributed, CDC_SYNC_STAGES 2, USE_ADV_FEATURES 0000",
+ "rows": [
+  {
+   "point": "d32_a4",
+   "data_width": 32,
+   "depth": 16,
+   "async_fifo": {
+    "lut": 45.0,
+    "lut_logic": 23.0,
+    "lut_mem": 22.0,
+    "ff": 40.0,
+    "bram_tiles": 0.0,
+    "fmax_wclk_mhz": 650.1950585175553,
+    "fmax_rclk_mhz": 728.3321194464676
+   },
+   "xpm_fifo_async": {
+    "lut": 74.0,
+    "lut_logic": 52.0,
+    "lut_mem": 22.0,
+    "ff": 139.0,
+    "bram_tiles": 0.0,
+    "fmax_wclk_mhz": 617.283950617284,
+    "fmax_rclk_mhz": 632.5110689437065
+   },
+   "latency_xsim": {
+    "w7_r13": {
+     "async_fifo": {
+      "impl": 0,
+      "w2r_min": 3,
+      "w2r_max": 3,
+      "w2r_mean": 3.0,
+      "release_min": 3,
+      "release_max": 3,
+      "release_mean": 3.0,
+      "capacity": 16,
+      "errors": 0
+     },
+     "xpm_fifo_async": {
+      "impl": 1,
+      "w2r_min": 6,
+      "w2r_max": 7,
+      "w2r_mean": 6.32,
+      "release_min": 0,
+      "release_max": 0,
+      "release_mean": 0.0,
+      "capacity": 15,
+      "errors": 0
+     }
+    },
+    "w5_r11": {
+     "async_fifo": {
+      "impl": 0,
+      "w2r_min": 3,
+      "w2r_max": 3,
+      "w2r_mean": 3.0,
+      "release_min": 3,
+      "release_max": 3,
+      "release_mean": 3.0,
+      "capacity": 16,
+      "errors": 0
+     },
+     "xpm_fifo_async": {
+      "impl": 1,
+      "w2r_min": 6,
+      "w2r_max": 6,
+      "w2r_mean": 6.0,
+      "release_min": 0,
+      "release_max": 0,
+      "release_mean": 0.0,
+      "capacity": 15,
+      "errors": 0
+     }
+    },
+    "w11_r7": {
+     "async_fifo": {
+      "impl": 0,
+      "w2r_min": 3,
+      "w2r_max": 3,
+      "w2r_mean": 3.0,
+      "release_min": 3,
+      "release_max": 3,
+      "release_mean": 3.0,
+      "capacity": 16,
+      "errors": 0
+     },
+     "xpm_fifo_async": {
+      "impl": 1,
+      "w2r_min": 7,
+      "w2r_max": 8,
+      "w2r_mean": 7.58,
+      "release_min": 4,
+      "release_max": 5,
+      "release_mean": 4.98,
+      "capacity": 17,
+      "errors": 0
+     }
+    }
+   }
+  },
+  {
+   "point": "d33_a8",
+   "data_width": 33,
+   "depth": 256,
+   "async_fifo": {
+    "lut": 254.0,
+    "lut_logic": 78.0,
+    "lut_mem": 176.0,
+    "ff": 72.0,
+    "bram_tiles": 0.0,
+    "fmax_wclk_mhz": 569.8005698005699,
+    "fmax_rclk_mhz": 645.1612903225806
+   },
+   "xpm_fifo_async": {
+    "lut": 311.0,
+    "lut_logic": 135.0,
+    "lut_mem": 176.0,
+    "ff": 294.0,
+    "bram_tiles": 0.0,
+    "fmax_wclk_mhz": 511.2474437627812,
+    "fmax_rclk_mhz": 567.2149744753261
+   },
+   "latency_xsim": {
+    "w7_r13": {
+     "async_fifo": {
+      "impl": 0,
+      "w2r_min": 3,
+      "w2r_max": 3,
+      "w2r_mean": 3.0,
+      "release_min": 3,
+      "release_max": 3,
+      "release_mean": 3.0,
+      "capacity": 256,
+      "errors": 0
+     },
+     "xpm_fifo_async": {
+      "impl": 1,
+      "w2r_min": 6,
+      "w2r_max": 7,
+      "w2r_mean": 6.32,
+      "release_min": 6,
+      "release_max": 6,
+      "release_mean": 6.0,
+      "capacity": 257,
+      "errors": 0
+     }
+    },
+    "w5_r11": {
+     "async_fifo": {
+      "impl": 0,
+      "w2r_min": 3,
+      "w2r_max": 3,
+      "w2r_mean": 3.0,
+      "release_min": 3,
+      "release_max": 3,
+      "release_mean": 3.0,
+      "capacity": 256,
+      "errors": 0
+     },
+     "xpm_fifo_async": {
+      "impl": 1,
+      "w2r_min": 6,
+      "w2r_max": 6,
+      "w2r_mean": 6.0,
+      "release_min": 6,
+      "release_max": 6,
+      "release_mean": 6.0,
+      "capacity": 257,
+      "errors": 0
+     }
+    },
+    "w11_r7": {
+     "async_fifo": {
+      "impl": 0,
+      "w2r_min": 3,
+      "w2r_max": 3,
+      "w2r_mean": 3.0,
+      "release_min": 3,
+      "release_max": 3,
+      "release_mean": 3.0,
+      "capacity": 256,
+      "errors": 0
+     },
+     "xpm_fifo_async": {
+      "impl": 1,
+      "w2r_min": 7,
+      "w2r_max": 8,
+      "w2r_mean": 7.58,
+      "release_min": 4,
+      "release_max": 5,
+      "release_mean": 4.86,
+      "capacity": 257,
+      "errors": 0
+     }
+    }
+   }
+  }
+ ]
+}

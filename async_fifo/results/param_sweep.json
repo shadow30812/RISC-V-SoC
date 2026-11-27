@@ -1,0 +1,3516 @@
+{
+ "schema": "rtl-synth-sweep-v1",
+ "project": "async_fifo",
+ "part": "xc7k325tffg900-2",
+ "period_ns": 2.0,
+ "sky130_lib": "sky130_fd_sc_hd__tt_025C_1v80.lib",
+ "tools": {
+  "verilator": "Verilator 5.030 2024-10-27 rev fedora-5.030",
+  "iverilog": "Icarus Verilog version 13.0 (stable) (v13_0)",
+  "yosys": "Yosys 0.68+182 (git sha1 0bf55a858-dirty, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "python": "3.12.14"
+ },
+ "points": [
+  {
+   "name": "axis_d32_a2",
+   "top": "axis_async_fifo",
+   "generics": {
+    "DATA_WIDTH": 32,
+    "ADDR_WIDTH": 2,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 37.0,
+    "lut_logic": 13.0,
+    "lut_mem": 24.0,
+    "ff": 24.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.163,
+     "dynamic_w": 0.006,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.342,
+     "fmax_setup_mhz": 603.1363088057901,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 603.1363088057901,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_fifo/u_wptr_full/wptr_bin_reg[0]/C",
+     "endpoint": "u_fifo/u_fifo_mem/mem_reg_0_3_12_17/RAMA/WADR0",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.543,
+     "fmax_setup_mhz": 686.3417982155114,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 686.3417982155114,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_fifo/u_rptr_empty/rptr_bin_reg[2]/C",
+     "endpoint": "u_fifo/u_rptr_empty/rptr_bin_reg[2]/D",
+     "logic_levels": 1.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 3,
+     "w2r_launch": 3,
+     "r2w_capture": 3,
+     "r2w_launch": 3
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 3,
+      "safe": 3,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 3,
+      "safe": 3,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 5614.1344,
+    "seq_area_um2": 4565.6288,
+    "cells": 227,
+    "ff": 156,
+    "comb_cells": 71,
+    "latches": 0,
+    "pre_map_mem_cells": 1
+   },
+   "wall_s": 61.0
+  },
+  {
+   "name": "axis_d32_a8",
+   "top": "axis_async_fifo",
+   "generics": {
+    "DATA_WIDTH": 32,
+    "ADDR_WIDTH": 8,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 253.0,
+    "lut_logic": 77.0,
+    "lut_mem": 176.0,
+    "ff": 72.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.175,
+     "dynamic_w": 0.018,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.149,
+     "fmax_setup_mhz": 540.2485143165857,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 540.2485143165857,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD64E/CLK low pulse width 0.768 ns",
+     "startpoint": "u_fifo/u_wptr_full/wptr_bin_reg[2]/C",
+     "endpoint": "u_fifo/u_fifo_mem/mem_reg_64_127_27_29/RAMA/WADR2",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.372,
+     "fmax_setup_mhz": 614.2506142506143,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 614.2506142506143,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_fifo/u_rptr_empty/rptr_bin_reg[3]/C",
+     "endpoint": "u_fifo/u_rptr_empty/rempty_reg/D",
+     "logic_levels": 4.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 9,
+     "w2r_launch": 9,
+     "r2w_capture": 9,
+     "r2w_launch": 9
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 9,
+      "safe": 9,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 9,
+      "safe": 9,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 324491.2128,
+    "seq_area_um2": 255486.2816,
+    "cells": 15469,
+    "ff": 8520,
+    "comb_cells": 6949,
+    "latches": 0,
+    "pre_map_mem_cells": 1
+   },
+   "wall_s": 83.9
+  },
+  {
+   "name": "d128_a2",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 128,
+    "ADDR_WIDTH": 2,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 96.0,
+    "lut_logic": 10.0,
+    "lut_mem": 86.0,
+    "ff": 24.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.168,
+     "dynamic_w": 0.012,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.283,
+     "fmax_setup_mhz": 582.4111822947,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 582.4111822947,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[1]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_3_0_5/RAMA/WADR1",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.725,
+     "fmax_setup_mhz": 784.3137254901961,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 784.3137254901961,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[0]/C",
+     "endpoint": "u_rptr_empty/rptr_gray_reg[1]/D",
+     "logic_levels": 1.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 3,
+     "w2r_launch": 3,
+     "r2w_capture": 3,
+     "r2w_launch": 3
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 3,
+      "safe": 3,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 3,
+      "safe": 3,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 19104.5728,
+    "seq_area_um2": 15976.5728,
+    "cells": 703,
+    "ff": 536,
+    "comb_cells": 167,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -12.61432,
+     "wclk_fmax_mhz": 68.42603692816361,
+     "wclk_startpoint": "_700_/Q",
+     "wclk_endpoint": "_572_/DE",
+     "wclk_path_points": 4.0,
+     "rclk_wns_ns": -4.187826,
+     "rclk_fmax_mhz": 161.60764701528453,
+     "rclk_startpoint": "_707_/Q",
+     "rclk_endpoint": "_706_/D",
+     "rclk_path_points": 12.0
+    }
+   },
+   "wall_s": 63.4
+  },
+  {
+   "name": "d128_a3",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 128,
+    "ADDR_WIDTH": 3,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 103.0,
+    "lut_logic": 17.0,
+    "lut_mem": 86.0,
+    "ff": 32.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.17,
+     "dynamic_w": 0.013,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.354,
+     "fmax_setup_mhz": 607.5334143377886,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 607.5334143377886,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[2]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_7_18_23/RAMA/WADR2",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.606,
+     "fmax_setup_mhz": 717.3601147776183,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 717.3601147776183,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[2]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 2.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 4,
+     "w2r_launch": 4,
+     "r2w_capture": 4,
+     "r2w_launch": 4
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 4,
+      "safe": 4,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 4,
+      "safe": 4,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 39156.304,
+    "seq_area_um2": 31551.5104,
+    "cells": 1502,
+    "ff": 1056,
+    "comb_cells": 446,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -8.11721,
+     "wclk_fmax_mhz": 98.84147902435552,
+     "wclk_startpoint": "_0965_/Q",
+     "wclk_endpoint": "_0837_/DE",
+     "wclk_path_points": 8.0,
+     "rclk_wns_ns": -8.794059,
+     "rclk_fmax_mhz": 92.64355512601885,
+     "rclk_startpoint": "_0976_/Q",
+     "rclk_endpoint": "_0973_/D",
+     "rclk_path_points": 10.0
+    }
+   },
+   "wall_s": 67.1
+  },
+  {
+   "name": "d128_a4",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 128,
+    "ADDR_WIDTH": 4,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 107.0,
+    "lut_logic": 21.0,
+    "lut_mem": 86.0,
+    "ff": 40.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.171,
+     "dynamic_w": 0.015,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.195,
+     "fmax_setup_mhz": 554.016620498615,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 554.016620498615,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[1]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_15_30_35/RAMA/WADR1",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.434,
+     "fmax_setup_mhz": 638.5696040868454,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 638.5696040868454,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[0]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 3.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 5,
+     "w2r_launch": 5,
+     "r2w_capture": 5,
+     "r2w_launch": 5
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 5,
+      "safe": 5,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 5,
+      "safe": 5,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 77611.936,
+    "seq_area_um2": 62501.1936,
+    "cells": 3022,
+    "ff": 2088,
+    "comb_cells": 934,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -8.294693,
+     "wclk_fmax_mhz": 97.13742799323884,
+     "wclk_startpoint": "_3067_/Q",
+     "wclk_endpoint": "_2811_/DE",
+     "wclk_path_points": 8.0,
+     "rclk_wns_ns": -19.17375,
+     "rclk_fmax_mhz": 47.228289745557596,
+     "rclk_startpoint": "_3107_/Q",
+     "rclk_endpoint": "_3103_/D",
+     "rclk_path_points": 8.0
+    }
+   },
+   "wall_s": 73.2
+  },
+  {
+   "name": "d128_a5",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 128,
+    "ADDR_WIDTH": 5,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 118.0,
+    "lut_logic": 32.0,
+    "lut_mem": 86.0,
+    "ff": 48.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.172,
+     "dynamic_w": 0.016,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.269,
+     "fmax_setup_mhz": 577.7007510109763,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 577.7007510109763,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[0]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_31_96_101/RAMA/WADR0",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.516,
+     "fmax_setup_mhz": 673.8544474393531,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 673.8544474393531,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 2.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 6,
+     "w2r_launch": 6,
+     "r2w_capture": 6,
+     "r2w_launch": 6
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 6,
+      "safe": 6,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 6,
+      "safe": 6,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 156498.8448,
+    "seq_area_um2": 124200.368,
+    "cells": 7350,
+    "ff": 4144,
+    "comb_cells": 3206,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -5.722847,
+     "wclk_fmax_mhz": 129.48592662783557,
+     "wclk_startpoint": "_09866_/Q",
+     "wclk_endpoint": "_09866_/D",
+     "wclk_path_points": 14.0,
+     "rclk_wns_ns": -33.397346,
+     "rclk_fmax_mhz": 28.2507055754971,
+     "rclk_startpoint": "_09885_/Q",
+     "rclk_endpoint": "_09882_/D",
+     "rclk_path_points": 10.0
+    }
+   },
+   "wall_s": 78.6
+  },
+  {
+   "name": "d128_a6",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 128,
+    "ADDR_WIDTH": 6,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 204.0,
+    "lut_logic": 32.0,
+    "lut_mem": 172.0,
+    "ff": 56.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.175,
+     "dynamic_w": 0.019,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.086,
+     "fmax_setup_mhz": 522.466039707419,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 522.466039707419,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD64E/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[1]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_63_102_104/RAMA/WADR1",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.398,
+     "fmax_setup_mhz": 624.2197253433209,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 624.2197253433209,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 3.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 7,
+     "w2r_launch": 7,
+     "r2w_capture": 7,
+     "r2w_launch": 7
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 7,
+      "safe": 7,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 7,
+      "safe": 7,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 311767.76,
+    "seq_area_um2": 247398.5248,
+    "cells": 14279,
+    "ff": 8248,
+    "comb_cells": 6031,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -9.21749,
+     "wclk_fmax_mhz": 89.14650247069532,
+     "wclk_startpoint": "_20010_/Q",
+     "wclk_endpoint": "_13865_/DE",
+     "wclk_path_points": 10.0,
+     "rclk_wns_ns": -99.34111,
+     "rclk_fmax_mhz": 9.867663774355737,
+     "rclk_startpoint": "_20029_/Q",
+     "rclk_endpoint": "_20027_/D",
+     "rclk_path_points": 14.0
+    }
+   },
+   "wall_s": 83.1
+  },
+  {
+   "name": "d128_a7",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 128,
+    "ADDR_WIDTH": 7,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 455.0,
+    "lut_logic": 111.0,
+    "lut_mem": 344.0,
+    "ff": 73.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.192,
+     "dynamic_w": 0.036,
+     "static_w": 0.157
+    },
+    "ff_replicated": 9.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.171,
+     "fmax_setup_mhz": 546.7468562055768,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 546.7468562055768,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD64E/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[0]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_63_96_98/RAMA/WADR0",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.357,
+     "fmax_setup_mhz": 608.6427267194157,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 608.6427267194157,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[4]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 2.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 8,
+     "w2r_launch": 8,
+     "r2w_capture": 8,
+     "r2w_launch": 8
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 8,
+      "safe": 8,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 8,
+      "safe": 8,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 623565.5488,
+    "seq_area_um2": 493594.6464,
+    "cells": 29582,
+    "ff": 16448,
+    "comb_cells": 13134,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -5.258834,
+     "wclk_fmax_mhz": 137.76317243237688,
+     "wclk_startpoint": "_34308_/Q",
+     "wclk_endpoint": "_30101_/DE",
+     "wclk_path_points": 8.0,
+     "rclk_wns_ns": -368.380585,
+     "rclk_fmax_mhz": 2.699925537403641,
+     "rclk_startpoint": "_34330_/Q",
+     "rclk_endpoint": "_34329_/D",
+     "rclk_path_points": 16.0
+    }
+   },
+   "wall_s": 108.7
+  },
+  {
+   "name": "d16_a2",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 16,
+    "ADDR_WIDTH": 2,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 23.0,
+    "lut_logic": 11.0,
+    "lut_mem": 12.0,
+    "ff": 24.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.161,
+     "dynamic_w": 0.005,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.432,
+     "fmax_setup_mhz": 637.7551020408163,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 637.7551020408163,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[0]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_3_6_11/RAMA/WADR0",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.642,
+     "fmax_setup_mhz": 736.3770250368188,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 736.3770250368188,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rptr_bin_reg[1]/D",
+     "logic_levels": 1.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 3,
+     "w2r_launch": 3,
+     "r2w_capture": 3,
+     "r2w_launch": 3
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 3,
+      "safe": 3,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 3,
+      "safe": 3,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 3129.2512,
+    "seq_area_um2": 2523.6704,
+    "cells": 143,
+    "ff": 88,
+    "comb_cells": 55,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -0.697644,
+     "wclk_fmax_mhz": 370.6938350649678,
+     "wclk_startpoint": "_140_/Q",
+     "wclk_endpoint": "_124_/DE",
+     "wclk_path_points": 4.0,
+     "rclk_wns_ns": 0.181069,
+     "rclk_fmax_mhz": 549.7734658433992,
+     "rclk_startpoint": "_147_/Q",
+     "rclk_endpoint": "_146_/D",
+     "rclk_path_points": 12.0
+    }
+   },
+   "wall_s": 77.9
+  },
+  {
+   "name": "d16_a3",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 16,
+    "ADDR_WIDTH": 3,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 30.0,
+    "lut_logic": 18.0,
+    "lut_mem": 12.0,
+    "ff": 32.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.162,
+     "dynamic_w": 0.006,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.315,
+     "fmax_setup_mhz": 593.4718100890208,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 593.4718100890208,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[0]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_7_0_5/RAMA/WADR0",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.489,
+     "fmax_setup_mhz": 661.8133686300463,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 661.8133686300463,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 2.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 4,
+     "w2r_launch": 4,
+     "r2w_capture": 4,
+     "r2w_launch": 4
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 4,
+      "safe": 4,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 4,
+      "safe": 4,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 5948.2048,
+    "seq_area_um2": 4645.7056,
+    "cells": 270,
+    "ff": 160,
+    "comb_cells": 110,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -0.250866,
+     "wclk_fmax_mhz": 444.27344853047674,
+     "wclk_startpoint": "_308_/Q",
+     "wclk_endpoint": "_292_/DE",
+     "wclk_path_points": 8.0,
+     "rclk_wns_ns": -0.303399,
+     "rclk_fmax_mhz": 434.14102376531383,
+     "rclk_startpoint": "_319_/Q",
+     "rclk_endpoint": "_316_/D",
+     "rclk_path_points": 10.0
+    }
+   },
+   "wall_s": 76.8
+  },
+  {
+   "name": "d16_a4",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 16,
+    "ADDR_WIDTH": 4,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 34.0,
+    "lut_logic": 22.0,
+    "lut_mem": 12.0,
+    "ff": 40.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.163,
+     "dynamic_w": 0.006,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.39,
+     "fmax_setup_mhz": 621.1180124223603,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 621.1180124223603,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[0]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_15_0_5/RAMA/WADR0",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.557,
+     "fmax_setup_mhz": 693.000693000693,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 693.000693000693,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rptr_bin_reg[4]/D",
+     "logic_levels": 2.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 5,
+     "w2r_launch": 5,
+     "r2w_capture": 5,
+     "r2w_launch": 5
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 5,
+      "safe": 5,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 5,
+      "safe": 5,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 11078.1248,
+    "seq_area_um2": 8689.584,
+    "cells": 478,
+    "ff": 296,
+    "comb_cells": 182,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -0.424925,
+     "wclk_fmax_mhz": 412.38388816148955,
+     "wclk_startpoint": "_574_/Q",
+     "wclk_endpoint": "_542_/DE",
+     "wclk_path_points": 8.0,
+     "rclk_wns_ns": -1.647394,
+     "rclk_fmax_mhz": 274.1683514311862,
+     "rclk_startpoint": "_587_/Q",
+     "rclk_endpoint": "_584_/D",
+     "rclk_path_points": 8.0
+    }
+   },
+   "wall_s": 79.4
+  },
+  {
+   "name": "d16_a5",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 16,
+    "ADDR_WIDTH": 5,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 42.0,
+    "lut_logic": 30.0,
+    "lut_mem": 12.0,
+    "ff": 48.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.164,
+     "dynamic_w": 0.007,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.532,
+     "fmax_setup_mhz": 681.1989100817439,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 651.0416666666666,
+     "limited_by": "pulse width",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[1]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_31_12_15/RAMA/WADR1",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.636,
+     "fmax_setup_mhz": 733.1378299120236,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 733.1378299120236,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[3]/C",
+     "endpoint": "u_rptr_empty/rptr_gray_reg[4]/D",
+     "logic_levels": 2.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 6,
+     "w2r_launch": 6,
+     "r2w_capture": 6,
+     "r2w_launch": 6
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 6,
+      "safe": 6,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 6,
+      "safe": 6,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 21135.2704,
+    "seq_area_um2": 16577.1488,
+    "cells": 1018,
+    "ff": 560,
+    "comb_cells": 458,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -0.38568,
+     "wclk_fmax_mhz": 419.16770061366157,
+     "wclk_startpoint": "_0897_/Q",
+     "wclk_endpoint": "_0897_/D",
+     "wclk_path_points": 14.0,
+     "rclk_wns_ns": -3.720973,
+     "rclk_fmax_mhz": 174.79544126497365,
+     "rclk_startpoint": "_0912_/Q",
+     "rclk_endpoint": "_0909_/D",
+     "rclk_path_points": 12.0
+    }
+   },
+   "wall_s": 79.4
+  },
+  {
+   "name": "d16_a6",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 16,
+    "ADDR_WIDTH": 6,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 55.0,
+    "lut_logic": 33.0,
+    "lut_mem": 22.0,
+    "ff": 56.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.165,
+     "dynamic_w": 0.008,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.327,
+     "fmax_setup_mhz": 597.7286312014345,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 597.7286312014345,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD64E/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[1]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_63_3_5/RAMA/WADR1",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.519,
+     "fmax_setup_mhz": 675.2194463200541,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 675.2194463200541,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rptr_bin_reg[2]/D",
+     "logic_levels": 1.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 7,
+     "w2r_launch": 7,
+     "r2w_capture": 7,
+     "r2w_launch": 7
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 7,
+      "safe": 7,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 7,
+      "safe": 7,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 40976.8,
+    "seq_area_um2": 32152.0864,
+    "cells": 1895,
+    "ff": 1080,
+    "comb_cells": 815,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -0.778792,
+     "wclk_fmax_mhz": 359.86860477502455,
+     "wclk_startpoint": "_2521_/Q",
+     "wclk_endpoint": "_1753_/DE",
+     "wclk_path_points": 10.0,
+     "rclk_wns_ns": -8.69219,
+     "rclk_fmax_mhz": 93.52620931726803,
+     "rclk_startpoint": "_2538_/Q",
+     "rclk_endpoint": "_2535_/D",
+     "rclk_path_points": 12.0
+    }
+   },
+   "wall_s": 91.9
+  },
+  {
+   "name": "d16_a7",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 16,
+    "ADDR_WIDTH": 7,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 92.0,
+    "lut_logic": 48.0,
+    "lut_mem": 44.0,
+    "ff": 64.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.167,
+     "dynamic_w": 0.011,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.327,
+     "fmax_setup_mhz": 597.7286312014345,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 597.7286312014345,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD64E/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[0]/C",
+     "endpoint": "u_fifo_mem/mem_reg_64_127_12_14/RAMA/WADR0",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.4,
+     "fmax_setup_mhz": 625.0,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 625.0,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 3.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 8,
+     "w2r_launch": 8,
+     "r2w_capture": 8,
+     "r2w_launch": 8
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 8,
+      "safe": 8,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 8,
+      "safe": 8,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 80576.0288,
+    "seq_area_um2": 63101.7696,
+    "cells": 3894,
+    "ff": 2112,
+    "comb_cells": 1782,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -0.382449,
+     "wclk_fmax_mhz": 419.73616224313724,
+     "wclk_startpoint": "_5548_/Q",
+     "wclk_endpoint": "_3708_/DE",
+     "wclk_path_points": 8.0,
+     "rclk_wns_ns": -23.821318,
+     "rclk_fmax_mhz": 38.72769004277783,
+     "rclk_startpoint": "_5567_/Q",
+     "rclk_endpoint": "_5567_/D",
+     "rclk_path_points": 6.0
+    }
+   },
+   "wall_s": 92.1
+  },
+  {
+   "name": "d32_a2",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 32,
+    "ADDR_WIDTH": 2,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 33.0,
+    "lut_logic": 11.0,
+    "lut_mem": 22.0,
+    "ff": 24.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.162,
+     "dynamic_w": 0.006,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.503,
+     "fmax_setup_mhz": 668.0026720106881,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 651.0416666666666,
+     "limited_by": "pulse width",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[1]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_3_6_11/RAMA/WADR1",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.585,
+     "fmax_setup_mhz": 706.7137809187279,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 706.7137809187279,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 2.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 3,
+     "w2r_launch": 3,
+     "r2w_capture": 3,
+     "r2w_launch": 3
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 3,
+      "safe": 3,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 3,
+      "safe": 3,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 5411.44,
+    "seq_area_um2": 4445.5136,
+    "cells": 223,
+    "ff": 152,
+    "comb_cells": 71,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -2.400026,
+     "wclk_fmax_mhz": 227.27138430545637,
+     "wclk_startpoint": "_220_/Q",
+     "wclk_endpoint": "_188_/DE",
+     "wclk_path_points": 4.0,
+     "rclk_wns_ns": -0.444006,
+     "rclk_fmax_mhz": 409.1642982873201,
+     "rclk_startpoint": "_227_/Q",
+     "rclk_endpoint": "_226_/D",
+     "rclk_path_points": 12.0
+    }
+   },
+   "wall_s": 83.5
+  },
+  {
+   "name": "d32_a3",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 32,
+    "ADDR_WIDTH": 3,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 39.0,
+    "lut_logic": 17.0,
+    "lut_mem": 22.0,
+    "ff": 32.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.163,
+     "dynamic_w": 0.007,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.545,
+     "fmax_setup_mhz": 687.2852233676975,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 651.0416666666666,
+     "limited_by": "pulse width",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[0]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_7_24_29/RAMA/WADR0",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.486,
+     "fmax_setup_mhz": 660.5019815059445,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 660.5019815059445,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 2.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 4,
+     "w2r_launch": 4,
+     "r2w_capture": 4,
+     "r2w_launch": 4
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 4,
+      "safe": 4,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 4,
+      "safe": 4,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 10689.0016,
+    "seq_area_um2": 8489.392,
+    "cells": 446,
+    "ff": 288,
+    "comb_cells": 158,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -1.374629,
+     "wclk_fmax_mhz": 296.328870521767,
+     "wclk_startpoint": "_516_/Q",
+     "wclk_endpoint": "_484_/DE",
+     "wclk_path_points": 8.0,
+     "rclk_wns_ns": -1.525664,
+     "rclk_fmax_mhz": 283.63451537072166,
+     "rclk_startpoint": "_527_/Q",
+     "rclk_endpoint": "_524_/D",
+     "rclk_path_points": 10.0
+    }
+   },
+   "wall_s": 80.3
+  },
+  {
+   "name": "d32_a4",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 32,
+    "ADDR_WIDTH": 4,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 45.0,
+    "lut_logic": 23.0,
+    "lut_mem": 22.0,
+    "ff": 40.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.164,
+     "dynamic_w": 0.008,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.462,
+     "fmax_setup_mhz": 650.1950585175553,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 650.1950585175553,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[0]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_15_12_17/RAMA/WADR0",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.627,
+     "fmax_setup_mhz": 728.3321194464676,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 728.3321194464676,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[2]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 3.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 5,
+     "w2r_launch": 5,
+     "r2w_capture": 5,
+     "r2w_launch": 5
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 5,
+      "safe": 5,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 5,
+      "safe": 5,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 20580.9888,
+    "seq_area_um2": 16376.9568,
+    "cells": 830,
+    "ff": 552,
+    "comb_cells": 278,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -1.549153,
+     "wclk_fmax_mhz": 281.75736577149536,
+     "wclk_startpoint": "_1036_/Q",
+     "wclk_endpoint": "_0972_/DE",
+     "wclk_path_points": 8.0,
+     "rclk_wns_ns": -4.097984,
+     "rclk_fmax_mhz": 163.98862312528206,
+     "rclk_startpoint": "_0497_/Q",
+     "rclk_endpoint": "_0494_/D",
+     "rclk_path_points": 8.0
+    }
+   },
+   "wall_s": 84.5
+  },
+  {
+   "name": "d32_a4_lvl",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 32,
+    "ADDR_WIDTH": 4,
+    "SYNC_STAGES": 2,
+    "EN_LEVEL": 1
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 61.0,
+    "lut_logic": 39.0,
+    "lut_mem": 22.0,
+    "ff": 40.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.165,
+     "dynamic_w": 0.009,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.351,
+     "fmax_setup_mhz": 606.4281382656155,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 606.4281382656155,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[0]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_15_18_23/RAMA/WADR0",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.493,
+     "fmax_setup_mhz": 663.5700066357,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 663.5700066357,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_sync_w2r/sync_pipeline_reg[1][1]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 3.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 5,
+     "w2r_launch": 5,
+     "r2w_capture": 5,
+     "r2w_launch": 5
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 5,
+      "safe": 5,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 5,
+      "safe": 5,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 20806.2048,
+    "seq_area_um2": 16376.9568,
+    "cells": 837,
+    "ff": 552,
+    "comb_cells": 285,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -1.605028,
+     "wclk_fmax_mhz": 277.39035591401785,
+     "wclk_startpoint": "_1030_/Q",
+     "wclk_endpoint": "_0998_/DE",
+     "wclk_path_points": 8.0,
+     "rclk_wns_ns": -4.184139,
+     "rclk_fmax_mhz": 161.7039979211334,
+     "rclk_startpoint": "_1043_/Q",
+     "rclk_endpoint": "_1040_/D",
+     "rclk_path_points": 12.0
+    }
+   },
+   "wall_s": 88.4
+  },
+  {
+   "name": "d32_a4_s3",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 32,
+    "ADDR_WIDTH": 4,
+    "SYNC_STAGES": 3
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 43.0,
+    "lut_logic": 21.0,
+    "lut_mem": 22.0,
+    "ff": 50.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.165,
+     "dynamic_w": 0.009,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.443,
+     "fmax_setup_mhz": 642.2607578676943,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 642.2607578676943,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[1]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_15_0_5/RAMA/WADR1",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.32,
+     "fmax_setup_mhz": 595.2380952380953,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 595.2380952380953,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[2]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 3.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 5,
+     "w2r_launch": 5,
+     "r2w_capture": 5,
+     "r2w_launch": 5
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 5,
+      "safe": 5,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 5,
+      "safe": 5,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 20832.48,
+    "seq_area_um2": 16627.1968,
+    "cells": 840,
+    "ff": 562,
+    "comb_cells": 278,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -1.549153,
+     "wclk_fmax_mhz": 281.75736577149536,
+     "wclk_startpoint": "_1046_/Q",
+     "wclk_endpoint": "_0982_/DE",
+     "wclk_path_points": 8.0,
+     "rclk_wns_ns": -4.097984,
+     "rclk_fmax_mhz": 163.98862312528206,
+     "rclk_startpoint": "_0497_/Q",
+     "rclk_endpoint": "_0494_/D",
+     "rclk_path_points": 8.0
+    }
+   },
+   "wall_s": 76.1
+  },
+  {
+   "name": "d32_a5",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 32,
+    "ADDR_WIDTH": 5,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 51.0,
+    "lut_logic": 29.0,
+    "lut_mem": 22.0,
+    "ff": 48.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.165,
+     "dynamic_w": 0.009,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.427,
+     "fmax_setup_mhz": 635.7279084551813,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 635.7279084551813,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[3]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_31_12_17/RAMA/WADR3",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.481,
+     "fmax_setup_mhz": 658.3278472679394,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 658.3278472679394,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[2]/C",
+     "endpoint": "u_rptr_empty/rptr_gray_reg[3]/D",
+     "logic_levels": 2.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 6,
+     "w2r_launch": 6,
+     "r2w_capture": 6,
+     "r2w_launch": 6
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 6,
+      "safe": 6,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 6,
+      "safe": 6,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 40447.5424,
+    "seq_area_um2": 31951.8944,
+    "cells": 1932,
+    "ff": 1072,
+    "comb_cells": 860,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -1.186574,
+     "wclk_fmax_mhz": 313.81665701157414,
+     "wclk_startpoint": "_2197_/Q",
+     "wclk_endpoint": "_2197_/D",
+     "wclk_path_points": 14.0,
+     "rclk_wns_ns": -8.215158,
+     "rclk_fmax_mhz": 97.89373791379438,
+     "rclk_startpoint": "_2212_/Q",
+     "rclk_endpoint": "_2209_/D",
+     "rclk_path_points": 12.0
+    }
+   },
+   "wall_s": 78.0
+  },
+  {
+   "name": "d32_a6",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 32,
+    "ADDR_WIDTH": 6,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 76.0,
+    "lut_logic": 32.0,
+    "lut_mem": 44.0,
+    "ff": 56.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.166,
+     "dynamic_w": 0.01,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.306,
+     "fmax_setup_mhz": 590.318772136954,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 590.318772136954,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD64E/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[1]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_63_27_29/RAMA/WADR1",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.546,
+     "fmax_setup_mhz": 687.757909215956,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 687.757909215956,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[3]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 3.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 7,
+     "w2r_launch": 7,
+     "r2w_capture": 7,
+     "r2w_launch": 7
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 7,
+      "safe": 7,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 7,
+      "safe": 7,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 79789.024,
+    "seq_area_um2": 62901.5776,
+    "cells": 3810,
+    "ff": 2104,
+    "comb_cells": 1706,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -1.992571,
+     "wclk_fmax_mhz": 250.46517644895985,
+     "wclk_startpoint": "_5311_/Q",
+     "wclk_endpoint": "_3775_/DE",
+     "wclk_path_points": 10.0,
+     "rclk_wns_ns": -24.225187,
+     "rclk_fmax_mhz": 38.13128196187886,
+     "rclk_startpoint": "_5328_/Q",
+     "rclk_endpoint": "_5328_/D",
+     "rclk_path_points": 6.0
+    }
+   },
+   "wall_s": 79.1
+  },
+  {
+   "name": "d32_a7",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 32,
+    "ADDR_WIDTH": 7,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 144.0,
+    "lut_logic": 56.0,
+    "lut_mem": 88.0,
+    "ff": 64.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.168,
+     "dynamic_w": 0.012,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.283,
+     "fmax_setup_mhz": 582.4111822947,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 582.4111822947,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD64E/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[1]/C",
+     "endpoint": "u_fifo_mem/mem_reg_64_127_9_11/RAMA/WADR1",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.311,
+     "fmax_setup_mhz": 592.0663114268798,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 592.0663114268798,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[3]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 3.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 8,
+     "w2r_launch": 8,
+     "r2w_capture": 8,
+     "r2w_launch": 8
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 8,
+      "safe": 8,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 8,
+      "safe": 8,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 158507.0208,
+    "seq_area_um2": 124600.752,
+    "cells": 7511,
+    "ff": 4160,
+    "comb_cells": 3351,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -1.076707,
+     "wclk_fmax_mhz": 325.0228247278665,
+     "wclk_startpoint": "_10718_/Q",
+     "wclk_endpoint": "_07806_/DE",
+     "wclk_path_points": 8.0,
+     "rclk_wns_ns": -36.045292,
+     "rclk_fmax_mhz": 26.28446116276358,
+     "rclk_startpoint": "_10737_/Q",
+     "rclk_endpoint": "_10734_/D",
+     "rclk_path_points": 10.0
+    }
+   },
+   "wall_s": 95.3
+  },
+  {
+   "name": "d33_a2",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 33,
+    "ADDR_WIDTH": 2,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 35.0,
+    "lut_logic": 11.0,
+    "lut_mem": 24.0,
+    "ff": 24.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.162,
+     "dynamic_w": 0.006,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.583,
+     "fmax_setup_mhz": 705.7163020465773,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 651.0416666666666,
+     "limited_by": "pulse width",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wfull_reg/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_3_18_23/RAMA/WE",
+     "logic_levels": 1.0
+    },
+    "rclk": {
+     "wns_ns": 0.552,
+     "fmax_setup_mhz": 690.6077348066299,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 690.6077348066299,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rptr_bin_reg[2]/D",
+     "logic_levels": 1.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 3,
+     "w2r_launch": 3,
+     "r2w_capture": 3,
+     "r2w_launch": 3
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 3,
+      "safe": 3,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 3,
+      "safe": 3,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 5552.8256,
+    "seq_area_um2": 4565.6288,
+    "cells": 228,
+    "ff": 156,
+    "comb_cells": 72,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -2.506425,
+     "wclk_fmax_mhz": 221.90539063670204,
+     "wclk_startpoint": "_225_/Q",
+     "wclk_endpoint": "_192_/DE",
+     "wclk_path_points": 4.0,
+     "rclk_wns_ns": -0.468068,
+     "rclk_fmax_mhz": 405.17522207653917,
+     "rclk_startpoint": "_232_/Q",
+     "rclk_endpoint": "_231_/D",
+     "rclk_path_points": 12.0
+    }
+   },
+   "wall_s": 78.1
+  },
+  {
+   "name": "d33_a8",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 33,
+    "ADDR_WIDTH": 8,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 254.0,
+    "lut_logic": 78.0,
+    "lut_mem": 176.0,
+    "ff": 72.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.174,
+     "dynamic_w": 0.018,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.245,
+     "fmax_setup_mhz": 569.8005698005699,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 569.8005698005699,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD64E/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[3]/C",
+     "endpoint": "u_fifo_mem/mem_reg_128_191_6_8/RAMA/WADR3",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.45,
+     "fmax_setup_mhz": 645.1612903225806,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 645.1612903225806,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 3.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 9,
+     "w2r_launch": 9,
+     "r2w_capture": 9,
+     "r2w_launch": 9
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 9,
+      "safe": 9,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 9,
+      "safe": 9,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 324338.5664,
+    "seq_area_um2": 255486.2816,
+    "cells": 15486,
+    "ff": 8520,
+    "comb_cells": 6966,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -1.902758,
+     "wclk_fmax_mhz": 256.22905647749616,
+     "wclk_startpoint": "_15578_/Q",
+     "wclk_endpoint": "_15578_/D",
+     "wclk_path_points": 16.0,
+     "rclk_wns_ns": -170.971146,
+     "rclk_fmax_mhz": 5.781311063291446,
+     "rclk_startpoint": "_15599_/Q",
+     "rclk_endpoint": "_15596_/D",
+     "rclk_path_points": 14.0
+    }
+   },
+   "wall_s": 99.6
+  },
+  {
+   "name": "d64_a2",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 64,
+    "ADDR_WIDTH": 2,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 55.0,
+    "lut_logic": 11.0,
+    "lut_mem": 44.0,
+    "ff": 24.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.163,
+     "dynamic_w": 0.007,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.318,
+     "fmax_setup_mhz": 594.5303210463734,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 594.5303210463734,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[1]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_3_18_23/RAMA/WADR1",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.636,
+     "fmax_setup_mhz": 733.1378299120236,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 733.1378299120236,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 2.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 3,
+     "w2r_launch": 3,
+     "r2w_capture": 3,
+     "r2w_launch": 3
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 3,
+      "safe": 3,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 3,
+      "safe": 3,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 9975.8176,
+    "seq_area_um2": 8289.2,
+    "cells": 383,
+    "ff": 280,
+    "comb_cells": 103,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -5.80479,
+     "wclk_fmax_mhz": 128.12644542646248,
+     "wclk_startpoint": "_380_/Q",
+     "wclk_endpoint": "_316_/DE",
+     "wclk_path_points": 4.0,
+     "rclk_wns_ns": -1.689631,
+     "rclk_fmax_mhz": 271.0298130084011,
+     "rclk_startpoint": "_387_/Q",
+     "rclk_endpoint": "_386_/D",
+     "rclk_path_points": 12.0
+    }
+   },
+   "wall_s": 75.8
+  },
+  {
+   "name": "d64_a3",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 64,
+    "ADDR_WIDTH": 3,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 61.0,
+    "lut_logic": 17.0,
+    "lut_mem": 44.0,
+    "ff": 32.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.165,
+     "dynamic_w": 0.008,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.317,
+     "fmax_setup_mhz": 594.1770647653001,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 594.1770647653001,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[2]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_7_42_47/RAMA/WADR2",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.628,
+     "fmax_setup_mhz": 728.862973760933,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 728.862973760933,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rempty_reg/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 2.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 4,
+     "w2r_launch": 4,
+     "r2w_capture": 4,
+     "r2w_launch": 4
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 4,
+      "safe": 4,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 4,
+      "safe": 4,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 20178.1024,
+    "seq_area_um2": 16176.7648,
+    "cells": 798,
+    "ff": 544,
+    "comb_cells": 254,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -3.622156,
+     "wclk_fmax_mhz": 177.86770769078623,
+     "wclk_startpoint": "_932_/Q",
+     "wclk_endpoint": "_868_/DE",
+     "wclk_path_points": 8.0,
+     "rclk_wns_ns": -3.958284,
+     "rclk_fmax_mhz": 167.83355744707706,
+     "rclk_startpoint": "_943_/Q",
+     "rclk_endpoint": "_940_/D",
+     "rclk_path_points": 10.0
+    }
+   },
+   "wall_s": 74.5
+  },
+  {
+   "name": "d64_a4",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 64,
+    "ADDR_WIDTH": 4,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 66.0,
+    "lut_logic": 22.0,
+    "lut_mem": 44.0,
+    "ff": 40.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.166,
+     "dynamic_w": 0.009,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.299,
+     "fmax_setup_mhz": 587.8894767783656,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 587.8894767783656,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[1]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_15_24_29/RAMA/WADR1",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.586,
+     "fmax_setup_mhz": 707.2135785007072,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 707.2135785007072,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[2]/C",
+     "endpoint": "u_rptr_empty/rptr_bin_reg[2]/D",
+     "logic_levels": 1.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 5,
+     "w2r_launch": 5,
+     "r2w_capture": 5,
+     "r2w_launch": 5
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 5,
+      "safe": 5,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 5,
+      "safe": 5,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 39490.3744,
+    "seq_area_um2": 31751.7024,
+    "cells": 1527,
+    "ff": 1064,
+    "comb_cells": 463,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -3.789777,
+     "wclk_fmax_mhz": 172.718223862508,
+     "wclk_startpoint": "_1165_/Q",
+     "wclk_endpoint": "_1037_/DE",
+     "wclk_path_points": 8.0,
+     "rclk_wns_ns": -8.709528,
+     "rclk_fmax_mhz": 93.37479672306753,
+     "rclk_startpoint": "_1178_/Q",
+     "rclk_endpoint": "_1175_/D",
+     "rclk_path_points": 12.0
+    }
+   },
+   "wall_s": 78.1
+  },
+  {
+   "name": "d64_a5",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 64,
+    "ADDR_WIDTH": 5,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 73.0,
+    "lut_logic": 29.0,
+    "lut_mem": 44.0,
+    "ff": 48.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.166,
+     "dynamic_w": 0.01,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.326,
+     "fmax_setup_mhz": 597.3715651135007,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 597.3715651135007,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[0]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_31_18_23/RAMA/WADR0",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.441,
+     "fmax_setup_mhz": 641.4368184733804,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 641.4368184733804,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 2.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 6,
+     "w2r_launch": 6,
+     "r2w_capture": 6,
+     "r2w_launch": 6
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 6,
+      "safe": 6,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 6,
+      "safe": 6,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 79194.704,
+    "seq_area_um2": 62701.3856,
+    "cells": 3675,
+    "ff": 2096,
+    "comb_cells": 1579,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -2.721308,
+     "wclk_fmax_mhz": 211.80571146809314,
+     "wclk_startpoint": "_4627_/Q",
+     "wclk_endpoint": "_4627_/D",
+     "wclk_path_points": 14.0,
+     "rclk_wns_ns": -16.824417,
+     "rclk_fmax_mhz": 53.12249510834784,
+     "rclk_startpoint": "_4642_/Q",
+     "rclk_endpoint": "_4639_/D",
+     "rclk_path_points": 12.0
+    }
+   },
+   "wall_s": 80.8
+  },
+  {
+   "name": "d64_a6",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 64,
+    "ADDR_WIDTH": 6,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 120.0,
+    "lut_logic": 34.0,
+    "lut_mem": 86.0,
+    "ff": 56.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.168,
+     "dynamic_w": 0.012,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.279,
+     "fmax_setup_mhz": 581.0575246949447,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 581.0575246949447,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD64E/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[5]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_63_3_5/RAMA/WADR5",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.48,
+     "fmax_setup_mhz": 657.8947368421052,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 657.8947368421052,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rempty_reg/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 3.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 7,
+     "w2r_launch": 7,
+     "r2w_capture": 7,
+     "r2w_launch": 7
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 7,
+      "safe": 7,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 7,
+      "safe": 7,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 157448.5056,
+    "seq_area_um2": 124400.56,
+    "cells": 7505,
+    "ff": 4152,
+    "comb_cells": 3353,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -4.395693,
+     "wclk_fmax_mhz": 156.3552221784254,
+     "wclk_startpoint": "_10621_/Q",
+     "wclk_endpoint": "_07549_/DE",
+     "wclk_path_points": 10.0,
+     "rclk_wns_ns": -54.666328,
+     "rclk_fmax_mhz": 17.647164291287766,
+     "rclk_startpoint": "_10638_/Q",
+     "rclk_endpoint": "_10638_/D",
+     "rclk_path_points": 6.0
+    }
+   },
+   "wall_s": 90.3
+  },
+  {
+   "name": "d64_a7",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 64,
+    "ADDR_WIDTH": 7,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 243.0,
+    "lut_logic": 71.0,
+    "lut_mem": 172.0,
+    "ff": 64.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.174,
+     "dynamic_w": 0.018,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.266,
+     "fmax_setup_mhz": 576.7012687427913,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 576.7012687427913,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD64E/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[0]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_63_42_44/RAMA/WADR0",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.474,
+     "fmax_setup_mhz": 655.307994757536,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 655.307994757536,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 3.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 8,
+     "w2r_launch": 8,
+     "r2w_capture": 8,
+     "r2w_launch": 8
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 8,
+      "safe": 8,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 8,
+      "safe": 8,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 313134.0704,
+    "seq_area_um2": 247598.7168,
+    "cells": 14780,
+    "ff": 8256,
+    "comb_cells": 6524,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -2.456682,
+     "wclk_fmax_mhz": 224.38217490052017,
+     "wclk_startpoint": "_12936_/Q",
+     "wclk_endpoint": "_15368_/DE",
+     "wclk_path_points": 8.0,
+     "rclk_wns_ns": -147.409164,
+     "rclk_fmax_mhz": 6.693029886707619,
+     "rclk_startpoint": "_12955_/Q",
+     "rclk_endpoint": "_12952_/D",
+     "rclk_path_points": 14.0
+    }
+   },
+   "wall_s": 91.9
+  },
+  {
+   "name": "d8_a2",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 8,
+    "ADDR_WIDTH": 2,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 16.0,
+    "lut_logic": 10.0,
+    "lut_mem": 6.0,
+    "ff": 24.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.16,
+     "dynamic_w": 0.004,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.518,
+     "fmax_setup_mhz": 674.7638326585695,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 651.0416666666666,
+     "limited_by": "pulse width",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[0]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_3_0_5/RAMA/WADR0",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.623,
+     "fmax_setup_mhz": 726.2164124909223,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 726.2164124909223,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 2.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 3,
+     "w2r_launch": 3,
+     "r2w_capture": 3,
+     "r2w_launch": 3
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 3,
+      "safe": 3,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 3,
+      "safe": 3,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 1986.9056,
+    "seq_area_um2": 1562.7488,
+    "cells": 103,
+    "ff": 56,
+    "comb_cells": 47,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": 0.153413,
+     "wclk_fmax_mhz": 541.5396079361547,
+     "wclk_startpoint": "_100_/Q",
+     "wclk_endpoint": "_092_/DE",
+     "wclk_path_points": 4.0,
+     "rclk_wns_ns": 0.514343,
+     "rclk_fmax_mhz": 673.1028763705216,
+     "rclk_startpoint": "_107_/Q",
+     "rclk_endpoint": "_106_/D",
+     "rclk_path_points": 12.0
+    }
+   },
+   "wall_s": 76.6
+  },
+  {
+   "name": "d8_a3",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 8,
+    "ADDR_WIDTH": 3,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 22.0,
+    "lut_logic": 16.0,
+    "lut_mem": 6.0,
+    "ff": 32.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.161,
+     "dynamic_w": 0.005,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.566,
+     "fmax_setup_mhz": 697.3500697350069,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 651.0416666666666,
+     "limited_by": "pulse width",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[1]/C",
+     "endpoint": "u_wptr_full/wfull_reg/D",
+     "logic_levels": 2.0
+    },
+    "rclk": {
+     "wns_ns": 0.546,
+     "fmax_setup_mhz": 687.757909215956,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 687.757909215956,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[2]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 2.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 4,
+     "w2r_launch": 4,
+     "r2w_capture": 4,
+     "r2w_launch": 4
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 4,
+      "safe": 4,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 4,
+      "safe": 4,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 3572.176,
+    "seq_area_um2": 2723.8624,
+    "cells": 182,
+    "ff": 96,
+    "comb_cells": 86,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": 0.094523,
+     "wclk_fmax_mhz": 524.8029758427942,
+     "wclk_startpoint": "_204_/Q",
+     "wclk_endpoint": "_204_/D",
+     "wclk_path_points": 12.0,
+     "rclk_wns_ns": 0.305024,
+     "rclk_fmax_mhz": 589.9788551578312,
+     "rclk_startpoint": "_215_/Q",
+     "rclk_endpoint": "_212_/D",
+     "rclk_path_points": 10.0
+    }
+   },
+   "wall_s": 77.7
+  },
+  {
+   "name": "d8_a4",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 8,
+    "ADDR_WIDTH": 4,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 28.0,
+    "lut_logic": 22.0,
+    "lut_mem": 6.0,
+    "ff": 40.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.162,
+     "dynamic_w": 0.006,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.587,
+     "fmax_setup_mhz": 707.7140835102618,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 651.0416666666666,
+     "limited_by": "pulse width",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[2]/C",
+     "endpoint": "u_wptr_full/wfull_reg/D",
+     "logic_levels": 3.0
+    },
+    "rclk": {
+     "wns_ns": 0.53,
+     "fmax_setup_mhz": 680.2721088435375,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 680.2721088435375,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 2.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 5,
+     "w2r_launch": 5,
+     "r2w_capture": 5,
+     "r2w_launch": 5
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 5,
+      "safe": 5,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 5,
+      "safe": 5,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 6318.56,
+    "seq_area_um2": 4845.8976,
+    "cells": 301,
+    "ff": 168,
+    "comb_cells": 133,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": 0.0096,
+     "wclk_fmax_mhz": 502.411575562701,
+     "wclk_startpoint": "_356_/Q",
+     "wclk_endpoint": "_356_/D",
+     "wclk_path_points": 12.0,
+     "rclk_wns_ns": -0.586897,
+     "rclk_fmax_mhz": 386.5635160580417,
+     "rclk_startpoint": "_369_/Q",
+     "rclk_endpoint": "_366_/D",
+     "rclk_path_points": 8.0
+    }
+   },
+   "wall_s": 78.0
+  },
+  {
+   "name": "d8_a5",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 8,
+    "ADDR_WIDTH": 5,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 35.0,
+    "lut_logic": 29.0,
+    "lut_mem": 6.0,
+    "ff": 48.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.163,
+     "dynamic_w": 0.007,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.587,
+     "fmax_setup_mhz": 707.7140835102618,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 651.0416666666666,
+     "limited_by": "pulse width",
+     "pulse_limiter": "RAMD32/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wfull_reg/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_31_0_5/RAMA/WE",
+     "logic_levels": 1.0
+    },
+    "rclk": {
+     "wns_ns": 0.584,
+     "fmax_setup_mhz": 706.2146892655368,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 706.2146892655368,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[0]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 3.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 6,
+     "w2r_launch": 6,
+     "r2w_capture": 6,
+     "r2w_launch": 6
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 6,
+      "safe": 6,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 6,
+      "safe": 6,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 11553.5808,
+    "seq_area_um2": 8889.776,
+    "cells": 619,
+    "ff": 304,
+    "comb_cells": 315,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -0.075864,
+     "wclk_fmax_mhz": 481.7271266325732,
+     "wclk_startpoint": "_842_/Q",
+     "wclk_endpoint": "_842_/D",
+     "wclk_path_points": 14.0,
+     "rclk_wns_ns": -1.450508,
+     "rclk_fmax_mhz": 289.81239863811356,
+     "rclk_startpoint": "_857_/Q",
+     "rclk_endpoint": "_854_/D",
+     "rclk_path_points": 12.0
+    }
+   },
+   "wall_s": 74.5
+  },
+  {
+   "name": "d8_a6",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 8,
+    "ADDR_WIDTH": 6,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 45.0,
+    "lut_logic": 33.0,
+    "lut_mem": 12.0,
+    "ff": 56.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.164,
+     "dynamic_w": 0.007,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.391,
+     "fmax_setup_mhz": 621.5040397762585,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 621.5040397762585,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD64E/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[1]/C",
+     "endpoint": "u_fifo_mem/mem_reg_0_63_3_5/RAMA/WADR1",
+     "logic_levels": 0.0
+    },
+    "rclk": {
+     "wns_ns": 0.506,
+     "fmax_setup_mhz": 669.3440428380187,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 669.3440428380187,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rptr_bin_reg[6]/D",
+     "logic_levels": 2.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 7,
+     "w2r_launch": 7,
+     "r2w_capture": 7,
+     "r2w_launch": 7
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 7,
+      "safe": 7,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 7,
+      "safe": 7,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 21628.2432,
+    "seq_area_um2": 16777.3408,
+    "cells": 1043,
+    "ff": 568,
+    "comb_cells": 475,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -0.107356,
+     "wclk_fmax_mhz": 474.5282714453562,
+     "wclk_startpoint": "_1337_/Q",
+     "wclk_endpoint": "_1337_/D",
+     "wclk_path_points": 14.0,
+     "rclk_wns_ns": -4.360411,
+     "rclk_fmax_mhz": 157.2225442664004,
+     "rclk_startpoint": "_1354_/Q",
+     "rclk_endpoint": "_1351_/D",
+     "rclk_path_points": 12.0
+    }
+   },
+   "wall_s": 84.1
+  },
+  {
+   "name": "d8_a7",
+   "top": "async_fifo",
+   "generics": {
+    "DATA_WIDTH": 8,
+    "ADDR_WIDTH": 7,
+    "SYNC_STAGES": 2
+   },
+   "period_ns": 2.0,
+   "vivado": {
+    "lut": 69.0,
+    "lut_logic": 45.0,
+    "lut_mem": 24.0,
+    "ff": 64.0,
+    "bram_tiles": 0.0,
+    "dsp": 0.0,
+    "power": {
+     "total_w": 0.165,
+     "dynamic_w": 0.009,
+     "static_w": 0.156
+    },
+    "ff_replicated": 0.0,
+    "version": 2026.1,
+    "wclk": {
+     "wns_ns": 0.344,
+     "fmax_setup_mhz": 603.8647342995168,
+     "fmax_pulse_mhz": 651.0416666666666,
+     "fmax_mhz": 603.8647342995168,
+     "limited_by": "setup",
+     "pulse_limiter": "RAMD64E/CLK low pulse width 0.768 ns",
+     "startpoint": "u_wptr_full/wptr_bin_reg[3]/C",
+     "endpoint": "u_wptr_full/wptr_bin_reg[3]/D",
+     "logic_levels": 1.0
+    },
+    "rclk": {
+     "wns_ns": 0.476,
+     "fmax_setup_mhz": 656.1679790026246,
+     "fmax_pulse_mhz": 1250.0,
+     "fmax_mhz": 656.1679790026246,
+     "limited_by": "setup",
+     "pulse_limiter": "FDCE/C low pulse width 0.4 ns",
+     "startpoint": "u_rptr_empty/rptr_bin_reg[1]/C",
+     "endpoint": "u_rptr_empty/rempty_reg/D",
+     "logic_levels": 3.0
+    },
+    "cdc_constraint_cells": {
+     "w2r_capture": 8,
+     "w2r_launch": 8,
+     "r2w_capture": 8,
+     "r2w_launch": 8
+    },
+    "cdc_constraints_complete": true,
+    "report_cdc": [
+     {
+      "src": "wclk",
+      "dst": "rclk",
+      "endpoints": 8,
+      "safe": 8,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     },
+     {
+      "src": "rclk",
+      "dst": "wclk",
+      "endpoints": 8,
+      "safe": 8,
+      "unsafe": 0,
+      "unknown": 0,
+      "no_async_reg": 0
+     }
+    ]
+   },
+   "sky130": {
+    "area_um2": 41683.728,
+    "seq_area_um2": 32352.2784,
+    "cells": 2149,
+    "ff": 1088,
+    "comb_cells": 1061,
+    "latches": 0,
+    "pre_map_mem_cells": 1,
+    "sta": {
+     "wclk_period_ns": 2.0,
+     "rclk_period_ns": 2.0,
+     "wclk_wns_ns": -0.247457,
+     "wclk_fmax_mhz": 444.9473338088338,
+     "wclk_startpoint": "_3090_/Q",
+     "wclk_endpoint": "_3090_/D",
+     "wclk_path_points": 16.0,
+     "rclk_wns_ns": -10.738887,
+     "rclk_fmax_mhz": 78.49979358479277,
+     "rclk_startpoint": "_3109_/Q",
+     "rclk_endpoint": "_3109_/D",
+     "rclk_path_points": 6.0
+    }
+   },
+   "wall_s": 68.2
+  }
+ ]
+}

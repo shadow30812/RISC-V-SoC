@@ -1,0 +1,24 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sat Oct 17 21:50:46 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_exceptions -file fpga/vivado/out/probe_maxdelay/exceptions.txt
+| Design       : async_fifo
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Exceptions Report
+
+Position  From                                                                              Through         To                                                                     Setup           Hold            Status           
+--------  --------------------------------------------------------------------------------  --------------  ---------------------------------------------------------------------  --------------  --------------  -----------------
+3         [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects   *               [get_cells -hier -filter {NAME =~ *u_sync_w2r/sync_pipeline_reg[0]*}]  max_dpo=2       -               
+          [get_cells -hier -filter {NAME =~ *u_sync_w2r/sync_pipeline_reg[0]*}] -filter {R                                                                                                                         
+          EF_PIN_NAME == D}]]]                                                                                                                                                                                     
+4         [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects   *               [get_cells -hier -filter {NAME =~ *u_sync_r2w/sync_pipeline_reg[0]*}]  max_dpo=2       -               
+          [get_cells -hier -filter {NAME =~ *u_sync_r2w/sync_pipeline_reg[0]*}] -filter {R                                                                                                                         
+          EF_PIN_NAME == D}]]]                                                                                                                                                                                     
+

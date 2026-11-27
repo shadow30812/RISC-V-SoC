@@ -1,0 +1,48 @@
+# async_fifo.sby -- bounded multiclock proof of async_fifo (SymbiYosys)
+#
+#   cd formal && sby -f async_fifo.sby            (all tasks)
+#   cd formal && sby -f async_fifo.sby bmc_a2     (one task)
+#
+# Tasks: bmc_a2 / bmc_a3 = ADDR_WIDTH 2 / 3, bounded model check to the stated
+# depth in solver steps (each step may toggle either clock); cover_a2 =
+# reachability witnesses (full, then empty again). DATA_WIDTH = 1: the
+# tracked-word property does not depend on the word width (the tracked word
+# is solver-chosen, so a 1-bit word still tells "this word" from "a wrong
+# word"), and the narrower memory keeps the depth reachable (bitwuzla vs yices
+# and 4-bit vs 1-bit timings: results/formal.json).
+# Properties: formal/async_fifo_formal.sv. Results: formal/<task>/status and
+# logfile.txt, summarized by scripts/parse_metrics.py.
+
+[tasks]
+bmc_a2
+bmc_a3
+cover_a2
+
+[options]
+bmc_a2: mode bmc
+bmc_a2: depth 32
+bmc_a3: mode bmc
+bmc_a3: depth 28
+cover_a2: mode cover
+cover_a2: depth 60
+multiclock on
+
+[engines]
+bmc_a2: smtbmc yices
+bmc_a3: smtbmc yices
+cover_a2: smtbmc yices
+
+[script]
+bmc_a2: read_slang --top async_fifo -G DATA_WIDTH=1 -G ADDR_WIDTH=2 -G SYNC_STAGES=2 -D FORMAL gray_pkg.sv cdc_sync.sv fifo_mem.sv wptr_full.sv rptr_empty.sv async_fifo.sv async_fifo_formal.sv
+cover_a2: read_slang --top async_fifo -G DATA_WIDTH=1 -G ADDR_WIDTH=2 -G SYNC_STAGES=2 -D FORMAL gray_pkg.sv cdc_sync.sv fifo_mem.sv wptr_full.sv rptr_empty.sv async_fifo.sv async_fifo_formal.sv
+bmc_a3: read_slang --top async_fifo -G DATA_WIDTH=1 -G ADDR_WIDTH=3 -G SYNC_STAGES=2 -D FORMAL gray_pkg.sv cdc_sync.sv fifo_mem.sv wptr_full.sv rptr_empty.sv async_fifo.sv async_fifo_formal.sv
+prep -top async_fifo
+
+[files]
+../rtl/gray_pkg.sv
+../rtl/cdc_sync.sv
+../rtl/fifo_mem.sv
+../rtl/wptr_full.sv
+../rtl/rptr_empty.sv
+../rtl/async_fifo.sv
+async_fifo_formal.sv

@@ -1,0 +1,37 @@
+{
+ "schema": "rtl-repro-v1",
+ "project": "async_fifo",
+ "pass": true,
+ "cases": [
+  {
+   "profile": "mix",
+   "clock": "w7_r13",
+   "seed": 4242,
+   "hash_a": "bcfe077fa5b002aa",
+   "hash_b": "bcfe077fa5b002aa",
+   "hash_other_seed": "04dea7f6cb0eea2e",
+   "same_seed_identical": true,
+   "other_seed_differs": true
+  },
+  {
+   "profile": "random_reset",
+   "clock": "w100M_r99M5",
+   "seed": 4343,
+   "hash_a": "b9516562e46627c1",
+   "hash_b": "b9516562e46627c1",
+   "hash_other_seed": "ff3f106adb666bc3",
+   "same_seed_identical": true,
+   "other_seed_differs": true
+  },
+  {
+   "profile": "fill_drain",
+   "clock": "w5_r11",
+   "seed": 4444,
+   "hash_a": "074fa1a1b1691b0a",
+   "hash_b": "074fa1a1b1691b0a",
+   "hash_other_seed": "99498b74d1be9dcd",
+   "same_seed_identical": true,
+   "other_seed_differs": true
+  }
+ ]
+}

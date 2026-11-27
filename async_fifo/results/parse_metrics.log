@@ -1,0 +1,135 @@
+{
+ "schema": "rtl-results-v1",
+ "project": "async_fifo",
+ "verification": {
+  "runs": 1188,
+  "pass": 1188,
+  "attempted_ops": 18257680,
+  "accepted_ops": 4179444,
+  "wr_accepted": 2093835,
+  "rd_accepted": 2085609,
+  "wr_rejected_full": 10522947,
+  "rd_rejected_empty": 3555289,
+  "compared": 2085609,
+  "mismatches": 0,
+  "assert_failures": 0,
+  "check_failures": 0,
+  "resets": 1453,
+  "sva_properties_max": 30,
+  "sva_evaluations": 1828098382,
+  "wclk_cycles": 75635929,
+  "rclk_cycles": 65249068,
+  "sim_time_ms": 960.2713631440013,
+  "param_configs": 12,
+  "clock_configs": 11,
+  "seeds": 1188,
+  "seed_range": [
+   100000,
+   101187
+  ],
+  "wall_s": 125.1,
+  "coverage_bins_hit": 786,
+  "coverage_bins_defined": 786,
+  "gray_src_transitions": 4179289,
+  "gray_transitions": 7963854,
+  "gray_violations": 0,
+  "tools": {
+   "verilator": "Verilator 5.030 2024-10-27 rev fedora-5.030",
+   "iverilog": "Icarus Verilog version 13.0 (stable) (v13_0)",
+   "yosys": "Yosys 0.68+182 (git sha1 0bf55a858-dirty, Release, Clang /usr/bin/clang++ 21.1.8)",
+   "python": "3.12.14"
+  }
+ },
+ "gray_exhaustive": {
+  "values_tested": 131070,
+  "conversion_errors": 0,
+  "roundtrip_errors": 0,
+  "bijection_errors": 0,
+  "transitions_tested": 131070,
+  "transitions_expected_one_bit": 131070,
+  "transitions_one_bit": 131070,
+  "transition_violations": 0,
+  "widths": [
+   1,
+   16
+  ]
+ },
+ "formal": {
+  "bmc_a2": {
+   "status": "PASS",
+   "steps_checked": 32
+  },
+  "bmc_a3": {
+   "status": "PASS",
+   "steps_checked": 28
+  },
+  "cover_a2": {
+   "status": "PASS",
+   "steps_checked": null
+  },
+  "mutants_as_expected": "8/9"
+ },
+ "mutation": {
+  "mutants": 11,
+  "detected": 11
+ },
+ "cdc_faults": {
+  "broken_designs_built": 2,
+  "broken_designs_detected": 2,
+  "control_runs_with_skew_le_min_period": 240,
+  "control_failures_with_skew_le_min_period": 0
+ },
+ "latency": {
+  "edges_match_prediction": true,
+  "w2r_edges_by_sync": {
+   "2": [
+    3
+   ],
+   "3": [
+    4
+   ]
+  }
+ },
+ "throughput": {
+  "min_full_rate_depth": {
+   "sync2_w5_r11": 8,
+   "sync2_w7_r11": 8,
+   "sync2_w7_r13": 8,
+   "sync2_w10_r20": 8,
+   "sync2_w11_r7": 8,
+   "sync2_w13_r7": 8,
+   "sync2_w20_r10": 8,
+   "sync2_w100M_r10M": 4,
+   "sync2_w10M_r100M": 4,
+   "sync2_w100M_r99M5": 8,
+   "sync2_w133M_r37M": 8,
+   "sync3_w5_r11": 8,
+   "sync3_w7_r11": 8,
+   "sync3_w7_r13": 8,
+   "sync3_w10_r20": 8,
+   "sync3_w11_r7": 8,
+   "sync3_w13_r7": 8,
+   "sync3_w20_r10": 8,
+   "sync3_w100M_r10M": 8,
+   "sync3_w10M_r100M": 8,
+   "sync3_w100M_r99M5": 16,
+   "sync3_w133M_r37M": 8
+  },
+  "full_rate_threshold": 0.999
+ },
+ "repro": {
+  "pass": true,
+  "cases": 3
+ },
+ "hardware_baseline": {
+  "config": "DATA_WIDTH 32, depth 16, SYNC_STAGES 2",
+  "lut": 45.0,
+  "lut_mem": 22.0,
+  "ff": 40.0,
+  "bram": 0.0,
+  "fmax_wclk_mhz": 650.1950585175553,
+  "fmax_rclk_mhz": 728.3321194464676,
+  "wclk_limited_by": "setup",
+  "rclk_limited_by": "setup",
+  "wclk_critical": "u_wptr_full/wptr_bin_reg[0]/C -> u_fifo_mem/mem_reg_0_15_12_17/RAMA/WADR0",
+  "r

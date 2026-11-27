@@ -1,0 +1,20 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sat Oct 17 21:13:12 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_exceptions -ignored -file fpga/vivado/out/probe_groups/exceptions_ignored.txt
+| Design       : async_fifo
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Exceptions Report
+
+Position  From                                                              Through         To                                                                     Setup           Hold            Status                         
+--------  ----------------------------------------------------------------  --------------  ---------------------------------------------------------------------  --------------  --------------  -------------------------------
+4         [get_cells -hier -filter {NAME =~ *u_wptr_full/wptr_gray_reg*}]   *               [get_cells -hier -filter {NAME =~ *u_sync_w2r/sync_pipeline_reg[0]*}]  max_dpo=2       -               Totally overridden path by CG 3
+5         [get_cells -hier -filter {NAME =~ *u_rptr_empty/rptr_gray_reg*}]  *               [get_cells -hier -filter {NAME =~ *u_sync_r2w/sync_pipeline_reg[0]*}]  max_dpo=2       -               Totally overridden path by CG 3
+

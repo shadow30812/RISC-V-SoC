@@ -1,0 +1,26 @@
+part xc7k325tffg900-2
+top async_fifo
+generics DATA_WIDTH=32 ADDR_WIDTH=4
+cdc_style maxdelay
+wclk_period_ns 2.0
+rclk_period_ns 2.0
+wclk_wns_ns 0.462
+wclk_fmax_mhz 650.1950585175553
+wclk_startpoint u_wptr_full/wptr_bin_reg[0]/C
+wclk_endpoint u_fifo_mem/mem_reg_0_15_12_17/RAMA/WADR0
+wclk_logic_levels 0
+rclk_wns_ns 0.627
+rclk_fmax_mhz 728.3321194464676
+rclk_startpoint u_rptr_empty/rptr_bin_reg[2]/C
+rclk_endpoint u_rptr_empty/rempty_reg/D
+rclk_logic_levels 3
+lut 27
+ff 40
+lutram 51
+bram 0
+dsp 0
+u_sync_w2r_hop0_slack_ns 1.484
+u_sync_w2r_hop0_datapath_ns 0.444
+u_sync_r2w_hop0_slack_ns 1.506
+u_sync_r2w_hop0_datapath_ns 0.422
+vivado 2026.1

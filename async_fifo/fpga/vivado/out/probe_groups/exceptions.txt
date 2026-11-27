@@ -1,0 +1,20 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sat Oct 17 21:13:12 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_exceptions -file fpga/vivado/out/probe_groups/exceptions.txt
+| Design       : async_fifo
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Exceptions Report
+
+Position  From                   Through         To                     Setup           Hold            Status           
+--------  ---------------------  --------------  ---------------------  --------------  --------------  -----------------
+3         [get_clocks { wclk }]                  [get_clocks { rclk }]  clock_group     clock_group     
+3         [get_clocks { rclk }]                  [get_clocks { wclk }]  clock_group     clock_group     
+

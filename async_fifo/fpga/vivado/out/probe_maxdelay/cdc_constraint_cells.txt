@@ -1,0 +1,4 @@
+w2r_capture 5 {u_sync_w2r/sync_pipeline_reg[0][0]} {u_sync_w2r/sync_pipeline_reg[0][1]} {u_sync_w2r/sync_pipeline_reg[0][2]} {u_sync_w2r/sync_pipeline_reg[0][3]} {u_sync_w2r/sync_pipeline_reg[0][4]}
+w2r_launch 5 {u_wptr_full/wptr_bin_reg[4]} {u_wptr_full/wptr_gray_reg[0]} {u_wptr_full/wptr_gray_reg[1]} {u_wptr_full/wptr_gray_reg[2]} {u_wptr_full/wptr_gray_reg[3]}
+r2w_capture 5 {u_sync_r2w/sync_pipeline_reg[0][0]} {u_sync_r2w/sync_pipeline_reg[0][1]} {u_sync_r2w/sync_pipeline_reg[0][2]} {u_sync_r2w/sync_pipeline_reg[0][3]} {u_sync_r2w/sync_pipeline_reg[0][4]}
+r2w_launch 5 {u_rptr_empty/rptr_bin_reg[4]} {u_rptr_empty/rptr_gray_reg[0]} {u_rptr_empty/rptr_gray_reg[1]} {u_rptr_empty/rptr_gray_reg[2]} {u_rptr_empty/rptr_gray_reg[3]}

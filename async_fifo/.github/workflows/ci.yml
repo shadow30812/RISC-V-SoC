@@ -1,0 +1,35 @@
+# CI: lint gate, exhaustive Gray test, smoke regression, reproducibility check,
+# short bounded proof and Yosys synthesis (generic + Sky130 if a liberty is
+# available) on every push.
+name: ci
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: YosysHQ/setup-oss-cad-suite@v3     # verilator, iverilog, yosys (+ slang), sby, yices
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install matplotlib
+      - name: Lint gate (verilator -Wall, 7 configurations; iverilog -Wall)
+        run: make -C sim lint
+      - name: Exhaustive Gray conversion test
+        run: make -C sim gray
+      - name: Smoke regression
+        run: make -C sim smoke JOBS=4
+      - name: Reproducibility (same seed -> same transaction hash)
+        run: python3 scripts/repro_check.py
+      - name: Bounded proof (ADDR_WIDTH 2) and cover
+        run: cd formal && sby -f async_fifo.sby bmc_a2 cover_a2
+      - name: Yosys synthesis (generic, baseline)
+        run: yosys -m slang -p "read_slang $(sed 's#^\.\./##' sim/files_rtl.f | tr '\n' ' ') --top async_fifo; synth -top async_fifo -flatten; stat"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results
+          path: |
+            results/regression/smoke_summary.json
+            results/repro.json
+            results/gray/*.json

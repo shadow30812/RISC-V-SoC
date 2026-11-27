@@ -1,0 +1,255 @@
+{
+ "schema": "rtl-mtbf-v1",
+ "project": "async_fifo",
+ "part": "xc7k325tffg900-2",
+ "formula": "MTBF = exp(t_r / tau) / (T0 * f_clk * f_data)",
+ "device_constants": "tau, T0: not published for 7-series in any source available to this project; left symbolic (no constant borrowed from another family)",
+ "f_data_bound": "f_data <= f_src (one Gray bit transition per source cycle at most)",
+ "hop_overhead_ns": {
+  "s2_u_sync_w2r": [
+   0.516
+  ],
+  "s2_u_sync_r2w": [
+   0.494
+  ],
+  "s3_u_sync_w2r": [
+   0.665,
+   0.589
+  ],
+  "s3_u_sync_r2w": [
+   0.411,
+   0.589
+  ]
+ },
+ "run_period_ns": 2.0,
+ "vivado_report_synchronizer_mtbf": {
+  "messages": [
+   "WARNING: [Vivado 12-3426] Metastability report is not supported for device 7k325t",
+   "MTBF_PROBE_OK"
+  ],
+  "report_written": false,
+  "report_head": null
+ },
+ "rows": [
+  {
+   "crossing": "u_sync_w2r",
+   "src_clock": "wclk",
+   "dst_clock": "rclk",
+   "dst_period_ns": 5.0,
+   "t_r_s2_ns": 4.484,
+   "t_r_s3_ns": 8.746,
+   "delta_t_r_ns": 4.262,
+   "mtbf_ratio_s3_over_s2": "exp(4.262 ns / tau)",
+   "decades_gained": "1.851 ns / tau"
+  },
+  {
+   "crossing": "u_sync_w2r",
+   "src_clock": "wclk",
+   "dst_clock": "rclk",
+   "dst_period_ns": 7.0,
+   "t_r_s2_ns": 6.484,
+   "t_r_s3_ns": 12.746,
+   "delta_t_r_ns": 6.262,
+   "mtbf_ratio_s3_over_s2": "exp(6.262 ns / tau)",
+   "decades_gained": "2.720 ns / tau"
+  },
+  {
+   "crossing": "u_sync_w2r",
+   "src_clock": "wclk",
+   "dst_clock": "rclk",
+   "dst_period_ns": 7.519,
+   "t_r_s2_ns": 7.003,
+   "t_r_s3_ns": 13.784,
+   "delta_t_r_ns": 6.781,
+   "mtbf_ratio_s3_over_s2": "exp(6.781 ns / tau)",
+   "decades_gained": "2.945 ns / tau"
+  },
+  {
+   "crossing": "u_sync_w2r",
+   "src_clock": "wclk",
+   "dst_clock": "rclk",
+   "dst_period_ns": 10.0,
+   "t_r_s2_ns": 9.484,
+   "t_r_s3_ns": 18.746,
+   "delta_t_r_ns": 9.262,
+   "mtbf_ratio_s3_over_s2": "exp(9.262 ns / tau)",
+   "decades_gained": "4.022 ns / tau"
+  },
+  {
+   "crossing": "u_sync_w2r",
+   "src_clock": "wclk",
+   "dst_clock": "rclk",
+   "dst_period_ns": 10.05,
+   "t_r_s2_ns": 9.534,
+   "t_r_s3_ns": 18.846,
+   "delta_t_r_ns": 9.312,
+   "mtbf_ratio_s3_over_s2": "exp(9.312 ns / tau)",
+   "decades_gained": "4.044 ns / tau"
+  },
+  {
+   "crossing": "u_sync_w2r",
+   "src_clock": "wclk",
+   "dst_clock": "rclk",
+   "dst_period_ns": 11.0,
+   "t_r_s2_ns": 10.484,
+   "t_r_s3_ns": 20.746,
+   "delta_t_r_ns": 10.262,
+   "mtbf_ratio_s3_over_s2": "exp(10.262 ns / tau)",
+   "decades_gained": "4.457 ns / tau"
+  },
+  {
+   "crossing": "u_sync_w2r",
+   "src_clock": "wclk",
+   "dst_clock": "rclk",
+   "dst_period_ns": 13.0,
+   "t_r_s2_ns": 12.484,
+   "t_r_s3_ns": 24.746,
+   "delta_t_r_ns": 12.262,
+   "mtbf_ratio_s3_over_s2": "exp(12.262 ns / tau)",
+   "decades_gained": "5.325 ns / tau"
+  },
+  {
+   "crossing": "u_sync_w2r",
+   "src_clock": "wclk",
+   "dst_clock": "rclk",
+   "dst_period_ns": 20.0,
+   "t_r_s2_ns": 19.484,
+   "t_r_s3_ns": 38.746,
+   "delta_t_r_ns": 19.262,
+   "mtbf_ratio_s3_over_s2": "exp(19.262 ns / tau)",
+   "decades_gained": "8.365 ns / tau"
+  },
+  {
+   "crossing": "u_sync_w2r",
+   "src_clock": "wclk",
+   "dst_clock": "rclk",
+   "dst_period_ns": 27.027,
+   "t_r_s2_ns": 26.511,
+   "t_r_s3_ns": 52.8,
+   "delta_t_r_ns": 26.289,
+   "mtbf_ratio_s3_over_s2": "exp(26.289 ns / tau)",
+   "decades_gained": "11.417 ns / tau"
+  },
+  {
+   "crossing": "u_sync_w2r",
+   "src_clock": "wclk",
+   "dst_clock": "rclk",
+   "dst_period_ns": 100.0,
+   "t_r_s2_ns": 99.484,
+   "t_r_s3_ns": 198.746,
+   "delta_t_r_ns": 99.262,
+   "mtbf_ratio_s3_over_s2": "exp(99.262 ns / tau)",
+   "decades_gained": "43.109 ns / tau"
+  },
+  {
+   "crossing": "u_sync_r2w",
+   "src_clock": "rclk",
+   "dst_clock": "wclk",
+   "dst_period_ns": 5.0,
+   "t_r_s2_ns": 4.506,
+   "t_r_s3_ns": 9.0,
+   "delta_t_r_ns": 4.494,
+   "mtbf_ratio_s3_over_s2": "exp(4.494 ns / tau)",
+   "decades_gained": "1.952 ns / tau"
+  },
+  {
+   "crossing": "u_sync_r2w",
+   "src_clock": "rclk",
+   "dst_clock": "wclk",
+   "dst_period_ns": 7.0,
+   "t_r_s2_ns": 6.506,
+   "t_r_s3_ns": 13.0,
+   "delta_t_r_ns": 6.494,
+   "mtbf_ratio_s3_over_s2": "exp(6.494 ns / tau)",
+   "decades_gained": "2.820 ns / tau"
+  },
+  {
+   "crossing": "u_sync_r2w",
+   "src_clock": "rclk",
+   "dst_clock": "wclk",
+   "dst_period_ns": 7.519,
+   "t_r_s2_ns": 7.025,
+   "t_r_s3_ns": 14.038,
+   "delta_t_r_ns": 7.013,
+   "mtbf_ratio_s3_over_s2": "exp(7.013 ns / tau)",
+   "decades_gained": "3.046 ns / tau"
+  },
+  {
+   "crossing": "u_sync_r2w",
+   "src_clock": "rclk",
+   "dst_clock": "wclk",
+   "dst_period_ns": 10.0,
+   "t_r_s2_ns": 9.506,
+   "t_r_s3_ns": 19.0,
+   "delta_t_r_ns": 9.494,
+   "mtbf_ratio_s3_over_s2": "exp(9.494 ns / tau)",
+   "decades_gained": "4.123 ns / tau"
+  },
+  {
+   "crossing": "u_sync_r2w",
+   "src_clock": "rclk",
+   "dst_clock": "wclk",
+   "dst_period_ns": 10.05,
+   "t_r_s2_ns": 9.556,
+   "t_r_s3_ns": 19.1,
+   "delta_t_r_ns": 9.544,
+   "mtbf_ratio_s3_over_s2": "exp(9.544 ns / tau)",
+   "decades_gained": "4.145 ns / tau"
+  },
+  {
+   "crossing": "u_sync_r2w",
+   "src_clock": "rclk",
+   "dst_clock": "wclk",
+   "dst_period_ns": 11.0,
+   "t_r_s2_ns": 10.506,
+   "t_r_s3_ns": 21.0,
+   "delta_t_r_ns": 10.494,
+   "mtbf_ratio_s3_over_s2": "exp(10.494 ns / tau)",
+   "decades_gained": "4.557 ns / tau"
+  },
+  {
+   "crossing": "u_sync_r2w",
+   "src_clock": "rclk",
+   "dst_clock": "wclk",
+   "dst_period_ns": 13.0,
+   "t_r_s2_ns": 12.506,
+   "t_r_s3_ns": 25.0,
+   "delta_t_r_ns": 12.494,
+   "mtbf_ratio_s3_over_s2": "exp(12.494 ns / tau)",
+   "decades_gained": "5.426 ns / tau"
+  },
+  {
+   "crossing": "u_sync_r2w",
+   "src_clock": "rclk",
+   "dst_clock": "wclk",
+   "dst_period_ns": 20.0,
+   "t_r_s2_ns": 19.506,
+   "t_r_s3_ns": 39.0,
+   "delta_t_r_ns": 19.494,
+   "mtbf_ratio_s3_over_s2": "exp(19.494 ns / tau)",
+   "decades_gained": "8.466 ns / tau"
+  },
+  {
+   "crossing": "u_sync_r2w",
+   "src_clock": "rclk",
+   "dst_clock": "wclk",
+   "dst_period_ns": 27.027,
+   "t_r_s2_ns": 26.533,
+   "t_r_s3_ns": 53.054,
+   "delta_t_r_ns": 26.521,
+   "mtbf_ratio_s3_over_s2": "exp(26.521 ns / tau)",
+   "decades_gained": "11.518 ns / tau"
+  },
+  {
+   "crossing": "u_sync_r2w",
+   "src_clock": "rclk",
+   "dst_clock": "wclk",
+   "dst_period_ns": 100.0,
+   "t_r_s2_ns": 99.506,
+   "t_r_s3_ns": 199.0,
+   "delta_t_r_ns": 99.494,
+   "mtbf_ratio_s3_over_s2": "exp(99.494 ns / tau)",
+   "decades_gained": "43.210 ns / tau"
+  }
+ ]
+}

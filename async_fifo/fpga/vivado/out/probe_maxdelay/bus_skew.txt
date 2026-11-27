@@ -1,0 +1,196 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sat Oct 17 21:50:46 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_bus_skew -file fpga/vivado/out/probe_maxdelay/bus_skew.txt
+| Design       : async_fifo
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Bus Skew Report
+
+Table of Contents
+-----------------
+1. Bus Skew Report Summary
+2. Bus Skew Report Per Constraint
+
+1. Bus Skew Report Summary
+--------------------------
+
+Id  Position  From                            To                              Corner  Requirement(ns)  Actual(ns)  Slack(ns)
+--  --------  ------------------------------  ------------------------------  ------  ---------------  ----------  ---------
+1   5         [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -hier -filter {NAME =~ *u_sync_w2r/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]
+                                              [get_cells -hier -filter {NAME =~ *u_sync_w2r/sync_pipeline_reg[0]*}]
+                                                                              Slow              2.000       0.416      1.584
+2   6         [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -hier -filter {NAME =~ *u_sync_r2w/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]
+                                              [get_cells -hier -filter {NAME =~ *u_sync_r2w/sync_pipeline_reg[0]*}]
+                                                                              Slow              2.000       0.493      1.507
+
+
+2. Bus Skew Report Per Constraint
+---------------------------------
+
+Id: 1
+set_bus_skew -from [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -hier -filter {NAME =~ *u_sync_w2r/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]] -to [get_cells -hier -filter {NAME =~ *u_sync_w2r/sync_pipeline_reg[0]*}] 2.000
+Requirement: 2.000ns
+Endpoints: 5
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+wclk                  rclk                  u_sync_w2r/sync_pipeline_reg[0][2]/D
+                                                                            u_sync_w2r/sync_pipeline_reg[0][3]/D
+                                                                                                            Slow         0.416      1.584
+
+
+Slack (MET) :             1.584ns  (requirement - actual skew)
+  Endpoint Source:        u_wptr_full/wptr_gray_reg[2]/C
+                            (rising edge-triggered cell FDCE clocked by wclk)
+  Endpoint Destination:   u_sync_w2r/sync_pipeline_reg[0][2]/D
+                            (rising edge-triggered cell FDCE clocked by rclk)
+  Reference Source:       u_wptr_full/wptr_gray_reg[3]/C
+                            (rising edge-triggered cell FDCE clocked by wclk)
+  Reference Destination:  u_sync_w2r/sync_pipeline_reg[0][3]/D
+                            (rising edge-triggered cell FDCE clocked by rclk)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            2.000ns
+  Endpoint Relative Delay:    0.683ns
+  Reference Relative Delay:   0.266ns
+  Relative CRPR:              0.000ns
+  Actual Bus Skew:            0.416ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock wclk rise edge)       0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  wclk
+                         net (fo=63, unset)           0.537     0.537    u_wptr_full/wclk
+    SLICE_X47Y107        FDCE                                         r  u_wptr_full/wptr_gray_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y107        FDCE (Prop_fdce_C_Q)         0.223     0.760 r  u_wptr_full/wptr_gray_reg[2]/Q
+                         net (fo=1, routed)           0.455     1.215    u_sync_w2r/Q[2]
+    SLICE_X46Y107        FDCE                                         r  u_sync_w2r/sync_pipeline_reg[0][2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock rclk rise edge)       0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  rclk
+                         net (fo=19, unset)           0.510     0.510    u_sync_w2r/rclk
+    SLICE_X46Y107        FDCE                                         r  u_sync_w2r/sync_pipeline_reg[0][2]/C
+                         clock pessimism              0.000     0.510    <hidden>
+    SLICE_X46Y107        FDCE (Setup_fdce_C_D)        0.022     0.532    u_sync_w2r/sync_pipeline_reg[0][2]
+  -------------------------------------------------------------------
+                         data arrival                           1.215    <hidden>
+                         clock arrival                          0.532    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.683    <hidden>
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock wclk rise edge)       0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  wclk
+                         net (fo=63, unset)           0.510     0.510    u_wptr_full/wclk
+    SLICE_X47Y106        FDCE                                         r  u_wptr_full/wptr_gray_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y106        FDCE (Prop_fdce_C_Q)         0.178     0.688 r  u_wptr_full/wptr_gray_reg[3]/Q
+                         net (fo=1, routed)           0.232     0.920    u_sync_w2r/Q[3]
+    SLICE_X48Y108        FDCE                                         r  u_sync_w2r/sync_pipeline_reg[0][3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock rclk rise edge)       0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  rclk
+                         net (fo=19, unset)           0.537     0.537    u_sync_w2r/rclk
+    SLICE_X48Y108        FDCE                                         r  u_sync_w2r/sync_pipeline_reg[0][3]/C
+                         clock pessimism              0.000     0.537    <hidden>
+    SLICE_X48Y108        FDCE (Hold_fdce_C_D)         0.117     0.654    u_sync_w2r/sync_pipeline_reg[0][3]
+  -------------------------------------------------------------------
+                         data arrival                           0.920    <hidden>
+                         clock arrival                          0.654    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.266    <hidden>
+
+
+
+Id: 2
+set_bus_skew -from [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -hier -filter {NAME =~ *u_sync_r2w/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]] -to [get_cells -hier -filter {NAME =~ *u_sync_r2w/sync_pipeline_reg[0]*}] 2.000
+Requirement: 2.000ns
+Endpoints: 5
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+rclk                  wclk                  u_sync_r2w/sync_pipeline_reg[0][3]/D
+                                                                            u_sync_r2w/sync_pipeline_reg[0][4]/D
+                                                                                                            Slow         0.493      1.507
+
+
+Slack (MET) :             1.507ns  (requirement - actual skew)
+  Endpoint Source:        u_rptr_empty/rptr_gray_reg[3]/C
+                            (rising edge-triggered cell FDCE clocked by rclk)
+  Endpoint Destination:   u_sync_r2w/sync_pipeline_reg[0][3]/D
+                            (rising edge-triggered cell FDCE clocked by wclk)
+  Reference Source:       u_rptr_empty/rptr_bin_reg[4]/C
+                            (rising edge-triggered cell FDCE clocked by rclk)
+  Reference Destination:  u_sync_r2w/sync_pipeline_reg[0][4]/D
+                            (rising edge-triggered cell FDCE clocked by wclk)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            2.000ns
+  Endpoint Relative Delay:    0.857ns
+  Reference Relative Delay:   0.363ns
+  Relative CRPR:              0.000ns
+  Actual Bus Skew:            0.493ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock rclk rise edge)       0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  rclk
+                         net (fo=19, unset)           0.537     0.537    u_rptr_empty/rclk
+    SLICE_X47Y108        FDCE                                         r  u_rptr_empty/rptr_gray_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y108        FDCE (Prop_fdce_C_Q)         0.204     0.741 r  u_rptr_empty/rptr_gray_reg[3]/Q
+                         net (fo=1, routed)           0.569     1.310    u_sync_r2w/D[3]
+    SLICE_X46Y108        FDCE                                         r  u_sync_r2w/sync_pipeline_reg[0][3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock wclk rise edge)       0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  wclk
+                         net (fo=63, unset)           0.510     0.510    u_sync_r2w/wclk
+    SLICE_X46Y108        FDCE                                         r  u_sync_r2w/sync_pipeline_reg[0][3]/C
+                         clock pessimism              0.000     0.510    <hidden>
+    SLICE_X46Y108        FDCE (Setup_fdce_C_D)       -0.057     0.453    u_sync_r2w/sync_pipeline_reg[0][3]
+  -------------------------------------------------------------------
+                         data arrival                           1.310    <hidden>
+                         clock arrival                          0.453    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.857    <hidden>
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock rclk rise edge)       0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  rclk
+                         net (fo=19, unset)           0.510     0.510    u_rptr_empty/rclk
+    SLICE_X47Y108        FDCE                                         r  u_rptr_empty/rptr_bin_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y108        FDCE (Prop_fdce_C_Q)         0.178     0.688 r  u_rptr_empty/rptr_bin_reg[4]/Q
+                         net (fo=4, routed)           0.322     1.010    u_sync_r2w/D[4]
+    SLICE_X44Y106        FDCE                                         r  u_sync_r2w/sync_pipeline_reg[0][4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock wclk rise edge)       0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  wclk
+                         net (fo=63, unset)           0.537     0.537    u_sync_r2w/wclk
+    SLICE_X44Y106        FDCE                                         r  u_sync_r2w/sync_pipeline_reg[0][4]/C
+                         clock pessimism              0.000     0.537    <hidden>
+    SLICE_X44Y106        FDCE (Hold_fdce_C_D)         0.110     0.647    u_sync_r2w/sync_pipeline_reg[0][4]
+  -------------------------------------------------------------------
+                         data arrival                           1.010    <hidden>
+                         clock arrival                          0.647    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.363    <hidden>
+
+
+

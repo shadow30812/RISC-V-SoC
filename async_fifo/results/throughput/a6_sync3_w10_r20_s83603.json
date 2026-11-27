@@ -1,0 +1,15 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "async_fifo",
+ "bench": "tb_async_fifo",
+ "test": "throughput",
+ "seed": 83603,
+ "config": {"dut": "async_fifo", "data_width": 8, "addr_width": 6, "depth": 64, "sync_stages": 3, "en_level": 1, "profile": 21, "wper_ps": 10000, "rper_ps": 20000, "jitter_ppm": 10000, "wphase_ps": 9432, "rphase_ps": 13532, "target_writes": 4000},
+ "counts": {"wr_attempted": 9122, "wr_accepted": 4617, "wr_rejected_full": 4505, "rd_attempted": 4640, "rd_accepted": 4617, "rd_rejected_empty": 23, "compared": 4617, "mismatches": 0, "overflows": 0, "underflows": 0, "missing": 0, "flushed": 0, "resets": 1, "occ_max": 63, "occ_min": 0, "assert_failures": 0, "check_failures": 0, "deadlock": 0, "monitor_inconsistent": 0},
+ "coverage": {"full_asserted": 4475, "empty_asserted": 1, "write_while_full": 4505, "read_while_empty": 23, "simultaneous": 148, "wrap_w": 72, "wrap_r": 72, "reset_during_traffic": 0, "occupancy_hist": [ 2,2,2,2,2,2,2,2,2,2,2,3,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4462,4506,46,0], "bins_hit": 71, "bins_defined": 73},
+ "sva": {"properties": 30, "evaluations": 181018, "failures": 0, "gray_transitions": 18383, "gray_src_transitions": 9234, "gray_violations": 0, "gray_multistep": 83},
+ "timing": {"sim_time_ns": 92933.393, "wclk_cycles": 9286, "rclk_cycles": 4643, "first_fail_ns": -1.000, "first_sva_fail_ns": -1.000, "release_ns": 73.393, "thr_words": 4000, "thr_slow_edges": 4000, "thr_words_per_s": 50000000.0, "thr_efficiency": 1.000000},
+ "first_failure": {"valid": 0, "kind": "", "expected": "0", "actual": "0", "wr_index": 0, "rd_index": 0},
+ "txn_hash": "98a5418f01e39f9c",
+ "result": "PASS"
+}

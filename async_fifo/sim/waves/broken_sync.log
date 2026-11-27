@@ -1,0 +1,10 @@
+/mnt/Windows/Well/Projects/EE Core/tmp/async_fifo/sim/build/tb_fault_injector_ADDR_WIDTH2_DATA_WIDTH8_DUT_KIND4_SYNC_STAGES2_3371842505af/sim +verilator+seed+41 +SEED=41 +PROFILE=5 +WRITES=200 +WPER_PS=100000 +RPER_PS=10000 +STOP_ON_FAIL +VCD=/mnt/Windows/Well/Projects/EE Core/tmp/async_fifo/sim/waves/broken_sync.vcd +JSON=/mnt/Windows/Well/Projects/EE Core/tmp/async_fifo/sim/waves/broken_sync.json
+
+[5] INFO  tb_async_fifo: dut=broken_sync_cdc DW=8 AW=2 SYNC=2 profile=balanced wper=100000ps rper=10000ps seed=41
+[6822840] ERROR scoreboard underflow (read accepted while the model is empty) at 6209880: expected 00000000000000000000000000000000 actual 00000000000000000000000000000000 (read #1)
+[7827100] ERROR scoreboard data mismatch at 7111580: expected 0000000000000000000000000000001f actual 00000000000000000000000000000000 (read #2)
+[7827100] INFO  balanced: writes 1 reads 2 compared 1 mismatches 1 sva_fail 0 deadlock 0 cov 4/13 -> /mnt/Windows/Well/Projects/EE Core/tmp/async_fifo/sim/waves/broken_sync.json
+- ../tb/tb_async_fifo.sv:530: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.030 2024-10-27
+- Verilator: $finish at 783ns; walltime 0.002 s; speed 445.948 us/s
+- Verilator: cpu 0.002 s on 1 threads; alloced 121 MB

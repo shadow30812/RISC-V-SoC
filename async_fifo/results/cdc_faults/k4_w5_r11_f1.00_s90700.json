@@ -1,0 +1,15 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "async_fifo",
+ "bench": "tb_async_fifo",
+ "test": "mix",
+ "seed": 90700,
+ "config": {"dut": "broken_sync_cdc", "data_width": 32, "addr_width": 4, "depth": 16, "sync_stages": 2, "en_level": 1, "profile": 10, "wper_ps": 5000, "rper_ps": 11000, "jitter_ppm": 10000, "wphase_ps": 955, "rphase_ps": 1976, "target_writes": 1500},
+ "counts": {"wr_attempted": 314, "wr_accepted": 161, "wr_rejected_full": 153, "rd_attempted": 148, "rd_accepted": 146, "rd_rejected_empty": 2, "compared": 146, "mismatches": 0, "overflows": 0, "underflows": 0, "missing": 15, "flushed": 0, "resets": 1, "occ_max": 16, "occ_min": 1, "assert_failures": 1, "check_failures": 15, "deadlock": 0, "monitor_inconsistent": 0},
+ "coverage": {"full_asserted": 78, "empty_asserted": 0, "write_while_full": 153, "read_while_empty": 2, "simultaneous": 43, "wrap_w": 10, "wrap_r": 9, "reset_during_traffic": 0, "occupancy_hist": [ 1,1,1,1,1,1,1,2,6,12,15,17,21,23,21,97,87], "bins_hit": 23, "bins_defined": 25},
+ "sva": {"properties": 6, "evaluations": 595, "failures": 1, "gray_transitions": 256, "gray_src_transitions": 0, "gray_violations": 1, "gray_multistep": 34},
+ "timing": {"sim_time_ns": 2088.522, "wclk_cycles": 409, "rclk_cycles": 186, "first_fail_ns": 2088.522, "first_sva_fail_ns": 2087.218, "release_ns": 41.498},
+ "first_failure": {"valid": 1, "kind": "missing words at end of run", "expected": "50f00120", "actual": "0", "wr_index": 161, "rd_index": 146},
+ "txn_hash": "450055056fc57686",
+ "result": "FAIL"
+}

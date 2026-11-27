@@ -1,0 +1,8 @@
+/mnt/Windows/Well/Projects/EE Core/tmp/async_fifo/sim/build/tb_async_fifo_ADDR_WIDTH2_DATA_WIDTH8_DUT_KIND0_EN_LEVEL1_SYNC_STAGES2_58e28c29cda4/sim +verilator+seed+7 +SEED=7 +PROFILE=7 +WRITES=24 +WPER_PS=10000 +RPER_PS=13000 +VCD=/mnt/Windows/Well/Projects/EE Core/tmp/async_fifo/sim/waves/fill_drain.vcd +JSON=/mnt/Windows/Well/Projects/EE Core/tmp/async_fifo/sim/waves/fill_drain.json
+
+[5] INFO  tb_async_fifo: dut=async_fifo DW=8 AW=2 SYNC=2 profile=fill_drain wper=10000ps rper=13000ps seed=7
+[38848630] INFO  fill_drain: writes 24 reads 24 compared 24 mismatches 0 sva_fail 0 deadlock 0 cov 11/13 -> /mnt/Windows/Well/Projects/EE Core/tmp/async_fifo/sim/waves/fill_drain.json
+- ../tb/tb_async_fifo.sv:530: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.030 2024-10-27
+- Verilator: $finish at 4us; walltime 0.008 s; speed 574.397 us/s
+- Verilator: cpu 0.007 s on 1 threads; alloced 121 MB

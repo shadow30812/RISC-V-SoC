@@ -1,0 +1,186 @@
+{
+ "schema": "rtl-formal-v1",
+ "project": "async_fifo",
+ "tools": {
+  "sby": "SymbiYosys (oss-cad-suite)",
+  "verilator": "Verilator 5.030 2024-10-27 rev fedora-5.030",
+  "iverilog": "Icarus Verilog version 13.0 (stable) (v13_0)",
+  "yosys": "Yosys 0.68+182 (git sha1 0bf55a858-dirty, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "python": "3.12.14"
+ },
+ "main": {
+  "bmc_a2": {
+   "task": "async_fifo_bmc_a2",
+   "status": "PASS",
+   "max_step_checked": 31,
+   "failed_properties": [],
+   "covers_reached": [],
+   "wall_s": 72.6
+  },
+  "bmc_a3": {
+   "task": "async_fifo_bmc_a3",
+   "status": "PASS",
+   "max_step_checked": 27,
+   "failed_properties": [],
+   "covers_reached": [],
+   "wall_s": 29.9
+  },
+  "cover_a2": {
+   "task": "async_fifo_cover_a2",
+   "status": "PASS",
+   "max_step_checked": null,
+   "failed_properties": [],
+   "covers_reached": [
+    {
+     "cover": "c_full",
+     "step": 9
+    },
+    {
+     "cover": "c_full_then_empty",
+     "step": 16
+    }
+   ],
+   "wall_s": 0.7
+  }
+ },
+ "solver_comparison": {
+  "depth": 24,
+  "data_width": 1,
+  "addr_width": 2,
+  "yices": {
+   "task": "solver_yices",
+   "status": "PASS",
+   "max_step_checked": 23,
+   "failed_properties": [],
+   "covers_reached": [],
+   "wall_s": 15.4
+  },
+  "bitwuzla": {
+   "task": "solver_bitwuzla",
+   "status": "PASS",
+   "max_step_checked": 23,
+   "failed_properties": [],
+   "covers_reached": [],
+   "wall_s": 30.3
+  }
+ },
+ "mutants": {
+  "M1_full_no_msb_invert": {
+   "task": "mut_M1_full_no_msb_invert",
+   "status": "FAIL",
+   "max_step_checked": 11,
+   "failed_properties": [
+    "p1_occupancy",
+    "p3_data_matches"
+   ],
+   "covers_reached": [],
+   "wall_s": 0.6,
+   "expected": "FAIL"
+  },
+  "M2_full_binary_style": {
+   "task": "mut_M2_full_binary_style",
+   "status": "FAIL",
+   "max_step_checked": 11,
+   "failed_properties": [
+    "p1_occupancy"
+   ],
+   "covers_reached": [],
+   "wall_s": 0.6,
+   "expected": "FAIL"
+  },
+  "M3_empty_current_ptr": {
+   "task": "mut_M3_empty_current_ptr",
+   "status": "FAIL",
+   "max_step_checked": 10,
+   "failed_properties": [
+    "p3_read_after_write"
+   ],
+   "covers_reached": [],
+   "wall_s": 0.6,
+   "expected": "FAIL"
+  },
+  "M4_gray_shift_left": {
+   "task": "mut_M4_gray_shift_left",
+   "status": "FAIL",
+   "max_step_checked": 3,
+   "failed_properties": [
+    "p2_wgray_onebit"
+   ],
+   "covers_reached": [],
+   "wall_s": 0.5,
+   "expected": "FAIL"
+  },
+  "M5_sync_width_n": {
+   "task": "mut_M5_sync_width_n",
+   "status": "PASS",
+   "max_step_checked": 23,
+   "failed_properties": [],
+   "covers_reached": [],
+   "wall_s": 15.5,
+   "expected": "FAIL"
+  },
+  "M6_no_synchronizer": {
+   "task": "mut_M6_no_synchronizer",
+   "status": "PASS",
+   "max_step_checked": 23,
+   "failed_properties": [],
+   "covers_reached": [],
+   "wall_s": 20.8,
+   "expected": "PASS"
+  },
+  "M7_inc_ignores_full": {
+   "task": "mut_M7_inc_ignores_full",
+   "status": "FAIL",
+   "max_step_checked": 11,
+   "failed_properties": [
+    "p1_occupancy"
+   ],
+   "covers_reached": [],
+   "wall_s": 0.8,
+   "expected": "FAIL"
+  },
+  "M9_waddr_from_gray": {
+   "task": "mut_M9_waddr_from_gray",
+   "status": "FAIL",
+   "max_step_checked": 12,
+   "failed_properties": [
+    "p3_data_matches"
+   ],
+   "covers_reached": [],
+   "wall_s": 1.0,
+   "expected": "FAIL"
+  },
+  "M11_mem_write_ungated": {
+   "task": "mut_M11_mem_write_ungated",
+   "status": "FAIL",
+   "max_step_checked": 11,
+   "failed_properties": [
+    "p3_data_matches"
+   ],
+   "covers_reached": [],
+   "wall_s": 0.7,
+   "expected": "FAIL"
+  }
+ },
+ "mutants_deep": {
+  "M5_sync_width_n": {
+   "task": "mut_M5_sync_width_n_deep",
+   "status": "FAIL",
+   "max_step_checked": 26,
+   "failed_properties": [
+    "p3_read_after_write"
+   ],
+   "covers_reached": [],
+   "wall_s": 21.1,
+   "depth": 40
+  }
+ },
+ "mutants_as_expected": 8,
+ "properties": [
+  "p1_occupancy",
+  "p2_wgray_onebit",
+  "p2_rgray_onebit",
+  "p3_read_after_write",
+  "p3_data_matches"
+ ]
+}

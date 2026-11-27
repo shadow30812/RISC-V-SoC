@@ -1,0 +1,20 @@
+[options]
+mode bmc
+depth 24
+multiclock on
+
+[engines]
+smtbmc yices
+
+[script]
+read_slang --top async_fifo -G DATA_WIDTH=1 -G ADDR_WIDTH=2 -G SYNC_STAGES=2 -D FORMAL gray_pkg.sv cdc_sync.sv fifo_mem.sv wptr_full.sv rptr_empty.sv async_fifo.sv async_fifo_formal.sv
+prep -top async_fifo
+
+[files]
+../../sim/build/mut/M2_full_binary_style/rtl/gray_pkg.sv
+../../sim/build/mut/M2_full_binary_style/rtl/cdc_sync.sv
+../../sim/build/mut/M2_full_binary_style/rtl/fifo_mem.sv
+../../sim/build/mut/M2_full_binary_style/rtl/wptr_full.sv
+../../sim/build/mut/M2_full_binary_style/rtl/rptr_empty.sv
+../../sim/build/mut/M2_full_binary_style/rtl/async_fifo.sv
+../async_fifo_formal.sv

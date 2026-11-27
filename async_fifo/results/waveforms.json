@@ -1,0 +1,39 @@
+{
+ "schema": "rtl-waveforms-v1",
+ "project": "async_fifo",
+ "images": {
+  "wave_fill_drain": {
+   "vcd": "sim/waves/fill_drain.vcd",
+   "result": "PASS",
+   "seed": 7
+  },
+  "wave_broken_binary": {
+   "vcd": "sim/waves/broken_binary.vcd",
+   "result": "FAIL",
+   "seed": 31,
+   "glitch_line": "[glitch] broken_binary r2w at 1459050",
+   "first_failure": {
+    "valid": 1,
+    "kind": "missing words at end of run",
+    "expected": "b1",
+    "actual": "0",
+    "wr_index": 7,
+    "rd_index": 4
+   }
+  },
+  "wave_broken_sync": {
+   "vcd": "sim/waves/broken_sync.vcd",
+   "result": "FAIL",
+   "seed": 41,
+   "first_failure": {
+    "valid": 1,
+    "kind": "underflow (read accepted while the model is empty)",
+    "expected": "0",
+    "actual": "0",
+    "wr_index": 0,
+    "rd_index": 1
+   },
+   "first_fail_ns": 620.988
+  }
+ }
+}

@@ -1,0 +1,38 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sat Oct 17 21:13:12 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_cdc -details -file fpga/vivado/out/probe_groups/cdc_details.txt
+| Design       : async_fifo
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+CDC Report
+
+ID     Severity  Count  Description
+-----  --------  -----  ----------------------------------------------
+CDC-3  Info          2  1-bit synchronized with ASYNC_REG property
+CDC-6  Warning       2  Multi-bit synchronized with ASYNC_REG property
+
+Source Clock: wclk
+Destination Clock: rclk
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                     Depth  Exception            Source (From)                     Destination (To)
+---  -----  --------  ----------------------------------------------  -----  -------------------  --------------------------------  --------------------------------------
+  1  CDC-6  Warning   Multi-bit synchronized with ASYNC_REG property      2  Asynch Clock Groups  u_wptr_full/wptr_gray_reg[3:0]/C  u_sync_w2r/sync_pipeline_reg[0][3:0]/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property          2  Asynch Clock Groups  u_wptr_full/wptr_bin_reg[4]/C     u_sync_w2r/sync_pipeline_reg[0][4]/D
+
+Source Clock: rclk
+Destination Clock: wclk
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                     Depth  Exception            Source (From)                      Destination (To)
+---  -----  --------  ----------------------------------------------  -----  -------------------  ---------------------------------  --------------------------------------
+  1  CDC-6  Warning   Multi-bit synchronized with ASYNC_REG property      2  Asynch Clock Groups  u_rptr_empty/rptr_gray_reg[3:0]/C  u_sync_r2w/sync_pipeline_reg[0][3:0]/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property          2  Asynch Clock Groups  u_rptr_empty/rptr_bin_reg[4]/C     u_sync_r2w/sync_pipeline_reg[0][4]/D
+

@@ -1,0 +1,13 @@
+/mnt/Windows/Well/Projects/EE Core/tmp/async_fifo/sim/build/tb_fault_injector_ADDR_WIDTH2_DATA_WIDTH8_DUT_KIND3_SYNC_STAGES2_39485c706f86/sim +verilator+seed+31 +SEED=31 +PROFILE=10 +WRITES=600 +WPER_PS=5000 +RPER_PS=11000 +SKEW_PS=9000 +STOP_ON_FAIL +VCD=/mnt/Windows/Well/Projects/EE Core/tmp/async_fifo/sim/waves/broken_binary.vcd +JSON=/mnt/Windows/Well/Projects/EE Core/tmp/async_fifo/sim/waves/broken_binary.json
+
+[skew] tb_fault_injector.u_tb.g_dut.dut.u_skew_w2r (w2r_bin): max 9000 ps, per-bit delays '{'h13de, 'h14c5, 'h157} 
+[skew] tb_fault_injector.u_tb.g_dut.dut.u_skew_r2w (r2w_bin): max 9000 ps, per-bit delays '{'h18b4, 'h1798, 'h19fd} 
+[5] INFO  tb_async_fifo: dut=broken_binary_cdc DW=8 AW=2 SYNC=2 profile=mix wper=5000ps rper=11000ps seed=31
+[glitch] broken_binary r2w at 1459050: synced 1 (prev 3, step -2) | source 4 skewed 4
+[1460000] SVA FAIL broken_binary.rptr_bin_sync: synchronized pointer moved backwards or jumped too far
+[1509130] ERROR scoreboard missing words at end of run at 1509130: expected 000000000000000000000000000000b1 actual 00000000000000000000000000000000 (read #4)
+[1509130] INFO  mix: writes 7 reads 4 compared 4 mismatches 0 sva_fail 1 deadlock 0 cov 11/13 -> /mnt/Windows/Well/Projects/EE Core/tmp/async_fifo/sim/waves/broken_binary.json
+- ../tb/tb_async_fifo.sv:530: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.030 2024-10-27
+- Verilator: $finish at 151ns; walltime 0.002 s; speed 78.726 us/s
+- Verilator: cpu 0.002 s on 1 threads; alloced 121 MB

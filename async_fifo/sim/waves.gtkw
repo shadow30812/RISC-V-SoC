@@ -1,0 +1,31 @@
+[*] GTKWave layout for CDC debug of async_fifo (open with: gtkwave waves/fill_drain.vcd waves.gtkw)
+[*] Driven inputs are shown from the testbench trace mirrors mon_winc / mon_rinc
+[*] (Verilator traces virtual-interface writes late: docs/bug_postmortem.md, H8)
+[dumpfile] "waves/fill_drain.vcd"
+[timestart] 0
+[size] 1600 900
+@200
+-write domain
+@28
+tb_async_fifo.wif.wclk
+tb_async_fifo.wif.wrst_n
+tb_async_fifo.mon_winc
+tb_async_fifo.g_dut.dut.wfull
+@22
+tb_async_fifo.g_dut.dut.wptr_bin[2:0]
+tb_async_fifo.g_dut.dut.wptr_gray[2:0]
+tb_async_fifo.g_dut.dut.rptr_gray_sync[2:0]
+tb_async_fifo.g_dut.dut.wr_level[2:0]
+@200
+-read domain
+@28
+tb_async_fifo.rif.rclk
+tb_async_fifo.rif.rrst_n
+tb_async_fifo.mon_rinc
+tb_async_fifo.g_dut.dut.rempty
+@22
+tb_async_fifo.g_dut.dut.rptr_bin[2:0]
+tb_async_fifo.g_dut.dut.rptr_gray[2:0]
+tb_async_fifo.g_dut.dut.wptr_gray_sync[2:0]
+tb_async_fifo.g_dut.dut.rd_level[2:0]
+tb_async_fifo.g_dut.dut.rdata[7:0]
