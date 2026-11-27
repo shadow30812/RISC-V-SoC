@@ -1,0 +1,29 @@
+--- a/sim.cpp	2024-05-07 20:39:57.000000000 +0530
++++ b/sim.cpp	2026-11-26 15:53:48.775265300 +0530
+@@ -163,7 +163,7 @@
+ 						}
+ 					if (++(*nbit) == maxbit)
+ 					{
+-						*nbit = 0; (*npacket)++;
++						*nbit = 0; (*npacket)++; if (*npacket >= MAXTEST / 10) { fprintf(stderr, "ATALANTA_BIG: pattern store full (%d packets of 32 = MAXTEST/10)\n", *npacket); exit(3); }
+ 					}
+ 					if (compact == 'n')
+ 					{
+@@ -237,7 +237,7 @@
+ 					}
+ 				if (++(*nbit) == maxbit)
+ 				{
+-					*nbit = 0; (*npacket)++;
++					*nbit = 0; (*npacket)++; if (*npacket >= MAXTEST / 10) { fprintf(stderr, "ATALANTA_BIG: pattern store full (%d packets of 32 = MAXTEST/10)\n", *npacket); exit(3); }
+ 				}
+ 
+ 				if (compact == 'n')
+@@ -650,7 +650,7 @@
+ 			
+ 			if (++(*piBit) == iMaxBitSize)
+ 			{
+-				*piBit = 0; (*piPacket)++;
++				*piBit = 0; (*piPacket)++; if (*piPacket >= MAXTEST / 10) { fprintf(stderr, "ATALANTA_BIG: pattern store full (%d packets of 32 = MAXTEST/10, test generation)\n", *piPacket); exit(3); }
+ 			}
+ 			clear(g_stack);
+ 

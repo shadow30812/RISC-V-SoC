@@ -1,0 +1,67 @@
+--- a/sim.cpp	2024-05-07 20:39:57.000000000 +0530
++++ b/sim.cpp	2026-11-27 03:12:55.020240500 +0530
+@@ -163,7 +163,7 @@
+ 						}
+ 					if (++(*nbit) == maxbit)
+ 					{
+-						*nbit = 0; (*npacket)++;
++						*nbit = 0; (*npacket)++; if (*npacket >= MAXTEST / 10) { fprintf(stderr, "ATALANTA_BIG: pattern store full (%d packets of 32 = MAXTEST/10)\n", *npacket); exit(3); }
+ 					}
+ 					if (compact == 'n')
+ 					{
+@@ -237,7 +237,7 @@
+ 					}
+ 				if (++(*nbit) == maxbit)
+ 				{
+-					*nbit = 0; (*npacket)++;
++					*nbit = 0; (*npacket)++; if (*npacket >= MAXTEST / 10) { fprintf(stderr, "ATALANTA_BIG: pattern store full (%d packets of 32 = MAXTEST/10)\n", *npacket); exit(3); }
+ 				}
+ 
+ 				if (compact == 'n')
+@@ -650,7 +650,7 @@
+ 			
+ 			if (++(*piBit) == iMaxBitSize)
+ 			{
+-				*piBit = 0; (*piPacket)++;
++				*piBit = 0; (*piPacket)++; if (*piPacket >= MAXTEST / 10) { fprintf(stderr, "ATALANTA_BIG: pattern store full (%d packets of 32 = MAXTEST/10, test generation)\n", *piPacket); exit(3); }
+ 			}
+ 			clear(g_stack);
+ 
+@@ -734,13 +734,14 @@
+ {
+ 	//INPUT:  test_store, ipacket, iBit
+ 	//OUTPUT:  test_vectors
+-	int array[MAXTEST *BITSIZE];
+-	int array1[MAXTEST *BITSIZE];
++	static int array[MAXTEST *BITSIZE];   /* atalanta_big: static, too large for the stack at MAXTEST 50000 */
++	static int array1[MAXTEST *BITSIZE];   /* atalanta_big: static, too large for the stack at MAXTEST 50000 */
+ 	int i, j, x, iGlobalBit, k, B, iBit_Local = 0, iPacket_Local = 0;
+ 	int iMaxBitSize = BITSIZE;
+ 	//FILE *fp;
+ 	fprintf(stderr, "%d ", iNoPI);
+-	iNoPI = 3357; //what the hell is this??
++	/* atalanta_big: the original overrides iNoPI with 3357 here ("iNoPI = 3357; //what the hell is this??"), so the
++	   shuffle copied only the first 3357 inputs of each pattern; above that the patterns were scrambled (findings T10) */
+ 
+ 	iGlobalBit = 32 * ipacket + iBit; //ipacket <= MAXTEST - 1, include ipacket, NOT include iBit !!!
+ 	for (i = 0; i < iGlobalBit; i++)
+--- a/parameter.h	2024-05-07 20:39:57.000000000 +0530
++++ b/parameter.h	2026-11-26 13:09:43.282244300 +0530
+@@ -50,7 +50,7 @@
+ #define __ATALANTA_PARAM_H__
+ 
+ #define MAXGATE 		2000000   /* number of gate */
+-#define MAXPI   		100000    /* numebr of primary inputs */
++#define MAXPI   		40000     /* numebr of primary inputs */
+ #define MAXPO   		200000    /* number of primary outputs */
+ #define MAXFAULT		4000000   /* number of faults */
+ #define MAXFIN  		150 	 /* number of fanin lines */
+@@ -69,7 +69,7 @@
+ #define	MAXBUF		5000	/* number of buffers for backtrace */
+ #define	MAXOBJ		10000
+ #define	MAXTREE		4000
+-#define	MAXTEST		10000
++#define	MAXTEST		50000
+ #define SHUFFLES	30
+ #define TWO		2
+ #define STOP		-1	
