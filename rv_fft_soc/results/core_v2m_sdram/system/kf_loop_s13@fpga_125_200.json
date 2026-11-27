@@ -1,0 +1,81 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "kf_loop_s13@fpga_125_200",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/kf/kf_loop",
+  "fault": null,
+  "profile": "kf_loop_s13@fpga_125_200",
+  "ratio": "fpga_125_200",
+  "plant_noise": "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/sw/vectors/kf_plant_noise_s13.txt",
+  "plant_log": "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/results/core_v2m_sdram/system/kf_loop_s13@fpga_125_200.plant.log",
+  "t_cpu": 8000,
+  "t_dsp": 5000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 307401,
+  "t_cpu_ps": 8000,
+  "t_dsp_ps": 5000,
+  "mmio_loads": 18005,
+  "mmio_stores": 3785,
+  "back_to_back": 2985,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 12,
+  "fft_samples_in": 0,
+  "fft_samples_out": 0,
+  "fft_frames_out": 0,
+  "fw_detect": 0,
+  "fw_cycle": 307351,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": -1,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 307401
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "kf_loop_s13@fpga_125_200",
+ "wall_s": 8.161,
+ "returncode": 0,
+ "loop_check": {
+  "schema": "kf-loop-check-v1",
+  "log": "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/results/core_v2m_sdram/system/kf_loop_s13@fpga_125_200.plant.log",
+  "samples": 500,
+  "plant": {
+   "max_rel_diff": 1.7809182705533258e-17,
+   "words_differing": 2,
+   "sensor_words_differing": 0
+  },
+  "firmware": {
+   "actuator_words_differing": 0,
+   "first_differing": null,
+   "model_diverged": false
+  },
+  "control": {
+   "J_fixed": 527.9489704370849,
+   "J_float": 527.9760672333614,
+   "peak_theta_fixed": 0.17006997554128422,
+   "peak_theta_float": 0.17006293009982598,
+   "final_state_fixed": [
+    0.38296878559716735,
+    0.038135337407360206,
+    -0.153103865147377,
+    0.03521262126610777
+   ],
+   "u_saturated_samples": 0,
+   "J_ratio": 0.9999486779837986
+  },
+  "pass": true
+ }
+}

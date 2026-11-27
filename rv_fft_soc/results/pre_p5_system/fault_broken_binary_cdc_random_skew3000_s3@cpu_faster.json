@@ -1,0 +1,52 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "fault_broken_binary_cdc_random_skew3000_s3@cpu_faster",
+ "seed": 3,
+ "config": {
+  "program": "fw:tests/gen/fft_random_n256",
+  "fault": null,
+  "profile": "fault_broken_binary_cdc_random_skew3000_s3@cpu_faster",
+  "ratio": "cpu_faster",
+  "SOC_RX_FIFO_FAULT": 0,
+  "SKEW_PS": 3000,
+  "seed": 3,
+  "max_cycles": 400000,
+  "t_cpu": 7000,
+  "t_dsp": 13000
+ },
+ "counts": {
+  "cycles": 44154,
+  "t_cpu_ps": 7000,
+  "t_dsp_ps": 13000,
+  "mmio_loads": 798,
+  "mmio_stores": 894,
+  "back_to_back": 0,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 228,
+  "fft_samples_in": 768,
+  "fft_samples_out": 768,
+  "fft_frames_out": 3,
+  "fw_detect": 0,
+  "fw_cycle": 44104,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": 6516,
+  "check_failures": 0,
+  "assert_failures": 94,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 44154
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[458910000] SVA FAIL broken_binary.wptr_bin_sync: synchronized pointer moved backwards or jumped too far",
+ "result": "PASS",
+ "run_id": "fault_broken_binary_cdc_random_skew3000_s3@cpu_faster",
+ "wall_s": 0.434,
+ "returncode": 0
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_dma_ram_port",
+ "test": "break3_aw_unstable",
+ "seed": 1,
+ "config": {
+  "profile": "break3_aw_unstable",
+  "break": 3
+ },
+ "counts": {
+  "bursts_w": 1,
+  "bursts_r": 1,
+  "beats_w": 4,
+  "beats_r": 128,
+  "slverr": 0,
+  "cpu_loads": 0,
+  "cpu_stores": 0,
+  "snoops": 4,
+  "alias": 0,
+  "stale": 0,
+  "races": 0,
+  "collisions": 0,
+  "write_cycles": 0,
+  "read_cycles": 0,
+  "sva_aw": 1,
+  "sva_ar": 1,
+  "sva_4k_limited": 0,
+  "check_failures": 0,
+  "assert_failures": 1,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[135000] SVA FAIL dma_port: AW: valid dropped or payload changed before AWREADY",
+ "result": "PASS",
+ "run_id": "tb_dma_ram_port_break3_aw_unstable_s1",
+ "wall_s": 0.005,
+ "returncode": 0
+}

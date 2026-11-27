@@ -1,0 +1,37 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_cpu_bus",
+ "test": "bus_test_double_issue",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/bus_test",
+  "fault": "double_issue",
+  "profile": "bus_test_double_issue",
+  "ratio": null,
+  "max_cycles": 300000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 1019,
+  "mmio_loads": 6,
+  "mmio_stores": 42,
+  "back_to_back": 2,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "check_failures": 2,
+  "assert_failures": 841,
+  "mismatches": 2
+ },
+ "timing": {
+  "cycles": 1019
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[1195000] SVA FAIL mmio2axil_sva: mmio_ready outside DONE",
+ "result": "PASS",
+ "run_id": "bus_test_double_issue",
+ "wall_s": 0.005,
+ "returncode": 0
+}

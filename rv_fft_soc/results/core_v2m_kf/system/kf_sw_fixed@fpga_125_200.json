@@ -1,0 +1,50 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "kf_sw_fixed@fpga_125_200",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/kf/kf_sw_fixed",
+  "fault": null,
+  "profile": "kf_sw_fixed@fpga_125_200",
+  "ratio": "fpga_125_200",
+  "max_cycles": 40000000,
+  "t_cpu": 8000,
+  "t_dsp": 5000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 14040281,
+  "t_cpu_ps": 8000,
+  "t_dsp_ps": 5000,
+  "mmio_loads": 0,
+  "mmio_stores": 141,
+  "back_to_back": 0,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 8,
+  "fft_samples_in": 0,
+  "fft_samples_out": 0,
+  "fft_frames_out": 0,
+  "fw_detect": 0,
+  "fw_cycle": 14040231,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": -1,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 14040281
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "kf_sw_fixed@fpga_125_200",
+ "wall_s": 172.179,
+ "returncode": 0
+}

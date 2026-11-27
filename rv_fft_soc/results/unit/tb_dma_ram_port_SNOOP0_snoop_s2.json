@@ -1,0 +1,44 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_dma_ram_port",
+ "test": "snoop",
+ "seed": 2,
+ "config": {
+  "profile": "snoop",
+  "SNOOP": 0,
+  "n": 5
+ },
+ "counts": {
+  "bursts_w": 44,
+  "bursts_r": 5,
+  "beats_w": 1280,
+  "beats_r": 1280,
+  "slverr": 0,
+  "cpu_loads": 1617,
+  "cpu_stores": 205,
+  "snoops": 1262,
+  "alias": 58,
+  "stale": 5,
+  "races": 0,
+  "collisions": 0,
+  "write_cycles": 0,
+  "read_cycles": 0,
+  "sva_aw": 44,
+  "sva_ar": 5,
+  "sva_4k_limited": 0,
+  "check_failures": 5,
+  "assert_failures": 0,
+  "mismatches": 5
+ },
+ "timing": {
+  "cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[FAIL] t=10640000: CPU post-DMA load 00012034: fb122cc5, model 787be489",
+ "result": "PASS",
+ "run_id": "tb_dma_ram_port_SNOOP0_snoop_s2",
+ "wall_s": 0.024,
+ "returncode": 0
+}

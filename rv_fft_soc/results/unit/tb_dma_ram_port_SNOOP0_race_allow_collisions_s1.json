@@ -1,0 +1,45 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_dma_ram_port",
+ "test": "race",
+ "seed": 1,
+ "config": {
+  "profile": "race",
+  "SNOOP": 0,
+  "n": 5,
+  "allow_collisions": true
+ },
+ "counts": {
+  "bursts_w": 45,
+  "bursts_r": 0,
+  "beats_w": 45,
+  "beats_r": 0,
+  "slverr": 0,
+  "cpu_loads": 90,
+  "cpu_stores": 0,
+  "snoops": 43,
+  "alias": 0,
+  "stale": 29,
+  "races": 45,
+  "collisions": 7,
+  "write_cycles": 0,
+  "read_cycles": 0,
+  "sva_aw": 45,
+  "sva_ar": 0,
+  "sva_4k_limited": 0,
+  "check_failures": 29,
+  "assert_failures": 0,
+  "mismatches": 29
+ },
+ "timing": {
+  "cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[FAIL] t=450000: CPU after race -3 load 00012c5c: 00000000, model ac63137c",
+ "result": "PASS",
+ "run_id": "tb_dma_ram_port_SNOOP0_race_allow_collisions_s1",
+ "wall_s": 0.005,
+ "returncode": 0
+}

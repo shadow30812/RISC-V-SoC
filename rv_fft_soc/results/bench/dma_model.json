@@ -1,0 +1,311 @@
+{
+ "schema": "dma-model-v1",
+ "constants": {
+  "reg_writes": 6,
+  "local_write_cycles": 8.0,
+  "poll_cycles": 24,
+  "cross_edges": 3
+ },
+ "rows": [
+  {
+   "n": 64,
+   "ratio": "dsp_faster",
+   "t_cpu_ps": 10000,
+   "t_dsp_ps": 5000,
+   "pio_cycles": 1932,
+   "dma_cycles_pred": 244.0,
+   "parts": {
+    "setup": 48.0,
+    "input": 64.0,
+    "pipeline": 39.5,
+    "output": 64.0,
+    "crossing": 4.5,
+    "done": 24
+   },
+   "speedup_pred": 7.92,
+   "bound_fft_limited": 18.7,
+   "fraction_of_bound": 0.423,
+   "stream_frames_per_s_bound_125mhz": 976562
+  },
+  {
+   "n": 64,
+   "ratio": "near_equal",
+   "t_cpu_ps": 10000,
+   "t_dsp_ps": 10050,
+   "pio_cycles": 1932,
+   "dma_cycles_pred": 286.0,
+   "parts": {
+    "setup": 48.0,
+    "input": 64.3,
+    "pipeline": 79.4,
+    "output": 64.3,
+    "crossing": 6.0,
+    "done": 24
+   },
+   "speedup_pred": 6.75,
+   "bound_fft_limited": 9.3,
+   "fraction_of_bound": 0.726,
+   "stream_frames_per_s_bound_125mhz": 600962
+  },
+  {
+   "n": 64,
+   "ratio": "cpu_faster",
+   "t_cpu_ps": 7000,
+   "t_dsp_ps": 13000,
+   "pio_cycles": 1982,
+   "dma_cycles_pred": 465.0,
+   "parts": {
+    "setup": 48.0,
+    "input": 118.9,
+    "pipeline": 146.7,
+    "output": 118.9,
+    "crossing": 8.6,
+    "done": 24
+   },
+   "speedup_pred": 4.26,
+   "bound_fft_limited": 5.2,
+   "fraction_of_bound": 0.82,
+   "stream_frames_per_s_bound_125mhz": 325182
+  },
+  {
+   "n": 64,
+   "ratio": "dsp_10x_slower",
+   "t_cpu_ps": 10000,
+   "t_dsp_ps": 100000,
+   "pio_cycles": 2677,
+   "dma_cycles_pred": 2175.0,
+   "parts": {
+    "setup": 48.0,
+    "input": 640.0,
+    "pipeline": 790.0,
+    "output": 640.0,
+    "crossing": 33.0,
+    "done": 24
+   },
+   "speedup_pred": 1.23,
+   "bound_fft_limited": 1.3,
+   "fraction_of_bound": 0.947,
+   "stream_frames_per_s_bound_125mhz": 60386
+  },
+  {
+   "n": 64,
+   "ratio": "dsp_10x_faster",
+   "t_cpu_ps": 100000,
+   "t_dsp_ps": 10000,
+   "pio_cycles": 1932,
+   "dma_cycles_pred": 211.2,
+   "parts": {
+    "setup": 48.0,
+    "input": 64.0,
+    "pipeline": 7.9,
+    "output": 64.0,
+    "crossing": 3.3,
+    "done": 24
+   },
+   "speedup_pred": 9.15,
+   "bound_fft_limited": 34.7,
+   "fraction_of_bound": 0.264,
+   "stream_frames_per_s_bound_125mhz": 976562
+  },
+  {
+   "n": 256,
+   "ratio": "dsp_faster",
+   "t_cpu_ps": 10000,
+   "t_dsp_ps": 5000,
+   "pio_cycles": 7318,
+   "dma_cycles_pred": 720.0,
+   "parts": {
+    "setup": 48.0,
+    "input": 256.0,
+    "pipeline": 131.5,
+    "output": 256.0,
+    "crossing": 4.5,
+    "done": 24
+   },
+   "speedup_pred": 10.16,
+   "bound_fft_limited": 18.9,
+   "fraction_of_bound": 0.538,
+   "stream_frames_per_s_bound_125mhz": 244141
+  },
+  {
+   "n": 256,
+   "ratio": "near_equal",
+   "t_cpu_ps": 10000,
+   "t_dsp_ps": 10050,
+   "pio_cycles": 7435,
+   "dma_cycles_pred": 856.9,
+   "parts": {
+    "setup": 48.0,
+    "input": 257.3,
+    "pipeline": 264.3,
+    "output": 257.3,
+    "crossing": 6.0,
+    "done": 24
+   },
+   "speedup_pred": 8.68,
+   "bound_fft_limited": 9.5,
+   "fraction_of_bound": 0.913,
+   "stream_frames_per_s_bound_125mhz": 160483
+  },
+  {
+   "n": 256,
+   "ratio": "cpu_faster",
+   "t_cpu_ps": 7000,
+   "t_dsp_ps": 13000,
+   "pio_cycles": 7638,
+   "dma_cycles_pred": 1519.9,
+   "parts": {
+    "setup": 48.0,
+    "input": 475.4,
+    "pipeline": 488.4,
+    "output": 475.4,
+    "crossing": 8.6,
+    "done": 24
+   },
+   "speedup_pred": 5.03,
+   "bound_fft_limited": 5.3,
+   "fraction_of_bound": 0.948,
+   "stream_frames_per_s_bound_125mhz": 86848
+  },
+  {
+   "n": 256,
+   "ratio": "dsp_10x_slower",
+   "t_cpu_ps": 10000,
+   "t_dsp_ps": 100000,
+   "pio_cycles": 9863,
+   "dma_cycles_pred": 7855.0,
+   "parts": {
+    "setup": 48.0,
+    "input": 2560.0,
+    "pipeline": 2630.0,
+    "output": 2560.0,
+    "crossing": 33.0,
+    "done": 24
+   },
+   "speedup_pred": 1.26,
+   "bound_fft_limited": 1.3,
+   "fraction_of_bound": 0.966,
+   "stream_frames_per_s_bound_125mhz": 16129
+  },
+  {
+   "n": 256,
+   "ratio": "dsp_10x_faster",
+   "t_cpu_ps": 100000,
+   "t_dsp_ps": 10000,
+   "pio_cycles": 7308,
+   "dma_cycles_pred": 613.6,
+   "parts": {
+    "setup": 48.0,
+    "input": 256.0,
+    "pipeline": 26.3,
+    "output": 256.0,
+    "crossing": 3.3,
+    "done": 24
+   },
+   "speedup_pred": 11.91,
+   "bound_fft_limited": 94.3,
+   "fraction_of_bound": 0.126,
+   "stream_frames_per_s_bound_125mhz": 244141
+  },
+  {
+   "n": 1024,
+   "ratio": "dsp_faster",
+   "t_cpu_ps": 10000,
+   "t_dsp_ps": 5000,
+   "pio_cycles": 29120,
+   "dma_cycles_pred": 2628.0,
+   "parts": {
+    "setup": 48.0,
+    "input": 1024.0,
+    "pipeline": 503.5,
+    "output": 1024.0,
+    "crossing": 4.5,
+    "done": 24
+   },
+   "speedup_pred": 11.08,
+   "bound_fft_limited": 19.1,
+   "fraction_of_bound": 0.58,
+   "stream_frames_per_s_bound_125mhz": 61035
+  },
+  {
+   "n": 1024,
+   "ratio": "near_equal",
+   "t_cpu_ps": 10000,
+   "t_dsp_ps": 10050,
+   "pio_cycles": 29598,
+   "dma_cycles_pred": 3148.3,
+   "parts": {
+    "setup": 48.0,
+    "input": 1029.1,
+    "pipeline": 1012.1,
+    "output": 1029.1,
+    "crossing": 6.0,
+    "done": 24
+   },
+   "speedup_pred": 9.4,
+   "bound_fft_limited": 9.6,
+   "fraction_of_bound": 0.979,
+   "stream_frames_per_s_bound_125mhz": 40713
+  },
+  {
+   "n": 1024,
+   "ratio": "cpu_faster",
+   "t_cpu_ps": 7000,
+   "t_dsp_ps": 13000,
+   "pio_cycles": 30413,
+   "dma_cycles_pred": 5754.2,
+   "parts": {
+    "setup": 48.0,
+    "input": 1901.7,
+    "pipeline": 1870.2,
+    "output": 1901.7,
+    "crossing": 8.6,
+    "done": 24
+   },
+   "speedup_pred": 5.29,
+   "bound_fft_limited": 5.4,
+   "fraction_of_bound": 0.979,
+   "stream_frames_per_s_bound_125mhz": 22032
+  },
+  {
+   "n": 1024,
+   "ratio": "dsp_10x_slower",
+   "t_cpu_ps": 10000,
+   "t_dsp_ps": 100000,
+   "pio_cycles": 38741,
+   "dma_cycles_pred": 30655.0,
+   "parts": {
+    "setup": 48.0,
+    "input": 10240.0,
+    "pipeline": 10070.0,
+    "output": 10240.0,
+    "crossing": 33.0,
+    "done": 24
+   },
+   "speedup_pred": 1.26,
+   "bound_fft_limited": 1.3,
+   "fraction_of_bound": 0.972,
+   "stream_frames_per_s_bound_125mhz": 4092
+  },
+  {
+   "n": 1024,
+   "ratio": "dsp_10x_faster",
+   "t_cpu_ps": 100000,
+   "t_dsp_ps": 10000,
+   "pio_cycles": 28816,
+   "dma_cycles_pred": 2224.0,
+   "parts": {
+    "setup": 48.0,
+    "input": 1024.0,
+    "pipeline": 100.7,
+    "output": 1024.0,
+    "crossing": 3.3,
+    "done": 24
+   },
+   "speedup_pred": 12.96,
+   "bound_fft_limited": 94.3,
+   "fraction_of_bound": 0.137,
+   "stream_frames_per_s_bound_125mhz": 61035
+  }
+ ]
+}

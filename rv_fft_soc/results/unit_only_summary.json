@@ -1,0 +1,47 @@
+{
+ "schema": "rtl-regression-summary-v1",
+ "project": "rv_fft_soc",
+ "suite": "unit_full",
+ "wall_s": 4.9,
+ "tools": {
+  "verilator": "Verilator 5.030 2024-10-27 rev fedora-5.030",
+  "python": "Python 3.12.14"
+ },
+ "upstream": {
+  "async_fifo": "rtl-sha256:1b82136fc2f379f3",
+  "fft_amba": "rtl-sha256:5130d27782d74d13",
+  "rv32i": "src-sha256:70128f00afaded33"
+ },
+ "totals": {
+  "aborts": 200,
+  "assert_failures": 0,
+  "badcfg": 6,
+  "beats": 157408,
+  "beats_m": 512563,
+  "beats_s": 361099,
+  "bursts_r": 111179,
+  "bursts_w": 111345,
+  "check_failures": 0,
+  "checks": 75060,
+  "claims": 1872,
+  "errors_tested": 200,
+  "max_outstanding": 108,
+  "mismatches": 0,
+  "overflows": 161,
+  "perf_m_cycles": 256,
+  "perf_s_cycles": 256,
+  "queued": 868,
+  "reg_accesses": 303522,
+  "slverr": 3075,
+  "switches": 3736,
+  "transfers_m": 2017,
+  "transfers_s": 1488,
+  "runs": 50,
+  "pass": 50,
+  "fail": 0,
+  "faults_injected": 1,
+  "faults_detected": 1
+ },
+ "failed_runs": [],
+ "note": "totals of counters are over expect=pass runs only; fault and checker self-test runs are counted in faults_injected / faults_detected"
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_dma_ram_port",
+ "test": "break7_wrap_len3",
+ "seed": 1,
+ "config": {
+  "profile": "break7_wrap_len3",
+  "break": 7
+ },
+ "counts": {
+  "bursts_w": 0,
+  "bursts_r": 1,
+  "beats_w": 0,
+  "beats_r": 3,
+  "slverr": 3,
+  "cpu_loads": 0,
+  "cpu_stores": 0,
+  "snoops": 0,
+  "alias": 0,
+  "stale": 0,
+  "races": 0,
+  "collisions": 0,
+  "write_cycles": 0,
+  "read_cycles": 0,
+  "sva_aw": 0,
+  "sva_ar": 1,
+  "sva_4k_limited": 0,
+  "check_failures": 0,
+  "assert_failures": 1,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[145000] SVA FAIL dma_port: AR: WRAP length 3 beats",
+ "result": "PASS",
+ "run_id": "tb_dma_ram_port_break7_wrap_len3_s1",
+ "wall_s": 0.005,
+ "returncode": 0
+}

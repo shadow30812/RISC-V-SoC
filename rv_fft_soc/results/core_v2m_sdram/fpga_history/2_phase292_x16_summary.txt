@@ -1,0 +1,23 @@
+vivado 2026.1
+part xc7k325tffg900-2
+mmcm M=10.0 D_CPU=8.0 D_DSP=5
+core PRECISE=1 EN_M=1 EN_C=0 EN_DMA=1 COH=0 EN_KF=1 EN_SDRAM=1 SDRAM_DQ=16 GRADE_7E=0
+clk_cpu_period_ns 8.000
+clk_dsp_period_ns 5.000
+wns_cpu_ns -0.883
+wns_dsp_ns 0.337
+whs_cpu_ns 0.058
+whs_dsp_ns 0.056
+wns_all_ns -0.883
+whs_all_ns -0.177
+lut 38852
+ff 21064
+ramb36 9
+ramb18 19
+dsp48 36
+sdram_out_setup_slack_ns 0.991
+sdram_out_hold_slack_ns -0.177
+sdram_in_setup_slack_ns -0.883
+sdram_in_hold_slack_ns 3.382
+sdram_iob_ff_packed 53
+sdram_iob_ff_requested 69

@@ -1,0 +1,674 @@
+{
+ "schema": "rv_fft_soc-mutation-v1",
+ "project": "rv_fft_soc",
+ "wall_s": 203.9,
+ "tools": {
+  "verilator": "Verilator 5.030 2024-10-27 rev fedora-5.030",
+  "python": "Python 3.12.14"
+ },
+ "mutants": 55,
+ "detected": 55,
+ "rows": [
+  {
+   "mutant": "br_wstrb",
+   "bench": "tb_mmio2axil",
+   "file": "rtl/mmio2axil.sv",
+   "defect": "byte strobe instead of a word write",
+   "profiles": [
+    "rand"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=185000: WSTRB 0x1 (MMIO is word-only: must be 0xF)"
+  },
+  {
+   "mutant": "br_rdata_on_err",
+   "bench": "tb_mmio2axil",
+   "file": "rtl/mmio2axil.sv",
+   "defect": "error responses return slave data",
+   "profiles": [
+    "err"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=555000 instr 3: load 0x80001034: data 0xdeadbeef, expected 0x00000000"
+  },
+  {
+   "mutant": "br_err_only_slverr",
+   "bench": "tb_mmio2axil",
+   "file": "rtl/mmio2axil.sv",
+   "defect": "DECERR not reported to the timer",
+   "profiles": [
+    "err"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=305000 instr 1: err_valid 0 for response 3"
+  },
+  {
+   "mutant": "br_w_needs_both",
+   "bench": "tb_mmio2axil",
+   "file": "rtl/mmio2axil.sv",
+   "defect": "W held until AW and W handshake in the same cycle (W issued twice)",
+   "profiles": [
+    "rand"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[595000] SVA FAIL mmio2axil.m_axil: W: valid dropped or payload changed before WREADY"
+  },
+  {
+   "mutant": "br_no_done",
+   "bench": "tb_mmio2axil",
+   "file": "rtl/mmio2axil.sv",
+   "defect": "DONE state removed (= the double-issue variant)",
+   "profiles": [
+    "fast"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[125000] SVA FAIL mmio2axil_sva: mmio_ready outside DONE"
+  },
+  {
+   "mutant": "ic_forward_to_orphan",
+   "bench": "tb_axil_interconnect",
+   "file": "rtl/axil_interconnect.sv",
+   "defect": "requests forwarded to a slave that still owes a late response",
+   "profiles": [
+    "late"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=13720000 txn 60:  read 0x80030000: response 0, expected 2 (X_ORPHAN)"
+  },
+  {
+   "mutant": "ic_no_swallow",
+   "bench": "tb_axil_interconnect",
+   "file": "rtl/axil_interconnect.sv",
+   "defect": "late read responses never accepted",
+   "profiles": [
+    "late"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=91515000 txn 1500: slave 0 still orphaned at the end"
+  },
+  {
+   "mutant": "ic_decerr_as_slverr",
+   "bench": "tb_axil_interconnect",
+   "file": "rtl/axil_interconnect.sv",
+   "defect": "unmapped reads answer SLVERR",
+   "profiles": [
+    "rand"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=11570000 txn 68:  read 0x8000fffc: response 2, expected 3 (X_DECERR)"
+  },
+  {
+   "mutant": "ic_slow_watchdog",
+   "bench": "tb_axil_interconnect",
+   "file": "rtl/axil_interconnect.sv",
+   "defect": "watchdog limit doubled",
+   "profiles": [
+    "late"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=2360000 txn 12:  read 0x80030008: response 0, expected 2 (X_LATE)"
+  },
+  {
+   "mutant": "ic_write_before_w",
+   "bench": "tb_axil_interconnect",
+   "file": "rtl/axil_interconnect.sv",
+   "defect": "write forwarded before its W beat arrived",
+   "profiles": [
+    "rand",
+    "dual"
+   ],
+   "detected": true,
+   "detecting_runs": 4,
+   "first_failure": "[1105000] SVA FAIL icn.slave_port1: W: valid dropped or payload changed before WREADY"
+  },
+  {
+   "mutant": "ic_mask_low_bits",
+   "bench": "tb_axil_interconnect",
+   "file": "rtl/axil_interconnect.sv",
+   "defect": "decode ignores the low half of the mask (regions alias)",
+   "profiles": [
+    "rand"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=7250000 txn 37: write 0x8000fffc: response 2, expected 3 (X_DECERR)"
+  },
+  {
+   "mutant": "tx_no_block",
+   "bench": "tb_stream_ports",
+   "file": "rtl/axil2axis_tx.sv",
+   "defect": "TX write acknowledged while the FIFO is full",
+   "profiles": [
+    "stall"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[10090000] SVA FAIL axis_async_fifo.s_axis: TVALID withdrawn before handshake"
+  },
+  {
+   "mutant": "tx_last_wrong",
+   "bench": "tb_stream_ports",
+   "file": "rtl/axil2axis_tx.sv",
+   "defect": "DATA / DATA_LAST swapped",
+   "profiles": [
+    "frames"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=75340000 op 3: RX LAST_POPPED 0, expected 1"
+  },
+  {
+   "mutant": "tx_free_plus1",
+   "bench": "tb_stream_ports",
+   "file": "rtl/axil2axis_tx.sv",
+   "defect": "FREE overstates the free space by one",
+   "profiles": [
+    "stall"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=103440000 op 8: TX push 3 of FREE = 3 stalled on a full FIFO"
+  },
+  {
+   "mutant": "rx_pop_on_status",
+   "bench": "tb_stream_ports",
+   "file": "rtl/axis2axil_rx.sv",
+   "defect": "a STATUS read pops a beat",
+   "profiles": [
+    "rand"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=51340000 op 17: RX beat 48: 0x121c1efc, expected 0x94b3c6fd"
+  },
+  {
+   "mutant": "rx_last_popped_stuck",
+   "bench": "tb_stream_ports",
+   "file": "rtl/axis2axil_rx.sv",
+   "defect": "LAST_POPPED never updated",
+   "profiles": [
+    "frames"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=75340000 op 3: RX LAST_POPPED 0, expected 1"
+  },
+  {
+   "mutant": "rx_level_not_gated",
+   "bench": "tb_stream_ports",
+   "file": "rtl/axis2axil_rx.sv",
+   "defect": "LEVEL not cleared while EMPTY (postmortem S1)",
+   "profiles": [
+    "fast"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=1304540000 op 371: RX LEVEL > 0 while EMPTY"
+  },
+  {
+   "mutant": "cdc_drop_rresp",
+   "bench": "tb_axil_cdc",
+   "file": "rtl/axil_cdc.sv",
+   "defect": "R response code lost in the crossing",
+   "profiles": [
+    "single"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=11590000 txn 7: read 0 of 0xb0: 0 / 0x00000000, expected 2 / 0x00000000"
+  },
+  {
+   "mutant": "cdc_wstrb_lost",
+   "bench": "tb_axil_cdc",
+   "file": "rtl/axil_cdc.sv",
+   "defect": "W strobes replaced by 4'hF",
+   "profiles": [
+    "pipe"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=11490000 txn 11: read 0 of 0x1c: 0 / 0xfe4c10b7, expected 0 / 0xfe4c1000"
+  },
+  {
+   "mutant": "clint_cmp_strict",
+   "bench": "tb_axil_clint",
+   "file": "rtl/axil_clint.sv",
+   "defect": "timer interrupt one cycle late (mtime > mtimecmp)",
+   "profiles": [
+    "rand"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=5945000: irq_timer 0 with mtime 3365905752, mtimecmp 3365905752"
+  },
+  {
+   "mutant": "clint_strb_ignored",
+   "bench": "tb_axil_clint",
+   "file": "rtl/axil_clint.sv",
+   "defect": "partial-strobe writes accepted",
+   "profiles": [
+    "rand"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=415000: write 4000 strb 8: 00, expected SLVERR"
+  },
+  {
+   "mutant": "clint_time_hi_ro",
+   "bench": "tb_axil_clint",
+   "file": "rtl/axil_clint.sv",
+   "defect": "MTIME_HI writes ignored",
+   "profiles": [
+    "rand"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=475000: MTIME_HI write of 00000003: mtime is 000000000000002b"
+  },
+  {
+   "mutant": "clint_msip_reset_1",
+   "bench": "tb_axil_clint",
+   "file": "rtl/axil_clint.sv",
+   "defect": "software interrupt pending from reset",
+   "profiles": [
+    "rand"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=45000: irq_software 1, MSIP 0"
+  },
+  {
+   "mutant": "dma_no_4k",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "bursts may cross a 4 KB boundary",
+   "profiles": [
+    "mm2s"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[3555000] SVA FAIL dma_m: AR: INCR burst at 00004fc4 of 64 bytes crosses a 4 KB boundary"
+  },
+  {
+   "mutant": "dma_arlen_plus1",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "read bursts one beat too long",
+   "profiles": [
+    "mm2s"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=175000: read burst of 17 beats, BURST_LOG2 4"
+  },
+  {
+   "mutant": "dma_tlast_every_burst",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "TLAST at the end of every burst",
+   "profiles": [
+    "mm2s"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=425000: MM2S beat 15 of 270: TLAST 1"
+  },
+  {
+   "mutant": "dma_outstanding_plus1",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "one more outstanding read than MAX_OUTSTANDING",
+   "profiles": [
+    "mm2s"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=245000: 4 reads outstanding, MAX_OUTSTANDING 3"
+  },
+  {
+   "mutant": "dma_bl_old_value",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "a start uses the previous BURST_LOG2 (finding P5)",
+   "profiles": [
+    "mm2s"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=15665000: read burst of 256 beats, BURST_LOG2 3"
+  },
+  {
+   "mutant": "dma_queue_ignored",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "a queued MM2S transfer never starts",
+   "profiles": [
+    "mm2s"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=1063735000: MM2S queued: stream ended after 0 of 92 beats"
+  },
+  {
+   "mutant": "dma_irq_ignores_enable",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "MM2S done interrupt ignores IRQ_EN",
+   "profiles": [
+    "mm2s"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=8620000: irq_mm2s_done 1 with IRQ_EN 0"
+  },
+  {
+   "mutant": "dma_err_addr_burst",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "MM2S ERR_ADDR is the burst, not the beat",
+   "profiles": [
+    "err"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=2760000: MM2S ERR_ADDR 00034000, expected 00034020"
+  },
+  {
+   "mutant": "dma_no_drain",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "bursts after an error are emitted, not drained",
+   "profiles": [
+    "err"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=2765000: MM2S error: 145 beats on the stream, expected 128"
+  },
+  {
+   "mutant": "dma_error_edge_load",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "an AR loaded in the cycle of an error beat (finding P7)",
+   "profiles": [
+    "err"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=173955000: MM2S error: 108 beats on the stream, expected 107"
+  },
+  {
+   "mutant": "dma_tlast_not_frozen",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "TLAST may change under a held beat after ABORT (finding P6)",
+   "profiles": [
+    "abort"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[1036795000] SVA FAIL mm2s: payload changed while TVALID && !TREADY"
+  },
+  {
+   "mutant": "dma_abort_ignored",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "MM2S ABORT ignored",
+   "profiles": [
+    "abort"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=16495000: MM2S abort: status 00000002, ABORTED (not DONE) expected"
+  },
+  {
+   "mutant": "dma_len0_accepted",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "LENGTH 0 / > 65535 not rejected",
+   "profiles": [
+    "badcfg"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=490000: bad config 1 on MM2S: status 00000001"
+  },
+  {
+   "mutant": "dma_mode_unguarded",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "MODE changes while busy",
+   "profiles": [
+    "mode"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=130000: MODE with the routers busy: 00000001, expected refused (MODE_ERR)"
+  },
+  {
+   "mutant": "dma_s2mm_early_aw",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "S2MM burst started before its data is buffered",
+   "profiles": [
+    "s2mm"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[ASSERT] axi4_dma: S2MM burst started without its data buffered"
+  },
+  {
+   "mutant": "dma_actual_minus1",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "ACTUAL_LENGTH one short",
+   "profiles": [
+    "s2mm"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=5240000: S2MM ACTUAL_LENGTH 269, expected 270 (frame 270, LENGTH 270)"
+  },
+  {
+   "mutant": "dma_overflow_no_drop",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "after an overflow the rest of the frame is not dropped",
+   "profiles": [
+    "s2mm"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] simulation timeout"
+  },
+  {
+   "mutant": "dma_completed_stuck",
+   "bench": "tb_axi4_dma",
+   "file": "rtl/axi4_dma.sv",
+   "defect": "S2MM COMPLETED never counts",
+   "profiles": [
+    "s2mm"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=701760000: S2MM COMPLETED 0, 122 transfers"
+  },
+  {
+   "mutant": "rp_range_unchecked",
+   "bench": "tb_dma_ram_port",
+   "file": "deps/rv32i/src/axi4_ram_port.v",
+   "defect": "addresses outside the data RAM accepted",
+   "profiles": [
+    "rand"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=11745000: write 000200e8 x18: BRESP 00, expected 10"
+  },
+  {
+   "mutant": "rp_wstrb_ignored",
+   "bench": "tb_dma_ram_port",
+   "file": "deps/rv32i/src/axi4_ram_port.v",
+   "defect": "WSTRB ignored",
+   "profiles": [
+    "rand"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=35385000: read 000136c4: 308b21d9, model 308b00d9"
+  },
+  {
+   "mutant": "rp_rlast_early",
+   "bench": "tb_dma_ram_port",
+   "file": "deps/rv32i/src/axi4_ram_port.v",
+   "defect": "RLAST one beat early",
+   "profiles": [
+    "rand"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[185000] SVA FAIL dma_port: R (RID 0): RLAST 1 with 1 beats left"
+  },
+  {
+   "mutant": "rp_fifo_overrun",
+   "bench": "tb_dma_ram_port",
+   "file": "deps/rv32i/src/axi4_ram_port.v",
+   "defect": "reads issued without FIFO space (beats lost under RREADY back-pressure)",
+   "profiles": [
+    "rand"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[175000] SVA FAIL dma_port: R (RID 0): RLAST 1 with 2 beats left"
+  },
+  {
+   "mutant": "rp_snoop_off",
+   "bench": "tb_dma_ram_port",
+   "file": "deps/rv32i/src/axi4_ram_port.v",
+   "defect": "no snoop: DMA writes leave stale D-cache lines",
+   "profiles": [
+    "snoop"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=10400000: CPU post-DMA load 00012028: d77d77b6, model 5095f08e"
+  },
+  {
+   "mutant": "dc_snoop_misses_alias",
+   "bench": "tb_dma_ram_port",
+   "file": "deps/rv32i/src/dcache.v",
+   "defect": "the snoop misses a line filled through an alias address",
+   "profiles": [
+    "snoop"
+   ],
+   "detected": true,
+   "detecting_runs": 1,
+   "first_failure": "[FAIL] t=102200000: CPU post-DMA load 000160e0: 3da572d3, model 3d457288"
+  },
+  {
+   "mutant": "dc_no_fill_poison",
+   "bench": "tb_dma_ram_port",
+   "file": "deps/rv32i/src/dcache.v",
+   "defect": "a fill read before a DMA write becomes valid (finding P4)",
+   "profiles": [
+    "race"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=1300000: CPU after race 1 load 00013748: 00000000, model 3daec711"
+  },
+  {
+   "mutant": "dc_no_fill_kill",
+   "bench": "tb_dma_ram_port",
+   "file": "deps/rv32i/src/dcache.v",
+   "defect": "a fill racing a DMA write always becomes valid",
+   "profiles": [
+    "race"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=860000: CPU after race -1 load 00013478: 00000000, model 830f5957"
+  },
+  {
+   "mutant": "intc_claim_highest",
+   "bench": "tb_intc_route",
+   "file": "rtl/axil_intc.sv",
+   "defect": "CLAIM returns the highest pending source",
+   "profiles": [
+    "intc"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=3200000: read 8: 00000004 (00), expected 00000002 (src 1110 enable 1110)"
+  },
+  {
+   "mutant": "intc_ignores_enable",
+   "bench": "tb_intc_route",
+   "file": "rtl/axil_intc.sv",
+   "defect": "PENDING and irq ignore ENABLE",
+   "profiles": [
+    "intc"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=65000: irq 1, src 1111 enable 0000"
+  },
+  {
+   "mutant": "intc_ro_writable",
+   "bench": "tb_intc_route",
+   "file": "rtl/axil_intc.sv",
+   "defect": "writes to PENDING / RAW accepted",
+   "profiles": [
+    "intc"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=200000: write to c: 00, expected SLVERR"
+  },
+  {
+   "mutant": "route_rx_ready_pio",
+   "bench": "tb_intc_route",
+   "file": "rtl/axis_route.sv",
+   "defect": "RX router takes TREADY from the PIO side always",
+   "profiles": [
+    "route"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=1745000: RX router -> DMA: 0/97f09f01, expected 0/f4a786f8"
+  },
+  {
+   "mutant": "route_idle_ignores_frame",
+   "bench": "tb_intc_route",
+   "file": "rtl/axis_route.sv",
+   "defect": "TX router idle inside a frame (MODE could split it)",
+   "profiles": [
+    "route"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[FAIL] t=135000: TX idle 1 (frame open 1)"
+  },
+  {
+   "mutant": "route_tlast_ungated",
+   "bench": "tb_intc_route",
+   "file": "rtl/axis_route.sv",
+   "defect": "TLAST reaches the unselected RX sink",
+   "profiles": [
+    "route"
+   ],
+   "detected": true,
+   "detecting_runs": 2,
+   "first_failure": "[1725000] SVA FAIL rx_m0: TLAST asserted without TVALID"
+  }
+ ]
+}

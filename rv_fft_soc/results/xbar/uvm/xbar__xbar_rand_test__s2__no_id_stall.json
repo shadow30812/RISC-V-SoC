@@ -1,0 +1,58 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "xbar",
+ "test": "xbar_rand_test",
+ "seed": 2,
+ "config": {
+  "mutant": "no_id_stall",
+  "plus": {
+   "UVM_TESTNAME": "xbar_rand_test",
+   "seed": 2,
+   "scale": 5
+  },
+  "build": "xbar__no_id_stall"
+ },
+ "counts": {
+  "uvm_warning": 0,
+  "uvm_error": 33070,
+  "uvm_fatal": 0,
+  "sva_failures": 129461,
+  "rtl_asserts": 0
+ },
+ "backend": null,
+ "counters": null,
+ "smoke": null,
+ "predictor": null,
+ "placement": null,
+ "extra": {
+  "XBARSTATS": {
+   "matched": 1140,
+   "decerr": 149,
+   "mismatches": 1766,
+   "misrouted": 0,
+   "order_errors": 0,
+   "m0_s0": 734,
+   "m0_s1": 695,
+   "m1_s0": 731,
+   "m1_s1": 691
+  }
+ },
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[7116000] SVA FAIL xbar_s1: R (RID 0): RLAST 0 with 0 beats left",
+ "killed_by": "AXI protocol SVA",
+ "crashed": false,
+ "result": "PASS",
+ "run_id": "xbar__xbar_rand_test__s2__no_id_stall",
+ "wall_s": 15.12,
+ "returncode": 0,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ },
+ "peak_mb": 1153
+}

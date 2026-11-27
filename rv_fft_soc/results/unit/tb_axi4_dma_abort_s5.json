@@ -1,0 +1,41 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_axi4_dma",
+ "test": "abort",
+ "seed": 5,
+ "config": {
+  "profile": "abort",
+  "n": 20
+ },
+ "counts": {
+  "transfers_m": 28,
+  "transfers_s": 24,
+  "beats_m": 8012,
+  "beats_s": 4296,
+  "queued": 12,
+  "errors_tested": 0,
+  "aborts": 40,
+  "overflows": 4,
+  "badcfg": 0,
+  "reg_accesses": 11059,
+  "bursts_r": 1435,
+  "bursts_w": 2477,
+  "max_outstanding": 4,
+  "perf_m_cycles": 0,
+  "perf_s_cycles": 0,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": null
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "tb_axi4_dma_abort_s5",
+ "wall_s": 0.13,
+ "returncode": 0
+}

@@ -1,0 +1,50 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "fault_double_issue@dsp_faster",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/gen/fft_random_n256",
+  "fault": "double_issue",
+  "profile": "fault_double_issue@dsp_faster",
+  "ratio": "dsp_faster",
+  "max_cycles": 400000,
+  "t_cpu": 10000,
+  "t_dsp": 5000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 7125,
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 5000,
+  "mmio_loads": 266,
+  "mmio_stores": 289,
+  "back_to_back": 0,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 12,
+  "fft_samples_in": 259,
+  "fft_samples_out": 514,
+  "fft_frames_out": 2,
+  "fw_detect": 1,
+  "fw_cycle": 7075,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": 1913,
+  "check_failures": 2,
+  "assert_failures": 8999,
+  "mismatches": 2
+ },
+ "timing": {
+  "cycles": 7125
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[193600000] SVA FAIL mmio2axil_sva: mmio_ready outside DONE",
+ "result": "PASS",
+ "run_id": "fault_double_issue@dsp_faster",
+ "wall_s": 0.129,
+ "returncode": 0
+}

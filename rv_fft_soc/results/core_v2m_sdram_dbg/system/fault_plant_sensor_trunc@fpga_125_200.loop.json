@@ -1,0 +1,30 @@
+{
+ "schema": "kf-loop-check-v1",
+ "log": "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/results/core_v2m_sdram_dbg/system/fault_plant_sensor_trunc@fpga_125_200.plant.log",
+ "samples": 500,
+ "plant": {
+  "max_rel_diff": 0.0,
+  "words_differing": 0,
+  "sensor_words_differing": 486
+ },
+ "firmware": {
+  "actuator_words_differing": 0,
+  "first_differing": null,
+  "model_diverged": false
+ },
+ "control": {
+  "J_fixed": 1261.3077475798768,
+  "J_float": 1261.6406214343042,
+  "peak_theta_fixed": 0.2849134185603385,
+  "peak_theta_float": 0.2849075815033332,
+  "final_state_fixed": [
+   -0.2313356773339909,
+   0.4238028570631279,
+   0.013915461061581728,
+   -0.003282028935723184
+  ],
+  "u_saturated_samples": 0,
+  "J_ratio": 0.9997361579448442
+ },
+ "pass": false
+}

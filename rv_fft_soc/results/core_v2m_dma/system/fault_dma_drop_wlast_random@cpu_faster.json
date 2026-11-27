@@ -1,0 +1,50 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "fault_dma_drop_wlast_random@cpu_faster",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/gen_dma/dma_poll_random_n256",
+  "fault": "dma_drop_wlast",
+  "profile": "fault_dma_drop_wlast_random@cpu_faster",
+  "ratio": "cpu_faster",
+  "max_cycles": 400000,
+  "t_cpu": 7000,
+  "t_dsp": 13000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 4575,
+  "t_cpu_ps": 7000,
+  "t_dsp_ps": 13000,
+  "mmio_loads": 101,
+  "mmio_stores": 44,
+  "back_to_back": 0,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 21,
+  "fft_samples_in": 256,
+  "fft_samples_out": 256,
+  "fft_frames_out": 1,
+  "fw_detect": 1,
+  "fw_cycle": 4525,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": 3635,
+  "check_failures": 1,
+  "assert_failures": 1,
+  "mismatches": 1
+ },
+ "timing": {
+  "cycles": 4575
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[257190000] SVA FAIL soc.dma_axi4: BVALID (BID 1) without a write whose AW and last W were accepted",
+ "result": "PASS",
+ "run_id": "fault_dma_drop_wlast_random@cpu_faster",
+ "wall_s": 0.075,
+ "returncode": 0
+}

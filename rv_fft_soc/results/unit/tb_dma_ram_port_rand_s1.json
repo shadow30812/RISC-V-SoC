@@ -1,0 +1,43 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_dma_ram_port",
+ "test": "rand",
+ "seed": 1,
+ "config": {
+  "profile": "rand",
+  "n": 300
+ },
+ "counts": {
+  "bursts_w": 144,
+  "bursts_r": 372,
+  "beats_w": 5994,
+  "beats_r": 13377,
+  "slverr": 2660,
+  "cpu_loads": 2417,
+  "cpu_stores": 2352,
+  "snoops": 5048,
+  "alias": 0,
+  "stale": 0,
+  "races": 0,
+  "collisions": 0,
+  "write_cycles": 0,
+  "read_cycles": 0,
+  "sva_aw": 144,
+  "sva_ar": 372,
+  "sva_4k_limited": 41,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": null
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "tb_dma_ram_port_rand_s1",
+ "wall_s": 0.053,
+ "returncode": 0
+}

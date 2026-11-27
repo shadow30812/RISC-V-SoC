@@ -1,0 +1,48 @@
+{
+ "schema": "rtl-regression-summary-v1",
+ "project": "rv_fft_soc",
+ "suite": "system_soc_sdram",
+ "wall_s": 8.0,
+ "tools": {
+  "verilator": "Verilator 5.030 2024-10-27 rev fedora-5.030",
+  "python": "Python 3.12.15"
+ },
+ "upstream": {
+  "async_fifo": "rtl-sha256:1b82136fc2f379f3",
+  "fft_amba": "rtl-sha256:5130d27782d74d13",
+  "kf_accel": "rtl-sha256:17e390f8f39b0565",
+  "rv32i": "src-sha256:f177c34c2b50fe35",
+  "rv_debug": "rtl-sha256:52310e1c99b27b90",
+  "sdram_ctrl": "rtl-sha256:2730387753c04195"
+ },
+ "totals": {
+  "assert_failures": 0,
+  "back_to_back": 146,
+  "check_failures": 0,
+  "cycles": 541661,
+  "error_responses": 4,
+  "fft_frames_out": 30,
+  "fft_samples_in": 6720,
+  "fft_samples_out": 7680,
+  "fw_cycle": 541061,
+  "fw_detect": 0,
+  "max_mmio_stall": 558,
+  "mismatches": 0,
+  "mmio_loads": 18373,
+  "mmio_stores": 6712,
+  "orphan": 0,
+  "sb_cycle": -12,
+  "sb_mismatches": 0,
+  "sva_cycle": -12,
+  "t_cpu_ps": 96000,
+  "t_dsp_ps": 60000,
+  "watchdog": 0,
+  "runs": 12,
+  "pass": 12,
+  "fail": 0,
+  "faults_injected": 0,
+  "faults_detected": 0
+ },
+ "failed_runs": [],
+ "note": "totals of counters are over expect=pass runs only; fault and checker self-test runs are counted in faults_injected / faults_detected"
+}

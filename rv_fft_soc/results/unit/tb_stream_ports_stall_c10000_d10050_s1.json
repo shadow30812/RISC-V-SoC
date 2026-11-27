@@ -1,0 +1,39 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_stream_ports",
+ "test": "stall",
+ "seed": 1,
+ "config": {
+  "profile": "stall",
+  "n": 800,
+  "t_cpu": 10000,
+  "t_dsp": 10050
+ },
+ "counts": {
+  "operations": 800,
+  "pushed": 3386,
+  "popped": 3386,
+  "blocked_writes": 161,
+  "blocked_reads": 21,
+  "status_checks": 184,
+  "error_checks": 62,
+  "frames": 0,
+  "tx_full_stall_cycles": 39171,
+  "rx_empty_stall_cycles": 4376,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "cycles": 71697,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 71697
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "tb_stream_ports_stall_c10000_d10050_s1",
+ "wall_s": 0.182,
+ "returncode": 0
+}

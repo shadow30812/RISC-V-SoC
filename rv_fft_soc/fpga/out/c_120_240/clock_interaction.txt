@@ -1,0 +1,27 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sun Oct 18 03:59:36 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_clock_interaction -file fpga/out/c_120_240/clock_interaction.txt
+| Design       : fpga_top
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Interaction Report
+
+Clock Interaction Table
+-----------------------
+
+                            WNS                            TNS Failing  TNS Total    WNS Path         Clock-Pair           Inter-Clock              
+From Clock    To Clock      Clock Edges  WNS(ns)  TNS(ns)    Endpoints    Endpoints  Requirement(ns)  Classification       Constraints              
+------------  ------------  -----------  -------  -------  -----------  -----------  ---------------  -------------------  -----------------------  
+clk_cpu_mmcm  clk_cpu_mmcm  rise - rise     0.30     0.00            0         9957             8.33  Clean                Timed                    
+clk_cpu_mmcm  clk_dsp_mmcm  rise - rise     2.45     0.00            0          109             4.17  Ignored              Max Delay Datapath Only  
+clk_dsp_mmcm  clk_cpu_mmcm  rise - rise     3.36     0.00            0           92             4.17  Ignored              Max Delay Datapath Only  
+clk_dsp_mmcm  clk_dsp_mmcm  rise - rise    -0.06    -0.44           14        11424             4.17  Clean                Timed                    
+
+

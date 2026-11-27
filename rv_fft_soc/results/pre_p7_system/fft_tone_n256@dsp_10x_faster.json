@@ -1,0 +1,49 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "fft_tone_n256@dsp_10x_faster",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/gen/fft_tone_n256",
+  "fault": null,
+  "profile": "fft_tone_n256@dsp_10x_faster",
+  "ratio": "dsp_10x_faster",
+  "t_cpu": 100000,
+  "t_dsp": 10000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 42892,
+  "t_cpu_ps": 100000,
+  "t_dsp_ps": 10000,
+  "mmio_loads": 798,
+  "mmio_stores": 886,
+  "back_to_back": 0,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 10,
+  "fft_samples_in": 768,
+  "fft_samples_out": 768,
+  "fft_frames_out": 3,
+  "fw_detect": 0,
+  "fw_cycle": 42842,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": -1,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 42892
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "fft_tone_n256@dsp_10x_faster",
+ "wall_s": 3.306,
+ "returncode": 0
+}

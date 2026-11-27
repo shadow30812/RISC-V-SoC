@@ -1,0 +1,49 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "spi_legacy@dsp_10x_slower",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/bus_spi",
+  "fault": null,
+  "profile": "spi_legacy@dsp_10x_slower",
+  "ratio": "dsp_10x_slower",
+  "t_cpu": 10000,
+  "t_dsp": 100000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 2048,
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 100000,
+  "mmio_loads": 69,
+  "mmio_stores": 33,
+  "back_to_back": 14,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 69,
+  "fft_samples_in": 0,
+  "fft_samples_out": 0,
+  "fft_frames_out": 0,
+  "fw_detect": 0,
+  "fw_cycle": 1998,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": -1,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 2048
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "spi_legacy@dsp_10x_slower",
+ "wall_s": 0.019,
+ "returncode": 0
+}

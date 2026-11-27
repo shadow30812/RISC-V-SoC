@@ -1,0 +1,51 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "fault_dma_target_not_stored@fpga_125_200",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/kf/kf_batch",
+  "fault": "dma_target_not_stored",
+  "profile": "fault_dma_target_not_stored@fpga_125_200",
+  "ratio": "fpga_125_200",
+  "plant_noise": "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/sw/vectors/kf_plant_noise.txt",
+  "max_cycles": 400000,
+  "t_cpu": 8000,
+  "t_dsp": 5000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 10777,
+  "t_cpu_ps": 8000,
+  "t_dsp_ps": 5000,
+  "mmio_loads": 3,
+  "mmio_stores": 210,
+  "back_to_back": 0,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 12,
+  "fft_samples_in": 0,
+  "fft_samples_out": 0,
+  "fft_frames_out": 0,
+  "fw_detect": 1,
+  "fw_cycle": 10727,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": -1,
+  "check_failures": 1,
+  "assert_failures": 0,
+  "mismatches": 1
+ },
+ "timing": {
+  "cycles": 10777
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[FAIL] t=864010000: firmware reported FAIL: code 60, index 1 (0xfa3c0001)",
+ "result": "PASS",
+ "run_id": "fault_dma_target_not_stored@fpga_125_200",
+ "wall_s": 0.194,
+ "returncode": 0
+}

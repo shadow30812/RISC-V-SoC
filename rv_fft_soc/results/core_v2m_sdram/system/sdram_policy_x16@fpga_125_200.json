@@ -1,0 +1,50 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "sdram_policy_x16@fpga_125_200",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/sdram/sdram_policy",
+  "fault": null,
+  "profile": "sdram_policy_x16@fpga_125_200",
+  "ratio": "fpga_125_200",
+  "max_cycles": 20000000,
+  "t_cpu": 8000,
+  "t_dsp": 5000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 1129709,
+  "t_cpu_ps": 8000,
+  "t_dsp_ps": 5000,
+  "mmio_loads": 49022,
+  "mmio_stores": 6687,
+  "back_to_back": 2506,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 32,
+  "fft_samples_in": 73728,
+  "fft_samples_out": 73728,
+  "fft_frames_out": 288,
+  "fw_detect": 0,
+  "fw_cycle": 1129659,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": -1,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 1129709
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "sdram_policy_x16@fpga_125_200",
+ "wall_s": 17.507,
+ "returncode": 0
+}

@@ -1,0 +1,80 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sun Oct 18 03:55:39 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_timing -group [get_clocks -of_objects [get_pins u_mmcm/CLKOUT1]] -max_paths 1 -file fpga/out/a_125_250/critical_path_dsp.txt
+| Design       : fpga_top
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (VIOLATED) :        -0.091ns  (required time - arrival time)
+  Source:                 u_soc/u_fft/u_core/g_stage[5].u_stage/g_mul.u_cmul/rr_q_reg/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by clk_dsp_mmcm  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            u_soc/u_fft/u_core/g_stage[5].u_stage/g_mul.u_cmul/p_re_reg/C[47]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_dsp_mmcm  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk_dsp_mmcm
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk_dsp_mmcm rise@4.000ns - clk_dsp_mmcm rise@0.000ns)
+  Data Path Delay:        2.695ns  (logic 1.565ns (58.072%)  route 1.130ns (41.928%))
+  Logic Levels:           0  
+  Clock Path Skew:        -0.123ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.804ns = ( 9.804 - 4.000 ) 
+    Source Clock Delay      (SCD):    6.337ns
+    Clock Pessimism Removal (CPR):    0.410ns
+  Clock Uncertainty:      0.065ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.108ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.482     4.374    clk_dsp_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_dsp/O
+                         net (fo=3661, routed)        1.870     6.337    u_soc/u_fft/u_core/g_stage[5].u_stage/g_mul.u_cmul/clk_dsp
+    DSP48_X1Y3           DSP48E1                                      r  u_soc/u_fft/u_core/g_stage[5].u_stage/g_mul.u_cmul/rr_q_reg/CLK
+  -------------------------------------------------------------------    -------------------
+    DSP48_X1Y3           DSP48E1 (Prop_dsp48e1_CLK_P[38])
+                                                      1.565     7.902 r  u_soc/u_fft/u_core/g_stage[5].u_stage/g_mul.u_cmul/rr_q_reg/P[38]
+                         net (fo=10, routed)          1.130     9.032    u_soc/u_fft/u_core/g_stage[5].u_stage/g_mul.u_cmul/rr_q_reg_n_67
+    DSP48_X2Y4           DSP48E1                                      r  u_soc/u_fft/u_core/g_stage[5].u_stage/g_mul.u_cmul/p_re_reg/C[47]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_dsp_mmcm rise edge)
+                                                      4.000     4.000 r  <hidden>
+    AE23                                              0.000     4.000 r  sys_clk
+                         net (fo=0)                   0.000     4.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     4.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     5.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.073     5.719 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.348     8.067    clk_dsp_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.083     8.150 r  u_bufg_dsp/O
+                         net (fo=3661, routed)        1.655     9.804    u_soc/u_fft/u_core/g_stage[5].u_stage/g_mul.u_cmul/clk_dsp
+    DSP48_X2Y4           DSP48E1                                      r  u_soc/u_fft/u_core/g_stage[5].u_stage/g_mul.u_cmul/p_re_reg/CLK
+                         clock pessimism              0.410    10.214    <hidden>
+                         clock uncertainty           -0.065    10.149    <hidden>
+    DSP48_X2Y4           DSP48E1 (Setup_dsp48e1_CLK_C[47])
+                                                     -1.208     8.941    u_soc/u_fft/u_core/g_stage[5].u_stage/g_mul.u_cmul/p_re_reg
+  -------------------------------------------------------------------
+                         required time                          8.941    <hidden>
+                         arrival time                          -9.032    <hidden>
+  -------------------------------------------------------------------
+                         slack                                 -0.091    <hidden>
+
+
+
+

@@ -1,0 +1,49 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "dma_poll_two_tone_n256@near_equal",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/gen_dma/dma_poll_two_tone_n256",
+  "fault": null,
+  "profile": "dma_poll_two_tone_n256@near_equal",
+  "ratio": "near_equal",
+  "t_cpu": 10000,
+  "t_dsp": 10050,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 14211,
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 10050,
+  "mmio_loads": 163,
+  "mmio_stores": 133,
+  "back_to_back": 1,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 15,
+  "fft_samples_in": 512,
+  "fft_samples_out": 512,
+  "fft_frames_out": 2,
+  "fw_detect": 0,
+  "fw_cycle": 14161,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": -1,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 14211
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "dma_poll_two_tone_n256@near_equal",
+ "wall_s": 0.353,
+ "returncode": 0
+}

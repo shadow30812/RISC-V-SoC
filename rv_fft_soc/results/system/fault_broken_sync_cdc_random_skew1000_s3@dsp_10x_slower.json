@@ -1,0 +1,52 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "fault_broken_sync_cdc_random_skew1000_s3@dsp_10x_slower",
+ "seed": 3,
+ "config": {
+  "program": "fw:tests/gen/fft_random_n256",
+  "fault": null,
+  "profile": "fault_broken_sync_cdc_random_skew1000_s3@dsp_10x_slower",
+  "ratio": "dsp_10x_slower",
+  "SOC_RX_FIFO_FAULT": 1,
+  "SKEW_PS": 1000,
+  "seed": 3,
+  "max_cycles": 400000,
+  "t_cpu": 10000,
+  "t_dsp": 100000
+ },
+ "counts": {
+  "cycles": 13852,
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 100000,
+  "mmio_loads": 266,
+  "mmio_stores": 289,
+  "back_to_back": 0,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 1268,
+  "fft_samples_in": 256,
+  "fft_samples_out": 256,
+  "fft_frames_out": 1,
+  "fw_detect": 1,
+  "fw_cycle": 13802,
+  "sb_mismatches": 256,
+  "sb_cycle": 6825,
+  "sva_cycle": -1,
+  "check_failures": 257,
+  "assert_failures": 0,
+  "mismatches": 257
+ },
+ "timing": {
+  "cycles": 13852
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[FAIL] t=702770000 scoreboard: RX FIFO delivered 0x00000000 with nothing written",
+ "result": "PASS",
+ "run_id": "fault_broken_sync_cdc_random_skew1000_s3@dsp_10x_slower",
+ "wall_s": 0.079,
+ "returncode": 0
+}

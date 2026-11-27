@@ -1,0 +1,31 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_intc_route",
+ "test": "route_break",
+ "seed": 1,
+ "config": {
+  "profile": "route_break",
+  "n": 20
+ },
+ "counts": {
+  "checks": 0,
+  "claims": 0,
+  "slverr": 0,
+  "beats": 394,
+  "switches": 10,
+  "check_failures": 84,
+  "assert_failures": 3,
+  "mismatches": 84
+ },
+ "timing": {
+  "cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[ASSERT] t=635000: axis_route_tx: mode changed inside a frame",
+ "result": "PASS",
+ "run_id": "tb_intc_route_route_break_s1",
+ "wall_s": 0.005,
+ "returncode": 0
+}

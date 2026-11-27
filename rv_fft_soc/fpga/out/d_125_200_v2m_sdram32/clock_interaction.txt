@@ -1,0 +1,29 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Fri Oct 30 22:24:37 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_clock_interaction -file fpga/out/d_125_200_v2m_sdram32/clock_interaction.txt
+| Design       : fpga_top_sdram
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Interaction Report
+
+Clock Interaction Table
+-----------------------
+
+                              WNS                            TNS Failing  TNS Total    WNS Path         Clock-Pair           Inter-Clock              
+From Clock     To Clock       Clock Edges  WNS(ns)  TNS(ns)    Endpoints    Endpoints  Requirement(ns)  Classification       Constraints              
+-------------  -------------  -----------  -------  -------  -----------  -----------  ---------------  -------------------  -----------------------  
+clk_cpu_mmcm   clk_cpu_mmcm   rise - rise     0.13     0.00            0        50698             8.00  Clean                Timed                    
+clk_cpu_mmcm   clk_dsp_mmcm   rise - rise     3.39     0.00            0          109             5.00  Ignored              Max Delay Datapath Only  
+clk_cpu_mmcm   sdram_clk_out  rise - rise     2.12     0.00            0           55             4.50  Clean                Timed                    
+clk_dsp_mmcm   clk_cpu_mmcm   rise - rise     4.27     0.00            0          126             5.00  Ignored              Max Delay Datapath Only  
+clk_dsp_mmcm   clk_dsp_mmcm   rise - rise     0.34     0.00            0        10751             5.00  Clean                Timed                    
+sdram_clk_out  clk_cpu_mmcm   rise - rise     1.07     0.00            0           32            11.50  Clean                Timed                    
+
+

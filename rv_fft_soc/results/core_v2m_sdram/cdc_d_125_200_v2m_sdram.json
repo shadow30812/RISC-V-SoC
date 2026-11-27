@@ -1,0 +1,113 @@
+{
+ "run": "d_125_200_v2m_sdram",
+ "rows": [
+  {
+   "severity": "Warning",
+   "source": "clk_dsp_mmcm",
+   "destination": "clk_cpu_mmcm",
+   "type": "Safely Timed",
+   "exception": "Max Delay Datapath Only",
+   "endpoints": 123,
+   "safe": 123,
+   "unsafe": 0,
+   "unknown": 0,
+   "no_async_reg": 0
+  },
+  {
+   "severity": "Warning",
+   "source": "clk_cpu_mmcm",
+   "destination": "clk_dsp_mmcm",
+   "type": "Safely Timed",
+   "exception": "Max Delay Datapath Only",
+   "endpoints": 109,
+   "safe": 109,
+   "unsafe": 0,
+   "unknown": 0,
+   "no_async_reg": 0
+  },
+  {
+   "severity": "Info",
+   "source": "input port clock",
+   "destination": "clk_cpu_mmcm",
+   "type": "No Common Primary Clock",
+   "exception": "False Path",
+   "endpoints": 1,
+   "safe": 1,
+   "unsafe": 0,
+   "unknown": 0,
+   "no_async_reg": 0
+  },
+  {
+   "severity": "Info",
+   "source": "sdram_clk_out",
+   "destination": "clk_cpu_mmcm",
+   "type": "Safely Timed",
+   "exception": "None",
+   "endpoints": 16,
+   "safe": 16,
+   "unsafe": 0,
+   "unknown": 0,
+   "no_async_reg": 0
+  },
+  {
+   "severity": "Info",
+   "source": "input port clock",
+   "destination": "clk_dsp_mmcm",
+   "type": "No Common Primary Clock",
+   "exception": "False Path",
+   "endpoints": 1,
+   "safe": 1,
+   "unsafe": 0,
+   "unknown": 0,
+   "no_async_reg": 0
+  }
+ ],
+ "rules": {
+  "CDC-3": {
+   "severity": "Info",
+   "count": 24,
+   "description": "1-bit synchronized with ASYNC_REG property"
+  },
+  "CDC-6": {
+   "severity": "Warning",
+   "count": 4,
+   "description": "Multi-bit synchronized with ASYNC_REG property"
+  },
+  "CDC-9": {
+   "severity": "Info",
+   "count": 2,
+   "description": "Asynchronous reset synchronized with ASYNC_REG property"
+  },
+  "CDC-15": {
+   "severity": "Warning",
+   "count": 184,
+   "description": "Clock enable controlled CDC structure detected"
+  }
+ },
+ "waived": {
+  "CDC-1": 3
+ },
+ "constraint_cells": [
+  "u_soc/u_tx_fifo/u_fifo/u_sync_w2r: 5 launch, 5 capture",
+  "u_soc/u_tx_fifo/u_fifo/u_sync_r2w: 5 launch, 5 capture",
+  "u_soc/u_rx_fifo/u_fifo/u_sync_w2r: 9 launch, 9 capture",
+  "u_soc/u_rx_fifo/u_fifo/u_sync_r2w: 9 launch, 9 capture",
+  "u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r: 2 launch, 2 capture",
+  "u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w: 2 launch, 2 capture",
+  "u_soc/u_cdc/u_w/u_fifo/u_sync_w2r: 2 launch, 2 capture",
+  "u_soc/u_cdc/u_w/u_fifo/u_sync_r2w: 2 launch, 2 capture",
+  "u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r: 2 launch, 2 capture",
+  "u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w: 2 launch, 2 capture",
+  "u_soc/u_cdc/u_b/u_fifo/u_sync_w2r: 2 launch, 2 capture",
+  "u_soc/u_cdc/u_b/u_fifo/u_sync_r2w: 2 launch, 2 capture",
+  "u_soc/u_cdc/u_r/u_fifo/u_sync_w2r: 2 launch, 2 capture",
+  "u_soc/u_cdc/u_r/u_fifo/u_sync_r2w: 2 launch, 2 capture"
+ ],
+ "unsafe": 0,
+ "unknown": 0,
+ "no_async_reg": 0,
+ "endpoints_between_clocks": 232,
+ "all_max_delay": true,
+ "pointer_buses_constrained": 14,
+ "signed_off": true
+}

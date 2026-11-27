@@ -1,0 +1,51 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "base_dma_stream_n256_x32@fpga_125_200",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/gen_dma/dma_stream_stream_n256",
+  "fault": null,
+  "profile": "base_dma_stream_n256_x32@fpga_125_200",
+  "ratio": "fpga_125_200",
+  "SDRAM_DQ": 32,
+  "SDRAM_GRADE": "\"7E\"",
+  "t_cpu": 8000,
+  "t_dsp": 5000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 27733,
+  "t_cpu_ps": 8000,
+  "t_dsp_ps": 5000,
+  "mmio_loads": 521,
+  "mmio_stores": 154,
+  "back_to_back": 79,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 13,
+  "fft_samples_in": 4096,
+  "fft_samples_out": 4096,
+  "fft_frames_out": 16,
+  "fw_detect": 0,
+  "fw_cycle": 27683,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": -1,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 27733
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "base_dma_stream_n256_x32@fpga_125_200",
+ "wall_s": 0.356,
+ "returncode": 0
+}

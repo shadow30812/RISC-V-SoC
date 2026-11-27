@@ -1,0 +1,49 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "fft_near_overflow_n256@fpga_125_200",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/gen/fft_near_overflow_n256",
+  "fault": null,
+  "profile": "fft_near_overflow_n256@fpga_125_200",
+  "ratio": "fpga_125_200",
+  "t_cpu": 8000,
+  "t_dsp": 5000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 26809,
+  "t_cpu_ps": 8000,
+  "t_dsp_ps": 5000,
+  "mmio_loads": 535,
+  "mmio_stores": 623,
+  "back_to_back": 0,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 21,
+  "fft_samples_in": 512,
+  "fft_samples_out": 512,
+  "fft_frames_out": 2,
+  "fw_detect": 0,
+  "fw_cycle": 26759,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": -1,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 26809
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "fft_near_overflow_n256@fpga_125_200",
+ "wall_s": 0.259,
+ "returncode": 0
+}

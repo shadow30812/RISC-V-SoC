@@ -1,0 +1,32 @@
+# CI for rv_fft_soc: lint, a smoke regression, Yosys synthesis (the shared
+# convention of the three portfolio repositories). The upstream projects are
+# git submodules under deps/ once their release tags exist (deps/README.md).
+name: ci
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - name: Tools (Verilator 5, OSS CAD Suite for Yosys + slang, RISC-V GCC, numpy)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y verilator python3-numpy
+          wget -q https://github.com/YosysHQ/oss-cad-suite-build/releases/latest/download/oss-cad-suite-linux-x64.tgz -O /tmp/oss.tgz
+          tar xzf /tmp/oss.tgz -C /opt
+          echo "/opt/oss-cad-suite/bin" >> $GITHUB_PATH
+          wget -q https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack/releases/download/v15.2.0-1/xpack-riscv-none-elf-gcc-15.2.0-1-linux-x64.tar.gz -O /tmp/gcc.tgz
+          mkdir -p ../toolchains && tar xzf /tmp/gcc.tgz -C ../toolchains
+      - name: Lint
+        run: python3 scripts/lint.py
+      - name: Unit smoke regression
+        run: python3 scripts/run_unit.py --suite smoke --jobs 4
+      - name: System smoke (firmware on the SoC)
+        run: |
+          python3 sw/gen_vectors.py --log2n 8
+          python3 sw/build_fw.py
+          python3 scripts/run_system.py --suite soc --only "fft_impulse_n256@dsp_faster,spi_legacy@dsp_faster" --jobs 2
+      - name: Yosys synthesis
+        run: python3 scripts/yosys_synth.py

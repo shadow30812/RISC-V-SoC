@@ -1,0 +1,58 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "xbar",
+ "test": "xbar_rand_test",
+ "seed": 3,
+ "config": {
+  "mutant": "decerr_okay",
+  "plus": {
+   "UVM_TESTNAME": "xbar_rand_test",
+   "seed": 3,
+   "scale": 5
+  },
+  "build": "xbar__decerr_okay"
+ },
+ "counts": {
+  "uvm_warning": 0,
+  "uvm_error": 20,
+  "uvm_fatal": 0,
+  "sva_failures": 0,
+  "rtl_asserts": 0
+ },
+ "backend": null,
+ "counters": null,
+ "smoke": null,
+ "predictor": null,
+ "placement": null,
+ "extra": {
+  "XBARSTATS": {
+   "matched": 2837,
+   "decerr": 163,
+   "mismatches": 83,
+   "misrouted": 0,
+   "order_errors": 0,
+   "m0_s0": 722,
+   "m0_s1": 686,
+   "m1_s0": 743,
+   "m1_s1": 686
+  }
+ },
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "UVM_ERROR /mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/dv/xbar_env/xbar_pkg.sv(67) @ 28140000: uvm_test_top.env.sb [XBAR_SB] unmapped address not answered DECERR: WR id 1 addr 700050d4 len 0 size 2 burst AXI_INCR resp AXI_OKAY t_req 3507 t_last 3509",
+ "killed_by": "scoreboard",
+ "crashed": false,
+ "result": "PASS",
+ "run_id": "xbar__xbar_rand_test__s3__decerr_okay",
+ "wall_s": 14.59,
+ "returncode": 0,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ },
+ "peak_mb": 1201
+}

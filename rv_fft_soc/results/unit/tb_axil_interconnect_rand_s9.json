@@ -1,0 +1,34 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_axil_interconnect",
+ "test": "rand",
+ "seed": 9,
+ "config": {
+  "profile": "rand",
+  "n": 4000
+ },
+ "counts": {
+  "transactions": 4000,
+  "okay": 3193,
+  "decerr": 378,
+  "slverr": 307,
+  "watchdog": 113,
+  "orphan": 9,
+  "dual": 0,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "cycles": 51849,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 51849
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "tb_axil_interconnect_rand_s9",
+ "wall_s": 0.133,
+ "returncode": 0
+}

@@ -1,0 +1,32 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_axil_clint",
+ "test": "rand",
+ "seed": 3,
+ "config": {
+  "profile": "rand",
+  "n": 3000
+ },
+ "counts": {
+  "transactions": 3000,
+  "slverr": 747,
+  "irq_set_cycles": 7459,
+  "irq_clear_cycles": 7945,
+  "cmp_raises": 59,
+  "time_writes": 254,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": null
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "tb_axil_clint_rand_s3",
+ "wall_s": 0.012,
+ "returncode": 0
+}

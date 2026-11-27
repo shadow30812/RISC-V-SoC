@@ -1,0 +1,43 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_dma_ram_port",
+ "test": "break4_rlast_flip",
+ "seed": 1,
+ "config": {
+  "profile": "break4_rlast_flip",
+  "break": 4
+ },
+ "counts": {
+  "bursts_w": 0,
+  "bursts_r": 1,
+  "beats_w": 0,
+  "beats_r": 16,
+  "slverr": 0,
+  "cpu_loads": 0,
+  "cpu_stores": 0,
+  "snoops": 0,
+  "alias": 0,
+  "stale": 0,
+  "races": 0,
+  "collisions": 0,
+  "write_cycles": 0,
+  "read_cycles": 0,
+  "sva_aw": 0,
+  "sva_ar": 1,
+  "sva_4k_limited": 0,
+  "check_failures": 0,
+  "assert_failures": 11,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[225000] SVA FAIL dma_port: R (RID 0): RLAST 1 with 10 beats left",
+ "result": "PASS",
+ "run_id": "tb_dma_ram_port_break4_rlast_flip_s1",
+ "wall_s": 0.008,
+ "returncode": 0
+}

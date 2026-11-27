@@ -1,0 +1,58 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "xbar",
+ "test": "xbar_rand_test",
+ "seed": 4,
+ "config": {
+  "mutant": null,
+  "plus": {
+   "UVM_TESTNAME": "xbar_rand_test",
+   "seed": 4,
+   "scale": 5
+  },
+  "build": "xbar"
+ },
+ "counts": {
+  "uvm_warning": 0,
+  "uvm_error": 0,
+  "uvm_fatal": 0,
+  "sva_failures": 0,
+  "rtl_asserts": 0
+ },
+ "backend": null,
+ "counters": null,
+ "smoke": null,
+ "predictor": null,
+ "placement": null,
+ "extra": {
+  "XBARSTATS": {
+   "matched": 2855,
+   "decerr": 145,
+   "mismatches": 0,
+   "misrouted": 0,
+   "order_errors": 0,
+   "m0_s0": 713,
+   "m0_s1": 717,
+   "m1_s0": 739,
+   "m1_s1": 686
+  }
+ },
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "killed_by": null,
+ "crashed": false,
+ "result": "PASS",
+ "run_id": "xbar__xbar_rand_test__s4",
+ "wall_s": 11.22,
+ "returncode": 0,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ },
+ "peak_mb": 1185
+}

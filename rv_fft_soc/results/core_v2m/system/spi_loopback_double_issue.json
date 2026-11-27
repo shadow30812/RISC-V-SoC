@@ -1,0 +1,37 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_cpu_bus",
+ "test": "spi_loopback_double_issue",
+ "seed": 1,
+ "config": {
+  "program": "asm:spi_loopback",
+  "fault": "double_issue",
+  "profile": "spi_loopback_double_issue",
+  "ratio": null,
+  "max_cycles": 300000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 1296,
+  "mmio_loads": 130,
+  "mmio_stores": 16,
+  "back_to_back": 11,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "check_failures": 4,
+  "assert_failures": 1710,
+  "mismatches": 4
+ },
+ "timing": {
+  "cycles": 1296
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[425000] SVA FAIL mmio2axil_sva: mmio_ready outside DONE",
+ "result": "PASS",
+ "run_id": "spi_loopback_double_issue",
+ "wall_s": 0.01,
+ "returncode": 0
+}

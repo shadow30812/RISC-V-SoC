@@ -1,0 +1,407 @@
+{
+ "schema": "fpga-sdram-v1",
+ "runs": {
+  "d_125_200_v2m_kf": {
+   "run": "d_125_200_v2m_kf",
+   "part": "xc7k325tffg900-2",
+   "vivado": "2026.1",
+   "core": "PRECISE=1 EN_M=1 EN_C=0 EN_DMA=1 COH=0 EN_KF=1",
+   "total": {
+    "lut": 20198,
+    "logic_lut": 18843,
+    "lutram": 1191,
+    "srl": 164,
+    "ff": 12868,
+    "ramb36": 9,
+    "ramb18": 17,
+    "dsp": 36,
+    "module": "(top)"
+   },
+   "cpu": {
+    "period_ns": 8.0,
+    "wns_ns": 0.099,
+    "whs_ns": 0.058,
+    "fmax_mhz": 126.6,
+    "met": true
+   },
+   "dsp": {
+    "period_ns": 5.0,
+    "wns_ns": 0.308,
+    "whs_ns": 0.062,
+    "fmax_mhz": 213.1,
+    "met": true
+   },
+   "wns_all_ns": 0.099,
+   "whs_all_ns": 0.058,
+   "sdram_pins": {},
+   "blocks": {
+    "rv32i_core (whole)": {
+     "lut": 5004,
+     "logic_lut": 4454,
+     "lutram": 550,
+     "srl": 0,
+     "ff": 2417,
+     "ramb36": 8,
+     "ramb18": 0,
+     "dsp": 4,
+     "module": "rv32i_core"
+    },
+    "kf_subsys": {
+     "lut": 10075,
+     "logic_lut": 9928,
+     "lutram": 95,
+     "srl": 52,
+     "ff": 5963,
+     "ramb36": 0,
+     "ramb18": 12,
+     "dsp": 4,
+     "module": "kf_subsys"
+    }
+   },
+   "power_w": 0.586,
+   "sdram_ctrl_w": null
+  },
+  "d_125_200_v2m_sdram": {
+   "run": "d_125_200_v2m_sdram",
+   "part": "xc7k325tffg900-2",
+   "vivado": "2026.1",
+   "core": "PRECISE=1 EN_M=1 EN_C=0 EN_DMA=1 COH=0 EN_KF=1 EN_SDRAM=1 SDRAM_DQ=16 GRADE_7E=0",
+   "total": {
+    "lut": 34755,
+    "logic_lut": 33393,
+    "lutram": 1191,
+    "srl": 171,
+    "ff": 21028,
+    "ramb36": 9,
+    "ramb18": 19,
+    "dsp": 36,
+    "module": "(top)"
+   },
+   "cpu": {
+    "period_ns": 8.0,
+    "wns_ns": 0.125,
+    "whs_ns": 0.068,
+    "fmax_mhz": 127.0,
+    "met": true
+   },
+   "dsp": {
+    "period_ns": 5.0,
+    "wns_ns": 0.365,
+    "whs_ns": 0.053,
+    "fmax_mhz": 215.7,
+    "met": true
+   },
+   "wns_all_ns": 0.125,
+   "whs_all_ns": 0.053,
+   "sdram_pins": {
+    "out_setup_slack_ns": 2.113,
+    "out_hold_slack_ns": 0.572,
+    "in_setup_slack_ns": 1.117,
+    "in_hold_slack_ns": 1.382,
+    "iob_ff_packed": 69.0,
+    "iob_ff_requested": 69.0
+   },
+   "blocks": {
+    "sdram_ctrl_top (whole)": {
+     "lut": 13885,
+     "logic_lut": 13880,
+     "lutram": 0,
+     "srl": 5,
+     "ff": 7834,
+     "ramb36": 0,
+     "ramb18": 2,
+     "dsp": 0,
+     "module": "sdram_ctrl_top"
+    },
+    "front end (splitter, buffers, ROB)": {
+     "lut": 5677,
+     "logic_lut": 5677,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 2561,
+     "ramb36": 0,
+     "ramb18": 2,
+     "dsp": 0,
+     "module": "sdram_front"
+    },
+    "scheduler (queues)": {
+     "lut": 5733,
+     "logic_lut": 5733,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 3713,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "sdram_sched"
+    },
+    "back end (timing, refresh, pipeline)": {
+     "lut": 1637,
+     "logic_lut": 1632,
+     "lutram": 0,
+     "srl": 5,
+     "ff": 417,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "sdram_backend"
+    },
+    "registers": {
+     "lut": 497,
+     "logic_lut": 497,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 189,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "sdram_csr"
+    },
+    "counters": {
+     "lut": 561,
+     "logic_lut": 561,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 938,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "perf_counters"
+    },
+    "axi4_xbar": {
+     "lut": 299,
+     "logic_lut": 299,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 129,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axi4_xbar"
+    },
+    "axil2axi4": {
+     "lut": 142,
+     "logic_lut": 142,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 149,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axil2axi4"
+    },
+    "rv32i_core (whole)": {
+     "lut": 4980,
+     "logic_lut": 4430,
+     "lutram": 550,
+     "srl": 0,
+     "ff": 2424,
+     "ramb36": 8,
+     "ramb18": 0,
+     "dsp": 4,
+     "module": "rv32i_core"
+    },
+    "kf_subsys": {
+     "lut": 10091,
+     "logic_lut": 9944,
+     "lutram": 95,
+     "srl": 52,
+     "ff": 5963,
+     "ramb36": 0,
+     "ramb18": 12,
+     "dsp": 4,
+     "module": "kf_subsys"
+    }
+   },
+   "power_w": 0.768,
+   "sdram_ctrl_w": 0.141
+  },
+  "d_125_200_v2m_sdram32": {
+   "run": "d_125_200_v2m_sdram32",
+   "part": "xc7k325tffg900-2",
+   "vivado": "2026.1",
+   "core": "PRECISE=1 EN_M=1 EN_C=0 EN_DMA=1 COH=0 EN_KF=1 EN_SDRAM=1 SDRAM_DQ=32 GRADE_7E=1",
+   "total": {
+    "lut": 32241,
+    "logic_lut": 30879,
+    "lutram": 1191,
+    "srl": 171,
+    "ff": 19013,
+    "ramb36": 9,
+    "ramb18": 19,
+    "dsp": 36,
+    "module": "(top)"
+   },
+   "cpu": {
+    "period_ns": 8.0,
+    "wns_ns": 0.128,
+    "whs_ns": 0.058,
+    "fmax_mhz": 127.0,
+    "met": true
+   },
+   "dsp": {
+    "period_ns": 5.0,
+    "wns_ns": 0.339,
+    "whs_ns": 0.062,
+    "fmax_mhz": 214.5,
+    "met": true
+   },
+   "wns_all_ns": 0.128,
+   "whs_all_ns": 0.058,
+   "sdram_pins": {
+    "out_setup_slack_ns": 2.12,
+    "out_hold_slack_ns": 0.557,
+    "in_setup_slack_ns": 1.072,
+    "in_hold_slack_ns": 1.388,
+    "iob_ff_packed": 119.0,
+    "iob_ff_requested": 119.0
+   },
+   "blocks": {
+    "sdram_ctrl_top (whole)": {
+     "lut": 11375,
+     "logic_lut": 11370,
+     "lutram": 0,
+     "srl": 5,
+     "ff": 5753,
+     "ramb36": 0,
+     "ramb18": 2,
+     "dsp": 0,
+     "module": "sdram_ctrl_top"
+    },
+    "front end (splitter, buffers, ROB)": {
+     "lut": 6783,
+     "logic_lut": 6783,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 2299,
+     "ramb36": 0,
+     "ramb18": 2,
+     "dsp": 0,
+     "module": "sdram_front"
+    },
+    "scheduler (queues)": {
+     "lut": 2361,
+     "logic_lut": 2361,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 1863,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "sdram_sched"
+    },
+    "back end (timing, refresh, pipeline)": {
+     "lut": 1414,
+     "logic_lut": 1409,
+     "lutram": 0,
+     "srl": 5,
+     "ff": 448,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "sdram_backend"
+    },
+    "registers": {
+     "lut": 432,
+     "logic_lut": 432,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 189,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "sdram_csr"
+    },
+    "counters": {
+     "lut": 562,
+     "logic_lut": 562,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 938,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "perf_counters"
+    },
+    "axi4_xbar": {
+     "lut": 303,
+     "logic_lut": 303,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 129,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axi4_xbar"
+    },
+    "axil2axi4": {
+     "lut": 140,
+     "logic_lut": 140,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 149,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axil2axi4"
+    },
+    "rv32i_core (whole)": {
+     "lut": 4995,
+     "logic_lut": 4445,
+     "lutram": 550,
+     "srl": 0,
+     "ff": 2424,
+     "ramb36": 8,
+     "ramb18": 0,
+     "dsp": 4,
+     "module": "rv32i_core"
+    },
+    "kf_subsys": {
+     "lut": 10074,
+     "logic_lut": 9927,
+     "lutram": 95,
+     "srl": 52,
+     "ff": 5962,
+     "ramb36": 0,
+     "ramb18": 12,
+     "dsp": 4,
+     "module": "kf_subsys"
+    }
+   },
+   "power_w": 0.774,
+   "sdram_ctrl_w": 0.151
+  }
+ },
+ "cdc": {
+  "d_125_200_v2m_kf": {
+   "run": "d_125_200_v2m_kf",
+   "unsafe": 0,
+   "unknown": 0,
+   "no_async_reg": 0,
+   "endpoints_between_clocks": 232,
+   "all_max_delay": true,
+   "pointer_buses_constrained": 14,
+   "signed_off": true
+  },
+  "d_125_200_v2m_sdram": {
+   "run": "d_125_200_v2m_sdram",
+   "unsafe": 0,
+   "unknown": 0,
+   "no_async_reg": 0,
+   "endpoints_between_clocks": 232,
+   "all_max_delay": true,
+   "pointer_buses_constrained": 14,
+   "signed_off": true
+  },
+  "d_125_200_v2m_sdram32": {
+   "run": "d_125_200_v2m_sdram32",
+   "unsafe": 0,
+   "unknown": 0,
+   "no_async_reg": 0,
+   "endpoints_between_clocks": 232,
+   "all_max_delay": true,
+   "pointer_buses_constrained": 14,
+   "signed_off": true
+  }
+ }
+}

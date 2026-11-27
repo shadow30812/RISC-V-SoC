@@ -1,0 +1,42 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_dma_ram_port",
+ "test": "collide",
+ "seed": 1,
+ "config": {
+  "profile": "collide"
+ },
+ "counts": {
+  "bursts_w": 6,
+  "bursts_r": 0,
+  "beats_w": 6,
+  "beats_r": 0,
+  "slverr": 0,
+  "cpu_loads": 6,
+  "cpu_stores": 0,
+  "snoops": 6,
+  "alias": 0,
+  "stale": 0,
+  "races": 0,
+  "collisions": 5,
+  "write_cycles": 0,
+  "read_cycles": 0,
+  "sva_aw": 6,
+  "sva_ar": 0,
+  "sva_4k_limited": 0,
+  "check_failures": 1,
+  "assert_failures": 0,
+  "mismatches": 1
+ },
+ "timing": {
+  "cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[ASSERT] t=175000: ram: CPU and DMA access data word 0x805 in the same cycle ( read/write)",
+ "result": "PASS",
+ "run_id": "tb_dma_ram_port_collide_s1",
+ "wall_s": 0.006,
+ "returncode": 0
+}

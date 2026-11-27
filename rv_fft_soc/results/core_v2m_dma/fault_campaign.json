@@ -1,0 +1,225 @@
+{
+ "schema": "rv_fft_soc-fault-campaign-v1",
+ "rows": [
+  {
+   "fault": "broken_binary_cdc (DMA)",
+   "ratio": "cpu_faster",
+   "skew_ps": 3000,
+   "runs": 3,
+   "flagged": 3,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 3,
+   "first_cycle": {
+    "assertions": 3440
+   },
+   "control": false,
+   "as_expected": 3
+  },
+  {
+   "fault": "broken_binary_cdc (DMA)",
+   "ratio": "dsp_10x_slower",
+   "skew_ps": 3000,
+   "runs": 3,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": false,
+   "as_expected": 0
+  },
+  {
+   "fault": "broken_binary_cdc (DMA)",
+   "ratio": "dsp_faster",
+   "skew_ps": 3000,
+   "runs": 3,
+   "flagged": 3,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 3,
+   "first_cycle": {
+    "assertions": 2830
+   },
+   "control": false,
+   "as_expected": 3
+  },
+  {
+   "fault": "broken_sync_cdc (DMA)",
+   "ratio": "cpu_faster",
+   "skew_ps": 3000,
+   "runs": 3,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": false,
+   "as_expected": 0
+  },
+  {
+   "fault": "broken_sync_cdc (DMA)",
+   "ratio": "dsp_10x_slower",
+   "skew_ps": 3000,
+   "runs": 3,
+   "flagged": 3,
+   "firmware": 3,
+   "scoreboard": 3,
+   "assertions": 0,
+   "first_cycle": {
+    "firmware": 11648,
+    "scoreboard": 5915
+   },
+   "control": false,
+   "as_expected": 3
+  },
+  {
+   "fault": "broken_sync_cdc (DMA)",
+   "ratio": "dsp_faster",
+   "skew_ps": 3000,
+   "runs": 3,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": false,
+   "as_expected": 0
+  },
+  {
+   "fault": "dma_drop_wlast",
+   "ratio": "cpu_faster",
+   "skew_ps": null,
+   "runs": 2,
+   "flagged": 2,
+   "firmware": 2,
+   "scoreboard": 0,
+   "assertions": 2,
+   "first_cycle": {
+    "firmware": 4525,
+    "assertions": 3635
+   },
+   "control": false,
+   "as_expected": 2
+  },
+  {
+   "fault": "dma_drop_wlast",
+   "ratio": "dsp_faster",
+   "skew_ps": null,
+   "runs": 2,
+   "flagged": 2,
+   "firmware": 2,
+   "scoreboard": 0,
+   "assertions": 2,
+   "first_cycle": {
+    "firmware": 3819,
+    "assertions": 2930
+   },
+   "control": false,
+   "as_expected": 2
+  },
+  {
+   "fault": "dma_reissue",
+   "ratio": "cpu_faster",
+   "skew_ps": null,
+   "runs": 2,
+   "flagged": 2,
+   "firmware": 2,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {
+    "firmware": 4931
+   },
+   "control": false,
+   "as_expected": 2
+  },
+  {
+   "fault": "dma_reissue",
+   "ratio": "dsp_faster",
+   "skew_ps": null,
+   "runs": 2,
+   "flagged": 2,
+   "firmware": 2,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {
+    "firmware": 4093
+   },
+   "control": false,
+   "as_expected": 2
+  },
+  {
+   "fault": "skewed_gray_cdc (DMA)",
+   "ratio": "cpu_faster",
+   "skew_ps": 3000,
+   "runs": 3,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": true,
+   "as_expected": 3
+  },
+  {
+   "fault": "skewed_gray_cdc (DMA)",
+   "ratio": "dsp_10x_slower",
+   "skew_ps": 3000,
+   "runs": 3,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": true,
+   "as_expected": 3
+  },
+  {
+   "fault": "skewed_gray_cdc (DMA)",
+   "ratio": "dsp_faster",
+   "skew_ps": 3000,
+   "runs": 3,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": true,
+   "as_expected": 3
+  }
+ ],
+ "injected_runs": 26,
+ "detected_runs": 17,
+ "control_runs": 9,
+ "control_flagged": 0,
+ "by_fault": {
+  "broken_binary_cdc (DMA)": {
+   "runs": 9,
+   "detected": 6,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 6
+  },
+  "broken_sync_cdc (DMA)": {
+   "runs": 9,
+   "detected": 3,
+   "firmware": 3,
+   "scoreboard": 3,
+   "assertions": 0
+  },
+  "dma_drop_wlast": {
+   "runs": 4,
+   "detected": 4,
+   "firmware": 4,
+   "scoreboard": 0,
+   "assertions": 4
+  },
+  "dma_reissue": {
+   "runs": 4,
+   "detected": 4,
+   "firmware": 4,
+   "scoreboard": 0,
+   "assertions": 0
+  }
+ }
+}

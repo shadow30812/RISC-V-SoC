@@ -1,0 +1,50 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "fault_kf_tx_level_inverted@fpga_125_200",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/kf/kf_regs",
+  "fault": "kf_tx_level_inverted",
+  "profile": "fault_kf_tx_level_inverted@fpga_125_200",
+  "ratio": "fpga_125_200",
+  "plant_noise": "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/sw/vectors/kf_plant_noise.txt",
+  "t_cpu": 8000,
+  "t_dsp": 5000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 1077,
+  "t_cpu_ps": 8000,
+  "t_dsp_ps": 5000,
+  "mmio_loads": 7,
+  "mmio_stores": 30,
+  "back_to_back": 0,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 8,
+  "fft_samples_in": 0,
+  "fft_samples_out": 0,
+  "fft_frames_out": 0,
+  "fw_detect": 1,
+  "fw_cycle": 1027,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": -1,
+  "check_failures": 1,
+  "assert_failures": 0,
+  "mismatches": 1
+ },
+ "timing": {
+  "cycles": 1077
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[FAIL] t=88010000: firmware reported FAIL: code 5, index 0 (0xfa050000)",
+ "result": "PASS",
+ "run_id": "fault_kf_tx_level_inverted@fpga_125_200",
+ "wall_s": 0.029,
+ "returncode": 0
+}

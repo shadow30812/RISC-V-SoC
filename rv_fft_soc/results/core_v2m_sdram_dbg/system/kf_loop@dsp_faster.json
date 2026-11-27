@@ -1,0 +1,81 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "kf_loop@dsp_faster",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/kf/kf_loop",
+  "fault": null,
+  "profile": "kf_loop@dsp_faster",
+  "ratio": "dsp_faster",
+  "plant_noise": "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/sw/vectors/kf_plant_noise.txt",
+  "plant_log": "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/results/core_v2m_sdram_dbg/system/kf_loop@dsp_faster.plant.log",
+  "t_cpu": 10000,
+  "t_dsp": 5000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 306910,
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 5000,
+  "mmio_loads": 18005,
+  "mmio_stores": 3785,
+  "back_to_back": 2985,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 12,
+  "fft_samples_in": 0,
+  "fft_samples_out": 0,
+  "fft_frames_out": 0,
+  "fw_detect": 0,
+  "fw_cycle": 306860,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": -1,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 306910
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "kf_loop@dsp_faster",
+ "wall_s": 5.69,
+ "returncode": 0,
+ "loop_check": {
+  "schema": "kf-loop-check-v1",
+  "log": "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/results/core_v2m_sdram_dbg/system/kf_loop@dsp_faster.plant.log",
+  "samples": 500,
+  "plant": {
+   "max_rel_diff": 0.0,
+   "words_differing": 0,
+   "sensor_words_differing": 0
+  },
+  "firmware": {
+   "actuator_words_differing": 0,
+   "first_differing": null,
+   "model_diverged": false
+  },
+  "control": {
+   "J_fixed": 1261.438805585025,
+   "J_float": 1261.6406214343042,
+   "peak_theta_fixed": 0.28490565084680447,
+   "peak_theta_float": 0.2849075815033332,
+   "final_state_fixed": [
+    -0.23159997546335892,
+    0.4237107902669391,
+    0.013933079073041218,
+    -0.0032501384520772832
+   ],
+   "u_saturated_samples": 0,
+   "J_ratio": 0.9998400369757834
+  },
+  "pass": true
+ }
+}

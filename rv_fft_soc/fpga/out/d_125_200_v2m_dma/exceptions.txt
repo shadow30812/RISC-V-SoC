@@ -1,0 +1,75 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Mon Oct 19 11:35:18 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_exceptions -file fpga/out/d_125_200_v2m_dma/exceptions.txt
+| Design       : fpga_top
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Exceptions Report
+
+Position  From                                                                              Through         To                                                                                Setup           Hold            Status            
+--------  --------------------------------------------------------------------------------  --------------  --------------------------------------------------------------------------------  --------------  --------------  ------------------
+2         [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects   *               [get_cells -quiet -hier -filter {NAME =~ u_soc/u_tx_fifo/u_fifo/u_sync_w2r/sync_  max_dpo=5       -               
+          [get_cells -quiet -hier -filter {NAME =~ u_soc/u_tx_fifo/u_fifo/u_sync_w2r/sync_                  pipeline_reg[0]*}]                                                                                                
+          pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]                                                                                                                                                                   
+4         [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects   *               [get_cells -quiet -hier -filter {NAME =~ u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_  max_dpo=5       -               
+          [get_cells -quiet -hier -filter {NAME =~ u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_                  pipeline_reg[0]*}]                                                                                                
+          pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]                                                                                                                                                                   
+6         [get_cells -quiet -hier -filter {NAME =~ u_soc/u_tx_fifo/u_fifo/u_fifo_mem/mem_r  *               [get_clocks -of_objects [get_pins u_mmcm/CLKOUT1]]                                max_dpo=5       -               Invalid startpoint
+          eg*}]                                                                                                                                                                                                               
+7         [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects   *               [get_cells -quiet -hier -filter {NAME =~ u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_  max_dpo=5       -               
+          [get_cells -quiet -hier -filter {NAME =~ u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_                  pipeline_reg[0]*}]                                                                                                
+          pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]                                                                                                                                                                   
+9         [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects   *               [get_cells -quiet -hier -filter {NAME =~ u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_  max_dpo=5       -               
+          [get_cells -quiet -hier -filter {NAME =~ u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_                  pipeline_reg[0]*}]                                                                                                
+          pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]                                                                                                                                                                   
+11        [get_cells -quiet -hier -filter {NAME =~ u_soc/u_rx_fifo/u_fifo/u_fifo_mem/mem_r  *               [get_clocks -of_objects [get_pins u_mmcm/CLKOUT0]]                                max_dpo=8       -               Invalid startpoint
+          eg*}]                                                                                                                                                                                                               
+12        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects   *               [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/sync  max_dpo=5       -               
+          [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/sync                  _pipeline_reg[0]*}]                                                                                               
+          _pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]                                                                                                                                                                  
+14        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects   *               [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/sync  max_dpo=5       -               
+          [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/sync                  _pipeline_reg[0]*}]                                                                                               
+          _pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]                                                                                                                                                                  
+16        [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_aw/u_fifo/u_fifo_mem/mem_  *               [get_clocks -of_objects [get_pins u_mmcm/CLKOUT1]]                                max_dpo=5       -               Invalid startpoint
+          reg*}]                                                                                                                                                                                                              
+17        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects   *               [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/sync_  max_dpo=5       -               
+          [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/sync_                  pipeline_reg[0]*}]                                                                                                
+          pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]                                                                                                                                                                   
+19        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects   *               [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/sync_  max_dpo=5       -               
+          [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/sync_                  pipeline_reg[0]*}]                                                                                                
+          pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]                                                                                                                                                                   
+21        [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_w/u_fifo/u_fifo_mem/mem_r  *               [get_clocks -of_objects [get_pins u_mmcm/CLKOUT1]]                                max_dpo=5       -               Invalid startpoint
+          eg*}]                                                                                                                                                                                                               
+22        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects   *               [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/sync  max_dpo=5       -               
+          [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/sync                  _pipeline_reg[0]*}]                                                                                               
+          _pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]                                                                                                                                                                  
+24        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects   *               [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/sync  max_dpo=5       -               
+          [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/sync                  _pipeline_reg[0]*}]                                                                                               
+          _pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]                                                                                                                                                                  
+26        [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_ar/u_fifo/u_fifo_mem/mem_  *               [get_clocks -of_objects [get_pins u_mmcm/CLKOUT1]]                                max_dpo=5       -               Invalid startpoint
+          reg*}]                                                                                                                                                                                                              
+27        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects   *               [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/sync_  max_dpo=5       -               
+          [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/sync_                  pipeline_reg[0]*}]                                                                                                
+          pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]                                                                                                                                                                   
+29        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects   *               [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/sync_  max_dpo=5       -               
+          [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/sync_                  pipeline_reg[0]*}]                                                                                                
+          pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]                                                                                                                                                                   
+31        [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_b/u_fifo/u_fifo_mem/mem_r  *               [get_clocks -of_objects [get_pins u_mmcm/CLKOUT0]]                                max_dpo=8       -               Invalid startpoint
+          eg*}]                                                                                                                                                                                                               
+32        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects   *               [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/sync_  max_dpo=5       -               
+          [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/sync_                  pipeline_reg[0]*}]                                                                                                
+          pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]                                                                                                                                                                   
+34        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects   *               [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/sync_  max_dpo=5       -               
+          [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/sync_                  pipeline_reg[0]*}]                                                                                                
+          pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]                                                                                                                                                                   
+36        [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_r/u_fifo/u_fifo_mem/mem_r  *               [get_clocks -of_objects [get_pins u_mmcm/CLKOUT0]]                                max_dpo=8       -               Invalid startpoint
+          eg*}]                                                                                                                                                                                                               
+37        [get_ports btn_rst_n]                                                             *               *                                                                                 false           false           
+

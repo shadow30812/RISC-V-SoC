@@ -1,0 +1,624 @@
+{
+ "schema": "fpga-dma-v1",
+ "runs": {
+  "d_125_200_v2m": {
+   "run": "d_125_200_v2m",
+   "part": "xc7k325tffg900-2",
+   "mmcm": "M=10.0 D_CPU=8.0 D_DSP=5",
+   "vivado": "2026.1",
+   "cpu": {
+    "period_ns": 8.0,
+    "target_mhz": 125.0,
+    "wns_ns": 0.377,
+    "whs_ns": 0.08,
+    "fmax_mhz": 131.2,
+    "met": true
+   },
+   "dsp": {
+    "period_ns": 5.0,
+    "target_mhz": 200.0,
+    "wns_ns": 0.381,
+    "whs_ns": 0.042,
+    "fmax_mhz": 216.5,
+    "met": true
+   },
+   "total": {
+    "lut": 8224,
+    "logic_lut": 7092,
+    "lutram": 1020,
+    "srl": 112,
+    "ff": 5605,
+    "ramb36": 9,
+    "ramb18": 4,
+    "dsp": 32,
+    "module": "(top)"
+   },
+   "soc": {
+    "lut": 8021,
+    "logic_lut": 7091,
+    "lutram": 818,
+    "srl": 112,
+    "ff": 5603,
+    "ramb36": 9,
+    "ramb18": 4,
+    "dsp": 32,
+    "module": "soc_top"
+   },
+   "blocks": {
+    "rv32i_core": {
+     "lut": 4376,
+     "logic_lut": 3832,
+     "lutram": 544,
+     "srl": 0,
+     "ff": 2203,
+     "ramb36": 8,
+     "ramb18": 0,
+     "dsp": 4,
+     "module": "rv32i_core"
+    },
+    "mmio2axil": {
+     "lut": 14,
+     "logic_lut": 14,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 141,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "mmio2axil"
+    },
+    "axil_interconnect": {
+     "lut": 291,
+     "logic_lut": 291,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 191,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axil_interconnect"
+    },
+    "axil_spi": {
+     "lut": 68,
+     "logic_lut": 68,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 149,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axil_spi"
+    },
+    "axil_timer": {
+     "lut": 125,
+     "logic_lut": 125,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 293,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axil_timer"
+    },
+    "axil2axis_tx": {
+     "lut": 10,
+     "logic_lut": 10,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 51,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axil2axis_tx"
+    },
+    "TX axis_async_fifo": {
+     "lut": 56,
+     "logic_lut": 32,
+     "lutram": 24,
+     "srl": 0,
+     "ff": 40,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axis_async_fifo__parameterized3"
+    },
+    "RX axis_async_fifo": {
+     "lut": 280,
+     "logic_lut": 104,
+     "lutram": 176,
+     "srl": 0,
+     "ff": 72,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axis_async_fifo__parameterized4"
+    },
+    "axil_cdc (5 FIFOs)": {
+     "lut": 70,
+     "logic_lut": 30,
+     "lutram": 40,
+     "srl": 0,
+     "ff": 80,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axil_cdc"
+    },
+    "fft_top": {
+     "lut": 2504,
+     "logic_lut": 2358,
+     "lutram": 34,
+     "srl": 112,
+     "ff": 2104,
+     "ramb36": 1,
+     "ramb18": 4,
+     "dsp": 28,
+     "module": "fft_top"
+    }
+   }
+  },
+  "d_125_200_v2m_dma": {
+   "run": "d_125_200_v2m_dma",
+   "part": "xc7k325tffg900-2",
+   "mmcm": "M=10.0 D_CPU=8.0 D_DSP=5",
+   "vivado": "2026.1",
+   "cpu": {
+    "period_ns": 8.0,
+    "target_mhz": 125.0,
+    "wns_ns": 0.397,
+    "whs_ns": 0.061,
+    "fmax_mhz": 131.5,
+    "met": true
+   },
+   "dsp": {
+    "period_ns": 5.0,
+    "target_mhz": 200.0,
+    "wns_ns": 0.34,
+    "whs_ns": 0.043,
+    "fmax_mhz": 214.6,
+    "met": true
+   },
+   "total": {
+    "lut": 9992,
+    "logic_lut": 8782,
+    "lutram": 1096,
+    "srl": 114,
+    "ff": 6940,
+    "ramb36": 9,
+    "ramb18": 5,
+    "dsp": 32,
+    "module": "(top)"
+   },
+   "soc": {
+    "lut": 9991,
+    "logic_lut": 8781,
+    "lutram": 1096,
+    "srl": 114,
+    "ff": 6939,
+    "ramb36": 9,
+    "ramb18": 5,
+    "dsp": 32,
+    "module": "soc_top"
+   },
+   "blocks": {
+    "rv32i_core": {
+     "lut": 4974,
+     "logic_lut": 4424,
+     "lutram": 550,
+     "srl": 0,
+     "ff": 2420,
+     "ramb36": 8,
+     "ramb18": 0,
+     "dsp": 4,
+     "module": "rv32i_core"
+    },
+    "mmio2axil": {
+     "lut": 13,
+     "logic_lut": 13,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 141,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "mmio2axil"
+    },
+    "axil_interconnect": {
+     "lut": 301,
+     "logic_lut": 301,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 201,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axil_interconnect"
+    },
+    "axil_spi": {
+     "lut": 67,
+     "logic_lut": 67,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 149,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axil_spi"
+    },
+    "axil_timer": {
+     "lut": 125,
+     "logic_lut": 125,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 293,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axil_timer"
+    },
+    "axil2axis_tx": {
+     "lut": 9,
+     "logic_lut": 9,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 51,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axil2axis_tx"
+    },
+    "TX axis_async_fifo": {
+     "lut": 57,
+     "logic_lut": 33,
+     "lutram": 24,
+     "srl": 0,
+     "ff": 40,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axis_async_fifo__parameterized3"
+    },
+    "RX axis_async_fifo": {
+     "lut": 278,
+     "logic_lut": 102,
+     "lutram": 176,
+     "srl": 0,
+     "ff": 72,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axis_async_fifo__parameterized4"
+    },
+    "axil_cdc (5 FIFOs)": {
+     "lut": 70,
+     "logic_lut": 30,
+     "lutram": 40,
+     "srl": 0,
+     "ff": 80,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axil_cdc"
+    },
+    "fft_top": {
+     "lut": 2709,
+     "logic_lut": 2359,
+     "lutram": 236,
+     "srl": 114,
+     "ff": 2160,
+     "ramb36": 1,
+     "ramb18": 4,
+     "dsp": 28,
+     "module": "fft_top"
+    }
+   }
+  },
+  "d_125_200_v2m_dma_sw": {
+   "run": "d_125_200_v2m_dma_sw",
+   "part": "xc7k325tffg900-2",
+   "mmcm": "M=10.0 D_CPU=8.0 D_DSP=5",
+   "vivado": "2026.1",
+   "cpu": {
+    "period_ns": 8.0,
+    "target_mhz": 125.0,
+    "wns_ns": 0.317,
+    "whs_ns": 0.062,
+    "fmax_mhz": 130.2,
+    "met": true
+   },
+   "dsp": {
+    "period_ns": 5.0,
+    "target_mhz": 200.0,
+    "wns_ns": 0.366,
+    "whs_ns": 0.052,
+    "fmax_mhz": 215.8,
+    "met": true
+   },
+   "total": {
+    "lut": 9917,
+    "logic_lut": 8713,
+    "lutram": 1090,
+    "srl": 114,
+    "ff": 6971,
+    "ramb36": 9,
+    "ramb18": 5,
+    "dsp": 32,
+    "module": "(top)"
+   },
+   "soc": {
+    "lut": 9916,
+    "logic_lut": 8712,
+    "lutram": 1090,
+    "srl": 114,
+    "ff": 6970,
+    "ramb36": 9,
+    "ramb18": 5,
+    "dsp": 32,
+    "module": "soc_top"
+   },
+   "blocks": {
+    "rv32i_core": {
+     "lut": 4898,
+     "logic_lut": 4354,
+     "lutram": 544,
+     "srl": 0,
+     "ff": 2428,
+     "ramb36": 8,
+     "ramb18": 0,
+     "dsp": 4,
+     "module": "rv32i_core"
+    },
+    "mmio2axil": {
+     "lut": 13,
+     "logic_lut": 13,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 141,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "mmio2axil"
+    },
+    "axil_interconnect": {
+     "lut": 300,
+     "logic_lut": 300,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 201,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axil_interconnect"
+    },
+    "axil_spi": {
+     "lut": 67,
+     "logic_lut": 67,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 149,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axil_spi"
+    },
+    "axil_timer": {
+     "lut": 125,
+     "logic_lut": 125,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 293,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axil_timer"
+    },
+    "axil2axis_tx": {
+     "lut": 9,
+     "logic_lut": 9,
+     "lutram": 0,
+     "srl": 0,
+     "ff": 51,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axil2axis_tx"
+    },
+    "TX axis_async_fifo": {
+     "lut": 57,
+     "logic_lut": 33,
+     "lutram": 24,
+     "srl": 0,
+     "ff": 40,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axis_async_fifo__parameterized3"
+    },
+    "RX axis_async_fifo": {
+     "lut": 278,
+     "logic_lut": 102,
+     "lutram": 176,
+     "srl": 0,
+     "ff": 72,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axis_async_fifo__parameterized4"
+    },
+    "axil_cdc (5 FIFOs)": {
+     "lut": 70,
+     "logic_lut": 30,
+     "lutram": 40,
+     "srl": 0,
+     "ff": 80,
+     "ramb36": 0,
+     "ramb18": 0,
+     "dsp": 0,
+     "module": "axil_cdc"
+    },
+    "fft_top": {
+     "lut": 2711,
+     "logic_lut": 2361,
+     "lutram": 236,
+     "srl": 114,
+     "ff": 2183,
+     "ramb36": 1,
+     "ramb18": 4,
+     "dsp": 28,
+     "module": "fft_top"
+    }
+   }
+  }
+ },
+ "blocks": {
+  "d_125_200_v2m": {
+   "dcache (in rv32i_core)": {
+    "lut": 91,
+    "logic_lut": 35,
+    "lutram": 56,
+    "srl": 0,
+    "ff": 118,
+    "ramb36": 0,
+    "ramb18": 0,
+    "dsp": 0,
+    "module": "dcache"
+   },
+   "rv32i_core (whole)": {
+    "lut": 4376,
+    "logic_lut": 3832,
+    "lutram": 544,
+    "srl": 0,
+    "ff": 2203,
+    "ramb36": 8,
+    "ramb18": 0,
+    "dsp": 4,
+    "module": "rv32i_core"
+   },
+   "axil_interconnect": {
+    "lut": 291,
+    "logic_lut": 291,
+    "lutram": 0,
+    "srl": 0,
+    "ff": 191,
+    "ramb36": 0,
+    "ramb18": 0,
+    "dsp": 0,
+    "module": "axil_interconnect"
+   }
+  },
+  "d_125_200_v2m_dma": {
+   "axi4_dma": {
+    "lut": 1147,
+    "logic_lut": 1077,
+    "lutram": 70,
+    "srl": 0,
+    "ff": 989,
+    "ramb36": 0,
+    "ramb18": 1,
+    "dsp": 0,
+    "module": "axi4_dma"
+   },
+   "axi4_ram_port (in rv32i_core)": {
+    "lut": 256,
+    "logic_lut": 256,
+    "lutram": 0,
+    "srl": 0,
+    "ff": 208,
+    "ramb36": 0,
+    "ramb18": 0,
+    "dsp": 0,
+    "module": "axi4_ram_port"
+   },
+   "dcache (in rv32i_core)": {
+    "lut": 82,
+    "logic_lut": 20,
+    "lutram": 62,
+    "srl": 0,
+    "ff": 119,
+    "ramb36": 0,
+    "ramb18": 0,
+    "dsp": 0,
+    "module": "dcache"
+   },
+   "rv32i_core (whole)": {
+    "lut": 4974,
+    "logic_lut": 4424,
+    "lutram": 550,
+    "srl": 0,
+    "ff": 2420,
+    "ramb36": 8,
+    "ramb18": 0,
+    "dsp": 4,
+    "module": "rv32i_core"
+   },
+   "axil_interconnect": {
+    "lut": 301,
+    "logic_lut": 301,
+    "lutram": 0,
+    "srl": 0,
+    "ff": 201,
+    "ramb36": 0,
+    "ramb18": 0,
+    "dsp": 0,
+    "module": "axil_interconnect"
+   }
+  },
+  "d_125_200_v2m_dma_sw": {
+   "axi4_dma": {
+    "lut": 1148,
+    "logic_lut": 1078,
+    "lutram": 70,
+    "srl": 0,
+    "ff": 989,
+    "ramb36": 0,
+    "ramb18": 1,
+    "dsp": 0,
+    "module": "axi4_dma"
+   },
+   "axi4_ram_port (in rv32i_core)": {
+    "lut": 161,
+    "logic_lut": 161,
+    "lutram": 0,
+    "srl": 0,
+    "ff": 208,
+    "ramb36": 0,
+    "ramb18": 0,
+    "dsp": 0,
+    "module": "axi4_ram_port"
+   },
+   "dcache (in rv32i_core)": {
+    "lut": 88,
+    "logic_lut": 32,
+    "lutram": 56,
+    "srl": 0,
+    "ff": 118,
+    "ramb36": 0,
+    "ramb18": 0,
+    "dsp": 0,
+    "module": "dcache"
+   },
+   "rv32i_core (whole)": {
+    "lut": 4898,
+    "logic_lut": 4354,
+    "lutram": 544,
+    "srl": 0,
+    "ff": 2428,
+    "ramb36": 8,
+    "ramb18": 0,
+    "dsp": 4,
+    "module": "rv32i_core"
+   },
+   "axil_interconnect": {
+    "lut": 300,
+    "logic_lut": 300,
+    "lutram": 0,
+    "srl": 0,
+    "ff": 201,
+    "ramb36": 0,
+    "ramb18": 0,
+    "dsp": 0,
+    "module": "axil_interconnect"
+   }
+  }
+ }
+}

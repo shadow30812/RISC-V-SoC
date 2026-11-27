@@ -1,0 +1,41 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_axi4_dma",
+ "test": "s2mm",
+ "seed": 4,
+ "config": {
+  "profile": "s2mm",
+  "n": 100
+ },
+ "counts": {
+  "transfers_m": 0,
+  "transfers_s": 122,
+  "beats_m": 0,
+  "beats_s": 31145,
+  "queued": 22,
+  "errors_tested": 0,
+  "aborts": 0,
+  "overflows": 12,
+  "badcfg": 0,
+  "reg_accesses": 19727,
+  "bursts_r": 0,
+  "bursts_w": 8935,
+  "max_outstanding": 0,
+  "perf_m_cycles": 0,
+  "perf_s_cycles": 0,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": null
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "tb_axi4_dma_s2mm_s4",
+ "wall_s": 0.147,
+ "returncode": 0
+}

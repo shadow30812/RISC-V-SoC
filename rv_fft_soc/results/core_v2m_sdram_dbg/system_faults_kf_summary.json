@@ -1,0 +1,48 @@
+{
+ "schema": "rtl-regression-summary-v1",
+ "project": "rv_fft_soc",
+ "suite": "system_faults_kf",
+ "wall_s": 107.9,
+ "tools": {
+  "verilator": "Verilator 5.030 2024-10-27 rev fedora-5.030",
+  "python": "Python 3.12.15"
+ },
+ "upstream": {
+  "async_fifo": "rtl-sha256:1b82136fc2f379f3",
+  "fft_amba": "rtl-sha256:5130d27782d74d13",
+  "kf_accel": "rtl-sha256:17e390f8f39b0565",
+  "rv32i": "src-sha256:f177c34c2b50fe35",
+  "rv_debug": "rtl-sha256:52310e1c99b27b90",
+  "sdram_ctrl": "rtl-sha256:2730387753c04195"
+ },
+ "totals": {
+  "assert_failures": 0,
+  "back_to_back": 0,
+  "check_failures": 0,
+  "cycles": 0,
+  "error_responses": 0,
+  "fft_frames_out": 0,
+  "fft_samples_in": 0,
+  "fft_samples_out": 0,
+  "fw_cycle": 0,
+  "fw_detect": 0,
+  "max_mmio_stall": 0,
+  "mismatches": 0,
+  "mmio_loads": 0,
+  "mmio_stores": 0,
+  "orphan": 0,
+  "sb_cycle": 0,
+  "sb_mismatches": 0,
+  "sva_cycle": 0,
+  "t_cpu_ps": 0,
+  "t_dsp_ps": 0,
+  "watchdog": 0,
+  "runs": 7,
+  "pass": 7,
+  "fail": 0,
+  "faults_injected": 7,
+  "faults_detected": 7
+ },
+ "failed_runs": [],
+ "note": "totals of counters are over expect=pass runs only; fault and checker self-test runs are counted in faults_injected / faults_detected"
+}

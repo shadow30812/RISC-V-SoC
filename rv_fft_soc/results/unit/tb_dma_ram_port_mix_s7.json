@@ -1,0 +1,43 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_dma_ram_port",
+ "test": "mix",
+ "seed": 7,
+ "config": {
+  "profile": "mix",
+  "n": 300
+ },
+ "counts": {
+  "bursts_w": 300,
+  "bursts_r": 760,
+  "beats_w": 9918,
+  "beats_r": 29049,
+  "slverr": 3431,
+  "cpu_loads": 4729,
+  "cpu_stores": 4751,
+  "snoops": 8497,
+  "alias": 0,
+  "stale": 0,
+  "races": 0,
+  "collisions": 0,
+  "write_cycles": 0,
+  "read_cycles": 0,
+  "sva_aw": 300,
+  "sva_ar": 760,
+  "sva_4k_limited": 34,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": null
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "tb_dma_ram_port_mix_s7",
+ "wall_s": 0.098,
+ "returncode": 0
+}

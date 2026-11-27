@@ -1,0 +1,49 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "fft_autoscale_n256@near_equal",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/gen/fft_autoscale_n256",
+  "fault": null,
+  "profile": "fft_autoscale_n256@near_equal",
+  "ratio": "near_equal",
+  "t_cpu": 10000,
+  "t_dsp": 10050,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 64928,
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 10050,
+  "mmio_loads": 1333,
+  "mmio_stores": 1496,
+  "back_to_back": 2,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 100,
+  "fft_samples_in": 1280,
+  "fft_samples_out": 1280,
+  "fft_frames_out": 5,
+  "fw_detect": 0,
+  "fw_cycle": 64878,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": -1,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 64928
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "fft_autoscale_n256@near_equal",
+ "wall_s": 0.408,
+ "returncode": 0
+}

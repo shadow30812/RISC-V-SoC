@@ -1,0 +1,351 @@
+{
+ "schema": "kf-bench-v1",
+ "f_cpu_mhz": 125.0,
+ "accelerator": {
+  "engine": 325,
+  "poll": 478,
+  "irq": 725,
+  "batch": 329
+ },
+ "software": {
+  "sw_fixed": {
+   "mean": 69630,
+   "steps": 200,
+   "read_skew": 930,
+   "instret_per_step": 23067,
+   "icache_per_step": 40974,
+   "no_icache_per_step": 28657,
+   "perf": {
+    "cycles": 13926184,
+    "instret": 4613456,
+    "icache": 8194783,
+    "dcache": 835521,
+    "mmio": 0,
+    "interlock": 82240,
+    "mispredict": 112750,
+    "div": 88364,
+    "trap": 0,
+    "wfi": 0,
+    "other": 0
+   }
+  },
+  "sw_double": {
+   "mean": 216602,
+   "steps": 50,
+   "read_skew": 94,
+   "instret_per_step": 54136,
+   "icache_per_step": 158672,
+   "no_icache_per_step": 57931,
+   "perf": {
+    "cycles": 10830120,
+    "instret": 2706804,
+    "icache": 7933577,
+    "dcache": 107031,
+    "mmio": 0,
+    "interlock": 1687,
+    "mispredict": 55521,
+    "div": 25594,
+    "trap": 0,
+    "wfi": 0,
+    "other": 0
+   }
+  }
+ },
+ "loops": {
+  "kf_loop@fpga_125_200": {
+   "result": "PASS",
+   "mean": 565,
+   "max": 747,
+   "check": {
+    "schema": "kf-loop-check-v1",
+    "log": "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/results/core_v2m_kf/system/kf_loop@fpga_125_200.plant.log",
+    "samples": 500,
+    "plant": {
+     "max_rel_diff": 0.0,
+     "words_differing": 0,
+     "sensor_words_differing": 0
+    },
+    "firmware": {
+     "actuator_words_differing": 0,
+     "first_differing": null,
+     "model_diverged": false
+    },
+    "control": {
+     "J_fixed": 1261.438805585025,
+     "J_float": 1261.6406214343042,
+     "peak_theta_fixed": 0.28490565084680447,
+     "peak_theta_float": 0.2849075815033332,
+     "final_state_fixed": [
+      -0.23159997546335892,
+      0.4237107902669391,
+      0.013933079073041218,
+      -0.0032501384520772832
+     ],
+     "u_saturated_samples": 0,
+     "J_ratio": 0.9998400369757834
+    },
+    "pass": true
+   }
+  },
+  "kf_loop_s11@fpga_125_200": {
+   "result": "PASS",
+   "mean": 566,
+   "max": 747,
+   "check": {
+    "schema": "kf-loop-check-v1",
+    "log": "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/results/core_v2m_kf/system/kf_loop_s11@fpga_125_200.plant.log",
+    "samples": 500,
+    "plant": {
+     "max_rel_diff": 0.0,
+     "words_differing": 0,
+     "sensor_words_differing": 0
+    },
+    "firmware": {
+     "actuator_words_differing": 0,
+     "first_differing": null,
+     "model_diverged": false
+    },
+    "control": {
+     "J_fixed": 437.69549113947244,
+     "J_float": 437.6335781709586,
+     "peak_theta_fixed": 0.14651092055486614,
+     "peak_theta_float": 0.14653014547873397,
+     "final_state_fixed": [
+      0.19387921696624388,
+      0.4312257685919691,
+      -0.046001918481307275,
+      -0.30704860757829194
+     ],
+     "u_saturated_samples": 0,
+     "J_ratio": 1.0001414721621056
+    },
+    "pass": true
+   }
+  },
+  "kf_loop_s13@fpga_125_200": {
+   "result": "PASS",
+   "mean": 566,
+   "max": 763,
+   "check": {
+    "schema": "kf-loop-check-v1",
+    "log": "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/results/core_v2m_kf/system/kf_loop_s13@fpga_125_200.plant.log",
+    "samples": 500,
+    "plant": {
+     "max_rel_diff": 1.7809182705533258e-17,
+     "words_differing": 2,
+     "sensor_words_differing": 0
+    },
+    "firmware": {
+     "actuator_words_differing": 0,
+     "first_differing": null,
+     "model_diverged": false
+    },
+    "control": {
+     "J_fixed": 527.9489704370849,
+     "J_float": 527.9760672333614,
+     "peak_theta_fixed": 0.17006997554128422,
+     "peak_theta_float": 0.17006293009982598,
+     "final_state_fixed": [
+      0.38296878559716735,
+      0.038135337407360206,
+      -0.153103865147377,
+      0.03521262126610777
+     ],
+     "u_saturated_samples": 0,
+     "J_ratio": 0.9999486779837986
+    },
+    "pass": true
+   }
+  },
+  "kf_loop_s17@fpga_125_200": {
+   "result": "PASS",
+   "mean": 565,
+   "max": 752,
+   "check": {
+    "schema": "kf-loop-check-v1",
+    "log": "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/results/core_v2m_kf/system/kf_loop_s17@fpga_125_200.plant.log",
+    "samples": 500,
+    "plant": {
+     "max_rel_diff": 0.0,
+     "words_differing": 0,
+     "sensor_words_differing": 0
+    },
+    "firmware": {
+     "actuator_words_differing": 0,
+     "first_differing": null,
+     "model_diverged": false
+    },
+    "control": {
+     "J_fixed": 1301.0641527616463,
+     "J_float": 1301.146432821964,
+     "peak_theta_fixed": 0.27249295817113245,
+     "peak_theta_float": 0.2724758171226589,
+     "final_state_fixed": [
+      0.2702244064419086,
+      -0.5997497240510536,
+      -0.13177757908509308,
+      0.6967302162236985
+     ],
+     "u_saturated_samples": 0,
+     "J_ratio": 0.9999367634124475
+    },
+    "pass": true
+   }
+  },
+  "kf_loop_s19@fpga_125_200": {
+   "result": "PASS",
+   "mean": 566,
+   "max": 747,
+   "check": {
+    "schema": "kf-loop-check-v1",
+    "log": "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/results/core_v2m_kf/system/kf_loop_s19@fpga_125_200.plant.log",
+    "samples": 500,
+    "plant": {
+     "max_rel_diff": 4.9907943391015115e-17,
+     "words_differing": 6,
+     "sensor_words_differing": 0
+    },
+    "firmware": {
+     "actuator_words_differing": 0,
+     "first_differing": null,
+     "model_diverged": false
+    },
+    "control": {
+     "J_fixed": 385.13587365881955,
+     "J_float": 385.06388402033497,
+     "peak_theta_fixed": 0.12505241478857237,
+     "peak_theta_float": 0.12505453881356893,
+     "final_state_fixed": [
+      0.26427431426745407,
+      0.09626161212788888,
+      0.07751413695917478,
+      0.050351514305241055
+     ],
+     "u_saturated_samples": 0,
+     "J_ratio": 1.000186955052063
+    },
+    "pass": true
+   }
+  },
+  "kf_loop_s7@fpga_125_200": {
+   "result": "PASS",
+   "mean": 565,
+   "max": 747,
+   "check": {
+    "schema": "kf-loop-check-v1",
+    "log": "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/results/core_v2m_kf/system/kf_loop_s7@fpga_125_200.plant.log",
+    "samples": 500,
+    "plant": {
+     "max_rel_diff": 0.0,
+     "words_differing": 0,
+     "sensor_words_differing": 0
+    },
+    "firmware": {
+     "actuator_words_differing": 0,
+     "first_differing": null,
+     "model_diverged": false
+    },
+    "control": {
+     "J_fixed": 1261.438805585025,
+     "J_float": 1261.6406214343042,
+     "peak_theta_fixed": 0.28490565084680447,
+     "peak_theta_float": 0.2849075815033332,
+     "final_state_fixed": [
+      -0.23159997546335892,
+      0.4237107902669391,
+      0.013933079073041218,
+      -0.0032501384520772832
+     ],
+     "u_saturated_samples": 0,
+     "J_ratio": 0.9998400369757834
+    },
+    "pass": true
+   }
+  },
+  "kf_loop_sw@fpga_125_200": {
+   "result": "PASS",
+   "mean": 72096,
+   "max": 74709,
+   "check": {
+    "schema": "kf-loop-check-v1",
+    "log": "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/results/core_v2m_kf/system/kf_loop_sw@fpga_125_200.plant.log",
+    "samples": 500,
+    "plant": {
+     "max_rel_diff": 0.0,
+     "words_differing": 0,
+     "sensor_words_differing": 0
+    },
+    "firmware": {
+     "actuator_words_differing": 0,
+     "first_differing": null,
+     "model_diverged": false
+    },
+    "control": {
+     "J_fixed": 1261.438805585025,
+     "J_float": 1261.6406214343042,
+     "peak_theta_fixed": 0.28490565084680447,
+     "peak_theta_float": 0.2849075815033332,
+     "final_state_fixed": [
+      -0.23159997546335892,
+      0.4237107902669391,
+      0.013933079073041218,
+      -0.0032501384520772832
+     ],
+     "u_saturated_samples": 0,
+     "J_ratio": 0.9998400369757834
+    },
+    "pass": true
+   }
+  }
+ },
+ "paced": {
+  "1000": {
+   "rate_khz": 125.0,
+   "missed": 3,
+   "max_latency": 1324,
+   "pass": true
+  },
+  "1250": {
+   "rate_khz": 100.0,
+   "missed": 0,
+   "max_latency": 1070,
+   "pass": true
+  },
+  "625": {
+   "rate_khz": 200.0,
+   "missed": 500,
+   "max_latency": 191191,
+   "pass": true
+  },
+  "800": {
+   "rate_khz": 156.2,
+   "missed": 500,
+   "max_latency": 1356,
+   "pass": true
+  }
+ },
+ "power": {
+  "total_w": 0.586,
+  "dynamic_w": 0.424,
+  "confidence": "Medium",
+  "kf_dynamic_w": 0.079
+ },
+ "speedup": {
+  "sw_fixed/engine": 214.2,
+  "sw_fixed/poll": 145.7,
+  "sw_fixed/batch": 211.6,
+  "sw_fixed_no_icache/poll": 60.0,
+  "sw_double/engine": 666.5,
+  "sw_double/poll": 453.1,
+  "sw_double/batch": 658.4,
+  "sw_double_no_icache/poll": 121.2
+ },
+ "energy": {
+  "accel_poll_uj": 2.2409,
+  "accel_batch_uj": 1.5424,
+  "sw_fixed_uj": 282.4193,
+  "sw_double_uj": 878.5377,
+  "p_sw_w": 0.507
+ },
+ "max_paced_rate_khz": 100.0
+}

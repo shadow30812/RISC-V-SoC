@@ -1,0 +1,150 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Tue Oct 20 01:18:50 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_timing -group [get_clocks -of_objects [get_pins u_mmcm/CLKOUT0]] -max_paths 1 -file fpga/out/d_125_200_v2m_kf/critical_path_cpu.txt
+| Design       : fpga_top
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.099ns  (required time - arrival time)
+  Source:                 u_soc/g_kf.u_kf/u_kf/u_core/cc_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_cpu_mmcm  {rise@0.000ns fall@4.000ns period=8.000ns})
+  Destination:            u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg/ADDRBWRADDR[11]
+                            (rising edge-triggered cell RAMB18E1 clocked by clk_cpu_mmcm  {rise@0.000ns fall@4.000ns period=8.000ns})
+  Path Group:             clk_cpu_mmcm
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            8.000ns  (clk_cpu_mmcm rise@8.000ns - clk_cpu_mmcm rise@0.000ns)
+  Data Path Delay:        7.144ns  (logic 3.192ns (44.679%)  route 3.952ns (55.321%))
+  Logic Levels:           26  (CARRY4=19 LUT3=1 LUT4=2 LUT6=4)
+  Clock Path Skew:        -0.269ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.610ns = ( 13.610 - 8.000 ) 
+    Source Clock Delay      (SCD):    6.214ns
+    Clock Pessimism Removal (CPR):    0.335ns
+  Clock Uncertainty:      0.071ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.124ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.482     4.374    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_cpu/O
+                         net (fo=11723, routed)       1.747     6.214    u_soc/g_kf.u_kf/u_kf/u_core/clk_cpu
+    SLICE_X86Y44         FDRE                                         r  u_soc/g_kf.u_kf/u_kf/u_core/cc_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X86Y44         FDRE (Prop_fdre_C_Q)         0.259     6.473 r  u_soc/g_kf.u_kf/u_kf/u_core/cc_reg[0]/Q
+                         net (fo=45, routed)          0.359     6.833    u_soc/g_kf.u_kf/u_kf/u_core/cc_reg_n_0_[0]
+    SLICE_X84Y44         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.302     7.135 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_78/CO[3]
+                         net (fo=1, routed)           0.000     7.135    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_78_n_0
+    SLICE_X84Y45         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.053     7.188 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_129/CO[3]
+                         net (fo=1, routed)           0.000     7.188    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_129_n_0
+    SLICE_X84Y46         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.053     7.241 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_124/CO[3]
+                         net (fo=1, routed)           0.000     7.241    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_124_n_0
+    SLICE_X84Y47         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.053     7.294 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_119/CO[3]
+                         net (fo=1, routed)           0.000     7.294    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_119_n_0
+    SLICE_X84Y48         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.053     7.347 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_114/CO[3]
+                         net (fo=1, routed)           0.000     7.347    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_114_n_0
+    SLICE_X84Y49         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.053     7.400 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_109/CO[3]
+                         net (fo=1, routed)           0.001     7.400    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_109_n_0
+    SLICE_X84Y50         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.053     7.453 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_91/CO[3]
+                         net (fo=1, routed)           0.000     7.453    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_91_n_0
+    SLICE_X84Y51         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.149     7.602 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_77/O[3]
+                         net (fo=2, routed)           0.481     8.083    u_soc/g_kf.u_kf/u_kf/u_core/p_0_out[31]
+    SLICE_X81Y45         LUT4 (Prop_lut4_I2_O)        0.120     8.203 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_64/O
+                         net (fo=1, routed)           0.000     8.203    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_64_n_0
+    SLICE_X81Y45         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.259     8.462 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_42/CO[3]
+                         net (fo=1, routed)           0.000     8.462    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_42_n_0
+    SLICE_X81Y46         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.053     8.515 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_39/CO[3]
+                         net (fo=1, routed)           0.000     8.515    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_39_n_0
+    SLICE_X81Y47         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.053     8.568 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_108/CO[3]
+                         net (fo=1, routed)           0.000     8.568    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_108_n_0
+    SLICE_X81Y48         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.053     8.621 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_107/CO[3]
+                         net (fo=1, routed)           0.000     8.621    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_107_n_0
+    SLICE_X81Y49         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.053     8.674 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_89/CO[3]
+                         net (fo=1, routed)           0.001     8.675    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_89_n_0
+    SLICE_X81Y50         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.053     8.728 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_88/CO[3]
+                         net (fo=1, routed)           0.000     8.728    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_88_n_0
+    SLICE_X81Y51         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.166     8.894 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_75/O[1]
+                         net (fo=2, routed)           0.453     9.347    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_75_n_6
+    SLICE_X82Y50         LUT4 (Prop_lut4_I1_O)        0.123     9.470 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_62/O
+                         net (fo=1, routed)           0.000     9.470    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_62_n_0
+    SLICE_X82Y50         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.246     9.716 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_40/CO[3]
+                         net (fo=16, routed)          0.502    10.218    u_soc/g_kf.u_kf/u_kf/u_core/p_83_in
+    SLICE_X80Y49         LUT6 (Prop_lut6_I2_O)        0.043    10.261 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_47/O
+                         net (fo=8, routed)           0.384    10.645    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_47_n_0
+    SLICE_X74Y49         LUT6 (Prop_lut6_I3_O)        0.043    10.688 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_32/O
+                         net (fo=2, routed)           0.457    11.145    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_32_n_0
+    SLICE_X75Y49         LUT6 (Prop_lut6_I0_O)        0.043    11.188 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_35/O
+                         net (fo=1, routed)           0.000    11.188    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_35_n_0
+    SLICE_X75Y49         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.193    11.381 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_19/CO[3]
+                         net (fo=1, routed)           0.001    11.382    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_19_n_0
+    SLICE_X75Y50         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.111    11.493 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_11/O[0]
+                         net (fo=3, routed)           0.518    12.011    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_11_n_7
+    SLICE_X66Y50         LUT6 (Prop_lut6_I2_O)        0.124    12.135 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_15/O
+                         net (fo=1, routed)           0.000    12.135    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_15_n_0
+    SLICE_X66Y50         CARRY4 (Prop_carry4_S[1]_O[3])
+                                                      0.308    12.443 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_9/O[3]
+                         net (fo=1, routed)           0.275    12.718    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_9_n_4
+    SLICE_X63Y51         LUT3 (Prop_lut3_I2_O)        0.120    12.838 r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg_i_1/O
+                         net (fo=1, routed)           0.521    13.359    u_soc/g_kf.u_kf/u_kf/u_core/ra[7]
+    RAMB18_X2Y20         RAMB18E1                                     r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg/ADDRBWRADDR[11]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_cpu_mmcm rise edge)
+                                                      8.000     8.000 r  <hidden>
+    AE23                                              0.000     8.000 r  sys_clk
+                         net (fo=0)                   0.000     8.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     8.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     9.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.073     9.719 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.348    12.067    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.083    12.150 r  u_bufg_cpu/O
+                         net (fo=11723, routed)       1.461    13.610    u_soc/g_kf.u_kf/u_kf/u_core/clk_cpu
+    RAMB18_X2Y20         RAMB18E1                                     r  u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg/CLKBWRCLK
+                         clock pessimism              0.335    13.945    <hidden>
+                         clock uncertainty           -0.071    13.874    <hidden>
+    RAMB18_X2Y20         RAMB18E1 (Setup_ramb18e1_CLKBWRCLK_ADDRBWRADDR[11])
+                                                     -0.416    13.458    u_soc/g_kf.u_kf/u_kf/u_core/g_copy[2].g_bank[0].mem_reg
+  -------------------------------------------------------------------
+                         required time                         13.458    <hidden>
+                         arrival time                         -13.359    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.099    <hidden>
+
+
+
+

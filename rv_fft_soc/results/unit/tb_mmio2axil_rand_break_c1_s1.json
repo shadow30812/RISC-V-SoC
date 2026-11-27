@@ -1,0 +1,41 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_mmio2axil",
+ "test": "rand",
+ "seed": 1,
+ "config": {
+  "profile": "rand",
+  "n": 200,
+  "break_c1": true
+ },
+ "counts": {
+  "instructions": 200,
+  "reads": 81,
+  "writes": 119,
+  "back_to_back": 79,
+  "error_responses": 18,
+  "aw": 119,
+  "w": 119,
+  "ar": 81,
+  "b": 119,
+  "r": 81,
+  "latency_min": 5,
+  "latency_max": 17,
+  "latency_avg_x100": 902,
+  "check_failures": 0,
+  "assert_failures": 4,
+  "cycles": 2317,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 2317
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[1125000] SVA FAIL mmio2axil_sva: MMIO address or direction changed during a transaction (C1)",
+ "result": "PASS",
+ "run_id": "tb_mmio2axil_rand_break_c1_s1",
+ "wall_s": 0.008,
+ "returncode": 0
+}

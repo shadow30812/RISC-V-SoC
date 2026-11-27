@@ -1,0 +1,36 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_cpu_bus",
+ "test": "bus_test",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/bus_test",
+  "fault": null,
+  "profile": "bus_test",
+  "ratio": null,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 19644,
+  "mmio_loads": 1164,
+  "mmio_stores": 44,
+  "back_to_back": 543,
+  "error_responses": 5,
+  "watchdog": 1,
+  "orphan": 1,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 19644
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "bus_test",
+ "wall_s": 0.056,
+ "returncode": 0
+}

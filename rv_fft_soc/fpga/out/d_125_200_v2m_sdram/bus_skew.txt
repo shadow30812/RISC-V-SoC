@@ -1,0 +1,1640 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Fri Oct 30 22:17:39 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_bus_skew -file fpga/out/d_125_200_v2m_sdram/bus_skew.txt
+| Design       : fpga_top_sdram
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Bus Skew Report
+
+Table of Contents
+-----------------
+1. Bus Skew Report Summary
+2. Bus Skew Report Per Constraint
+
+1. Bus Skew Report Summary
+--------------------------
+
+Id  Position  From                            To                              Corner  Requirement(ns)  Actual(ns)  Slack(ns)
+--  --------  ------------------------------  ------------------------------  ------  ---------------  ----------  ---------
+1   3         [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_tx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]
+                                              [get_cells -quiet -hier -filter {NAME =~ u_soc/u_tx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}]
+                                                                              Slow              5.000       0.467      4.533
+2   5         [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]
+                                              [get_cells -quiet -hier -filter {NAME =~ u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}]
+                                                                              Slow              5.000       0.415      4.585
+3   8         [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]
+                                              [get_cells -quiet -hier -filter {NAME =~ u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}]
+                                                                              Slow              5.000       0.403      4.597
+4   10        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]
+                                              [get_cells -quiet -hier -filter {NAME =~ u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}]
+                                                                              Slow              5.000       0.586      4.414
+5   13        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]
+                                              [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}]
+                                                                              Slow              5.000       0.280      4.720
+6   15        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]
+                                              [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}]
+                                                                              Slow              5.000       0.260      4.740
+7   18        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]
+                                              [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}]
+                                                                              Slow              5.000       0.438      4.562
+8   20        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]
+                                              [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}]
+                                                                              Slow              5.000       0.333      4.667
+9   23        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]
+                                              [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}]
+                                                                              Slow              5.000       0.281      4.719
+10  25        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]
+                                              [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}]
+                                                                              Slow              5.000       0.307      4.693
+11  28        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]
+                                              [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}]
+                                                                              Slow              5.000       0.293      4.707
+12  30        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]
+                                              [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}]
+                                                                              Slow              5.000       0.347      4.653
+13  33        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]
+                                              [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}]
+                                                                              Slow              5.000       0.316      4.684
+14  35        [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]]
+                                              [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}]
+                                                                              Slow              5.000       0.232      4.768
+
+
+2. Bus Skew Report Per Constraint
+---------------------------------
+
+Id: 1
+set_bus_skew -from [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_tx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]] -to [get_cells -quiet -hier -filter {NAME =~ u_soc/u_tx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] 5.000
+Requirement: 5.000ns
+Endpoints: 5
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_cpu_mmcm          clk_dsp_mmcm          u_soc/u_tx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][4]/D
+                                                                            u_soc/u_tx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+                                                                                                            Slow         0.467      4.533
+
+
+Slack (MET) :             4.533ns  (requirement - actual skew)
+  Endpoint Source:        u_soc/u_tx_fifo/u_fifo/u_wptr_full/wptr_bin_reg[4]/C
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Endpoint Destination:   u_soc/u_tx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][4]/D
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Reference Source:       u_soc/u_tx_fifo/u_fifo/u_wptr_full/wptr_gray_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Reference Destination:  u_soc/u_tx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            5.000ns
+  Endpoint Relative Delay:    1.015ns
+  Reference Relative Delay:   0.079ns
+  Relative CRPR:              0.468ns
+  Actual Bus Skew:            0.467ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.482     4.374    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.566     6.033    u_soc/u_tx_fifo/u_fifo/u_wptr_full/clk_cpu
+    SLICE_X53Y57         FDCE                                         r  u_soc/u_tx_fifo/u_fifo/u_wptr_full/wptr_bin_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X53Y57         FDCE (Prop_fdce_C_Q)         0.204     6.237 r  u_soc/u_tx_fifo/u_fifo/u_wptr_full/wptr_bin_reg[4]/Q
+                         net (fo=4, routed)           0.473     6.710    u_soc/u_tx_fifo/u_fifo/u_sync_w2r/D[4]
+    SLICE_X52Y57         FDCE                                         r  u_soc/u_tx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.348     4.067    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.431     5.581    u_soc/u_tx_fifo/u_fifo/u_sync_w2r/clk_dsp
+    SLICE_X52Y57         FDCE                                         r  u_soc/u_tx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][4]/C
+                         clock pessimism              0.174     5.754    <hidden>
+    SLICE_X52Y57         FDCE (Setup_fdce_C_D)       -0.059     5.695    u_soc/u_tx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][4]
+  -------------------------------------------------------------------
+                         data arrival                           6.710    <hidden>
+                         clock arrival                          5.695    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         1.015    <hidden>
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.348     4.067    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.430     5.580    u_soc/u_tx_fifo/u_fifo/u_wptr_full/clk_cpu
+    SLICE_X51Y56         FDCE                                         r  u_soc/u_tx_fifo/u_fifo/u_wptr_full/wptr_gray_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X51Y56         FDCE (Prop_fdce_C_Q)         0.162     5.742 r  u_soc/u_tx_fifo/u_fifo/u_wptr_full/wptr_gray_reg[1]/Q
+                         net (fo=1, routed)           0.249     5.991    u_soc/u_tx_fifo/u_fifo/u_sync_w2r/D[1]
+    SLICE_X51Y54         FDCE                                         r  u_soc/u_tx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.482     4.374    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.566     6.033    u_soc/u_tx_fifo/u_fifo/u_sync_w2r/clk_dsp
+    SLICE_X51Y54         FDCE                                         r  u_soc/u_tx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/C
+                         clock pessimism             -0.174     5.860    <hidden>
+    SLICE_X51Y54         FDCE (Hold_fdce_C_D)         0.052     5.912    u_soc/u_tx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]
+  -------------------------------------------------------------------
+                         data arrival                           5.991    <hidden>
+                         clock arrival                          5.912    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.079    <hidden>
+
+
+
+Id: 2
+set_bus_skew -from [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]] -to [get_cells -quiet -hier -filter {NAME =~ u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] 5.000
+Requirement: 5.000ns
+Endpoints: 5
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_dsp_mmcm          clk_cpu_mmcm          u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+                                                                            u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][2]/D
+                                                                                                            Slow         0.415      4.585
+
+
+Slack (MET) :             4.585ns  (requirement - actual skew)
+  Endpoint Source:        u_soc/u_tx_fifo/u_fifo/u_rptr_empty/rptr_gray_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Endpoint Destination:   u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Reference Source:       u_soc/u_tx_fifo/u_fifo/u_rptr_empty/rptr_gray_reg[2]/C
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Reference Destination:  u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][2]/D
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            5.000ns
+  Endpoint Relative Delay:    1.010ns
+  Reference Relative Delay:   0.082ns
+  Relative CRPR:              0.513ns
+  Actual Bus Skew:            0.415ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.482     4.374    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.566     6.033    u_soc/u_tx_fifo/u_fifo/u_rptr_empty/clk_dsp
+    SLICE_X51Y53         FDCE                                         r  u_soc/u_tx_fifo/u_fifo/u_rptr_empty/rptr_gray_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X51Y53         FDCE (Prop_fdce_C_Q)         0.204     6.237 r  u_soc/u_tx_fifo/u_fifo/u_rptr_empty/rptr_gray_reg[1]/Q
+                         net (fo=1, routed)           0.437     6.675    u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][4]_0[1]
+    SLICE_X53Y55         FDCE                                         r  u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.348     4.067    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.432     5.582    u_soc/u_tx_fifo/u_fifo/u_sync_r2w/clk_cpu
+    SLICE_X53Y55         FDCE                                         r  u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/C
+                         clock pessimism              0.174     5.755    <hidden>
+    SLICE_X53Y55         FDCE (Setup_fdce_C_D)       -0.091     5.664    u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]
+  -------------------------------------------------------------------
+                         data arrival                           6.675    <hidden>
+                         clock arrival                          5.664    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         1.010    <hidden>
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.348     4.067    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.431     5.581    u_soc/u_tx_fifo/u_fifo/u_rptr_empty/clk_dsp
+    SLICE_X51Y53         FDCE                                         r  u_soc/u_tx_fifo/u_fifo/u_rptr_empty/rptr_gray_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X51Y53         FDCE (Prop_fdce_C_Q)         0.178     5.759 r  u_soc/u_tx_fifo/u_fifo/u_rptr_empty/rptr_gray_reg[2]/Q
+                         net (fo=1, routed)           0.300     6.059    u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][4]_0[2]
+    SLICE_X51Y57         FDCE                                         r  u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.482     4.374    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.565     6.032    u_soc/u_tx_fifo/u_fifo/u_sync_r2w/clk_cpu
+    SLICE_X51Y57         FDCE                                         r  u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][2]/C
+                         clock pessimism             -0.174     5.859    <hidden>
+    SLICE_X51Y57         FDCE (Hold_fdce_C_D)         0.118     5.977    u_soc/u_tx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][2]
+  -------------------------------------------------------------------
+                         data arrival                           6.059    <hidden>
+                         clock arrival                          5.977    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.082    <hidden>
+
+
+
+Id: 3
+set_bus_skew -from [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]] -to [get_cells -quiet -hier -filter {NAME =~ u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] 5.000
+Requirement: 5.000ns
+Endpoints: 9
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_dsp_mmcm          clk_cpu_mmcm          u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+                                                                            u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][3]/D
+                                                                                                            Slow         0.403      4.597
+
+
+Slack (MET) :             4.597ns  (requirement - actual skew)
+  Endpoint Source:        u_soc/u_rx_fifo/u_fifo/u_wptr_full/wptr_gray_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Endpoint Destination:   u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Reference Source:       u_soc/u_rx_fifo/u_fifo/u_wptr_full/wptr_gray_reg[3]/C
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Reference Destination:  u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][3]/D
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            5.000ns
+  Endpoint Relative Delay:    0.890ns
+  Reference Relative Delay:   0.019ns
+  Relative CRPR:              0.468ns
+  Actual Bus Skew:            0.403ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.482     4.374    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.564     6.031    u_soc/u_rx_fifo/u_fifo/u_wptr_full/clk_dsp
+    SLICE_X67Y56         FDCE                                         r  u_soc/u_rx_fifo/u_fifo/u_wptr_full/wptr_gray_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X67Y56         FDCE (Prop_fdce_C_Q)         0.223     6.254 r  u_soc/u_rx_fifo/u_fifo/u_wptr_full/wptr_gray_reg[1]/Q
+                         net (fo=1, routed)           0.377     6.631    u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][8]_0[1]
+    SLICE_X65Y59         FDCE                                         r  u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.348     4.067    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.428     5.578    u_soc/u_rx_fifo/u_fifo/u_sync_w2r/clk_cpu
+    SLICE_X65Y59         FDCE                                         r  u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/C
+                         clock pessimism              0.174     5.751    <hidden>
+    SLICE_X65Y59         FDCE (Setup_fdce_C_D)       -0.010     5.741    u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]
+  -------------------------------------------------------------------
+                         data arrival                           6.631    <hidden>
+                         clock arrival                          5.741    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.890    <hidden>
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.348     4.067    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.428     5.578    u_soc/u_rx_fifo/u_fifo/u_wptr_full/clk_dsp
+    SLICE_X63Y58         FDCE                                         r  u_soc/u_rx_fifo/u_fifo/u_wptr_full/wptr_gray_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X63Y58         FDCE (Prop_fdce_C_Q)         0.178     5.756 r  u_soc/u_rx_fifo/u_fifo/u_wptr_full/wptr_gray_reg[3]/Q
+                         net (fo=1, routed)           0.239     5.995    u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][8]_0[3]
+    SLICE_X61Y58         FDCE                                         r  u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.482     4.374    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.564     6.031    u_soc/u_rx_fifo/u_fifo/u_sync_w2r/clk_cpu
+    SLICE_X61Y58         FDCE                                         r  u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][3]/C
+                         clock pessimism             -0.174     5.858    <hidden>
+    SLICE_X61Y58         FDCE (Hold_fdce_C_D)         0.118     5.976    u_soc/u_rx_fifo/u_fifo/u_sync_w2r/sync_pipeline_reg[0][3]
+  -------------------------------------------------------------------
+                         data arrival                           5.995    <hidden>
+                         clock arrival                          5.976    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.019    <hidden>
+
+
+
+Id: 4
+set_bus_skew -from [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]] -to [get_cells -quiet -hier -filter {NAME =~ u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] 5.000
+Requirement: 5.000ns
+Endpoints: 9
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_cpu_mmcm          clk_dsp_mmcm          u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][8]/D
+                                                                            u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][4]/D
+                                                                                                            Slow         0.586      4.414
+
+
+Slack (MET) :             4.414ns  (requirement - actual skew)
+  Endpoint Source:        u_soc/u_rx_fifo/u_fifo/u_rptr_empty/rptr_bin_reg[8]/C
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Endpoint Destination:   u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][8]/D
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Reference Source:       u_soc/u_rx_fifo/u_fifo/u_rptr_empty/rptr_gray_reg[4]/C
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Reference Destination:  u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][4]/D
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            5.000ns
+  Endpoint Relative Delay:    1.081ns
+  Reference Relative Delay:   0.007ns
+  Relative CRPR:              0.488ns
+  Actual Bus Skew:            0.586ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.482     4.374    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.564     6.031    u_soc/u_rx_fifo/u_fifo/u_rptr_empty/clk_cpu
+    SLICE_X61Y59         FDCE                                         r  u_soc/u_rx_fifo/u_fifo/u_rptr_empty/rptr_bin_reg[8]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X61Y59         FDCE (Prop_fdce_C_Q)         0.223     6.254 r  u_soc/u_rx_fifo/u_fifo/u_rptr_empty/rptr_bin_reg[8]/Q
+                         net (fo=4, routed)           0.568     6.823    u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][8]_0[8]
+    SLICE_X63Y58         FDCE                                         r  u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][8]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.348     4.067    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.428     5.578    u_soc/u_rx_fifo/u_fifo/u_sync_r2w/clk_dsp
+    SLICE_X63Y58         FDCE                                         r  u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][8]/C
+                         clock pessimism              0.174     5.751    <hidden>
+    SLICE_X63Y58         FDCE (Setup_fdce_C_D)       -0.010     5.741    u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][8]
+  -------------------------------------------------------------------
+                         data arrival                           6.823    <hidden>
+                         clock arrival                          5.741    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         1.081    <hidden>
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.348     4.067    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.427     5.577    u_soc/u_rx_fifo/u_fifo/u_rptr_empty/clk_cpu
+    SLICE_X64Y60         FDCE                                         r  u_soc/u_rx_fifo/u_fifo/u_rptr_empty/rptr_gray_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X64Y60         FDCE (Prop_fdce_C_Q)         0.178     5.755 r  u_soc/u_rx_fifo/u_fifo/u_rptr_empty/rptr_gray_reg[4]/Q
+                         net (fo=1, routed)           0.227     5.982    u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][8]_0[4]
+    SLICE_X65Y58         FDCE                                         r  u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.482     4.374    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.563     6.030    u_soc/u_rx_fifo/u_fifo/u_sync_r2w/clk_dsp
+    SLICE_X65Y58         FDCE                                         r  u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][4]/C
+                         clock pessimism             -0.174     5.857    <hidden>
+    SLICE_X65Y58         FDCE (Hold_fdce_C_D)         0.118     5.975    u_soc/u_rx_fifo/u_fifo/u_sync_r2w/sync_pipeline_reg[0][4]
+  -------------------------------------------------------------------
+                         data arrival                           5.982    <hidden>
+                         clock arrival                          5.975    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.007    <hidden>
+
+
+
+Id: 5
+set_bus_skew -from [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]] -to [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] 5.000
+Requirement: 5.000ns
+Endpoints: 2
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_cpu_mmcm          clk_dsp_mmcm          u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+                                                                            u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/D
+                                                                                                            Slow         0.280      4.720
+
+
+Slack (MET) :             4.720ns  (requirement - actual skew)
+  Endpoint Source:        u_soc/u_cdc/u_aw/u_fifo/u_wptr_full/wptr_bin_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Endpoint Destination:   u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Reference Source:       u_soc/u_cdc/u_aw/u_fifo/u_wptr_full/wptr_gray_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Reference Destination:  u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/D
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            5.000ns
+  Endpoint Relative Delay:    0.975ns
+  Reference Relative Delay:   0.160ns
+  Relative CRPR:              0.534ns
+  Actual Bus Skew:            0.280ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.482     4.374    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.563     6.030    u_soc/u_cdc/u_aw/u_fifo/u_wptr_full/clk_cpu
+    SLICE_X73Y57         FDCE                                         r  u_soc/u_cdc/u_aw/u_fifo/u_wptr_full/wptr_bin_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X73Y57         FDCE (Prop_fdce_C_Q)         0.223     6.253 r  u_soc/u_cdc/u_aw/u_fifo/u_wptr_full/wptr_bin_reg[1]/Q
+                         net (fo=4, routed)           0.464     6.717    u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/D[1]
+    SLICE_X68Y57         FDCE                                         r  u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.348     4.067    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.428     5.578    u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/clk_dsp
+    SLICE_X68Y57         FDCE                                         r  u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/C
+                         clock pessimism              0.174     5.751    <hidden>
+    SLICE_X68Y57         FDCE (Setup_fdce_C_D)       -0.009     5.742    u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]
+  -------------------------------------------------------------------
+                         data arrival                           6.717    <hidden>
+                         clock arrival                          5.742    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.975    <hidden>
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.348     4.067    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.428     5.578    u_soc/u_cdc/u_aw/u_fifo/u_wptr_full/clk_cpu
+    SLICE_X73Y57         FDCE                                         r  u_soc/u_cdc/u_aw/u_fifo/u_wptr_full/wptr_gray_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X73Y57         FDCE (Prop_fdce_C_Q)         0.162     5.740 r  u_soc/u_cdc/u_aw/u_fifo/u_wptr_full/wptr_gray_reg[0]/Q
+                         net (fo=1, routed)           0.313     6.053    u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/D[0]
+    SLICE_X68Y58         FDCE                                         r  u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.482     4.374    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.563     6.030    u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/clk_dsp
+    SLICE_X68Y58         FDCE                                         r  u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/C
+                         clock pessimism             -0.174     5.857    <hidden>
+    SLICE_X68Y58         FDCE (Hold_fdce_C_D)         0.036     5.893    u_soc/u_cdc/u_aw/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]
+  -------------------------------------------------------------------
+                         data arrival                           6.053    <hidden>
+                         clock arrival                          5.893    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.160    <hidden>
+
+
+
+Id: 6
+set_bus_skew -from [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]] -to [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] 5.000
+Requirement: 5.000ns
+Endpoints: 2
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_dsp_mmcm          clk_cpu_mmcm          u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/D
+                                                                            u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+                                                                                                            Slow         0.260      4.740
+
+
+Slack (MET) :             4.740ns  (requirement - actual skew)
+  Endpoint Source:        u_soc/u_cdc/u_aw/u_fifo/u_rptr_empty/rptr_gray_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Endpoint Destination:   u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/D
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Reference Source:       u_soc/u_cdc/u_aw/u_fifo/u_rptr_empty/rptr_bin_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Reference Destination:  u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            5.000ns
+  Endpoint Relative Delay:    0.842ns
+  Reference Relative Delay:   0.022ns
+  Relative CRPR:              0.560ns
+  Actual Bus Skew:            0.260ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.482     4.374    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.564     6.031    u_soc/u_cdc/u_aw/u_fifo/u_rptr_empty/clk_dsp
+    SLICE_X68Y57         FDCE                                         r  u_soc/u_cdc/u_aw/u_fifo/u_rptr_empty/rptr_gray_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X68Y57         FDCE (Prop_fdce_C_Q)         0.204     6.235 r  u_soc/u_cdc/u_aw/u_fifo/u_rptr_empty/rptr_gray_reg[0]/Q
+                         net (fo=1, routed)           0.266     6.501    u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/D[0]
+    SLICE_X69Y58         FDCE                                         r  u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.348     4.067    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.427     5.577    u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/clk_cpu
+    SLICE_X69Y58         FDCE                                         r  u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/C
+                         clock pessimism              0.174     5.750    <hidden>
+    SLICE_X69Y58         FDCE (Setup_fdce_C_D)       -0.091     5.659    u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]
+  -------------------------------------------------------------------
+                         data arrival                           6.501    <hidden>
+                         clock arrival                          5.659    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.842    <hidden>
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.348     4.067    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.428     5.578    u_soc/u_cdc/u_aw/u_fifo/u_rptr_empty/clk_dsp
+    SLICE_X68Y57         FDCE                                         r  u_soc/u_cdc/u_aw/u_fifo/u_rptr_empty/rptr_bin_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X68Y57         FDCE (Prop_fdce_C_Q)         0.178     5.756 r  u_soc/u_cdc/u_aw/u_fifo/u_rptr_empty/rptr_bin_reg[1]/Q
+                         net (fo=4, routed)           0.240     5.995    u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/D[1]
+    SLICE_X69Y58         FDCE                                         r  u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.482     4.374    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.563     6.030    u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/clk_cpu
+    SLICE_X69Y58         FDCE                                         r  u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/C
+                         clock pessimism             -0.174     5.857    <hidden>
+    SLICE_X69Y58         FDCE (Hold_fdce_C_D)         0.117     5.974    u_soc/u_cdc/u_aw/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]
+  -------------------------------------------------------------------
+                         data arrival                           5.995    <hidden>
+                         clock arrival                          5.974    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.022    <hidden>
+
+
+
+Id: 7
+set_bus_skew -from [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]] -to [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] 5.000
+Requirement: 5.000ns
+Endpoints: 2
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_cpu_mmcm          clk_dsp_mmcm          u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+                                                                            u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/D
+                                                                                                            Slow         0.438      4.562
+
+
+Slack (MET) :             4.562ns  (requirement - actual skew)
+  Endpoint Source:        u_soc/u_cdc/u_w/u_fifo/u_wptr_full/wptr_bin_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Endpoint Destination:   u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Reference Source:       u_soc/u_cdc/u_w/u_fifo/u_wptr_full/wptr_gray_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Reference Destination:  u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/D
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            5.000ns
+  Endpoint Relative Delay:    1.057ns
+  Reference Relative Delay:   0.060ns
+  Relative CRPR:              0.560ns
+  Actual Bus Skew:            0.438ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.482     4.374    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.563     6.030    u_soc/u_cdc/u_w/u_fifo/u_wptr_full/clk_cpu
+    SLICE_X69Y59         FDCE                                         r  u_soc/u_cdc/u_w/u_fifo/u_wptr_full/wptr_bin_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X69Y59         FDCE (Prop_fdce_C_Q)         0.223     6.253 r  u_soc/u_cdc/u_w/u_fifo/u_wptr_full/wptr_bin_reg[1]/Q
+                         net (fo=4, routed)           0.544     6.798    u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/D[1]
+    SLICE_X67Y59         FDCE                                         r  u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.348     4.067    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.427     5.577    u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/clk_dsp
+    SLICE_X67Y59         FDCE                                         r  u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/C
+                         clock pessimism              0.174     5.750    <hidden>
+    SLICE_X67Y59         FDCE (Setup_fdce_C_D)       -0.010     5.740    u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]
+  -------------------------------------------------------------------
+                         data arrival                           6.798    <hidden>
+                         clock arrival                          5.740    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         1.057    <hidden>
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.348     4.067    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.427     5.577    u_soc/u_cdc/u_w/u_fifo/u_wptr_full/clk_cpu
+    SLICE_X69Y59         FDCE                                         r  u_soc/u_cdc/u_w/u_fifo/u_wptr_full/wptr_gray_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X69Y59         FDCE (Prop_fdce_C_Q)         0.162     5.739 r  u_soc/u_cdc/u_w/u_fifo/u_wptr_full/wptr_gray_reg[0]/Q
+                         net (fo=1, routed)           0.230     5.968    u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/D[0]
+    SLICE_X67Y59         FDCE                                         r  u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.482     4.374    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.563     6.030    u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/clk_dsp
+    SLICE_X67Y59         FDCE                                         r  u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/C
+                         clock pessimism             -0.174     5.857    <hidden>
+    SLICE_X67Y59         FDCE (Hold_fdce_C_D)         0.052     5.909    u_soc/u_cdc/u_w/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]
+  -------------------------------------------------------------------
+                         data arrival                           5.968    <hidden>
+                         clock arrival                          5.909    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.060    <hidden>
+
+
+
+Id: 8
+set_bus_skew -from [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]] -to [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] 5.000
+Requirement: 5.000ns
+Endpoints: 2
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_dsp_mmcm          clk_cpu_mmcm          u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/D
+                                                                            u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+                                                                                                            Slow         0.333      4.667
+
+
+Slack (MET) :             4.667ns  (requirement - actual skew)
+  Endpoint Source:        u_soc/u_cdc/u_w/u_fifo/u_rptr_empty/rptr_gray_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Endpoint Destination:   u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/D
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Reference Source:       u_soc/u_cdc/u_w/u_fifo/u_rptr_empty/rptr_bin_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Reference Destination:  u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            5.000ns
+  Endpoint Relative Delay:    0.945ns
+  Reference Relative Delay:   0.052ns
+  Relative CRPR:              0.560ns
+  Actual Bus Skew:            0.333ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.482     4.374    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.564     6.031    u_soc/u_cdc/u_w/u_fifo/u_rptr_empty/clk_dsp
+    SLICE_X69Y57         FDCE                                         r  u_soc/u_cdc/u_w/u_fifo/u_rptr_empty/rptr_gray_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X69Y57         FDCE (Prop_fdce_C_Q)         0.204     6.235 r  u_soc/u_cdc/u_w/u_fifo/u_rptr_empty/rptr_gray_reg[0]/Q
+                         net (fo=1, routed)           0.371     6.606    u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/D[0]
+    SLICE_X69Y58         FDCE                                         r  u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.348     4.067    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.427     5.577    u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/clk_cpu
+    SLICE_X69Y58         FDCE                                         r  u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/C
+                         clock pessimism              0.174     5.750    <hidden>
+    SLICE_X69Y58         FDCE (Setup_fdce_C_D)       -0.089     5.661    u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]
+  -------------------------------------------------------------------
+                         data arrival                           6.606    <hidden>
+                         clock arrival                          5.661    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.945    <hidden>
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.348     4.067    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.428     5.578    u_soc/u_cdc/u_w/u_fifo/u_rptr_empty/clk_dsp
+    SLICE_X69Y57         FDCE                                         r  u_soc/u_cdc/u_w/u_fifo/u_rptr_empty/rptr_bin_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X69Y57         FDCE (Prop_fdce_C_Q)         0.178     5.756 r  u_soc/u_cdc/u_w/u_fifo/u_rptr_empty/rptr_bin_reg[1]/Q
+                         net (fo=4, routed)           0.271     6.027    u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/D[1]
+    SLICE_X69Y58         FDCE                                         r  u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.482     4.374    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.563     6.030    u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/clk_cpu
+    SLICE_X69Y58         FDCE                                         r  u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/C
+                         clock pessimism             -0.174     5.857    <hidden>
+    SLICE_X69Y58         FDCE (Hold_fdce_C_D)         0.118     5.975    u_soc/u_cdc/u_w/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]
+  -------------------------------------------------------------------
+                         data arrival                           6.027    <hidden>
+                         clock arrival                          5.975    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.052    <hidden>
+
+
+
+Id: 9
+set_bus_skew -from [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]] -to [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] 5.000
+Requirement: 5.000ns
+Endpoints: 2
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_cpu_mmcm          clk_dsp_mmcm          u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+                                                                            u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/D
+                                                                                                            Slow         0.281      4.719
+
+
+Slack (MET) :             4.719ns  (requirement - actual skew)
+  Endpoint Source:        u_soc/u_cdc/u_ar/u_fifo/u_wptr_full/wptr_bin_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Endpoint Destination:   u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Reference Source:       u_soc/u_cdc/u_ar/u_fifo/u_wptr_full/wptr_gray_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Reference Destination:  u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/D
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            5.000ns
+  Endpoint Relative Delay:    0.878ns
+  Reference Relative Delay:   0.066ns
+  Relative CRPR:              0.531ns
+  Actual Bus Skew:            0.281ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.482     4.374    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.557     6.024    u_soc/u_cdc/u_ar/u_fifo/u_wptr_full/clk_cpu
+    SLICE_X64Y65         FDCE                                         r  u_soc/u_cdc/u_ar/u_fifo/u_wptr_full/wptr_bin_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X64Y65         FDCE (Prop_fdce_C_Q)         0.223     6.247 r  u_soc/u_cdc/u_ar/u_fifo/u_wptr_full/wptr_bin_reg[1]/Q
+                         net (fo=4, routed)           0.371     6.619    u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/D[1]
+    SLICE_X64Y63         FDCE                                         r  u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.348     4.067    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.426     5.576    u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/clk_dsp
+    SLICE_X64Y63         FDCE                                         r  u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/C
+                         clock pessimism              0.174     5.749    <hidden>
+    SLICE_X64Y63         FDCE (Setup_fdce_C_D)       -0.009     5.740    u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]
+  -------------------------------------------------------------------
+                         data arrival                           6.619    <hidden>
+                         clock arrival                          5.740    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.878    <hidden>
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.348     4.067    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.424     5.574    u_soc/u_cdc/u_ar/u_fifo/u_wptr_full/clk_cpu
+    SLICE_X64Y65         FDCE                                         r  u_soc/u_cdc/u_ar/u_fifo/u_wptr_full/wptr_gray_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X64Y65         FDCE (Prop_fdce_C_Q)         0.162     5.736 r  u_soc/u_cdc/u_ar/u_fifo/u_wptr_full/wptr_gray_reg[0]/Q
+                         net (fo=1, routed)           0.225     5.961    u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/D[0]
+    SLICE_X63Y64         FDCE                                         r  u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.482     4.374    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.558     6.025    u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/clk_dsp
+    SLICE_X63Y64         FDCE                                         r  u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/C
+                         clock pessimism             -0.174     5.852    <hidden>
+    SLICE_X63Y64         FDCE (Hold_fdce_C_D)         0.043     5.895    u_soc/u_cdc/u_ar/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]
+  -------------------------------------------------------------------
+                         data arrival                           5.961    <hidden>
+                         clock arrival                          5.895    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.066    <hidden>
+
+
+
+Id: 10
+set_bus_skew -from [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]] -to [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] 5.000
+Requirement: 5.000ns
+Endpoints: 2
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_dsp_mmcm          clk_cpu_mmcm          u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+                                                                            u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/D
+                                                                                                            Slow         0.307      4.693
+
+
+Slack (MET) :             4.693ns  (requirement - actual skew)
+  Endpoint Source:        u_soc/u_cdc/u_ar/u_fifo/u_rptr_empty/rptr_bin_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Endpoint Destination:   u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Reference Source:       u_soc/u_cdc/u_ar/u_fifo/u_rptr_empty/rptr_gray_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Reference Destination:  u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/D
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            5.000ns
+  Endpoint Relative Delay:    0.861ns
+  Reference Relative Delay:   0.024ns
+  Relative CRPR:              0.531ns
+  Actual Bus Skew:            0.307ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.482     4.374    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.558     6.025    u_soc/u_cdc/u_ar/u_fifo/u_rptr_empty/clk_dsp
+    SLICE_X63Y64         FDCE                                         r  u_soc/u_cdc/u_ar/u_fifo/u_rptr_empty/rptr_bin_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X63Y64         FDCE (Prop_fdce_C_Q)         0.223     6.248 r  u_soc/u_cdc/u_ar/u_fifo/u_rptr_empty/rptr_bin_reg[1]/Q
+                         net (fo=4, routed)           0.329     6.578    u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/D[1]
+    SLICE_X64Y65         FDCE                                         r  u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.348     4.067    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.424     5.574    u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/clk_cpu
+    SLICE_X64Y65         FDCE                                         r  u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/C
+                         clock pessimism              0.174     5.747    <hidden>
+    SLICE_X64Y65         FDCE (Setup_fdce_C_D)       -0.031     5.716    u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]
+  -------------------------------------------------------------------
+                         data arrival                           6.578    <hidden>
+                         clock arrival                          5.716    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.861    <hidden>
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.348     4.067    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.425     5.575    u_soc/u_cdc/u_ar/u_fifo/u_rptr_empty/clk_dsp
+    SLICE_X63Y64         FDCE                                         r  u_soc/u_cdc/u_ar/u_fifo/u_rptr_empty/rptr_gray_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X63Y64         FDCE (Prop_fdce_C_Q)         0.162     5.737 r  u_soc/u_cdc/u_ar/u_fifo/u_rptr_empty/rptr_gray_reg[0]/Q
+                         net (fo=1, routed)           0.194     5.930    u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/D[0]
+    SLICE_X63Y65         FDCE                                         r  u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.482     4.374    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.557     6.024    u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/clk_cpu
+    SLICE_X63Y65         FDCE                                         r  u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/C
+                         clock pessimism             -0.174     5.851    <hidden>
+    SLICE_X63Y65         FDCE (Hold_fdce_C_D)         0.056     5.907    u_soc/u_cdc/u_ar/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]
+  -------------------------------------------------------------------
+                         data arrival                           5.930    <hidden>
+                         clock arrival                          5.907    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.024    <hidden>
+
+
+
+Id: 11
+set_bus_skew -from [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]] -to [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] 5.000
+Requirement: 5.000ns
+Endpoints: 2
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_dsp_mmcm          clk_cpu_mmcm          u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/D
+                                                                            u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+                                                                                                            Slow         0.293      4.707
+
+
+Slack (MET) :             4.707ns  (requirement - actual skew)
+  Endpoint Source:        u_soc/u_cdc/u_b/u_fifo/u_wptr_full/wptr_gray_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Endpoint Destination:   u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/D
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Reference Source:       u_soc/u_cdc/u_b/u_fifo/u_wptr_full/wptr_bin_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Reference Destination:  u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            5.000ns
+  Endpoint Relative Delay:    0.863ns
+  Reference Relative Delay:   0.035ns
+  Relative CRPR:              0.535ns
+  Actual Bus Skew:            0.293ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.482     4.374    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.555     6.022    u_soc/u_cdc/u_b/u_fifo/u_wptr_full/clk_dsp
+    SLICE_X67Y67         FDCE                                         r  u_soc/u_cdc/u_b/u_fifo/u_wptr_full/wptr_gray_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X67Y67         FDCE (Prop_fdce_C_Q)         0.204     6.226 r  u_soc/u_cdc/u_b/u_fifo/u_wptr_full/wptr_gray_reg[0]/Q
+                         net (fo=1, routed)           0.289     6.515    u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/D[0]
+    SLICE_X66Y68         FDCE                                         r  u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.348     4.067    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.420     5.570    u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/clk_cpu
+    SLICE_X66Y68         FDCE                                         r  u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/C
+                         clock pessimism              0.174     5.743    <hidden>
+    SLICE_X66Y68         FDCE (Setup_fdce_C_D)       -0.091     5.652    u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]
+  -------------------------------------------------------------------
+                         data arrival                           6.515    <hidden>
+                         clock arrival                          5.652    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.863    <hidden>
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.348     4.067    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.421     5.571    u_soc/u_cdc/u_b/u_fifo/u_wptr_full/clk_dsp
+    SLICE_X67Y67         FDCE                                         r  u_soc/u_cdc/u_b/u_fifo/u_wptr_full/wptr_bin_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X67Y67         FDCE (Prop_fdce_C_Q)         0.178     5.749 r  u_soc/u_cdc/u_b/u_fifo/u_wptr_full/wptr_bin_reg[1]/Q
+                         net (fo=4, routed)           0.252     6.000    u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/D[1]
+    SLICE_X67Y68         FDCE                                         r  u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.482     4.374    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.554     6.021    u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/clk_cpu
+    SLICE_X67Y68         FDCE                                         r  u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/C
+                         clock pessimism             -0.174     5.848    <hidden>
+    SLICE_X67Y68         FDCE (Hold_fdce_C_D)         0.118     5.966    u_soc/u_cdc/u_b/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]
+  -------------------------------------------------------------------
+                         data arrival                           6.000    <hidden>
+                         clock arrival                          5.966    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.035    <hidden>
+
+
+
+Id: 12
+set_bus_skew -from [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]] -to [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] 5.000
+Requirement: 5.000ns
+Endpoints: 2
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_cpu_mmcm          clk_dsp_mmcm          u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+                                                                            u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/D
+                                                                                                            Slow         0.347      4.653
+
+
+Slack (MET) :             4.653ns  (requirement - actual skew)
+  Endpoint Source:        u_soc/u_cdc/u_b/u_fifo/u_rptr_empty/rptr_bin_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Endpoint Destination:   u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Reference Source:       u_soc/u_cdc/u_b/u_fifo/u_rptr_empty/rptr_gray_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Reference Destination:  u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/D
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            5.000ns
+  Endpoint Relative Delay:    0.941ns
+  Reference Relative Delay:   0.062ns
+  Relative CRPR:              0.532ns
+  Actual Bus Skew:            0.347ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.482     4.374    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.554     6.021    u_soc/u_cdc/u_b/u_fifo/u_rptr_empty/clk_cpu
+    SLICE_X65Y68         FDCE                                         r  u_soc/u_cdc/u_b/u_fifo/u_rptr_empty/rptr_bin_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X65Y68         FDCE (Prop_fdce_C_Q)         0.223     6.244 r  u_soc/u_cdc/u_b/u_fifo/u_rptr_empty/rptr_bin_reg[1]/Q
+                         net (fo=4, routed)           0.463     6.708    u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/D[1]
+    SLICE_X66Y66         FDCE                                         r  u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.348     4.067    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.422     5.572    u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/clk_dsp
+    SLICE_X66Y66         FDCE                                         r  u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/C
+                         clock pessimism              0.174     5.745    <hidden>
+    SLICE_X66Y66         FDCE (Setup_fdce_C_D)        0.021     5.766    u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]
+  -------------------------------------------------------------------
+                         data arrival                           6.708    <hidden>
+                         clock arrival                          5.766    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.941    <hidden>
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.348     4.067    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.421     5.571    u_soc/u_cdc/u_b/u_fifo/u_rptr_empty/clk_cpu
+    SLICE_X65Y68         FDCE                                         r  u_soc/u_cdc/u_b/u_fifo/u_rptr_empty/rptr_gray_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X65Y68         FDCE (Prop_fdce_C_Q)         0.178     5.749 r  u_soc/u_cdc/u_b/u_fifo/u_rptr_empty/rptr_gray_reg[0]/Q
+                         net (fo=1, routed)           0.279     6.027    u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/D[0]
+    SLICE_X67Y67         FDCE                                         r  u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.482     4.374    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.555     6.022    u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/clk_dsp
+    SLICE_X67Y67         FDCE                                         r  u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/C
+                         clock pessimism             -0.174     5.849    <hidden>
+    SLICE_X67Y67         FDCE (Hold_fdce_C_D)         0.117     5.966    u_soc/u_cdc/u_b/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]
+  -------------------------------------------------------------------
+                         data arrival                           6.027    <hidden>
+                         clock arrival                          5.966    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.062    <hidden>
+
+
+
+Id: 13
+set_bus_skew -from [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]] -to [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/sync_pipeline_reg[0]*}] 5.000
+Requirement: 5.000ns
+Endpoints: 2
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_dsp_mmcm          clk_cpu_mmcm          u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+                                                                            u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/D
+                                                                                                            Slow         0.316      4.684
+
+
+Slack (MET) :             4.684ns  (requirement - actual skew)
+  Endpoint Source:        u_soc/u_cdc/u_r/u_fifo/u_wptr_full/wptr_bin_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Endpoint Destination:   u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Reference Source:       u_soc/u_cdc/u_r/u_fifo/u_wptr_full/wptr_gray_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Reference Destination:  u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/D
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            5.000ns
+  Endpoint Relative Delay:    0.962ns
+  Reference Relative Delay:   0.092ns
+  Relative CRPR:              0.554ns
+  Actual Bus Skew:            0.316ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.482     4.374    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.557     6.024    u_soc/u_cdc/u_r/u_fifo/u_wptr_full/clk_dsp
+    SLICE_X62Y65         FDCE                                         r  u_soc/u_cdc/u_r/u_fifo/u_wptr_full/wptr_bin_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X62Y65         FDCE (Prop_fdce_C_Q)         0.259     6.283 r  u_soc/u_cdc/u_r/u_fifo/u_wptr_full/wptr_bin_reg[1]/Q
+                         net (fo=4, routed)           0.414     6.697    u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/D[1]
+    SLICE_X64Y67         FDCE                                         r  u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.348     4.067    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.422     5.572    u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/clk_cpu
+    SLICE_X64Y67         FDCE                                         r  u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]/C
+                         clock pessimism              0.174     5.745    <hidden>
+    SLICE_X64Y67         FDCE (Setup_fdce_C_D)       -0.010     5.735    u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/sync_pipeline_reg[0][1]
+  -------------------------------------------------------------------
+                         data arrival                           6.697    <hidden>
+                         clock arrival                          5.735    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.962    <hidden>
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.348     4.067    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.424     5.574    u_soc/u_cdc/u_r/u_fifo/u_wptr_full/clk_dsp
+    SLICE_X62Y65         FDCE                                         r  u_soc/u_cdc/u_r/u_fifo/u_wptr_full/wptr_gray_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X62Y65         FDCE (Prop_fdce_C_Q)         0.189     5.763 r  u_soc/u_cdc/u_r/u_fifo/u_wptr_full/wptr_gray_reg[0]/Q
+                         net (fo=1, routed)           0.230     5.993    u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/D[0]
+    SLICE_X64Y67         FDCE                                         r  u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.482     4.374    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.555     6.022    u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/clk_cpu
+    SLICE_X64Y67         FDCE                                         r  u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]/C
+                         clock pessimism             -0.174     5.849    <hidden>
+    SLICE_X64Y67         FDCE (Hold_fdce_C_D)         0.052     5.901    u_soc/u_cdc/u_r/u_fifo/u_sync_w2r/sync_pipeline_reg[0][0]
+  -------------------------------------------------------------------
+                         data arrival                           5.993    <hidden>
+                         clock arrival                          5.901    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.092    <hidden>
+
+
+
+Id: 14
+set_bus_skew -from [get_cells -of_objects [all_fanin -flat -startpoints_only [get_pins -of_objects [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] -filter {REF_PIN_NAME == D}]]] -to [get_cells -quiet -hier -filter {NAME =~ u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/sync_pipeline_reg[0]*}] 5.000
+Requirement: 5.000ns
+Endpoints: 2
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_cpu_mmcm          clk_dsp_mmcm          u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+                                                                            u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/D
+                                                                                                            Slow         0.232      4.768
+
+
+Slack (MET) :             4.768ns  (requirement - actual skew)
+  Endpoint Source:        u_soc/u_cdc/u_r/u_fifo/u_rptr_empty/rptr_bin_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Endpoint Destination:   u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Reference Source:       u_soc/u_cdc/u_r/u_fifo/u_rptr_empty/rptr_gray_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by clk_cpu_mmcm)
+  Reference Destination:  u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/D
+                            (rising edge-triggered cell FDCE clocked by clk_dsp_mmcm)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            5.000ns
+  Endpoint Relative Delay:    0.786ns
+  Reference Relative Delay:   0.000ns
+  Relative CRPR:              0.554ns
+  Actual Bus Skew:            0.232ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.482     4.374    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.554     6.021    u_soc/u_cdc/u_r/u_fifo/u_rptr_empty/clk_cpu
+    SLICE_X63Y68         FDCE                                         r  u_soc/u_cdc/u_r/u_fifo/u_rptr_empty/rptr_bin_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X63Y68         FDCE (Prop_fdce_C_Q)         0.223     6.244 r  u_soc/u_cdc/u_r/u_fifo/u_rptr_empty/rptr_bin_reg[1]/Q
+                         net (fo=4, routed)           0.278     6.523    u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/D[1]
+    SLICE_X63Y66         FDCE                                         r  u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.348     4.067    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.423     5.573    u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/clk_dsp
+    SLICE_X63Y66         FDCE                                         r  u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]/C
+                         clock pessimism              0.174     5.746    <hidden>
+    SLICE_X63Y66         FDCE (Setup_fdce_C_D)       -0.010     5.736    u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/sync_pipeline_reg[0][1]
+  -------------------------------------------------------------------
+                         data arrival                           6.523    <hidden>
+                         clock arrival                          5.736    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.786    <hidden>
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_cpu_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.660     0.660 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           0.986     1.646    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.073     1.719 r  u_mmcm/CLKOUT0
+                         net (fo=1, routed)           2.348     4.067    clk_cpu_mmcm
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.083     4.150 r  u_bufg_cpu/O
+                         net (fo=19928, routed)       1.421     5.571    u_soc/u_cdc/u_r/u_fifo/u_rptr_empty/clk_cpu
+    SLICE_X63Y68         FDCE                                         r  u_soc/u_cdc/u_r/u_fifo/u_rptr_empty/rptr_gray_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X63Y68         FDCE (Prop_fdce_C_Q)         0.178     5.749 r  u_soc/u_cdc/u_r/u_fifo/u_rptr_empty/rptr_gray_reg[0]/Q
+                         net (fo=1, routed)           0.219     5.967    u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/D[0]
+    SLICE_X63Y66         FDCE                                         r  u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_dsp_mmcm rise edge)
+                                                      0.000     0.000 r  <hidden>
+    AE23                                              0.000     0.000 r  sys_clk
+                         net (fo=0)                   0.000     0.000    sys_clk
+    AE23                 IBUF (Prop_ibuf_I_O)         0.734     0.734 r  sys_clk_IBUF_inst/O
+                         net (fo=1, routed)           1.081     1.815    sys_clk_IBUF
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                      0.077     1.892 r  u_mmcm/CLKOUT1
+                         net (fo=1, routed)           2.482     4.374    clk_dsp_mmcm
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.093     4.467 r  u_bufg_dsp/O
+                         net (fo=3091, routed)        1.556     6.023    u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/clk_dsp
+    SLICE_X63Y66         FDCE                                         r  u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]/C
+                         clock pessimism             -0.174     5.850    <hidden>
+    SLICE_X63Y66         FDCE (Hold_fdce_C_D)         0.118     5.968    u_soc/u_cdc/u_r/u_fifo/u_sync_r2w/sync_pipeline_reg[0][0]
+  -------------------------------------------------------------------
+                         data arrival                           5.967    <hidden>
+                         clock arrival                          5.968    <hidden>
+  -------------------------------------------------------------------
+                         relative delay                         0.000    <hidden>
+
+
+

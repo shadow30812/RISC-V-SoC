@@ -1,0 +1,152 @@
+#!/usr/bin/env python3
+"""Generate firmware vector headers from Project 2's Python reference.
+
+    python3 sw/gen_vectors.py [--log2n 6,8,10] [--only tone,...]
+
+Each test becomes sw/vectors/vec_<name>_n<N>.h with the stimulus beats per
+frame, the shift the firmware must use for each frame, the expected output
+beats, and the expected SAT_COUNT / PEAK_EXP, plus the firmware program
+sw/tests/gen/fft_<name>_n<N>.c that runs it (sw/tests/fft_test_body.h). The
+number of frames is capped by the data-RAM budget (DATA_RAM below): each frame
+costs 8N bytes of constants, plus a 4N-byte result buffer and stack. The
+fixed-point model is
+deps/fft_amba/python (fft_reference.py, run_reference.py) at the FFT's default
+configuration (W_IN 16, W_INT 22, TW_W 16, OUT_W 16, half-even rounding,
+grow-first schedule, natural order), so the expected outputs are exact.
+
+The "autoscale" set is not a reference shift policy: the firmware itself picks
+each frame's OUT_SHIFT from the previous frame's PEAK_EXP with the rule of
+fft_amba interface section 5, next = clamp(PEAK_EXP - (OUT_W - 1), 0, S_MAX),
+starting from S_MAX. This script applies the same rule frame by frame with
+the model, so the header carries the shift sequence the firmware must arrive
+at and the outputs that sequence produces.
+"""
+
+import argparse
+import json
+import pathlib
+import sys
+
+import numpy as np
+
+SW = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(SW.parent / "deps" / "fft_amba" / "python"))
+from fft_reference import FFTConfig, fft_fixed_core, output_scaler  # noqa: E402
+from fixed_point import to_unsigned  # noqa: E402
+import run_reference as rr  # noqa: E402
+
+# name: (reference test kind, frames, seed, shift policy, amplitude, error mode)
+TESTS = {
+    "impulse": ("impulse", 2, 11, "sweep", None, "none"),
+    "tone": ("tone", 3, 12, "sweep", None, "none"),
+    "two_tone": ("two_tone", 2, 13, "random", None, "none"),
+    "random": ("random", 3, 14, "random", None, "none"),
+    "near_overflow": ("near_overflow", 2, 15, "fixed:0", None, "none"),
+    "back_to_back": ("random_mix", 4, 16, "random", None, "none"),
+    "early_tlast": ("random", 2, 17, "fixed:4", None, "early"),
+    "autoscale": ("tone", 5, 18, "auto", None, "none"),
+}
+AUTOSCALE_AMPS = [0.02, 0.1, 0.3, 0.6, 0.95]
+DATA_RAM = 16384      # RV32I v1.1 data RAM at RAM_ADDR_WIDTH 12
+RESERVE = 2048        # stack, .bss besides the result buffer, small constants
+
+
+def max_frames(n):
+    return max(1, (DATA_RAM - 4 * n - RESERVE) // (8 * n))
+
+
+def autoscale_build(cfg, nframes, seed):
+    rng = np.random.default_rng(seed)
+    frames, shifts, exp, stats = [], [], [], []
+    s = cfg.s_max
+    for f in range(nframes):
+        re, im, _ = rr.make_frame("tone", cfg.n, rng, cfg.w_in, AUTOSCALE_AMPS[f % len(AUTOSCALE_AMPS)])
+        cr, ci = fft_fixed_core(re, im, cfg)
+        sc = output_scaler(cr, ci, s, cfg)
+        frames.append((re, im))
+        shifts.append(s)
+        exp.append((sc.re, sc.im))
+        stats.append((sc.peak_exp, sc.sat_count))
+        s = min(max(sc.peak_exp - (cfg.out_width - 1), 0), cfg.s_max)  # the firmware rule
+    return frames, shifts, exp, stats
+
+
+def word(re, im, w=16):
+    return (int(to_unsigned(im, w)) << 16) | int(to_unsigned(re, w))
+
+
+def arr(name, ctype, vals, per_line=8, fmt="0x{:08x}"):
+    rows = [", ".join(fmt.format(v) for v in vals[i:i + per_line]) for i in range(0, len(vals), per_line)]
+    return f"static const {ctype} {name}[{len(vals)}] = {{\n  " + ",\n  ".join(rows) + "\n};\n"
+
+
+def generate(name, log2n):
+    kind, nframes, seed, policy, amp, err = TESTS[name]
+    cfg = FFTConfig(log2n=log2n)
+    n = cfg.n
+    nframes = min(nframes, max_frames(n))
+    if policy == "auto":
+        frames, shifts, exp, stats = autoscale_build(cfg, nframes, seed)
+        stim, offs, lens = [], [], []
+        for re, im in frames:
+            offs.append(len(stim))
+            lens.append(n)
+            stim += [word(r, i) for r, i in zip(re, im)]
+        exp_words = [word(r, i) for re, im in exp for r, i in zip(re, im)]
+        early = missing = False
+    else:
+        v = rr.build(cfg, kind, nframes, seed, policy, amp, err)
+        re, im, last, sof = v["stim"]
+        stim = [word(r, i) for r, i in zip(re, im)]
+        offs = [int(i) for i in np.nonzero(sof)[0]]
+        lens = [(offs[k + 1] if k + 1 < len(offs) else len(stim)) - offs[k] for k in range(len(offs))]
+        for o, ln in zip(offs, lens):  # the reference puts TLAST on each slice's last beat
+            assert last[o + ln - 1] == 1 and not any(last[o:o + ln - 1]), "unexpected TLAST layout"
+        shifts = list(v["shifts"])
+        er, ei, _ = v["exp"]
+        exp_words = [word(r, i) for r, i in zip(er, ei)]
+        stats = v["stats"]
+        early, missing = v["early"], v["missing"]
+    nf = len(offs)
+    assert len(exp_words) == nf * n and len(shifts) == nf
+    out = SW / "vectors" / f"vec_{name}_n{n}.h"
+    out.parent.mkdir(exist_ok=True)
+    hdr = (f"// Generated by sw/gen_vectors.py from deps/fft_amba/python: do not edit.\n"
+           f"// test {name}: reference kind {kind}, {nf} frames, seed {seed}, shifts {policy}, errors {err}\n"
+           f"#define VEC_NAME \"{name}\"\n#define VEC_LOG2N {log2n}\n#define VEC_N {n}\n#define VEC_FRAMES {nf}\n"
+           f"#define VEC_AUTOSCALE {1 if policy == 'auto' else 0}\n#define VEC_S_MAX {cfg.s_max}\n"
+           f"#define VEC_EXP_EARLY_TLAST {1 if early else 0}\n#define VEC_EXP_MISSING_TLAST {1 if missing else 0}\n"
+           + arr("vec_frame_off", "uint32_t", offs, fmt="{}") + arr("vec_frame_len", "uint32_t", lens, fmt="{}")
+           + arr("vec_shift", "uint8_t", shifts, fmt="{}")
+           + arr("vec_stats", "uint32_t", [(p << 24) | s for p, s in stats])
+           + arr("vec_stim", "uint32_t", stim) + arr("vec_exp", "uint32_t", exp_words))
+    out.write_text(hdr)
+    prog = SW / "tests" / "gen" / f"fft_{name}_n{n}.c"
+    prog.parent.mkdir(exist_ok=True)
+    prog.write_text(f"// Generated by sw/gen_vectors.py: FFT firmware test on vector set {name}, N = {n}\n"
+                    f"#include \"soc.h\"\n#include \"vec_{name}_n{n}.h\"\n#include \"../fft_test_body.h\"\n")
+    return {"name": name, "file": str(out.relative_to(SW.parent)), "frames": nf, "stim_beats": len(stim),
+            "shifts": [int(s) for s in shifts], "sat_total": int(sum(s for _, s in stats)),
+            "peak_exp": [int(p) for p, _ in stats], "early_tlast": bool(early), "missing_tlast": bool(missing)}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--log2n", default="6,8,10")
+    ap.add_argument("--only", default="")
+    a = ap.parse_args()
+    for log2n in (int(x) for x in a.log2n.split(",")):
+        meta = []
+        for name in TESTS:
+            if a.only and name not in a.only.split(","):
+                continue
+            m = generate(name, log2n)
+            meta.append(m)
+            print(f"{m['file']}: {m['frames']} frames, {m['stim_beats']} input beats, shifts {m['shifts']}, "
+                  f"peak_exp {m['peak_exp']}, saturated {m['sat_total']}"
+                  + (", early TLAST" if m["early_tlast"] else ""))
+        (SW / "vectors" / f"vectors_n{1 << log2n}.json").write_text(json.dumps(meta, indent=1) + "\n")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,49 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "kf_regs@cpu_faster",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/kf/kf_regs",
+  "fault": null,
+  "profile": "kf_regs@cpu_faster",
+  "ratio": "cpu_faster",
+  "t_cpu": 7000,
+  "t_dsp": 13000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 10061,
+  "t_cpu_ps": 7000,
+  "t_dsp_ps": 13000,
+  "mmio_loads": 54,
+  "mmio_stores": 373,
+  "back_to_back": 0,
+  "error_responses": 1,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 12,
+  "fft_samples_in": 0,
+  "fft_samples_out": 0,
+  "fft_frames_out": 0,
+  "fw_detect": 0,
+  "fw_cycle": 10011,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": -1,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 10061
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "kf_regs@cpu_faster",
+ "wall_s": 0.228,
+ "returncode": 0
+}

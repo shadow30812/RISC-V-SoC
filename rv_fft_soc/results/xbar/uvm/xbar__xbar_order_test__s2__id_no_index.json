@@ -1,0 +1,46 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "xbar",
+ "test": "xbar_order_test",
+ "seed": 2,
+ "config": {
+  "mutant": "id_no_index",
+  "plus": {
+   "UVM_TESTNAME": "xbar_order_test",
+   "seed": 2,
+   "scale": 5
+  },
+  "build": "xbar__id_no_index"
+ },
+ "counts": {
+  "uvm_warning": 0,
+  "uvm_error": 22,
+  "uvm_fatal": 1,
+  "sva_failures": 1,
+  "rtl_asserts": 0
+ },
+ "backend": null,
+ "counters": null,
+ "smoke": null,
+ "predictor": null,
+ "placement": null,
+ "extra": null,
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[14356000] SVA FAIL xbar_s0: BVALID (BID 0) without a write whose AW and last W were accepted",
+ "killed_by": "AXI protocol SVA",
+ "crashed": false,
+ "result": "PASS",
+ "run_id": "xbar__xbar_order_test__s2__id_no_index",
+ "wall_s": 5.89,
+ "returncode": 0,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ },
+ "peak_mb": 564
+}

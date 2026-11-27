@@ -1,0 +1,40 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_mmio2axil",
+ "test": "stall",
+ "seed": 5,
+ "config": {
+  "profile": "stall",
+  "n": 2000
+ },
+ "counts": {
+  "instructions": 2000,
+  "reads": 1003,
+  "writes": 997,
+  "back_to_back": 785,
+  "error_responses": 186,
+  "aw": 997,
+  "w": 997,
+  "ar": 1003,
+  "b": 997,
+  "r": 1003,
+  "latency_min": 5,
+  "latency_max": 674,
+  "latency_avg_x100": 8570,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "cycles": 174701,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 174701
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "tb_mmio2axil_stall_s5",
+ "wall_s": 0.242,
+ "returncode": 0
+}

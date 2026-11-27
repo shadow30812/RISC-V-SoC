@@ -1,0 +1,49 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "dma_poll_back_to_back_n256@cpu_faster",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/gen_dma/dma_poll_back_to_back_n256",
+  "fault": null,
+  "profile": "dma_poll_back_to_back_n256@cpu_faster",
+  "ratio": "cpu_faster",
+  "t_cpu": 7000,
+  "t_dsp": 13000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 28129,
+  "t_cpu_ps": 7000,
+  "t_dsp_ps": 13000,
+  "mmio_loads": 521,
+  "mmio_stores": 245,
+  "back_to_back": 0,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 21,
+  "fft_samples_in": 1024,
+  "fft_samples_out": 1024,
+  "fft_frames_out": 4,
+  "fw_detect": 0,
+  "fw_cycle": 28079,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": -1,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 28129
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "dma_poll_back_to_back_n256@cpu_faster",
+ "wall_s": 0.926,
+ "returncode": 0
+}

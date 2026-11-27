@@ -1,0 +1,51 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "pair_pio_push_no_pop_rx16_n256@dsp_10x_slower",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/neg_push_no_pop",
+  "fault": null,
+  "profile": "pair_pio_push_no_pop_rx16_n256@dsp_10x_slower",
+  "ratio": "dsp_10x_slower",
+  "RX_ADDR_W": 4,
+  "ALLOW_SMALL_RX": 1,
+  "t_cpu": 10000,
+  "t_dsp": 100000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 33215,
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 100000,
+  "mmio_loads": 561,
+  "mmio_stores": 610,
+  "back_to_back": 550,
+  "error_responses": 1,
+  "watchdog": 1,
+  "orphan": 0,
+  "max_mmio_stall": 16389,
+  "fft_samples_in": 536,
+  "fft_samples_out": 16,
+  "fft_frames_out": 0,
+  "fw_detect": 0,
+  "fw_cycle": 33165,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": -1,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 33215
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "pair_pio_push_no_pop_rx16_n256@dsp_10x_slower",
+ "wall_s": 0.336,
+ "returncode": 0
+}

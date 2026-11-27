@@ -1,0 +1,63 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sun Oct 18 03:59:33 2026
+| Host         : localhost.localdomain running 64-bit Rocky Linux 10.2 (Red Quartz)"
+RELEASE_TYPE="stable
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file fpga/out/c_120_240/utilization_hier.txt
+| Design       : fpga_top
+| Device       : xc7k325tffg900-2
+| Speed File   : -2
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-------------------+---------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+|      Instance     |              Module             | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++-------------------+---------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+| fpga_top          |                           (top) |       6231 |       5119 |    1000 |  112 | 4683 |      9 |      4 |         28 |
+|   (fpga_top)      |                           (top) |        203 |          1 |     202 |    0 |  257 |      0 |      0 |          0 |
+|   u_soc           |                         soc_top |       6028 |       5118 |     798 |  112 | 4426 |      9 |      4 |         28 |
+|     u_tx_fifo     | axis_async_fifo__parameterized3 |         54 |         30 |      24 |    0 |   40 |      0 |      0 |          0 |
+|       u_fifo      |      async_fifo__parameterized3 |         54 |         30 |      24 |    0 |   40 |      0 |      0 |          0 |
+|     u_bridge      |                       mmio2axil |         15 |         15 |       0 |    0 |  141 |      0 |      0 |          0 |
+|     u_cdc         |                        axil_cdc |         68 |         28 |      40 |    0 |   80 |      0 |      0 |          0 |
+|     u_core        |                      rv32i_core |       2609 |       2085 |     524 |    0 |  962 |      8 |      0 |          0 |
+|       u_memory    |                          memory |        316 |        316 |       0 |    0 |  105 |      0 |      0 |          0 |
+|       u_dcache    |                          dcache |        100 |         44 |      56 |    0 |  118 |      0 |      0 |          0 |
+|       u_decode    |                          decode |        692 |        692 |       0 |    0 |  159 |      0 |      0 |          0 |
+|       u_execute   |                         execute |        310 |        310 |       0 |    0 |  110 |      0 |      0 |          0 |
+|       u_fetch     |                           fetch |        950 |        582 |     368 |    0 |  399 |      0 |      0 |          0 |
+|       u_icache    |                          icache |        169 |        113 |      56 |    0 |   68 |      0 |      0 |          0 |
+|     u_fft         |                         fft_top |       2516 |       2370 |      34 |  112 | 2410 |      1 |      4 |         28 |
+|       (u_fft)     |                         fft_top |          1 |          1 |       0 |    0 |   55 |      0 |      0 |          0 |
+|       u_axil      |  axi_lite_slave__parameterized0 |         51 |         51 |       0 |    0 |   58 |      0 |      0 |          0 |
+|       u_core      |                        fft_core |       2012 |       1900 |       0 |  112 | 1794 |      0 |      4 |         28 |
+|       u_core_fifo |       sync_fifo__parameterized0 |         88 |         58 |      30 |    0 |    6 |      0 |      0 |          0 |
+|       u_ctrl      |                     fft_control |         11 |         11 |       0 |    0 |   62 |      0 |      0 |          0 |
+|       u_in_reg    |                   axis_register |         68 |         68 |       0 |    0 |   76 |      0 |      0 |          0 |
+|       u_ord_reg   |   axis_register__parameterized0 |        127 |        127 |       0 |    0 |   92 |      0 |      0 |          0 |
+|       u_out_reg   |   axis_register__parameterized1 |         23 |         23 |       0 |    0 |   68 |      0 |      0 |          0 |
+|       u_scaler    |                   output_scaler |         69 |         69 |       0 |    0 |  159 |      0 |      0 |          0 |
+|     u_icn         |               axil_interconnect |        237 |        237 |       0 |    0 |  182 |      0 |      0 |          0 |
+|     u_rx_fifo     | axis_async_fifo__parameterized4 |        277 |        101 |     176 |    0 |   72 |      0 |      0 |          0 |
+|       u_fifo      |      async_fifo__parameterized4 |        277 |        101 |     176 |    0 |   72 |      0 |      0 |          0 |
+|     u_spi         |                        axil_spi |         83 |         83 |       0 |    0 |  149 |      0 |      0 |          0 |
+|       u_spi       |                             top |         72 |         72 |       0 |    0 |  120 |      0 |      0 |          0 |
+|     u_timer       |                      axil_timer |        122 |        122 |       0 |    0 |  293 |      0 |      0 |          0 |
+|       (u_timer)   |                      axil_timer |         24 |         24 |       0 |    0 |  213 |      0 |      0 |          0 |
+|       u_axil      |  axi_lite_slave__parameterized1 |         98 |         98 |       0 |    0 |   80 |      0 |      0 |          0 |
+|     u_tx          |                    axil2axis_tx |         14 |         14 |       0 |    0 |   51 |      0 |      0 |          0 |
+|       u_axil      |                  axi_lite_slave |         14 |         14 |       0 |    0 |   51 |      0 |      0 |          0 |
++-------------------+---------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

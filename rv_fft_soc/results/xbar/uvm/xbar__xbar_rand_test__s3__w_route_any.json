@@ -1,0 +1,46 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "xbar",
+ "test": "xbar_rand_test",
+ "seed": 3,
+ "config": {
+  "mutant": "w_route_any",
+  "plus": {
+   "UVM_TESTNAME": "xbar_rand_test",
+   "seed": 3,
+   "scale": 5
+  },
+  "build": "xbar__w_route_any"
+ },
+ "counts": {
+  "uvm_warning": 0,
+  "uvm_error": 15,
+  "uvm_fatal": 1,
+  "sva_failures": 5,
+  "rtl_asserts": 0
+ },
+ "backend": null,
+ "counters": null,
+ "smoke": null,
+ "predictor": null,
+ "placement": null,
+ "extra": null,
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[364000] SVA FAIL xbar_m1: write burst: AWLEN+1 = 5 but WLAST after 3 beats",
+ "killed_by": "AXI protocol SVA",
+ "crashed": false,
+ "result": "PASS",
+ "run_id": "xbar__xbar_rand_test__s3__w_route_any",
+ "wall_s": 5.53,
+ "returncode": 0,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ },
+ "peak_mb": 564
+}

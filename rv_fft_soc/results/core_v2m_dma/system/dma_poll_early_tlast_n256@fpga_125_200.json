@@ -1,0 +1,49 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "dma_poll_early_tlast_n256@fpga_125_200",
+ "seed": 1,
+ "config": {
+  "program": "fw:tests/gen_dma/dma_poll_early_tlast_n256",
+  "fault": null,
+  "profile": "dma_poll_early_tlast_n256@fpga_125_200",
+  "ratio": "fpga_125_200",
+  "t_cpu": 8000,
+  "t_dsp": 5000,
+  "seed": 1
+ },
+ "counts": {
+  "cycles": 14058,
+  "t_cpu_ps": 8000,
+  "t_dsp_ps": 5000,
+  "mmio_loads": 137,
+  "mmio_stores": 145,
+  "back_to_back": 1,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 13,
+  "fft_samples_in": 237,
+  "fft_samples_out": 512,
+  "fft_frames_out": 2,
+  "fw_detect": 0,
+  "fw_cycle": 14008,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": -1,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 14058
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "dma_poll_early_tlast_n256@fpga_125_200",
+ "wall_s": 0.137,
+ "returncode": 0
+}

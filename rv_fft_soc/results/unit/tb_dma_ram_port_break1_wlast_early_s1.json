@@ -1,0 +1,43 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_dma_ram_port",
+ "test": "break1_wlast_early",
+ "seed": 1,
+ "config": {
+  "profile": "break1_wlast_early",
+  "break": 1
+ },
+ "counts": {
+  "bursts_w": 1,
+  "bursts_r": 0,
+  "beats_w": 8,
+  "beats_r": 0,
+  "slverr": 1,
+  "cpu_loads": 0,
+  "cpu_stores": 0,
+  "snoops": 8,
+  "alias": 0,
+  "stale": 0,
+  "races": 0,
+  "collisions": 0,
+  "write_cycles": 0,
+  "read_cycles": 0,
+  "sva_aw": 1,
+  "sva_ar": 0,
+  "sva_4k_limited": 0,
+  "check_failures": 0,
+  "assert_failures": 1,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "[155000] SVA FAIL dma_port: write burst: AWLEN+1 = 8 but WLAST after 7 beats",
+ "result": "PASS",
+ "run_id": "tb_dma_ram_port_break1_wlast_early_s1",
+ "wall_s": 0.005,
+ "returncode": 0
+}

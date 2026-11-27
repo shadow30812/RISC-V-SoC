@@ -1,0 +1,43 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_dma_ram_port",
+ "test": "snoop",
+ "seed": 4,
+ "config": {
+  "profile": "snoop",
+  "n": 40
+ },
+ "counts": {
+  "bursts_w": 340,
+  "bursts_r": 40,
+  "beats_w": 10240,
+  "beats_r": 10240,
+  "slverr": 0,
+  "cpu_loads": 13002,
+  "cpu_stores": 1582,
+  "snoops": 10098,
+  "alias": 492,
+  "stale": 0,
+  "races": 0,
+  "collisions": 0,
+  "write_cycles": 0,
+  "read_cycles": 0,
+  "sva_aw": 340,
+  "sva_ar": 40,
+  "sva_4k_limited": 0,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": null
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "tb_dma_ram_port_snoop_s4",
+ "wall_s": 0.146,
+ "returncode": 0
+}

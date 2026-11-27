@@ -1,0 +1,47 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_soc",
+ "test": "",
+ "seed": 1,
+ "config": {
+  "program": "accel_fft",
+  "LOG2_N": 8,
+  "ratio": "dsp_10x_faster",
+  "t_cpu": 100000,
+  "t_dsp": 10000
+ },
+ "counts": {
+  "cycles": 163577,
+  "t_cpu_ps": 100000,
+  "t_dsp_ps": 10000,
+  "mmio_loads": 532,
+  "mmio_stores": 692,
+  "back_to_back": 0,
+  "error_responses": 0,
+  "watchdog": 0,
+  "orphan": 0,
+  "max_mmio_stall": 10,
+  "fft_samples_in": 512,
+  "fft_samples_out": 512,
+  "fft_frames_out": 2,
+  "fw_detect": 0,
+  "fw_cycle": 163527,
+  "sb_mismatches": 0,
+  "sb_cycle": -1,
+  "sva_cycle": -1,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 163577
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "bench_accel_fft_n256@dsp_10x_faster",
+ "wall_s": 10.521,
+ "returncode": 0
+}

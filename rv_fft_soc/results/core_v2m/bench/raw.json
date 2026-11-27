@@ -1,0 +1,918 @@
+[
+ {
+  "run_id": "bench_sw_fft_n64@dsp_faster",
+  "kind": "sw_fft",
+  "n": 64,
+  "ratio": "dsp_faster",
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 5000,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "sw_fft",
+    "n": 64,
+    "frame": 0,
+    "cycles": 62118
+   },
+   {
+    "kind": "sw_fft",
+    "n": 64,
+    "frame": 1,
+    "cycles": 62136
+   }
+  ],
+  "mmio_latency": {
+   "4r": {
+    "8": 4
+   },
+   "4w": {
+    "8": 79
+   }
+  }
+ },
+ {
+  "run_id": "bench_accel_fft_n64@dsp_faster",
+  "kind": "accel_fft",
+  "n": 64,
+  "ratio": "dsp_faster",
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 5000,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "accel_fft",
+    "n": 64,
+    "frame": 0,
+    "cycles": 1939,
+    "push": 959,
+    "pop": 932,
+    "first_pop": 27,
+    "rest_pop": 905
+   },
+   {
+    "kind": "accel_fft",
+    "n": 64,
+    "frame": 1,
+    "cycles": 1930,
+    "push": 957,
+    "pop": 930,
+    "first_pop": 27,
+    "rest_pop": 903
+   }
+  ],
+  "mmio_latency": {
+   "1r": {
+    "12": 8
+   },
+   "1w": {
+    "12": 3
+   },
+   "2w": {
+    "8": 128
+   },
+   "3r": {
+    "8": 128
+   },
+   "4r": {
+    "8": 12
+   },
+   "4w": {
+    "8": 169
+   }
+  }
+ },
+ {
+  "run_id": "bench_accel_fft_n64@near_equal",
+  "kind": "accel_fft",
+  "n": 64,
+  "ratio": "near_equal",
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 10050,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "accel_fft",
+    "n": 64,
+    "frame": 0,
+    "cycles": 1939,
+    "push": 959,
+    "pop": 932,
+    "first_pop": 27,
+    "rest_pop": 905
+   },
+   {
+    "kind": "accel_fft",
+    "n": 64,
+    "frame": 1,
+    "cycles": 1930,
+    "push": 957,
+    "pop": 930,
+    "first_pop": 27,
+    "rest_pop": 903
+   }
+  ],
+  "mmio_latency": {
+   "1r": {
+    "15": 8
+   },
+   "1w": {
+    "15": 3
+   },
+   "2w": {
+    "8": 128
+   },
+   "3r": {
+    "8": 128
+   },
+   "4r": {
+    "8": 12
+   },
+   "4w": {
+    "8": 169
+   }
+  }
+ },
+ {
+  "run_id": "bench_accel_fft_n64@cpu_faster",
+  "kind": "accel_fft",
+  "n": 64,
+  "ratio": "cpu_faster",
+  "t_cpu_ps": 7000,
+  "t_dsp_ps": 13000,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "accel_fft",
+    "n": 64,
+    "frame": 0,
+    "cycles": 1988,
+    "push": 959,
+    "pop": 981,
+    "first_pop": 48,
+    "rest_pop": 933
+   },
+   {
+    "kind": "accel_fft",
+    "n": 64,
+    "frame": 1,
+    "cycles": 1980,
+    "push": 957,
+    "pop": 980,
+    "first_pop": 48,
+    "rest_pop": 932
+   }
+  ],
+  "mmio_latency": {
+   "1r": {
+    "19": 4,
+    "20": 4
+   },
+   "1w": {
+    "19": 1,
+    "20": 2
+   },
+   "2w": {
+    "8": 128
+   },
+   "3r": {
+    "8": 124,
+    "29": 2,
+    "36": 1,
+    "37": 1
+   },
+   "4r": {
+    "8": 12
+   },
+   "4w": {
+    "8": 169
+   }
+  }
+ },
+ {
+  "run_id": "bench_accel_fft_n64@dsp_10x_slower",
+  "kind": "accel_fft",
+  "n": 64,
+  "ratio": "dsp_10x_slower",
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 100000,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "accel_fft",
+    "n": 64,
+    "frame": 0,
+    "cycles": 2687,
+    "push": 959,
+    "pop": 1680,
+    "first_pop": 336,
+    "rest_pop": 1344
+   },
+   {
+    "kind": "accel_fft",
+    "n": 64,
+    "frame": 1,
+    "cycles": 2677,
+    "push": 957,
+    "pop": 1677,
+    "first_pop": 333,
+    "rest_pop": 1344
+   }
+  ],
+  "mmio_latency": {
+   "1r": {
+    "66": 2,
+    "67": 2,
+    "69": 4
+   },
+   "1w": {
+    "65": 1,
+    "69": 2
+   },
+   "2w": {
+    "8": 128
+   },
+   "3r": {
+    "8": 120,
+    "32": 2,
+    "134": 1,
+    "136": 1,
+    "256": 4
+   },
+   "4r": {
+    "8": 12
+   },
+   "4w": {
+    "8": 175
+   }
+  }
+ },
+ {
+  "run_id": "bench_accel_fft_n64@dsp_10x_faster",
+  "kind": "accel_fft",
+  "n": 64,
+  "ratio": "dsp_10x_faster",
+  "t_cpu_ps": 100000,
+  "t_dsp_ps": 10000,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "accel_fft",
+    "n": 64,
+    "frame": 0,
+    "cycles": 1939,
+    "push": 959,
+    "pop": 932,
+    "first_pop": 27,
+    "rest_pop": 905
+   },
+   {
+    "kind": "accel_fft",
+    "n": 64,
+    "frame": 1,
+    "cycles": 1930,
+    "push": 957,
+    "pop": 930,
+    "first_pop": 27,
+    "rest_pop": 903
+   }
+  ],
+  "mmio_latency": {
+   "1r": {
+    "10": 8
+   },
+   "1w": {
+    "10": 3
+   },
+   "2w": {
+    "8": 128
+   },
+   "3r": {
+    "8": 128
+   },
+   "4r": {
+    "8": 12
+   },
+   "4w": {
+    "8": 169
+   }
+  }
+ },
+ {
+  "run_id": "bench_sw_fft_n256@dsp_faster",
+  "kind": "sw_fft",
+  "n": 256,
+  "ratio": "dsp_faster",
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 5000,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "sw_fft",
+    "n": 256,
+    "frame": 0,
+    "cycles": 348292
+   },
+   {
+    "kind": "sw_fft",
+    "n": 256,
+    "frame": 1,
+    "cycles": 348248
+   }
+  ],
+  "mmio_latency": {
+   "4r": {
+    "8": 4
+   },
+   "4w": {
+    "8": 83
+   }
+  }
+ },
+ {
+  "run_id": "bench_accel_fft_n256@dsp_faster",
+  "kind": "accel_fft",
+  "n": 256,
+  "ratio": "dsp_faster",
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 5000,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "accel_fft",
+    "n": 256,
+    "frame": 0,
+    "cycles": 7324,
+    "push": 3647,
+    "pop": 3629,
+    "first_pop": 27,
+    "rest_pop": 3602
+   },
+   {
+    "kind": "accel_fft",
+    "n": 256,
+    "frame": 1,
+    "cycles": 7316,
+    "push": 3645,
+    "pop": 3628,
+    "first_pop": 27,
+    "rest_pop": 3601
+   }
+  ],
+  "mmio_latency": {
+   "1r": {
+    "12": 8
+   },
+   "1w": {
+    "12": 3
+   },
+   "2w": {
+    "8": 512
+   },
+   "3r": {
+    "8": 510,
+    "17": 1,
+    "18": 1
+   },
+   "4r": {
+    "8": 12
+   },
+   "4w": {
+    "8": 177
+   }
+  }
+ },
+ {
+  "run_id": "bench_accel_fft_n256@near_equal",
+  "kind": "accel_fft",
+  "n": 256,
+  "ratio": "near_equal",
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 10050,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "accel_fft",
+    "n": 256,
+    "frame": 0,
+    "cycles": 7441,
+    "push": 3647,
+    "pop": 3746,
+    "first_pop": 27,
+    "rest_pop": 3719
+   },
+   {
+    "kind": "accel_fft",
+    "n": 256,
+    "frame": 1,
+    "cycles": 7435,
+    "push": 3645,
+    "pop": 3747,
+    "first_pop": 27,
+    "rest_pop": 3720
+   }
+  ],
+  "mmio_latency": {
+   "1r": {
+    "15": 8
+   },
+   "1w": {
+    "15": 3
+   },
+   "2w": {
+    "8": 512
+   },
+   "3r": {
+    "8": 508,
+    "38": 1,
+    "40": 1,
+    "104": 1,
+    "105": 1
+   },
+   "4r": {
+    "8": 12
+   },
+   "4w": {
+    "8": 177
+   }
+  }
+ },
+ {
+  "run_id": "bench_accel_fft_n256@cpu_faster",
+  "kind": "accel_fft",
+  "n": 256,
+  "ratio": "cpu_faster",
+  "t_cpu_ps": 7000,
+  "t_dsp_ps": 13000,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "accel_fft",
+    "n": 256,
+    "frame": 0,
+    "cycles": 7645,
+    "push": 3647,
+    "pop": 3950,
+    "first_pop": 62,
+    "rest_pop": 3888
+   },
+   {
+    "kind": "accel_fft",
+    "n": 256,
+    "frame": 1,
+    "cycles": 7640,
+    "push": 3645,
+    "pop": 3952,
+    "first_pop": 64,
+    "rest_pop": 3888
+   }
+  ],
+  "mmio_latency": {
+   "1r": {
+    "19": 2,
+    "20": 5,
+    "21": 1
+   },
+   "1w": {
+    "19": 2,
+    "20": 1
+   },
+   "2w": {
+    "8": 512
+   },
+   "3r": {
+    "8": 504,
+    "11": 2,
+    "43": 1,
+    "45": 1,
+    "93": 1,
+    "95": 1,
+    "215": 2
+   },
+   "4r": {
+    "8": 12
+   },
+   "4w": {
+    "8": 177
+   }
+  }
+ },
+ {
+  "run_id": "bench_accel_fft_n256@dsp_10x_slower",
+  "kind": "accel_fft",
+  "n": 256,
+  "ratio": "dsp_10x_slower",
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 100000,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "accel_fft",
+    "n": 256,
+    "frame": 0,
+    "cycles": 9873,
+    "push": 3647,
+    "pop": 6178,
+    "first_pop": 418,
+    "rest_pop": 5760
+   },
+   {
+    "kind": "accel_fft",
+    "n": 256,
+    "frame": 1,
+    "cycles": 9863,
+    "push": 3645,
+    "pop": 6175,
+    "first_pop": 415,
+    "rest_pop": 5760
+   }
+  ],
+  "mmio_latency": {
+   "1r": {
+    "61": 2,
+    "65": 1,
+    "67": 2,
+    "69": 3
+   },
+   "1w": {
+    "65": 1,
+    "69": 2
+   },
+   "2w": {
+    "8": 512
+   },
+   "3r": {
+    "8": 502,
+    "56": 2,
+    "256": 8
+   },
+   "4r": {
+    "8": 12
+   },
+   "4w": {
+    "8": 179
+   }
+  }
+ },
+ {
+  "run_id": "bench_accel_fft_n256@dsp_10x_faster",
+  "kind": "accel_fft",
+  "n": 256,
+  "ratio": "dsp_10x_faster",
+  "t_cpu_ps": 100000,
+  "t_dsp_ps": 10000,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "accel_fft",
+    "n": 256,
+    "frame": 0,
+    "cycles": 7315,
+    "push": 3647,
+    "pop": 3620,
+    "first_pop": 27,
+    "rest_pop": 3593
+   },
+   {
+    "kind": "accel_fft",
+    "n": 256,
+    "frame": 1,
+    "cycles": 7306,
+    "push": 3645,
+    "pop": 3618,
+    "first_pop": 27,
+    "rest_pop": 3591
+   }
+  ],
+  "mmio_latency": {
+   "1r": {
+    "10": 8
+   },
+   "1w": {
+    "10": 3
+   },
+   "2w": {
+    "8": 512
+   },
+   "3r": {
+    "8": 512
+   },
+   "4r": {
+    "8": 12
+   },
+   "4w": {
+    "8": 177
+   }
+  }
+ },
+ {
+  "run_id": "bench_sw_fft_n1024@dsp_faster",
+  "kind": "sw_fft",
+  "n": 1024,
+  "ratio": "dsp_faster",
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 5000,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "sw_fft",
+    "n": 1024,
+    "frame": 0,
+    "cycles": 1728867
+   },
+   {
+    "kind": "sw_fft",
+    "n": 1024,
+    "frame": 1,
+    "cycles": 1728841
+   }
+  ],
+  "mmio_latency": {
+   "4r": {
+    "8": 4
+   },
+   "4w": {
+    "8": 87
+   }
+  }
+ },
+ {
+  "run_id": "bench_accel_fft_n1024@dsp_faster",
+  "kind": "accel_fft",
+  "n": 1024,
+  "ratio": "dsp_faster",
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 5000,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "accel_fft",
+    "n": 1024,
+    "frame": 0,
+    "cycles": 29126,
+    "push": 14399,
+    "pop": 14679,
+    "first_pop": 31,
+    "rest_pop": 14648
+   },
+   {
+    "kind": "accel_fft",
+    "n": 1024,
+    "frame": 1,
+    "cycles": 29120,
+    "push": 14397,
+    "pop": 14680,
+    "first_pop": 31,
+    "rest_pop": 14649
+   }
+  ],
+  "mmio_latency": {
+   "1r": {
+    "12": 8
+   },
+   "1w": {
+    "12": 3
+   },
+   "2w": {
+    "8": 2048
+   },
+   "3r": {
+    "8": 2042,
+    "16": 2,
+    "102": 1,
+    "104": 1,
+    "209": 1,
+    "210": 1
+   },
+   "4r": {
+    "8": 12
+   },
+   "4w": {
+    "8": 187
+   }
+  }
+ },
+ {
+  "run_id": "bench_accel_fft_n1024@near_equal",
+  "kind": "accel_fft",
+  "n": 1024,
+  "ratio": "near_equal",
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 10050,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "accel_fft",
+    "n": 1024,
+    "frame": 0,
+    "cycles": 29605,
+    "push": 14399,
+    "pop": 15158,
+    "first_pop": 37,
+    "rest_pop": 15121
+   },
+   {
+    "kind": "accel_fft",
+    "n": 1024,
+    "frame": 1,
+    "cycles": 29599,
+    "push": 14397,
+    "pop": 15159,
+    "first_pop": 39,
+    "rest_pop": 15120
+   }
+  ],
+  "mmio_latency": {
+   "1r": {
+    "15": 8
+   },
+   "1w": {
+    "15": 3
+   },
+   "2w": {
+    "8": 2048
+   },
+   "3r": {
+    "8": 2040,
+    "14": 1,
+    "16": 1,
+    "80": 1,
+    "81": 1,
+    "231": 1,
+    "234": 1,
+    "256": 2
+   },
+   "4r": {
+    "8": 12
+   },
+   "4w": {
+    "8": 187
+   }
+  }
+ },
+ {
+  "run_id": "bench_accel_fft_n1024@cpu_faster",
+  "kind": "accel_fft",
+  "n": 1024,
+  "ratio": "cpu_faster",
+  "t_cpu_ps": 7000,
+  "t_dsp_ps": 13000,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "accel_fft",
+    "n": 1024,
+    "frame": 0,
+    "cycles": 30419,
+    "push": 14399,
+    "pop": 15972,
+    "first_pop": 81,
+    "rest_pop": 15891
+   },
+   {
+    "kind": "accel_fft",
+    "n": 1024,
+    "frame": 1,
+    "cycles": 30413,
+    "push": 14397,
+    "pop": 15973,
+    "first_pop": 82,
+    "rest_pop": 15891
+   }
+  ],
+  "mmio_latency": {
+   "1r": {
+    "19": 4,
+    "20": 3,
+    "21": 1
+   },
+   "1w": {
+    "19": 2,
+    "20": 1
+   },
+   "2w": {
+    "8": 2048
+   },
+   "3r": {
+    "8": 2038,
+    "15": 2,
+    "58": 1,
+    "59": 1,
+    "189": 2,
+    "256": 4
+   },
+   "4r": {
+    "8": 12
+   },
+   "4w": {
+    "8": 187
+   }
+  }
+ },
+ {
+  "run_id": "bench_accel_fft_n1024@dsp_10x_slower",
+  "kind": "accel_fft",
+  "n": 1024,
+  "ratio": "dsp_10x_slower",
+  "t_cpu_ps": 10000,
+  "t_dsp_ps": 100000,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "accel_fft",
+    "n": 1024,
+    "frame": 0,
+    "cycles": 38756,
+    "push": 14399,
+    "pop": 24309,
+    "first_pop": 505,
+    "rest_pop": 23804
+   },
+   {
+    "kind": "accel_fft",
+    "n": 1024,
+    "frame": 1,
+    "cycles": 38741,
+    "push": 14397,
+    "pop": 24301,
+    "first_pop": 497,
+    "rest_pop": 23804
+   }
+  ],
+  "mmio_latency": {
+   "1r": {
+    "63": 1,
+    "67": 2,
+    "69": 5
+   },
+   "1w": {
+    "65": 1,
+    "69": 2
+   },
+   "2w": {
+    "8": 2048
+   },
+   "3r": {
+    "8": 2036,
+    "104": 2,
+    "256": 10
+   },
+   "4r": {
+    "8": 12
+   },
+   "4w": {
+    "8": 189
+   }
+  }
+ },
+ {
+  "run_id": "bench_accel_fft_n1024@dsp_10x_faster",
+  "kind": "accel_fft",
+  "n": 1024,
+  "ratio": "dsp_10x_faster",
+  "t_cpu_ps": 100000,
+  "t_dsp_ps": 10000,
+  "result": "PASS",
+  "frames": [
+   {
+    "kind": "accel_fft",
+    "n": 1024,
+    "frame": 0,
+    "cycles": 28823,
+    "push": 14399,
+    "pop": 14376,
+    "first_pop": 31,
+    "rest_pop": 14345
+   },
+   {
+    "kind": "accel_fft",
+    "n": 1024,
+    "frame": 1,
+    "cycles": 28814,
+    "push": 14397,
+    "pop": 14374,
+    "first_pop": 31,
+    "rest_pop": 14343
+   }
+  ],
+  "mmio_latency": {
+   "1r": {
+    "10": 8
+   },
+   "1w": {
+    "10": 3
+   },
+   "2w": {
+    "8": 2048
+   },
+   "3r": {
+    "8": 2048
+   },
+   "4r": {
+    "8": 12
+   },
+   "4w": {
+    "8": 187
+   }
+  }
+ }
+]

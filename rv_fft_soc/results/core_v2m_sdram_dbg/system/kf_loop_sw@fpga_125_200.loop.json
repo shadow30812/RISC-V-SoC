@@ -1,0 +1,30 @@
+{
+ "schema": "kf-loop-check-v1",
+ "log": "/mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/results/core_v2m_sdram_dbg/system/kf_loop_sw@fpga_125_200.plant.log",
+ "samples": 500,
+ "plant": {
+  "max_rel_diff": 0.0,
+  "words_differing": 0,
+  "sensor_words_differing": 0
+ },
+ "firmware": {
+  "actuator_words_differing": 0,
+  "first_differing": null,
+  "model_diverged": false
+ },
+ "control": {
+  "J_fixed": 1261.438805585025,
+  "J_float": 1261.6406214343042,
+  "peak_theta_fixed": 0.28490565084680447,
+  "peak_theta_float": 0.2849075815033332,
+  "final_state_fixed": [
+   -0.23159997546335892,
+   0.4237107902669391,
+   0.013933079073041218,
+   -0.0032501384520772832
+  ],
+  "u_saturated_samples": 0,
+  "J_ratio": 0.9998400369757834
+ },
+ "pass": true
+}

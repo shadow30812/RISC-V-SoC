@@ -1,0 +1,46 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "xbar",
+ "test": "xbar_rand_test",
+ "seed": 4,
+ "config": {
+  "mutant": "w_route_any",
+  "plus": {
+   "UVM_TESTNAME": "xbar_rand_test",
+   "seed": 4,
+   "scale": 5
+  },
+  "build": "xbar__w_route_any"
+ },
+ "counts": {
+  "uvm_warning": 0,
+  "uvm_error": 15,
+  "uvm_fatal": 1,
+  "sva_failures": 4,
+  "rtl_asserts": 0
+ },
+ "backend": null,
+ "counters": null,
+ "smoke": null,
+ "predictor": null,
+ "placement": null,
+ "extra": null,
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "UVM_ERROR /mnt/Windows/Well/Projects/EE Core/tmp/sdram_ctrl/dv/agents/axi4_agent/axi4_slave_driver.svh(98) @ 5268000: uvm_test_top.env.s0.sdrv [AXI_WLAST] WLAST 0 on beat 15 of WR id 1 addr 00010e34 len 15 size 2 burst AXI_INCR resp AXI_OKAY t_req 486 t_last 0",
+ "killed_by": "other: AXI_WLAST",
+ "crashed": false,
+ "result": "PASS",
+ "run_id": "xbar__xbar_rand_test__s4__w_route_any",
+ "wall_s": 7.61,
+ "returncode": 0,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ },
+ "peak_mb": 564
+}

@@ -1,0 +1,34 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "rv_fft_soc",
+ "bench": "tb_axil_cdc",
+ "test": "single",
+ "seed": 1,
+ "config": {
+  "profile": "single",
+  "n": 1000,
+  "t_s": 100000,
+  "t_m": 10000
+ },
+ "counts": {
+  "transactions": 1000,
+  "writes": 515,
+  "reads": 485,
+  "slverr": 99,
+  "max_outstanding": 1,
+  "check_failures": 0,
+  "assert_failures": 0,
+  "cycles": 7148,
+  "mismatches": 0
+ },
+ "timing": {
+  "cycles": 7148
+ },
+ "expect": "pass",
+ "detected": null,
+ "first_failure": null,
+ "result": "PASS",
+ "run_id": "tb_axil_cdc_single_s100000_m10000_s1",
+ "wall_s": 0.212,
+ "returncode": 0
+}

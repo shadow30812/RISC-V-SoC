@@ -1,0 +1,52 @@
+{
+ "schema": "rtl-regression-v1",
+ "project": "sdram_ctrl",
+ "bench": "bridge",
+ "test": "bridge_test",
+ "seed": 3,
+ "config": {
+  "mutant": "br_strb_full",
+  "plus": {
+   "UVM_TESTNAME": "bridge_test",
+   "seed": 3
+  },
+  "build": "bridge__br_strb_full"
+ },
+ "counts": {
+  "uvm_warning": 0,
+  "uvm_error": 20,
+  "uvm_fatal": 0,
+  "sva_failures": 0,
+  "rtl_asserts": 0
+ },
+ "backend": null,
+ "counters": null,
+ "smoke": null,
+ "predictor": null,
+ "placement": null,
+ "extra": {
+  "BRIDGESTATS": {
+   "matched": 346,
+   "mismatches": 54,
+   "slverr": 29,
+   "decerr": 33
+  }
+ },
+ "timing": {
+  "sim_cycles": null
+ },
+ "expect": "detect",
+ "detected": true,
+ "first_failure": "UVM_ERROR /mnt/Windows/Well/Projects/EE Core/tmp/rv_fft_soc/dv/xbar_env/bridge_pkg.sv(66) @ 1668000: uvm_test_top.sb [BRIDGE_SB] AXI4-Lite WR 9000011c data 2d6d6635 strb 2 resp 0 became AXI4 WR id 0 addr 9000011c len 0 size 2 burst AXI_INCR resp AXI_OKAY t_req 190 t_last 199",
+ "killed_by": "scoreboard",
+ "crashed": false,
+ "result": "PASS",
+ "run_id": "bridge__bridge_test__s3__br_strb_full",
+ "wall_s": 4.03,
+ "returncode": 0,
+ "tools": {
+  "simulator": "Vivado xsim 2026.1",
+  "uvm": "1.2"
+ },
+ "peak_mb": 564
+}

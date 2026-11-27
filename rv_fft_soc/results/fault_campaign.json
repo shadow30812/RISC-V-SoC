@@ -1,0 +1,310 @@
+{
+ "schema": "rv_fft_soc-fault-campaign-v1",
+ "rows": [
+  {
+   "fault": "broken_binary_cdc",
+   "ratio": "cpu_faster",
+   "skew_ps": 1000,
+   "runs": 6,
+   "flagged": 6,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 6,
+   "first_cycle": {
+    "assertions": 6304
+   },
+   "control": false,
+   "as_expected": 6
+  },
+  {
+   "fault": "broken_binary_cdc",
+   "ratio": "dsp_10x_slower",
+   "skew_ps": 1000,
+   "runs": 6,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": false,
+   "as_expected": 0
+  },
+  {
+   "fault": "broken_binary_cdc",
+   "ratio": "dsp_faster",
+   "skew_ps": 1000,
+   "runs": 6,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": false,
+   "as_expected": 0
+  },
+  {
+   "fault": "broken_binary_cdc",
+   "ratio": "cpu_faster",
+   "skew_ps": 3000,
+   "runs": 6,
+   "flagged": 6,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 6,
+   "first_cycle": {
+    "assertions": 6419
+   },
+   "control": false,
+   "as_expected": 6
+  },
+  {
+   "fault": "broken_binary_cdc",
+   "ratio": "dsp_10x_slower",
+   "skew_ps": 3000,
+   "runs": 6,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": false,
+   "as_expected": 0
+  },
+  {
+   "fault": "broken_binary_cdc",
+   "ratio": "dsp_faster",
+   "skew_ps": 3000,
+   "runs": 6,
+   "flagged": 6,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 6,
+   "first_cycle": {
+    "assertions": 6038
+   },
+   "control": false,
+   "as_expected": 6
+  },
+  {
+   "fault": "broken_sync_cdc",
+   "ratio": "cpu_faster",
+   "skew_ps": 1000,
+   "runs": 6,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": false,
+   "as_expected": 0
+  },
+  {
+   "fault": "broken_sync_cdc",
+   "ratio": "dsp_10x_slower",
+   "skew_ps": 1000,
+   "runs": 6,
+   "flagged": 6,
+   "firmware": 6,
+   "scoreboard": 6,
+   "assertions": 0,
+   "first_cycle": {
+    "firmware": 13802,
+    "scoreboard": 6825
+   },
+   "control": false,
+   "as_expected": 6
+  },
+  {
+   "fault": "broken_sync_cdc",
+   "ratio": "dsp_faster",
+   "skew_ps": 1000,
+   "runs": 6,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": false,
+   "as_expected": 0
+  },
+  {
+   "fault": "broken_sync_cdc",
+   "ratio": "cpu_faster",
+   "skew_ps": 3000,
+   "runs": 6,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": false,
+   "as_expected": 0
+  },
+  {
+   "fault": "broken_sync_cdc",
+   "ratio": "dsp_10x_slower",
+   "skew_ps": 3000,
+   "runs": 6,
+   "flagged": 6,
+   "firmware": 6,
+   "scoreboard": 6,
+   "assertions": 0,
+   "first_cycle": {
+    "firmware": 13802,
+    "scoreboard": 6825
+   },
+   "control": false,
+   "as_expected": 6
+  },
+  {
+   "fault": "broken_sync_cdc",
+   "ratio": "dsp_faster",
+   "skew_ps": 3000,
+   "runs": 6,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": false,
+   "as_expected": 0
+  },
+  {
+   "fault": "mmio2axil_double_issue",
+   "ratio": "cpu_faster",
+   "skew_ps": null,
+   "runs": 1,
+   "flagged": 1,
+   "firmware": 1,
+   "scoreboard": 0,
+   "assertions": 1,
+   "first_cycle": {
+    "firmware": 2950,
+    "assertions": 1921
+   },
+   "control": false,
+   "as_expected": 1
+  },
+  {
+   "fault": "mmio2axil_double_issue",
+   "ratio": "dsp_faster",
+   "skew_ps": null,
+   "runs": 1,
+   "flagged": 1,
+   "firmware": 1,
+   "scoreboard": 0,
+   "assertions": 1,
+   "first_cycle": {
+    "firmware": 7075,
+    "assertions": 1913
+   },
+   "control": false,
+   "as_expected": 1
+  },
+  {
+   "fault": "skewed_gray_cdc",
+   "ratio": "cpu_faster",
+   "skew_ps": 1000,
+   "runs": 6,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": true,
+   "as_expected": 6
+  },
+  {
+   "fault": "skewed_gray_cdc",
+   "ratio": "dsp_10x_slower",
+   "skew_ps": 1000,
+   "runs": 6,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": true,
+   "as_expected": 6
+  },
+  {
+   "fault": "skewed_gray_cdc",
+   "ratio": "dsp_faster",
+   "skew_ps": 1000,
+   "runs": 6,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": true,
+   "as_expected": 6
+  },
+  {
+   "fault": "skewed_gray_cdc",
+   "ratio": "cpu_faster",
+   "skew_ps": 3000,
+   "runs": 6,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": true,
+   "as_expected": 6
+  },
+  {
+   "fault": "skewed_gray_cdc",
+   "ratio": "dsp_10x_slower",
+   "skew_ps": 3000,
+   "runs": 6,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": true,
+   "as_expected": 6
+  },
+  {
+   "fault": "skewed_gray_cdc",
+   "ratio": "dsp_faster",
+   "skew_ps": 3000,
+   "runs": 6,
+   "flagged": 0,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 0,
+   "first_cycle": {},
+   "control": true,
+   "as_expected": 6
+  }
+ ],
+ "injected_runs": 74,
+ "detected_runs": 32,
+ "control_runs": 36,
+ "control_flagged": 0,
+ "by_fault": {
+  "broken_binary_cdc": {
+   "runs": 36,
+   "detected": 18,
+   "firmware": 0,
+   "scoreboard": 0,
+   "assertions": 18
+  },
+  "broken_sync_cdc": {
+   "runs": 36,
+   "detected": 12,
+   "firmware": 12,
+   "scoreboard": 12,
+   "assertions": 0
+  },
+  "mmio2axil_double_issue": {
+   "runs": 2,
+   "detected": 2,
+   "firmware": 2,
+   "scoreboard": 0,
+   "assertions": 2
+  }
+ }
+}
