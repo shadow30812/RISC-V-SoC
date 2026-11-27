@@ -1,0 +1,211 @@
+{
+ "design": "fft",
+ "top": "fft_top",
+ "clocks": [
+  "clk"
+ ],
+ "drc_synth": {
+  "cells": 69404,
+  "flops": 9400,
+  "flops_by_type": {
+   "sky130_fd_sc_hd__dfxtp_1": 766,
+   "sky130_fd_sc_hd__edfxtp_1": 8634
+  },
+  "latches": 0,
+  "clock_edges": {
+   "clk rising": 9400
+  },
+  "async_roots": {},
+  "violations": 0,
+  "violation_groups": []
+ },
+ "pnr_netlist": "asic_flow/runs/fft/synth/netlist.v",
+ "held_in_test": {},
+ "tie_ports": "",
+ "bench": "fft_top: 180 PI (39 read by no gate: clocks / resets / unused), 9400 PPI (0 read by no gate), 269 PO + 9400 PPO, 110328 gates, 0 unread gates removed, 2 outputs tied to a constant (left out)",
+ "atalanta": {
+  "patterns_before_compaction": 36673,
+  "patterns": 26725,
+  "fault_coverage_pct": 99.947,
+  "collapsed_faults": 366874,
+  "redundant": 53,
+  "aborted": 143,
+  "cpu_s": 4983.883,
+  "wall_s": 4404.2,
+  "to_gates_s": 142.6,
+  "binary": "third_party/atalanta_big/atalanta"
+ },
+ "cellsim_atpg": {
+  "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/fft/atpg/atpg_netlist.v",
+  "top": "fft_top",
+  "patterns": 26725,
+  "cells": 69404,
+  "response_check": {
+   "outputs": 9667,
+   "patterns": 26725,
+   "mismatching_bits": 0
+  },
+  "mode": "sample",
+  "seed": 1,
+  "sampled": 2000,
+  "detected": 1976,
+  "coverage": 0.988,
+  "ci95": [
+   0.9822059894056792,
+   0.9919229038162203
+  ],
+  "population": 461364,
+  "classes": {
+   "sim": 442564,
+   "clock / reset": 22912,
+   "scan path": 18800
+  },
+  "wall_s": 946.4
+ },
+ "topup": {
+  "atpg_patterns": 26725,
+  "topup_patterns": 593,
+  "undetected_before": 5411,
+  "undetected_after": 411,
+  "batches": 22,
+  "batch": 4096,
+  "seed": 1,
+  "wall_s": 6372.9
+ },
+ "cellsim_topup": {
+  "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/fft/atpg/atpg_netlist.v",
+  "top": "fft_top",
+  "patterns": 27318,
+  "cells": 69404,
+  "mode": "sample",
+  "seed": 1,
+  "sampled": 2000,
+  "detected": 1999,
+  "coverage": 0.9995,
+  "ci95": [
+   0.9971730649772385,
+   0.9999117345398496
+  ],
+  "population": 461364,
+  "classes": {
+   "sim": 442564,
+   "clock / reset": 22912,
+   "scan path": 18800
+  },
+  "wall_s": 189.6
+ },
+ "cellsim_final": {
+  "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/fft/atpg/atpg_netlist.v",
+  "top": "fft_top",
+  "patterns": 27318,
+  "cells": 69404,
+  "mode": "sample",
+  "seed": 1,
+  "sampled": 2000,
+  "detected": 1999,
+  "coverage": 0.9995,
+  "ci95": [
+   0.9971730649772385,
+   0.9999117345398496
+  ],
+  "population": 461364,
+  "classes": {
+   "sim": 442564,
+   "clock / reset": 22912,
+   "scan path": 18800
+  },
+  "wall_s": 212.0
+ },
+ "replay": {
+  "pnr_scan_16": {
+   "chains": 16,
+   "lengths": [
+    588,
+    588,
+    588,
+    588,
+    588,
+    588,
+    588,
+    580,
+    588,
+    588,
+    588,
+    588,
+    588,
+    588,
+    588,
+    588
+   ],
+   "flops": 9400,
+   "on_chains": 9400,
+   "chain_buffers": 120,
+   "problems": [],
+   "patterns": 200,
+   "unload_mismatch_cycles": 0,
+   "po_mismatch_patterns": 0,
+   "sim_s": 1525.3,
+   "sim_netlist_renamed_nets": {
+    "renamed": 16,
+    "connected": 0
+   },
+   "clock_outputs_not_compared": 2,
+   "flush": {
+    "cycles": 1180,
+    "mismatches": 0
+   }
+  }
+ },
+ "inject": {
+  "patterns": 50,
+  "fault_free": [
+   0,
+   0
+  ],
+  "sampled": 40,
+  "seed": 1,
+  "agree": 40,
+  "cellsim_detected": 14,
+  "run": "pnr_scan_16"
+ },
+ "mission": {
+  "pnr_scan_16": {
+   "changes": 5000,
+   "outputs": 23,
+   "mismatches": 0,
+   "first_mismatch_ns": -1,
+   "active_points": 3008,
+   "x_points": 1182,
+   "clocks": {
+    "clk": 10
+   },
+   "resets": {
+    "rst_n": "0"
+   },
+   "tied_to_0": [
+    "scan_in_0",
+    "scan_enable_0",
+    "scan_in_1",
+    "scan_in_2",
+    "scan_in_3",
+    "scan_in_4",
+    "scan_in_5",
+    "scan_in_6",
+    "scan_in_7",
+    "scan_in_8",
+    "scan_in_9",
+    "scan_in_10",
+    "scan_in_11",
+    "scan_in_12",
+    "scan_in_13",
+    "scan_in_14",
+    "scan_in_15"
+   ],
+   "seed": 1,
+   "sim_s": 124.0,
+   "negative": {
+    "scan_enable_0=1": 4998
+   }
+  }
+ }
+}

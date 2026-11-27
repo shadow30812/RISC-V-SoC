@@ -1,0 +1,119 @@
+{
+ "design": "fft",
+ "top": "fft_top",
+ "clocks": [
+  "clk"
+ ],
+ "drc_synth": {
+  "cells": 69404,
+  "flops": 9400,
+  "flops_by_type": {
+   "sky130_fd_sc_hd__dfxtp_1": 766,
+   "sky130_fd_sc_hd__edfxtp_1": 8634
+  },
+  "latches": 0,
+  "clock_edges": {
+   "clk rising": 9400
+  },
+  "async_roots": {},
+  "violations": 0,
+  "violation_groups": []
+ },
+ "pnr_netlist": "asic_flow/runs/fft/synth/netlist.v",
+ "held_in_test": {},
+ "tie_ports": "",
+ "bench": "fft_top: 180 PI (39 read by no gate: clocks / resets / unused), 9400 PPI (0 read by no gate), 269 PO + 9400 PPO, 110328 gates, 0 unread gates removed, 2 outputs tied to a constant (left out)",
+ "atalanta": {
+  "patterns_before_compaction": 36673,
+  "patterns": 2744,
+  "fault_coverage_pct": 99.947,
+  "collapsed_faults": 366874,
+  "redundant": 53,
+  "aborted": 143,
+  "cpu_s": 2177.35,
+  "wall_s": 1333.6,
+  "to_gates_s": 51.8,
+  "binary": "third_party/atalanta_big/atalanta"
+ },
+ "cellsim_atpg": {
+  "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/fft/atpg/atpg_netlist.v",
+  "top": "fft_top",
+  "patterns": 2744,
+  "cells": 69404,
+  "response_check": {
+   "outputs": 9667,
+   "patterns": 2744,
+   "mismatching_bits": 0
+  },
+  "mode": "sample",
+  "seed": 1,
+  "sampled": 2000,
+  "detected": 568,
+  "coverage": 0.284,
+  "ci95": [
+   0.2646655319343963,
+   0.3041626628690252
+  ],
+  "population": 461364,
+  "classes": {
+   "sim": 442564,
+   "clock / reset": 22912,
+   "scan path": 18800
+  },
+  "wall_s": 10.9
+ },
+ "topup": {
+  "atpg_patterns": 2744,
+  "topup_patterns": 1485,
+  "undetected_before": 331604,
+  "undetected_after": 1709,
+  "batches": 50,
+  "batch": 4096,
+  "seed": 1,
+  "wall_s": 5570.4
+ },
+ "cellsim_topup": {
+  "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/fft/atpg/atpg_netlist.v",
+  "top": "fft_top",
+  "patterns": 4229,
+  "cells": 69404,
+  "mode": "sample",
+  "seed": 1,
+  "sampled": 2000,
+  "detected": 1994,
+  "coverage": 0.997,
+  "ci95": [
+   0.9934699962513177,
+   0.9986243888537725
+  ],
+  "population": 461364,
+  "classes": {
+   "sim": 442564,
+   "clock / reset": 22912,
+   "scan path": 18800
+  },
+  "wall_s": 59.2
+ },
+ "cellsim_final": {
+  "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/fft/atpg/atpg_netlist.v",
+  "top": "fft_top",
+  "patterns": 4229,
+  "cells": 69404,
+  "mode": "sample",
+  "seed": 1,
+  "sampled": 2000,
+  "detected": 1994,
+  "coverage": 0.997,
+  "ci95": [
+   0.9934699962513177,
+   0.9986243888537725
+  ],
+  "population": 461364,
+  "classes": {
+   "sim": 442564,
+   "clock / reset": 22912,
+   "scan path": 18800
+  },
+  "wall_s": 55.0
+ }
+}

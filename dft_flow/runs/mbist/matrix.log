@@ -1,0 +1,110 @@
+MBIST_SEQ alg=0 bg=1 ops=320 expected=320 mismatches=0
+MBIST_CLEAN alg=0 fail=0 cycles=321
+MBIST_SEQ alg=0 bg=2 ops=320 expected=320 mismatches=0
+MBIST_SEQ alg=0 bg=3 ops=640 expected=640 mismatches=0
+MBIST_CLEAN2 alg=0 fail=0 cycles=641
+MBIST alg=0 class=SAF sub=sa0 injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=SAF sub=sa1 injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=TF sub=up injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=TF sub=down injected=50 detected=0 addr_ok=0 cycles=321
+MBIST alg=0 class=AF sub=none injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=AF sub=alias_lo injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=AF sub=alias_hi injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=AF sub=multi_lo injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=AF sub=multi_hi injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=CFin sub=up_lo injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=CFin sub=down_lo injected=50 detected=0 addr_ok=0 cycles=321
+MBIST alg=0 class=CFid sub=up0_lo injected=50 detected=0 addr_ok=0 cycles=321
+MBIST alg=0 class=CFid sub=up1_lo injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=CFid sub=down0_lo injected=50 detected=0 addr_ok=0 cycles=321
+MBIST alg=0 class=CFid sub=down1_lo injected=50 detected=0 addr_ok=0 cycles=321
+MBIST alg=0 class=CFst sub=a0v0_lo injected=50 detected=0 addr_ok=0 cycles=321
+MBIST alg=0 class=CFst sub=a0v1_lo injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=CFst sub=a1v0_lo injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=CFst sub=a1v1_lo injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=CFin sub=up_hi injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=CFin sub=down_hi injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=CFid sub=up0_hi injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=CFid sub=up1_hi injected=50 detected=0 addr_ok=0 cycles=321
+MBIST alg=0 class=CFid sub=down0_hi injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=CFid sub=down1_hi injected=50 detected=0 addr_ok=0 cycles=321
+MBIST alg=0 class=CFst sub=a0v0_hi injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=CFst sub=a0v1_hi injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=CFst sub=a1v0_hi injected=50 detected=50 addr_ok=50 cycles=321
+MBIST alg=0 class=CFst sub=a1v1_hi injected=50 detected=0 addr_ok=0 cycles=321
+MBIST alg=0 class=SOF sub=open injected=50 detected=0 addr_ok=0 cycles=321
+MBIST_SEQ alg=1 bg=1 ops=640 expected=640 mismatches=0
+MBIST_CLEAN alg=1 fail=0 cycles=642
+MBIST_SEQ alg=1 bg=2 ops=640 expected=640 mismatches=0
+MBIST_SEQ alg=1 bg=3 ops=1280 expected=1280 mismatches=0
+MBIST_CLEAN2 alg=1 fail=0 cycles=1282
+MBIST alg=1 class=SAF sub=sa0 injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=SAF sub=sa1 injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=TF sub=up injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=TF sub=down injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=AF sub=none injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=AF sub=alias_lo injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=AF sub=alias_hi injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=AF sub=multi_lo injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=AF sub=multi_hi injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFin sub=up_lo injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFin sub=down_lo injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFid sub=up0_lo injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFid sub=up1_lo injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFid sub=down0_lo injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFid sub=down1_lo injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFst sub=a0v0_lo injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFst sub=a0v1_lo injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFst sub=a1v0_lo injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFst sub=a1v1_lo injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFin sub=up_hi injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFin sub=down_hi injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFid sub=up0_hi injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFid sub=up1_hi injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFid sub=down0_hi injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFid sub=down1_hi injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFst sub=a0v0_hi injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFst sub=a0v1_hi injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFst sub=a1v0_hi injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=CFst sub=a1v1_hi injected=50 detected=50 addr_ok=50 cycles=642
+MBIST alg=1 class=SOF sub=open injected=50 detected=1 addr_ok=1 cycles=642
+MBIST_SEQ alg=2 bg=1 ops=1088 expected=1088 mismatches=0
+MBIST_CLEAN alg=2 fail=0 cycles=1089
+MBIST_SEQ alg=2 bg=2 ops=1088 expected=1088 mismatches=0
+MBIST_SEQ alg=2 bg=3 ops=2176 expected=2176 mismatches=0
+MBIST_CLEAN2 alg=2 fail=0 cycles=2177
+MBIST alg=2 class=SAF sub=sa0 injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=SAF sub=sa1 injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=TF sub=up injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=TF sub=down injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=AF sub=none injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=AF sub=alias_lo injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=AF sub=alias_hi injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=AF sub=multi_lo injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=AF sub=multi_hi injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFin sub=up_lo injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFin sub=down_lo injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFid sub=up0_lo injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFid sub=up1_lo injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFid sub=down0_lo injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFid sub=down1_lo injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFst sub=a0v0_lo injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFst sub=a0v1_lo injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFst sub=a1v0_lo injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFst sub=a1v1_lo injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFin sub=up_hi injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFin sub=down_hi injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFid sub=up0_hi injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFid sub=up1_hi injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFid sub=down0_hi injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFid sub=down1_hi injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFst sub=a0v0_hi injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFst sub=a0v1_hi injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFst sub=a1v0_hi injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=CFst sub=a1v1_hi injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST alg=2 class=SOF sub=open injected=50 detected=50 addr_ok=50 cycles=1089
+MBIST_END
+- mbist/tb/tb_mbist.sv:153: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.030 2024-10-27
+- Verilator: $finish at 31ms; walltime 1.702 s; speed 18.266 ms/s
+- Verilator: cpu 1.695 s on 1 threads; alloced 121 MB

@@ -1,0 +1,481 @@
+{
+ "design": "fifo",
+ "top": "async_fifo",
+ "clocks": [
+  "wclk",
+  "rclk"
+ ],
+ "drc_synth": {
+  "cells": 838,
+  "flops": 552,
+  "flops_by_type": {
+   "sky130_fd_sc_hd__dfrtp_1": 39,
+   "sky130_fd_sc_hd__dfstp_1": 1,
+   "sky130_fd_sc_hd__edfxtp_1": 512
+  },
+  "latches": 0,
+  "clock_edges": {
+   "rclk rising": 20,
+   "wclk rising": 532
+  },
+  "async_roots": {
+   "port:rrst_n": 20,
+   "port:wrst_n": 20
+  },
+  "violations": 0,
+  "violation_groups": []
+ },
+ "pnr_netlist": "asic_flow/runs/fifo/synth/netlist.v",
+ "held_in_test": {
+  "rrst_n": 1,
+  "wrst_n": 1
+ },
+ "tie_ports": "async_fifo: rrst_n tied to 1 on 20 pins\nasync_fifo: wrst_n tied to 1 on 20 pins",
+ "bench": "async_fifo: 36 PI (2 read by no gate: clocks / resets / unused), 552 PPI (0 read by no gate), 44 PO + 552 PPO, 3016 gates, 0 unread gates removed, 10 outputs tied to a constant (left out)",
+ "atalanta": {
+  "patterns_before_compaction": 2585,
+  "patterns": 2061,
+  "fault_coverage_pct": 100.0,
+  "collapsed_faults": 8494,
+  "redundant": 0,
+  "aborted": 0,
+  "cpu_s": 0.8,
+  "wall_s": 0.5,
+  "to_gates_s": 0.6
+ },
+ "cellsim_atpg": {
+  "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/fifo/atpg/atpg_netlist.v",
+  "top": "async_fifo",
+  "patterns": 2061,
+  "cells": 838,
+  "response_check": {
+   "outputs": 586,
+   "patterns": 2061,
+   "mismatching_bits": 0
+  },
+  "mode": "all",
+  "faults": 7420,
+  "classes": {
+   "sim": 5104,
+   "clock / reset": 1212,
+   "scan path": 1104
+  },
+  "detected_by_patterns": 5055,
+  "scan_path": 1104,
+  "redundant_constant": 21,
+  "undetected": 28,
+  "coverage": 0.9921069587628866,
+  "test_coverage": 0.9954743817682237,
+  "redundant_list": [
+   "_1037_/LO sa0 (conb_1)",
+   "_1045_/A sa0 (buf_2)",
+   "_1045_/X sa0 (buf_2)",
+   "_1046_/A sa0 (buf_2)",
+   "_1046_/X sa0 (buf_2)",
+   "_1047_/A sa0 (buf_2)",
+   "_1047_/X sa0 (buf_2)",
+   "_1048_/A sa0 (buf_2)",
+   "_1048_/X sa0 (buf_2)",
+   "_1049_/A sa0 (buf_2)",
+   "_1049_/X sa0 (buf_2)",
+   "_1050_/A sa0 (buf_2)",
+   "_1050_/X sa0 (buf_2)",
+   "_1051_/A sa0 (buf_2)",
+   "_1051_/X sa0 (buf_2)",
+   "_1052_/A sa0 (buf_2)",
+   "_1052_/X sa0 (buf_2)",
+   "_1053_/A sa0 (buf_2)",
+   "_1053_/X sa0 (buf_2)",
+   "_1054_/A sa0 (buf_2)",
+   "_1054_/X sa0 (buf_2)"
+  ],
+  "wall_s": 0.6
+ },
+ "topup": {
+  "atpg_patterns": 2061,
+  "topup_patterns": 15,
+  "undetected_before": 49,
+  "undetected_after": 21,
+  "batches": 5,
+  "batch": 4096,
+  "seed": 1,
+  "wall_s": 0.4
+ },
+ "cellsim_full": {
+  "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/fifo/atpg/atpg_netlist.v",
+  "top": "async_fifo",
+  "patterns": 2076,
+  "cells": 838,
+  "mode": "all",
+  "faults": 7420,
+  "classes": {
+   "sim": 5104,
+   "clock / reset": 1212,
+   "scan path": 1104
+  },
+  "detected_by_patterns": 5083,
+  "scan_path": 1104,
+  "redundant_constant": 21,
+  "undetected": 0,
+  "coverage": 0.9966172680412371,
+  "test_coverage": 1.0,
+  "undetected_list": [],
+  "redundant_list": [
+   "_1037_/LO sa0 (conb_1)",
+   "_1045_/A sa0 (buf_2)",
+   "_1045_/X sa0 (buf_2)",
+   "_1046_/A sa0 (buf_2)",
+   "_1046_/X sa0 (buf_2)",
+   "_1047_/A sa0 (buf_2)",
+   "_1047_/X sa0 (buf_2)",
+   "_1048_/A sa0 (buf_2)",
+   "_1048_/X sa0 (buf_2)",
+   "_1049_/A sa0 (buf_2)",
+   "_1049_/X sa0 (buf_2)",
+   "_1050_/A sa0 (buf_2)",
+   "_1050_/X sa0 (buf_2)",
+   "_1051_/A sa0 (buf_2)",
+   "_1051_/X sa0 (buf_2)",
+   "_1052_/A sa0 (buf_2)",
+   "_1052_/X sa0 (buf_2)",
+   "_1053_/A sa0 (buf_2)",
+   "_1053_/X sa0 (buf_2)",
+   "_1054_/A sa0 (buf_2)",
+   "_1054_/X sa0 (buf_2)"
+  ],
+  "wall_s": 0.4
+ },
+ "cellsim_topup": {
+  "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/fifo/atpg/atpg_netlist.v",
+  "top": "async_fifo",
+  "patterns": 2076,
+  "cells": 838,
+  "mode": "all",
+  "faults": 7420,
+  "classes": {
+   "sim": 5104,
+   "clock / reset": 1212,
+   "scan path": 1104
+  },
+  "detected_by_patterns": 5083,
+  "scan_path": 1104,
+  "redundant_constant": 21,
+  "undetected": 0,
+  "coverage": 0.9966172680412371,
+  "test_coverage": 1.0,
+  "undetected_list": [],
+  "wall_s": 0.5
+ },
+ "sat": {
+  "checked": 0,
+  "redundant": 0,
+  "testable": 0,
+  "witness_confirmed": 0,
+  "errors": 0,
+  "sat_patterns_added": 0
+ },
+ "cellsim_final": {
+  "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/fifo/atpg/atpg_netlist.v",
+  "top": "async_fifo",
+  "patterns": 2076,
+  "cells": 838,
+  "mode": "all",
+  "faults": 7420,
+  "classes": {
+   "sim": 5104,
+   "clock / reset": 1212,
+   "scan path": 1104
+  },
+  "detected_by_patterns": 5083,
+  "scan_path": 1104,
+  "redundant_constant": 21,
+  "undetected": 0,
+  "coverage": 0.9966172680412371,
+  "test_coverage": 1.0,
+  "undetected_list": [],
+  "redundant_list": [
+   "_1037_/LO sa0 (conb_1)",
+   "_1045_/A sa0 (buf_2)",
+   "_1045_/X sa0 (buf_2)",
+   "_1046_/A sa0 (buf_2)",
+   "_1046_/X sa0 (buf_2)",
+   "_1047_/A sa0 (buf_2)",
+   "_1047_/X sa0 (buf_2)",
+   "_1048_/A sa0 (buf_2)",
+   "_1048_/X sa0 (buf_2)",
+   "_1049_/A sa0 (buf_2)",
+   "_1049_/X sa0 (buf_2)",
+   "_1050_/A sa0 (buf_2)",
+   "_1050_/X sa0 (buf_2)",
+   "_1051_/A sa0 (buf_2)",
+   "_1051_/X sa0 (buf_2)",
+   "_1052_/A sa0 (buf_2)",
+   "_1052_/X sa0 (buf_2)",
+   "_1053_/A sa0 (buf_2)",
+   "_1053_/X sa0 (buf_2)",
+   "_1054_/A sa0 (buf_2)",
+   "_1054_/X sa0 (buf_2)"
+  ],
+  "wall_s": 0.4,
+  "sat_redundant": 0,
+  "unresolved": 0,
+  "test_coverage_sat": 1.0
+ },
+ "replay": {
+  "pnr_scan_1": {
+   "chains": 2,
+   "lengths": [
+    532,
+    20
+   ],
+   "flops": 552,
+   "on_chains": 552,
+   "chain_buffers": 4,
+   "problems": [],
+   "patterns": 2076,
+   "unload_mismatch_cycles": 0,
+   "po_mismatch_patterns": 0,
+   "sim_s": 222.3,
+   "sim_netlist_renamed_nets": {
+    "renamed": 2,
+    "connected": 0
+   },
+   "clock_outputs_not_compared": 0,
+   "flush": {
+    "cycles": 1068,
+    "mismatches": 0
+   }
+  },
+  "pnr_scan_4": {
+   "chains": 5,
+   "lengths": [
+    133,
+    133,
+    133,
+    133,
+    20
+   ],
+   "flops": 552,
+   "on_chains": 552,
+   "chain_buffers": 3,
+   "problems": [],
+   "patterns": 2076,
+   "unload_mismatch_cycles": 0,
+   "po_mismatch_patterns": 0,
+   "sim_s": 51.6,
+   "sim_netlist_renamed_nets": {
+    "renamed": 5,
+    "connected": 0
+   },
+   "clock_outputs_not_compared": 0,
+   "flush": {
+    "cycles": 270,
+    "mismatches": 0
+   }
+  },
+  "pnr_scan_8": {
+   "chains": 9,
+   "lengths": [
+    67,
+    67,
+    67,
+    67,
+    67,
+    67,
+    67,
+    63,
+    20
+   ],
+   "flops": 552,
+   "on_chains": 552,
+   "chain_buffers": 2,
+   "problems": [],
+   "patterns": 2076,
+   "unload_mismatch_cycles": 0,
+   "po_mismatch_patterns": 0,
+   "sim_s": 27.3,
+   "sim_netlist_renamed_nets": {
+    "renamed": 9,
+    "connected": 0
+   },
+   "clock_outputs_not_compared": 0,
+   "flush": {
+    "cycles": 138,
+    "mismatches": 0
+   }
+  },
+  "pnr_scan_16": {
+   "chains": 17,
+   "lengths": [
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    22,
+    20,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34
+   ],
+   "flops": 552,
+   "on_chains": 552,
+   "chain_buffers": 2,
+   "problems": [],
+   "patterns": 2076,
+   "unload_mismatch_cycles": 0,
+   "po_mismatch_patterns": 0,
+   "sim_s": 15.3,
+   "sim_netlist_renamed_nets": {
+    "renamed": 17,
+    "connected": 0
+   },
+   "clock_outputs_not_compared": 0,
+   "flush": {
+    "cycles": 72,
+    "mismatches": 0
+   }
+  }
+ },
+ "inject": {
+  "patterns": 100,
+  "fault_free": [
+   0,
+   0
+  ],
+  "sampled": 40,
+  "seed": 1,
+  "agree": 40,
+  "cellsim_detected": 20,
+  "run": "pnr_scan_1"
+ },
+ "mission": {
+  "pnr_scan_1": {
+   "changes": 20000,
+   "outputs": 5,
+   "mismatches": 0,
+   "first_mismatch_ns": -1,
+   "active_points": 2745,
+   "x_points": 8,
+   "clocks": {
+    "wclk": 10,
+    "rclk": 14
+   },
+   "resets": {
+    "rrst_n": "0",
+    "wrst_n": "0"
+   },
+   "tied_to_0": [
+    "scan_in_0",
+    "scan_enable_0",
+    "scan_in_1"
+   ],
+   "seed": 1,
+   "sim_s": 8.4,
+   "negative": {
+    "scan_enable_0=1": 19993
+   }
+  },
+  "pnr_scan_4": {
+   "changes": 20000,
+   "outputs": 5,
+   "mismatches": 0,
+   "first_mismatch_ns": -1,
+   "active_points": 2745,
+   "x_points": 8,
+   "clocks": {
+    "wclk": 10,
+    "rclk": 14
+   },
+   "resets": {
+    "rrst_n": "0",
+    "wrst_n": "0"
+   },
+   "tied_to_0": [
+    "scan_in_0",
+    "scan_enable_0",
+    "scan_in_1",
+    "scan_in_2",
+    "scan_in_3",
+    "scan_in_4"
+   ],
+   "seed": 1,
+   "sim_s": 7.1
+  },
+  "pnr_scan_8": {
+   "changes": 20000,
+   "outputs": 5,
+   "mismatches": 0,
+   "first_mismatch_ns": -1,
+   "active_points": 2745,
+   "x_points": 8,
+   "clocks": {
+    "wclk": 10,
+    "rclk": 14
+   },
+   "resets": {
+    "rrst_n": "0",
+    "wrst_n": "0"
+   },
+   "tied_to_0": [
+    "scan_in_0",
+    "scan_enable_0",
+    "scan_in_1",
+    "scan_in_2",
+    "scan_in_3",
+    "scan_in_4",
+    "scan_in_5",
+    "scan_in_6",
+    "scan_in_7",
+    "scan_in_8"
+   ],
+   "seed": 1,
+   "sim_s": 7.4
+  },
+  "pnr_scan_16": {
+   "changes": 20000,
+   "outputs": 5,
+   "mismatches": 0,
+   "first_mismatch_ns": -1,
+   "active_points": 2745,
+   "x_points": 8,
+   "clocks": {
+    "wclk": 10,
+    "rclk": 14
+   },
+   "resets": {
+    "rrst_n": "0",
+    "wrst_n": "0"
+   },
+   "tied_to_0": [
+    "scan_in_0",
+    "scan_enable_0",
+    "scan_in_1",
+    "scan_in_2",
+    "scan_in_3",
+    "scan_in_4",
+    "scan_in_5",
+    "scan_in_6",
+    "scan_in_7",
+    "scan_in_8",
+    "scan_in_9",
+    "scan_in_10",
+    "scan_in_11",
+    "scan_in_12",
+    "scan_in_13",
+    "scan_in_14",
+    "scan_in_15",
+    "scan_in_16"
+   ],
+   "seed": 1,
+   "sim_s": 7.4
+  }
+ }
+}

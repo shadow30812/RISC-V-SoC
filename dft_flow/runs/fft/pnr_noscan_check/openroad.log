@@ -1,0 +1,1090 @@
+OpenROAD bazel-nostamp 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: ~/eda/OpenROAD/test/sky130hd/sky130hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: ~/eda/OpenROAD/test/sky130hd/sky130hd_std_cell.lef, created 437 library cells
+[INFO ORD-0030] Using 12 thread(s).
+STEP read 4.191 s
+[INFO IFP-0107] Defining die area using utilization: 40.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (10.000, 10.000) snapped to (10.120, 10.880).
+[INFO IFP-0001] Added 473 rows of 2801 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 1308.650 1308.650 ) um
+[INFO IFP-0101] Core BBox: ( 10.120 10.880 ) ( 1298.580 1297.440 ) um
+[INFO IFP-0102] Core area:                      1657681.098 um^2
+[INFO IFP-0103] Total instances area:            664247.066 um^2
+[INFO IFP-0104] Effective utilization:                0.401
+[INFO IFP-0105] Number of instances:                  69404
+[INFO RSZ-0026] Removed 1110 buffers.
+[INFO TAP-0005] Inserted 22087 tapcells.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING ORD-0046] -defer_connection has been deprecated.
+[WARNING PDN-1051] No instances found for grid (CORE_macro_grid_1).
+[WARNING PDN-1051] No instances found for grid (CORE_macro_grid_2).
+[INFO PDN-0001] Inserting grid: grid
+[INFO PDN-0500] Runtime: 1.93s
+STEP floorplan 2.733 s
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 10.120 10.880 ) ( 1298.580 1297.440 ) um
+[INFO GPL-0016] Core area:                  1657681.098 um^2
+[INFO GPL-0036] Movable instances area:     1000489.549 um^2
+[INFO GPL-0037] Total instances area:       1028124.803 um^2
+[INFO GPL-0035] Pin density area adjust:    101213.071 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:             90381
+[INFO GPL-0007] Movable instances:               68294
+[INFO GPL-0008] Fixed instances:                 22087
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                  68474
+[INFO GPL-0011] Number of pins:                 239918
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 1308.650 1308.650 ) um
+[INFO GPL-0013] Placement BBox: ( 10.120 10.880 ) ( 1298.580 1297.440 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                1657681.098 um^2
+[INFO GPL-0017] Fixed instances area:        27635.254 um^2
+[INFO GPL-0018] Movable instances area:     1101702.620 um^2
+[INFO GPL-0019] Utilization:                    67.587 %
+[INFO GPL-0020] Standard cells area:        1101702.620 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 68294	Region center = 0
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[WARNING GPL-0302] Target density 0.5500 is too low for the available free area.
+Automatically adjusting to uniform density 0.6800.
+[INFO GPL-0023] Placement target density:       0.6800
+[INFO GPL-0024] Movable insts average area:     16.132 um^2
+[INFO GPL-0025] Ideal bin area:                 23.723 um^2
+[INFO GPL-0026] Ideal bin count:                 69876
+[INFO GPL-0027] Total bin area:             1657681.098 um^2
+[INFO GPL-0028] Bin count (X, Y):         256 ,    256
+[INFO GPL-0029] Bin size (W * H):       5.033 *  5.026 um
+[INFO GPL-0030] Number of bins:                  65536
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9995 |  1.391509e+05 |   +0.00% |  1.62e-16 |      
+       10 |   0.9994 |  9.680184e+04 |  -30.43% |  2.64e-16 |      
+       20 |   0.9994 |  9.070058e+04 |   -6.30% |  4.30e-16 |      
+       30 |   0.9993 |  8.749800e+04 |   -3.53% |  7.00e-16 |      
+       40 |   0.9993 |  8.577666e+04 |   -1.97% |  1.14e-15 |      
+       50 |   0.9992 |  8.471576e+04 |   -1.24% |  1.86e-15 |      
+       60 |   0.9992 |  8.380374e+04 |   -1.08% |  3.03e-15 |      
+       70 |   0.9991 |  8.289980e+04 |   -1.08% |  4.93e-15 |      
+       80 |   0.9990 |  8.221993e+04 |   -0.82% |  8.03e-15 |      
+       90 |   0.9988 |  8.252873e+04 |   +0.38% |  1.31e-14 |      
+      100 |   0.9986 |  8.498120e+04 |   +2.97% |  2.13e-14 |      
+      110 |   0.9983 |  9.144275e+04 |   +7.60% |  3.47e-14 |      
+      120 |   0.9978 |  1.062587e+05 |  +16.20% |  5.64e-14 |      
+      130 |   0.9966 |  1.313185e+05 |  +23.58% |  9.16e-14 |      
+      140 |   0.9945 |  1.617610e+05 |  +23.18% |  1.49e-13 |      
+      150 |   0.9908 |  1.965600e+05 |  +21.51% |  2.41e-13 |      
+      160 |   0.9858 |  2.365971e+05 |  +20.37% |  3.92e-13 |      
+      170 |   0.9789 |  2.822032e+05 |  +19.28% |  6.35e-13 |      
+      180 |   0.9697 |  3.356762e+05 |  +18.95% |  1.03e-12 |      
+      190 |   0.9580 |  4.016841e+05 |  +19.66% |  1.66e-12 |      
+      200 |   0.9419 |  4.851118e+05 |  +20.77% |  2.68e-12 |      
+      210 |   0.9222 |  5.834907e+05 |  +20.28% |  4.33e-12 |      
+      220 |   0.8984 |  6.897006e+05 |  +18.20% |  6.96e-12 |      
+      230 |   0.8713 |  7.989514e+05 |  +15.84% |  1.12e-11 |      
+      240 |   0.8419 |  9.109441e+05 |  +14.02% |  1.80e-11 |      
+      250 |   0.8067 |  1.011100e+06 |  +10.99% |  2.91e-11 |      
+      260 |   0.7665 |  1.081145e+06 |   +6.93% |  4.69e-11 |      
+      270 |   0.7294 |  1.116502e+06 |   +3.27% |  7.62e-11 |      
+      280 |   0.6996 |  1.134114e+06 |   +1.58% |  1.24e-10 |      
+      290 |   0.6554 |  1.176842e+06 |   +3.77% |  2.01e-10 |      
+      300 |   0.6076 |  1.254244e+06 |   +6.58% |  3.24e-10 |      
+      310 |   0.5645 |  1.322299e+06 |   +5.43% |  5.24e-10 |      
+      320 |   0.5311 |  1.343405e+06 |   +1.60% |  8.52e-10 |      
+      330 |   0.4967 |  1.383390e+06 |   +2.98% |  1.38e-09 |      
+      340 |   0.4590 |  1.370251e+06 |   -0.95% |  2.25e-09 |      
+      350 |   0.4185 |  1.383800e+06 |   +0.99% |  3.66e-09 |      
+      360 |   0.3812 |  1.383179e+06 |   -0.04% |  5.96e-09 |      
+      370 |   0.3432 |  1.382676e+06 |   -0.04% |  9.70e-09 |      
+      380 |   0.3179 |  1.369763e+06 |   -0.93% |  1.43e-08 |      
+      390 |   0.2909 |  1.365679e+06 |   -0.30% |  2.10e-08 |      
+      400 |   0.2668 |  1.358207e+06 |   -0.55% |  3.10e-08 |      
+      410 |   0.2424 |  1.355924e+06 |   -0.17% |  4.57e-08 |      
+      420 |   0.2195 |  1.355462e+06 |   -0.03% |  6.73e-08 |      
+      430 |   0.1979 |  1.356414e+06 |   +0.07% |  9.91e-08 |      
+      440 |   0.1775 |  1.358548e+06 |   +0.16% |  1.46e-07 |      
+      450 |   0.1591 |  1.361273e+06 |   +0.20% |  2.15e-07 |      
+      460 |   0.1411 |  1.364961e+06 |   +0.27% |  3.17e-07 |      
+      470 |   0.1246 |  1.369593e+06 |   +0.34% |  4.66e-07 |      
+      480 |   0.1100 |  1.374163e+06 |   +0.33% |  6.86e-07 |      
+      487 |   0.0998 |  1.374860e+06 |          |  9.36e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 487
+[INFO GPL-1002] Placed Cell Area            1101702.6199
+[INFO GPL-1003] Available Free Area         1630045.8432
+[INFO GPL-1004] Minimum Feasible Density        0.6800 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.7510
+[INFO GPL-1008]     - For 80% usage of free space: 0.8448
+[INFO GPL-1014] Final placement area: 1101702.62 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 1375865.85
+Found 0 macro blocks.
+[INFO PPL-0001] Number of available slots 4760
+[INFO PPL-0002] Number of I/O             449
+[INFO PPL-0003] Number of I/O w/sink      410
+[INFO PPL-0004] Number of I/O w/o sink    39
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 82629.15 um.
+dft_flow: global_placement -routability_driven -timing_driven -density 0.55 -pad_left 2 -pad_right 2 -keep_resize_below_overflow 0
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 10.120 10.880 ) ( 1298.580 1297.440 ) um
+[INFO GPL-0016] Core area:                  1657681.098 um^2
+[INFO GPL-0036] Movable instances area:     1000489.549 um^2
+[INFO GPL-0037] Total instances area:       1028124.803 um^2
+[INFO GPL-0035] Pin density area adjust:    101213.071 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:             90381
+[INFO GPL-0007] Movable instances:               68294
+[INFO GPL-0008] Fixed instances:                 22087
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                  68474
+[INFO GPL-0011] Number of pins:                 240367
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 1308.650 1308.650 ) um
+[INFO GPL-0013] Placement BBox: ( 10.120 10.880 ) ( 1298.580 1297.440 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                1657681.098 um^2
+[INFO GPL-0017] Fixed instances area:        27635.254 um^2
+[INFO GPL-0018] Movable instances area:     1101702.620 um^2
+[INFO GPL-0019] Utilization:                    67.587 %
+[INFO GPL-0020] Standard cells area:        1101702.620 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 68294	Core center = 0	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00129807 HPWL: 1889599253
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00128035 HPWL: 1148388587
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00069792 HPWL: 946578752
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00062862 HPWL: 859408317
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00064447 HPWL: 807929994
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00072826 HPWL: 780312102
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.00075668 HPWL: 755907182
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00075276 HPWL: 741389403
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.00070988 HPWL: 734401730
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.00080705 HPWL: 729684520
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.00068092 HPWL: 723813413
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.00070522 HPWL: 720582878
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.00075956 HPWL: 713880153
+[InitialPlace]  Iter: 14 conjugate gradient residual: 0.00090599 HPWL: 710233803
+[InitialPlace]  Iter: 15 conjugate gradient residual: 0.00072501 HPWL: 707866619
+[InitialPlace]  Iter: 16 conjugate gradient residual: 0.00054476 HPWL: 704153076
+[InitialPlace]  Iter: 17 conjugate gradient residual: 0.00091720 HPWL: 701516942
+[InitialPlace]  Iter: 18 conjugate gradient residual: 0.00051004 HPWL: 697349998
+[InitialPlace]  Iter: 19 conjugate gradient residual: 0.00079967 HPWL: 694339415
+[InitialPlace]  Iter: 20 conjugate gradient residual: 0.00046048 HPWL: 689649465
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[WARNING GPL-0302] Target density 0.5500 is too low for the available free area.
+Automatically adjusting to uniform density 0.6800.
+[INFO GPL-0023] Placement target density:       0.6800
+[INFO GPL-0024] Movable insts average area:     16.132 um^2
+[INFO GPL-0025] Ideal bin area:                 23.723 um^2
+[INFO GPL-0026] Ideal bin count:                 69876
+[INFO GPL-0027] Total bin area:             1657681.098 um^2
+[INFO GPL-0028] Bin count (X, Y):         256 ,    256
+[INFO GPL-0029] Bin size (W * H):       5.033 *  5.026 um
+[INFO GPL-0030] Number of bins:                  65536
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9832 |  2.213532e+05 |   +0.00% |  8.75e-17 |      
+       10 |   0.9686 |  2.702704e+05 |  +22.10% |  1.42e-16 |      
+       20 |   0.9629 |  2.845040e+05 |   +5.27% |  2.30e-16 |      
+       30 |   0.9609 |  2.949160e+05 |   +3.66% |  3.75e-16 |      
+       40 |   0.9600 |  2.980443e+05 |   +1.06% |  6.10e-16 |      
+       50 |   0.9587 |  2.955502e+05 |   -0.84% |  9.94e-16 |      
+       60 |   0.9584 |  2.922230e+05 |   -1.13% |  1.62e-15 |      
+       70 |   0.9584 |  2.907900e+05 |   -0.49% |  2.64e-15 |      
+       80 |   0.9586 |  2.902860e+05 |   -0.17% |  4.29e-15 |      
+       90 |   0.9588 |  2.896288e+05 |   -0.23% |  6.99e-15 |      
+      100 |   0.9589 |  2.882710e+05 |   -0.47% |  1.14e-14 |      
+      110 |   0.9593 |  2.868634e+05 |   -0.49% |  1.86e-14 |      
+      120 |   0.9592 |  2.861821e+05 |   -0.24% |  3.02e-14 |      
+      130 |   0.9585 |  2.863846e+05 |   +0.07% |  4.92e-14 |      
+      140 |   0.9579 |  2.874389e+05 |   +0.37% |  8.02e-14 |      
+      150 |   0.9572 |  2.897870e+05 |   +0.82% |  1.31e-13 |      
+      160 |   0.9565 |  2.947446e+05 |   +1.71% |  2.13e-13 |      
+      170 |   0.9550 |  3.052845e+05 |   +3.58% |  3.46e-13 |      
+      180 |   0.9517 |  3.233526e+05 |   +5.92% |  5.63e-13 |      
+      190 |   0.9466 |  3.491640e+05 |   +7.98% |  9.14e-13 |      
+      200 |   0.9383 |  3.822962e+05 |   +9.49% |  1.48e-12 |      
+      210 |   0.9269 |  4.242668e+05 |  +10.98% |  2.41e-12 |      
+      220 |   0.9117 |  4.778214e+05 |  +12.62% |  3.90e-12 |      
+      230 |   0.8923 |  5.478172e+05 |  +14.65% |  6.30e-12 |      
+      240 |   0.8677 |  6.334912e+05 |  +15.64% |  1.02e-11 |      
+      250 |   0.8389 |  7.273632e+05 |  +14.82% |  1.64e-11 |      
+      260 |   0.8076 |  8.238367e+05 |  +13.26% |  2.64e-11 |      
+      270 |   0.7737 |  9.176434e+05 |  +11.39% |  4.26e-11 |      
+      280 |   0.7373 |  9.996075e+05 |   +8.93% |  6.87e-11 |      
+      290 |   0.6956 |  1.066184e+06 |   +6.66% |  1.11e-10 |      
+      300 |   0.6531 |  1.129467e+06 |   +5.94% |  1.80e-10 |      
+[INFO GPL-0100] Timing-driven iteration 1/2, virtual: true.
+[INFO GPL-0101]    Iter: 306, overflow: 0.631, keep resizer changes at: 0, HPWL: 1175032771
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     68475
+    final |     +3.9% |     276 |    1049 |           597 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 588 slew violations.
+[INFO RSZ-0036] Found 478 capacitance violations.
+[INFO RSZ-0039] Resized 276 instances.
+[INFO RSZ-0038] Inserted 1049 buffers in 597 nets.
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |     68293
+     6800 |     +0.3% |      22 |      342 |     61493
+    13600 |     +0.3% |      36 |      393 |     54693
+    20400 |     +0.3% |      43 |      423 |     47893
+    27200 |     +0.2% |     195 |      656 |     41093
+    34000 |     +0.2% |     207 |      694 |     34293
+    40800 |     +0.2% |     262 |      787 |     27493
+    47600 |     +0.0% |     409 |      937 |     20693
+    54400 |     +0.0% |     420 |      983 |     13893
+    61200 |     -0.5% |     677 |     1339 |      7093
+    68000 |     -1.4% |    1023 |     1752 |       293
+    final |     -1.5% |    1049 |     1771 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack -2.2e-09
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      310 |   0.6150 |  1.148695e+06 |   +1.70% |  2.91e-10 |      
+[INFO GPL-0038] Routability snapshot saved at iter = 315
+      314 |   0.5997 |  1.174129e+06 |          |           |      
+      320 |   0.5789 |  1.207398e+06 |   +5.11% |  4.72e-10 |      
+      330 |   0.5433 |  1.257063e+06 |   +4.11% |  7.64e-10 |      
+      340 |   0.5026 |  1.300537e+06 |   +3.46% |  1.24e-09 |      
+      350 |   0.4753 |  1.325146e+06 |   +1.89% |  2.01e-09 |      
+      360 |   0.4360 |  1.316179e+06 |   -0.68% |  3.28e-09 |      
+      370 |   0.3966 |  1.331990e+06 |   +1.20% |  5.33e-09 |      
+      380 |   0.3579 |  1.336053e+06 |   +0.31% |  8.67e-09 |      
+      390 |   0.3266 |  1.326891e+06 |   -0.69% |  1.33e-08 |      
+      400 |   0.3003 |  1.319120e+06 |   -0.59% |  1.96e-08 |      
+[INFO GPL-0040] Routability iteration: 1
+[WARNING GRT-0281] Net adv_r has a large fanout of 3075 terminals.
+[WARNING GRT-0281] Net clk has a large fanout of 9403 terminals.
+[INFO GPL-0041] Total routing overflow: 4.0961
+[INFO GPL-0042] Number of overflowed tiles: 53 (0.15%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 0.9865
+[INFO GPL-0044] Average top 1.0% routing congestion: 0.9422
+[INFO GPL-0045] Average top 2.0% routing congestion: 0.9022
+[INFO GPL-0046] Average top 5.0% routing congestion: 0.8522
+[INFO GPL-0047] Routability iteration weighted routing congestion: 0.9643
+[INFO GPL-0050] Weighted routing congestion is lower than target routing congestion(1.0100), end routability optimization.
+[INFO GPL-0090] Routability finished. Target routing congestion achieved succesfully.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      410 |   0.2742 |  1.311965e+06 |   -0.54% |  2.89e-08 |      
+      420 |   0.2508 |  1.305840e+06 |   -0.47% |  4.25e-08 |      
+      430 |   0.2252 |  1.303329e+06 |   -0.19% |  6.26e-08 |      
+      440 |   0.2042 |  1.302849e+06 |   -0.04% |  9.22e-08 |      
+[INFO GPL-0100] Timing-driven iteration 2/2, virtual: true.
+[INFO GPL-0101]    Iter: 446, overflow: 0.194, keep resizer changes at: 0, HPWL: 1303784497
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     68475
+    final |     +5.6% |     334 |    1532 |           677 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 678 slew violations.
+[INFO RSZ-0036] Found 530 capacitance violations.
+[INFO RSZ-0039] Resized 334 instances.
+[INFO RSZ-0038] Inserted 1532 buffers in 677 nets.
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |     68294
+     6800 |     +0.1% |      37 |      227 |     61494
+    13600 |     +0.2% |      56 |      290 |     54694
+    20400 |     +0.2% |      68 |      323 |     47894
+    27200 |     -0.1% |     288 |      598 |     41094
+    34000 |     -0.1% |     306 |      644 |     34294
+    40800 |     -0.3% |     420 |      753 |     27494
+    47600 |     -0.7% |     659 |      955 |     20694
+    54400 |     -0.6% |     671 |     1026 |     13894
+    61200 |     -1.4% |    1037 |     1516 |      7094
+    68000 |     -2.6% |    1499 |     1997 |       294
+    final |     -2.7% |    1531 |     2021 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack -2.2e-09
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      450 |   0.1837 |  1.304139e+06 |   +0.10% |  1.36e-07 |      
+      460 |   0.1639 |  1.307688e+06 |   +0.27% |  2.00e-07 |      
+      470 |   0.1460 |  1.309926e+06 |   +0.17% |  2.95e-07 |      
+      480 |   0.1293 |  1.313491e+06 |   +0.27% |  4.34e-07 |      
+      490 |   0.1146 |  1.318235e+06 |   +0.36% |  6.39e-07 |      
+      500 |   0.1020 |  1.324437e+06 |   +0.47% |  9.41e-07 |      
+      502 |   0.0998 |  1.325899e+06 |          |  1.06e-06 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 502
+[INFO GPL-1017] Routability mode iteration count: 86
+[INFO GPL-1005] Routability final weighted congestion: 0.8641
+[INFO GPL-1002] Placed Cell Area            1101702.6199
+[INFO GPL-1003] Available Free Area         1630045.8432
+[INFO GPL-1004] Minimum Feasible Density        0.6800 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.7510
+[INFO GPL-1008]     - For 80% usage of free space: 0.8448
+[INFO GPL-1011] Original area (um^2): 1101702.62
+[INFO GPL-1012] Total routability artificial inflation: 0.00 (+0.00%)
+[INFO GPL-1013] Total timing-driven delta area: 0.00 (+0.00%)
+[INFO GPL-1014] Final placement area: 1101702.62 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 1327119.93
+STEP global_place 335.32 s
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     68475
+    final |     +6.0% |     391 |    2008 |           717 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 772 slew violations.
+[INFO RSZ-0036] Found 592 capacitance violations.
+[INFO RSZ-0039] Resized 391 instances.
+[INFO RSZ-0038] Inserted 2008 buffers in 717 nets.
+[INFO RSZ-0504] Runtime: 41.16s
+[INFO RSZ-0042] Inserted 2 tie sky130_fd_sc_hd__conb_1 instances.
+[INFO DPL-0006] Core area: 1657681.10 um^2
+[INFO DPL-0007] Movable instances area: 699874.99 um^2
+[INFO DPL-0008] Fixed instances area within core: 27635.25 um^2
+[INFO DPL-0009] Utilization: 43.9%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 92390 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |      18142 |      9832 |      8271
+        1 |       8597 |      1877 |      6711
+        2 |       5378 |       904 |      4438
+        3 |       3719 |       579 |      3137
+        4 |       2658 |       360 |      2298
+        5 |       1354 |       210 |      1144
+        6 |        993 |       133 |       860
+        7 |        609 |        81 |       507
+        8 |        269 |        45 |       224
+        9 |        277 |        41 |       236
+       10 |        260 |        34 |       226
+       17 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 17.
+[INFO DPL-0500] Runtime: 11.62s
+Placement Analysis
+---------------------------------
+total displacement     215190.8 u
+average displacement        2.3 u
+max displacement           26.0 u
+original HPWL         1637208.7 u
+legalized HPWL        1779894.6 u
+delta HPWL                    9 %
+
+STEP repair_design 58.096 s
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_4
+                    sky130_fd_sc_hd__clkbuf_8
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0007] Net "clk" found for clock "clk".
+[INFO CTS-0010]  Clock net "clk" has 9400 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 2 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 9400.
+[INFO CTS-0059]  Register sinks will be clustered with maximum cluster diameter of 100.0 um and based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from max clustering size of 10 and clustering diameter of 100.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 1304.
+[INFO CTS-0024]  Normalized sink region: [(0.808885, 1.29951), (94.5114, 95.0348)].
+[INFO CTS-0025]     Width:  93.7025.
+[INFO CTS-0026]     Height: 93.7353.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 652
+    Sub-region size: 93.7025 X 46.8676
+[INFO CTS-0034]     Segment length (rounded): 24.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 326
+    Sub-region size: 46.8513 X 46.8676
+[INFO CTS-0034]     Segment length (rounded): 24.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 163
+    Sub-region size: 46.8513 X 23.4338
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 82
+    Sub-region size: 23.4256 X 23.4338
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 5
+    Direction: Vertical
+    Sinks per sub-region: 41
+    Sub-region size: 23.4256 X 11.7169
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 6
+    Direction: Horizontal
+    Sinks per sub-region: 21
+    Sub-region size: 11.7128 X 11.7169
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 7
+    Direction: Vertical
+    Sinks per sub-region: 11
+    Sub-region size: 11.7128 X 5.8585
+[INFO CTS-0034]     Segment length (rounded): 2.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2505.716 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 1304.
+[INFO CTS-0018]     Created 1509 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 6.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 6.
+[INFO CTS-0015]     Created 1509 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:20, 3:38, 4:31, 5:75, 6:146, 7:396, 8:433, 9:212, 10:22, 11:8, 12:8, 13:16, 14:6, 15:10, 16:6, 17:2, 18:2, 19:1..
+[INFO CTS-0017]     Max level of the clock tree: 7.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 10550
+[INFO CTS-0100]  Leaf buffers 1304
+[INFO CTS-0101]  Average sink wire length 2341.90 um
+[INFO CTS-0102]  Path depth 5 - 6
+[INFO CTS-0207]  Dummy loads inserted 1150
+[INFO CTS-0500] Runtime: 13.48s
+[INFO RSZ-0058] Using max wire length 2506um.
+[INFO DPL-0006] Core area: 1657681.10 um^2
+[INFO DPL-0007] Movable instances area: 731550.36 um^2
+[INFO DPL-0008] Fixed instances area within core: 27635.25 um^2
+[INFO DPL-0009] Utilization: 45.8%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 95049 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |       8529 |      2154 |      6369
+        1 |       2419 |       565 |      1854
+        2 |       1154 |       188 |       966
+        3 |        600 |        95 |       505
+        4 |        686 |        68 |       606
+        5 |        362 |        42 |       320
+        6 |        153 |        21 |       132
+        7 |        128 |        14 |       114
+        8 |        116 |        19 |        97
+        9 |        179 |        13 |       166
+       10 |         77 |        12 |        65
+       20 |          1 |         1 |         0
+       21 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 21.
+[INFO DPL-0500] Runtime: 11.09s
+Placement Analysis
+---------------------------------
+total displacement      19239.2 u
+average displacement        0.2 u
+max displacement           25.5 u
+original HPWL         1877372.5 u
+legalized HPWL        1883169.2 u
+delta HPWL                    0 %
+
+STEP cts 28.417 s
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove SplitLoadMove 
+[INFO RSZ-0094] Found 63 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 1 out of 63 (0.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -2.151 |     -174.1 |      -41.9 |     63 | _122274_/D
+     225* |       0 |     156 |       52 |      0 |    22 |    +0.1% |   -0.188 |      -93.3 |       -2.5 |     63 | _120492_/D
+    final |       0 |     192 |       52 |      0 |    22 |    +0.1% |   -0.147 |      -86.4 |       -0.3 |      4 | _122118_/D
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0045] Inserted 52 buffers, 10 to split loads.
+[INFO RSZ-0051] Resized 192 instances: 192 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 22 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0505] Runtime: 18.49s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.52s
+[INFO DPL-0006] Core area: 1657681.10 um^2
+[INFO DPL-0007] Movable instances area: 732341.12 um^2
+[INFO DPL-0008] Fixed instances area within core: 27635.25 um^2
+[INFO DPL-0009] Utilization: 45.8%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 95101 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |        122 |        52 |        70
+        1 |         45 |        17 |        28
+        2 |          5 |         3 |         2
+        3 |          2 |         2 |         0
+        4 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 4.
+[INFO DPL-0500] Runtime: 3.33s
+Placement Analysis
+---------------------------------
+total displacement        441.8 u
+average displacement        0.0 u
+max displacement           16.1 u
+original HPWL         1887192.0 u
+legalized HPWL        1887470.0 u
+delta HPWL                    0 %
+
+STEP repair_timing 28.399 s
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     437
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   fft_top
+Die area:                 ( 0 0 ) ( 1308650 1308650 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     95101
+Number of terminals:      449
+Number of snets:          2
+Number of nets:           72044
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 254.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 2260273.
+[INFO DRT-0033] mcon shape region query size = 95266.
+[INFO DRT-0033] met1 shape region query size = 347759.
+[INFO DRT-0033] via shape region query size = 111390.
+[INFO DRT-0033] met2 shape region query size = 67020.
+[INFO DRT-0033] via2 shape region query size = 89112.
+[INFO DRT-0033] met3 shape region query size = 67097.
+[INFO DRT-0033] via3 shape region query size = 89112.
+[INFO DRT-0033] met4 shape region query size = 26790.
+[INFO DRT-0033] via4 shape region query size = 4418.
+[INFO DRT-0033] met5 shape region query size = 4512.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0078]   Complete 1516 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0081]   Complete 254 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0082]   Complete 20000 groups.
+[INFO DRT-0082]   Complete 30000 groups.
+[INFO DRT-0082]   Complete 40000 groups.
+[INFO DRT-0082]   Complete 50000 groups.
+[INFO DRT-0082]   Complete 60000 groups.
+[INFO DRT-0082]   Complete 70000 groups.
+[INFO DRT-0084]   Complete 73014 groups.
+#scanned instances     = 95101
+#unique  instances     = 254
+#stdCellGenAp          = 7443
+#stdCellValidPlanarAp  = 42
+#stdCellValidViaAp     = 5820
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 248207
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:01:43, elapsed time = 00:01:27, memory = 1273.27 (MB), peak = 1349.68 (MB)
+STEP global_route 116.581 s
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     73196
+[WARNING RSZ-0104] Net s_axil_wstrb[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wstrb[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wstrb[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_awprot[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_awprot[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_awprot[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_awaddr[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_awaddr[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_arprot[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_arprot[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_arprot[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_araddr[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_araddr[0] only has one pin. Check if it is intended to be dangling.
+    final |     +0.1% |      98 |      25 |            24 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 115 slew violations.
+[INFO RSZ-0036] Found 22 capacitance violations.
+[INFO RSZ-0039] Resized 98 instances.
+[INFO RSZ-0038] Inserted 25 buffers in 24 nets.
+[INFO RSZ-0504] Runtime: 28.50s
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove SplitLoadMove 
+[INFO RSZ-0094] Found 144 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 1 out of 144 (0.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -1.803 |     -250.4 |      -81.1 |    144 | _122118_/D
+     403* |       0 |     251 |      175 |      0 |    48 |    +0.3% |   -0.227 |     -101.9 |       -6.2 |    144 | _122118_/D
+    final |       0 |     330 |      175 |      0 |    65 |    +0.3% |   -0.211 |      -90.4 |       -1.3 |     10 | _122019_/D
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0045] Inserted 175 buffers, 7 to split loads.
+[INFO RSZ-0051] Resized 330 instances: 330 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 65 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0505] Runtime: 128.85s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 1.35s
+[INFO DPL-0006] Core area: 1657681.10 um^2
+[INFO DPL-0007] Movable instances area: 735608.01 um^2
+[INFO DPL-0008] Fixed instances area within core: 27635.25 um^2
+[INFO DPL-0009] Utilization: 46.0%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 95301 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |        788 |       246 |       542
+        1 |        280 |        75 |       205
+        2 |        300 |        59 |       241
+        3 |        130 |        22 |       108
+        4 |         89 |        11 |        78
+        5 |         81 |        12 |        69
+        6 |         50 |         8 |        42
+        7 |         25 |         5 |        20
+        8 |          1 |         1 |         0
+        9 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 9.
+[INFO DPL-0500] Runtime: 4.37s
+Placement Analysis
+---------------------------------
+total displacement       1828.4 u
+average displacement        0.0 u
+max displacement           19.2 u
+original HPWL         1893470.2 u
+legalized HPWL        1894777.3 u
+delta HPWL                    0 %
+
+[INFO GRT-0012] Found 153 antenna violations.
+[INFO GRT-0302] Inserted 153 jumpers for 128 nets.
+[INFO GRT-0012] Found 27 antenna violations.
+[INFO DPL-0006] Core area: 1657681.10 um^2
+[INFO DPL-0007] Movable instances area: 734868.55 um^2
+[INFO DPL-0008] Fixed instances area within core: 28765.09 um^2
+[INFO DPL-0009] Utilization: 46.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 95457 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |        270 |       110 |       160
+        1 |        618 |       122 |       496
+        2 |        530 |        77 |       453
+        3 |        521 |        66 |       455
+        4 |        341 |        51 |       290
+        5 |        210 |        31 |       179
+        6 |        110 |        20 |        90
+        7 |        142 |        15 |       127
+        8 |         10 |         7 |         3
+        9 |          1 |         1 |         0
+       10 |         17 |         3 |        14
+       16 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 16.
+[INFO DPL-0500] Runtime: 5.17s
+[INFO GRT-0015] Inserted 156 diodes.
+[INFO GRT-0012] Found 13 antenna violations.
+[INFO GRT-0302] Inserted 6 jumpers for 4 nets.
+[INFO GRT-0012] Found 9 antenna violations.
+[INFO DPL-0006] Core area: 1657681.10 um^2
+[INFO DPL-0007] Movable instances area: 735728.12 um^2
+[INFO DPL-0008] Fixed instances area within core: 27990.60 um^2
+[INFO DPL-0009] Utilization: 46.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 95491 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |         26 |        26 |         0
+        1 |          6 |         6 |         0
+        2 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 2.
+[INFO DPL-0500] Runtime: 2.04s
+[INFO GRT-0015] Inserted 34 diodes.
+[INFO GRT-0012] Found 1 antenna violations.
+[INFO GRT-0302] Inserted 0 jumpers for 0 nets.
+[INFO GRT-0012] Found 1 antenna violations.
+[INFO DPL-0006] Core area: 1657681.10 um^2
+[INFO DPL-0007] Movable instances area: 736053.43 um^2
+[INFO DPL-0008] Fixed instances area within core: 27670.29 um^2
+[INFO DPL-0009] Utilization: 46.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 95493 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |          2 |         2 |         0
+        1 |          2 |         2 |         0
+        2 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 2.
+[INFO DPL-0500] Runtime: 3.55s
+[INFO GRT-0015] Inserted 2 diodes.
+[INFO GRT-0012] Found 1 antenna violations.
+[INFO GRT-0302] Inserted 0 jumpers for 0 nets.
+[INFO GRT-0012] Found 1 antenna violations.
+[INFO DPL-0006] Core area: 1657681.10 um^2
+[INFO DPL-0007] Movable instances area: 736058.44 um^2
+[INFO DPL-0008] Fixed instances area within core: 27667.79 um^2
+[INFO DPL-0009] Utilization: 46.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 95494 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |          1 |         1 |         0
+        1 |          2 |         2 |         0
+        2 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 2.
+[INFO DPL-0500] Runtime: 2.80s
+[INFO GRT-0015] Inserted 1 diodes.
+[INFO GRT-0012] Found 0 antenna violations.
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     73396
+[WARNING RSZ-0104] Net s_axil_wstrb[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wstrb[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wstrb[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_wdata[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_awprot[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_awprot[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_awprot[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_awaddr[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_awaddr[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_arprot[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_arprot[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_arprot[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_araddr[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net s_axil_araddr[0] only has one pin. Check if it is intended to be dangling.
+    final |     +0.0% |       5 |       0 |             0 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 5 slew violations.
+[INFO RSZ-0039] Resized 5 instances.
+[INFO RSZ-0504] Runtime: 17.47s
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove SplitLoadMove 
+[INFO RSZ-0094] Found 12 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 1 out of 12 (0.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.230 |      -91.1 |       -1.5 |     12 | _122019_/D
+      69* |       0 |      25 |       16 |      0 |    31 |    +0.0% |   -0.069 |      -86.6 |       -0.4 |     12 | _122019_/D
+    final |       0 |      31 |       16 |      0 |    37 |    +0.0% |   -0.055 |      -86.2 |       -0.2 |      5 | _122730_/D
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0040] Inserted 16 buffers.
+[INFO RSZ-0051] Resized 31 instances: 31 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 37 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0505] Runtime: 27.03s
+[INFO DPL-0006] Core area: 1657681.10 um^2
+[INFO DPL-0007] Movable instances area: 736361.23 um^2
+[INFO DPL-0008] Fixed instances area within core: 27635.25 um^2
+[INFO DPL-0009] Utilization: 46.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 95510 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |         38 |        14 |        24
+        1 |         25 |         5 |        20
+        2 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 2.
+[INFO DPL-0500] Runtime: 2.56s
+Placement Analysis
+---------------------------------
+total displacement        144.7 u
+average displacement        0.0 u
+max displacement            9.6 u
+original HPWL         1896496.5 u
+legalized HPWL        1896606.9 u
+delta HPWL                    0 %
+
+[INFO GRT-0012] Found 0 antenna violations.
+STEP post_grt_repair 318.985 s
+[INFO DRT-0156] guideIn read 100000 guides.
+[INFO DRT-0156] guideIn read 200000 guides.
+[INFO DRT-0156] guideIn read 300000 guides.
+[INFO DRT-0156] guideIn read 400000 guides.
+[INFO DRT-0156] guideIn read 500000 guides.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 199573.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 170752.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 85721.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 4618.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 2331.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 47.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0501] Runtime: 2987.70s
+[INFO ANT-0002] Found 61 net violations.
+[INFO ANT-0001] Found 69 pin violations.
+[INFO GRT-0012] Found 61 antenna violations.
+[WARNING GRT-0243] Unable to repair antennas on net with diodes.
+[INFO DPL-0006] Core area: 1657681.10 um^2
+[INFO DPL-0007] Movable instances area: 67.56 um^2
+[INFO DPL-0008] Fixed instances area within core: 764216.69 um^2
+[INFO DPL-0009] Utilization: 46.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 95625 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |         81 |        21 |        30
+        1 |         17 |         9 |         8
+        2 |          2 |         2 |         0
+        3 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 3.
+[INFO DPL-0500] Runtime: 3.46s
+[INFO GRT-0015] Inserted 115 diodes.
+[INFO DRT-0156] guideIn read 100000 guides.
+[INFO DRT-0156] guideIn read 200000 guides.
+[INFO DRT-0156] guideIn read 300000 guides.
+[INFO DRT-0156] guideIn read 400000 guides.
+[INFO DRT-0156] guideIn read 500000 guides.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 199632.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 170774.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 85676.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 4488.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 2219.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 10.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0501] Runtime: 911.49s
+[INFO ANT-0002] Found 3 net violations.
+[INFO ANT-0001] Found 4 pin violations.
+[INFO GRT-0012] Found 3 antenna violations.
+[INFO DPL-0006] Core area: 1657681.10 um^2
+[INFO DPL-0007] Movable instances area: 0.00 um^2
+[INFO DPL-0008] Fixed instances area within core: 764294.27 um^2
+[INFO DPL-0009] Utilization: 46.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 95629 cells
+[INFO DPL-0500] Runtime: 3.23s
+[INFO GRT-0015] Inserted 4 diodes.
+[INFO DRT-0156] guideIn read 100000 guides.
+[INFO DRT-0156] guideIn read 200000 guides.
+[INFO DRT-0156] guideIn read 300000 guides.
+[INFO DRT-0156] guideIn read 400000 guides.
+[INFO DRT-0156] guideIn read 500000 guides.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 199634.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 170773.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 85677.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 4491.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 2220.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 10.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0501] Runtime: 624.91s
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+STEP detailed_route 4657.206 s
+[INFO DPL-0001] Placed 184372 filler instances.
+STEP save 23.905 s
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[WARNING RCX-0514] The ext_model_file option is deprecated. Use set_extraction_rules_file command instead.
+[INFO RCX-0435] Reading extraction model file ~/eda/OpenROAD/test/sky130hd/sky130hd.rcx_rules ...
+[INFO RCX-0436] RC segment generation fft_top (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 300543 rc segments
+[INFO RCX-0439] Coupling Cap extraction fft_top ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 20% of 558792 wires extracted
+[INFO RCX-0442] 55% of 558792 wires extracted
+[INFO RCX-0442] 71% of 558792 wires extracted
+[INFO RCX-0442] 100% of 558792 wires extracted
+[INFO RCX-0045] Extract 72260 nets, 372764 rsegs, 372764 caps, 571520 ccs
+[INFO RCX-0443] 72260 nets finished
+STEP extract 99.042 s
+Design area 764294 um^2 46% utilization.
+STEP reports 43.948 s

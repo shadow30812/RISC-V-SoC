@@ -1,0 +1,10 @@
+=== start 2026-11-26 13:46:10
+dft_flow/scripts/run_pnr_scan.sh: line 19: 36727 Segmentation fault      (core dumped) env ASIC_DESIGN=$d ASIC_OUT=$o ASIC_DFT=1 ASIC_DFT_CHAINS=$n ASIC_DFT_MAXLEN=$maxlen ${NETLIST:+ASIC_NETLIST=$NETLIST} taskset -c 0-11 nice -n 19 "$OPENROAD" -no_init -exit asic_flow/pnr.tcl > "$o/openroad.log" 2>&1
+rv32 scan 16 chains: 1023 s, exit 139
+fft baseline: 5890 s, exit 0
+kf baseline: 7072 s, exit 0
+dft_flow/scripts/run_pnr_scan.sh: line 19: 69098 Segmentation fault      (core dumped) env ASIC_DESIGN=$d ASIC_OUT=$o ASIC_DFT=1 ASIC_DFT_CHAINS=$n ASIC_DFT_MAXLEN=$maxlen ${NETLIST:+ASIC_NETLIST=$NETLIST} taskset -c 0-11 nice -n 19 "$OPENROAD" -no_init -exit asic_flow/pnr.tcl > "$o/openroad.log" 2>&1
+kf scan 16 chains: 162 s, exit 139
+dft_flow/scripts/run_pnr_scan.sh: line 19: 68216 Segmentation fault      (core dumped) env ASIC_DESIGN=$d ASIC_OUT=$o ASIC_DFT=1 ASIC_DFT_CHAINS=$n ASIC_DFT_MAXLEN=$maxlen ${NETLIST:+ASIC_NETLIST=$NETLIST} taskset -c 0-11 nice -n 19 "$OPENROAD" -no_init -exit asic_flow/pnr.tcl > "$o/openroad.log" 2>&1
+fft scan 16 chains: 548 s, exit 139
+=== done 2026-11-26 15:50:31

@@ -1,0 +1,636 @@
+{
+ "design": "dbg",
+ "top": "rv_debug_top",
+ "clocks": [
+  "clk",
+  "tck"
+ ],
+ "drc_synth": {
+  "cells": 2551,
+  "flops": 570,
+  "flops_by_type": {
+   "sky130_fd_sc_hd__dfrtn_1": 1,
+   "sky130_fd_sc_hd__dfrtp_1": 415,
+   "sky130_fd_sc_hd__dfstp_1": 8,
+   "sky130_fd_sc_hd__edfxtp_1": 146
+  },
+  "latches": 0,
+  "clock_edges": {
+   "tck rising": 209,
+   "clk rising": 360,
+   "tck falling": 1
+  },
+  "async_roots": {
+   "port:rst_n": 296,
+   "logic:sky130_fd_sc_hd__dfrtp_1 _3729_": 99,
+   "logic:sky130_fd_sc_hd__and2_0 _2484_": 27,
+   "port:ext_rst_n": 2
+  },
+  "violations": 126,
+  "violation_groups": [
+   {
+    "pin": "RESET_B",
+    "root": "logic",
+    "driver": "sky130_fd_sc_hd__dfrtp_1 _3729_",
+    "flops": 98
+   },
+   {
+    "pin": "RESET_B",
+    "root": "logic",
+    "driver": "sky130_fd_sc_hd__and2_0 _2484_",
+    "flops": 25
+   },
+   {
+    "pin": "SET_B",
+    "root": "logic",
+    "driver": "sky130_fd_sc_hd__and2_0 _2484_",
+    "flops": 2
+   },
+   {
+    "pin": "SET_B",
+    "root": "logic",
+    "driver": "sky130_fd_sc_hd__dfrtp_1 _3729_",
+    "flops": 1
+   }
+  ]
+ },
+ "test_mux": "rv_debug_top: 2 reset roots fixed (_2484_ -> u_dtm.u_tap.arst_n, _3729_ -> u_rst_tck.sync_chain[1]), 126 set / reset pins moved; added port test_mode and 2 or2_1 cells",
+ "drc_fixed": {
+  "cells": 2553,
+  "flops": 570,
+  "async_roots": {
+   "port:rst_n": 296,
+   "test_mode:sky130_fd_sc_hd__or2_1 dft_tm_or_1": 99,
+   "test_mode:sky130_fd_sc_hd__or2_1 dft_tm_or_0": 27,
+   "port:ext_rst_n": 2
+  },
+  "violations": 0
+ },
+ "pnr_netlist": "dft_flow/runs/dbg/fix/netlist_tm.v",
+ "held_in_test": {
+  "ext_rst_n": 1,
+  "rst_n": 1,
+  "test_mode": 1
+ },
+ "tie_ports": "rv_debug_top: ext_rst_n tied to 1 on 2 pins\nrv_debug_top: rst_n tied to 1 on 296 pins\nrv_debug_top: test_mode tied to 1 on 2 pins",
+ "bench": "rv_debug_top: 156 PI (3 read by no gate: clocks / resets / unused), 570 PPI (1 read by no gate), 314 PO + 570 PPO, 3560 gates, 1 unread gates removed, 9 outputs tied to a constant (left out)",
+ "atalanta": {
+  "patterns_before_compaction": 2505,
+  "patterns": 1940,
+  "fault_coverage_pct": 99.787,
+  "collapsed_faults": 10794,
+  "redundant": 23,
+  "aborted": 0,
+  "cpu_s": 1.567,
+  "wall_s": 1.0,
+  "to_gates_s": 1.3
+ },
+ "cellsim_atpg": {
+  "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/dbg/atpg/atpg_netlist.v",
+  "top": "rv_debug_top",
+  "patterns": 1940,
+  "cells": 2553,
+  "response_check": {
+   "outputs": 875,
+   "patterns": 1940,
+   "mismatching_bits": 0
+  },
+  "mode": "all",
+  "faults": 18336,
+  "classes": {
+   "sim": 14678,
+   "clock / reset": 2518,
+   "scan path": 1140
+  },
+  "detected_by_patterns": 14475,
+  "scan_path": 1140,
+  "redundant_constant": 19,
+  "undetected": 184,
+  "coverage": 0.9871665191553926,
+  "test_coverage": 0.9883536932717261,
+  "redundant_list": [
+   "_3878_/HI sa1 (conb_1)",
+   "_3879_/LO sa0 (conb_1)",
+   "_4038_/A sa1 (buf_2)",
+   "_4038_/X sa1 (buf_2)",
+   "_4039_/A sa1 (buf_2)",
+   "_4039_/X sa1 (buf_2)",
+   "_4040_/A sa1 (buf_2)",
+   "_4040_/X sa1 (buf_2)",
+   "_4041_/A sa1 (buf_2)",
+   "_4041_/X sa1 (buf_2)",
+   "_4082_/A sa0 (buf_2)",
+   "_4082_/X sa0 (buf_2)",
+   "_4083_/A sa0 (buf_2)",
+   "_4083_/X sa0 (buf_2)",
+   "_4132_/A sa0 (buf_2)",
+   "_4132_/X sa0 (buf_2)",
+   "_4133_/A sa0 (buf_2)",
+   "_4133_/X sa0 (buf_2)",
+   "_3728_/D sa1 (dfrtp_1)"
+  ],
+  "wall_s": 2.3
+ },
+ "topup": {
+  "atpg_patterns": 1940,
+  "topup_patterns": 59,
+  "undetected_before": 203,
+  "undetected_after": 59,
+  "batches": 15,
+  "batch": 4096,
+  "seed": 1,
+  "wall_s": 1.1
+ },
+ "cellsim_full": {
+  "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/dbg/atpg/atpg_netlist.v",
+  "top": "rv_debug_top",
+  "patterns": 1999,
+  "cells": 2553,
+  "mode": "all",
+  "faults": 18336,
+  "classes": {
+   "sim": 14678,
+   "clock / reset": 2518,
+   "scan path": 1140
+  },
+  "detected_by_patterns": 14619,
+  "scan_path": 1140,
+  "redundant_constant": 19,
+  "undetected": 40,
+  "coverage": 0.9962700720697939,
+  "test_coverage": 0.9974681941895057,
+  "undetected_list": [
+   "_1689_/A sa1 (nand3_1)",
+   "_1730_/A_N sa0 (nand2b_1)",
+   "_1898_/A sa0 (nor2b_1)",
+   "_1907_/A1 sa0 (o22ai_1)",
+   "_1909_/A sa1 (nand2_1)",
+   "_1947_/A sa1 (nand4_1)",
+   "_1947_/B sa1 (nand4_1)",
+   "_1948_/A sa0 (nor3_1)",
+   "_1949_/A sa0 (nor4_1)",
+   "_1949_/B sa0 (nor4_1)",
+   "_1951_/A sa1 (and4_1)",
+   "_1951_/B sa1 (and4_1)",
+   "_1953_/A sa1 (nand4_1)",
+   "_1953_/B sa1 (nand4_1)",
+   "_1955_/A sa0 (nor4_1)",
+   "_1955_/B sa0 (nor4_1)",
+   "_1956_/A sa1 (nand3_1)",
+   "_1957_/A sa1 (and4_1)",
+   "_1957_/B sa1 (and4_1)",
+   "_1959_/A sa1 (nand4_1)",
+   "_1959_/B sa1 (nand4_1)",
+   "_1963_/A1 sa1 (a31o_1)",
+   "_2016_/A1 sa1 (a31oi_1)",
+   "_2357_/B sa1 (nand2_1)",
+   "_2358_/A1 sa0 (a2111o_1)",
+   "_2358_/A2 sa0 (a2111o_1)",
+   "_2358_/A2 sa1 (a2111o_1)",
+   "_2419_/B sa0 (or3_1)",
+   "_2420_/A1 sa0 (o21ai_0)",
+   "_2420_/A1 sa1 (o21ai_0)",
+   "_2420_/A2 sa1 (o21ai_0)",
+   "_2442_/A sa1 (and3_1)",
+   "_2442_/C sa1 (and3_1)",
+   "_2443_/A sa1 (nand4_1)",
+   "_2454_/B sa1 (nand4_1)",
+   "_2464_/C sa1 (nand3_1)",
+   "_2465_/A sa1 (nand2_1)",
+   "_2472_/A3 sa0 (o31ai_1)",
+   "_2473_/A sa1 (nand2_1)",
+   "_2987_/A2 sa0 (o311a_1)"
+  ],
+  "redundant_list": [
+   "_3878_/HI sa1 (conb_1)",
+   "_3879_/LO sa0 (conb_1)",
+   "_4038_/A sa1 (buf_2)",
+   "_4038_/X sa1 (buf_2)",
+   "_4039_/A sa1 (buf_2)",
+   "_4039_/X sa1 (buf_2)",
+   "_4040_/A sa1 (buf_2)",
+   "_4040_/X sa1 (buf_2)",
+   "_4041_/A sa1 (buf_2)",
+   "_4041_/X sa1 (buf_2)",
+   "_4082_/A sa0 (buf_2)",
+   "_4082_/X sa0 (buf_2)",
+   "_4083_/A sa0 (buf_2)",
+   "_4083_/X sa0 (buf_2)",
+   "_4132_/A sa0 (buf_2)",
+   "_4132_/X sa0 (buf_2)",
+   "_4133_/A sa0 (buf_2)",
+   "_4133_/X sa0 (buf_2)",
+   "_3728_/D sa1 (dfrtp_1)"
+  ],
+  "wall_s": 0.9
+ },
+ "cellsim_topup": {
+  "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/dbg/atpg/atpg_netlist.v",
+  "top": "rv_debug_top",
+  "patterns": 1999,
+  "cells": 2553,
+  "mode": "all",
+  "faults": 18336,
+  "classes": {
+   "sim": 14678,
+   "clock / reset": 2518,
+   "scan path": 1140
+  },
+  "detected_by_patterns": 14619,
+  "scan_path": 1140,
+  "redundant_constant": 19,
+  "undetected": 40,
+  "coverage": 0.9962700720697939,
+  "test_coverage": 0.9974681941895057,
+  "undetected_list": [
+   "_1689_/A sa1 (nand3_1)",
+   "_1730_/A_N sa0 (nand2b_1)",
+   "_1898_/A sa0 (nor2b_1)",
+   "_1907_/A1 sa0 (o22ai_1)",
+   "_1909_/A sa1 (nand2_1)",
+   "_1947_/A sa1 (nand4_1)",
+   "_1947_/B sa1 (nand4_1)",
+   "_1948_/A sa0 (nor3_1)",
+   "_1949_/A sa0 (nor4_1)",
+   "_1949_/B sa0 (nor4_1)",
+   "_1951_/A sa1 (and4_1)",
+   "_1951_/B sa1 (and4_1)",
+   "_1953_/A sa1 (nand4_1)",
+   "_1953_/B sa1 (nand4_1)",
+   "_1955_/A sa0 (nor4_1)",
+   "_1955_/B sa0 (nor4_1)",
+   "_1956_/A sa1 (nand3_1)",
+   "_1957_/A sa1 (and4_1)",
+   "_1957_/B sa1 (and4_1)",
+   "_1959_/A sa1 (nand4_1)",
+   "_1959_/B sa1 (nand4_1)",
+   "_1963_/A1 sa1 (a31o_1)",
+   "_2016_/A1 sa1 (a31oi_1)",
+   "_2357_/B sa1 (nand2_1)",
+   "_2358_/A1 sa0 (a2111o_1)",
+   "_2358_/A2 sa0 (a2111o_1)",
+   "_2358_/A2 sa1 (a2111o_1)",
+   "_2419_/B sa0 (or3_1)",
+   "_2420_/A1 sa0 (o21ai_0)",
+   "_2420_/A1 sa1 (o21ai_0)",
+   "_2420_/A2 sa1 (o21ai_0)",
+   "_2442_/A sa1 (and3_1)",
+   "_2442_/C sa1 (and3_1)",
+   "_2443_/A sa1 (nand4_1)",
+   "_2454_/B sa1 (nand4_1)",
+   "_2464_/C sa1 (nand3_1)",
+   "_2465_/A sa1 (nand2_1)",
+   "_2472_/A3 sa0 (o31ai_1)",
+   "_2473_/A sa1 (nand2_1)",
+   "_2987_/A2 sa0 (o311a_1)"
+  ],
+  "wall_s": 1.2
+ },
+ "sat": {
+  "checked": 40,
+  "redundant": 9,
+  "testable": 31,
+  "witness_confirmed": 31,
+  "errors": 0,
+  "sat_patterns_added": 31
+ },
+ "cellsim_final": {
+  "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/dbg/atpg/atpg_netlist.v",
+  "top": "rv_debug_top",
+  "patterns": 2030,
+  "cells": 2553,
+  "mode": "all",
+  "faults": 18336,
+  "classes": {
+   "sim": 14678,
+   "clock / reset": 2518,
+   "scan path": 1140
+  },
+  "detected_by_patterns": 14650,
+  "scan_path": 1140,
+  "redundant_constant": 19,
+  "undetected": 9,
+  "coverage": 0.9982298647110887,
+  "test_coverage": 0.9994303436926387,
+  "undetected_list": [
+   "_1898_/A sa0 (nor2b_1)",
+   "_1907_/A1 sa0 (o22ai_1)",
+   "_1909_/A sa1 (nand2_1)",
+   "_2358_/A2 sa1 (a2111o_1)",
+   "_2464_/C sa1 (nand3_1)",
+   "_2465_/A sa1 (nand2_1)",
+   "_2472_/A3 sa0 (o31ai_1)",
+   "_2473_/A sa1 (nand2_1)",
+   "_2987_/A2 sa0 (o311a_1)"
+  ],
+  "redundant_list": [
+   "_3878_/HI sa1 (conb_1)",
+   "_3879_/LO sa0 (conb_1)",
+   "_4038_/A sa1 (buf_2)",
+   "_4038_/X sa1 (buf_2)",
+   "_4039_/A sa1 (buf_2)",
+   "_4039_/X sa1 (buf_2)",
+   "_4040_/A sa1 (buf_2)",
+   "_4040_/X sa1 (buf_2)",
+   "_4041_/A sa1 (buf_2)",
+   "_4041_/X sa1 (buf_2)",
+   "_4082_/A sa0 (buf_2)",
+   "_4082_/X sa0 (buf_2)",
+   "_4083_/A sa0 (buf_2)",
+   "_4083_/X sa0 (buf_2)",
+   "_4132_/A sa0 (buf_2)",
+   "_4132_/X sa0 (buf_2)",
+   "_4133_/A sa0 (buf_2)",
+   "_4133_/X sa0 (buf_2)",
+   "_3728_/D sa1 (dfrtp_1)"
+  ],
+  "wall_s": 1.5,
+  "sat_redundant": 9,
+  "unresolved": 0,
+  "test_coverage_sat": 1.0
+ },
+ "replay": {
+  "pnr_scan_1": {
+   "chains": 3,
+   "lengths": [
+    209,
+    360,
+    1
+   ],
+   "flops": 570,
+   "on_chains": 570,
+   "chain_buffers": 5,
+   "problems": [],
+   "patterns": 2030,
+   "unload_mismatch_cycles": 0,
+   "po_mismatch_patterns": 0,
+   "sim_s": 672.5,
+   "flush": {
+    "cycles": 724,
+    "mismatches": 0
+   }
+  },
+  "pnr_scan_4": {
+   "chains": 8,
+   "lengths": [
+    70,
+    70,
+    69,
+    90,
+    90,
+    90,
+    90,
+    1
+   ],
+   "flops": 570,
+   "on_chains": 570,
+   "chain_buffers": 2,
+   "problems": [],
+   "patterns": 2030,
+   "unload_mismatch_cycles": 0,
+   "po_mismatch_patterns": 0,
+   "sim_s": 183.8,
+   "flush": {
+    "cycles": 184,
+    "mismatches": 0
+   }
+  },
+  "pnr_scan_8": {
+   "chains": 14,
+   "lengths": [
+    42,
+    42,
+    45,
+    45,
+    45,
+    1,
+    42,
+    42,
+    41,
+    45,
+    45,
+    45,
+    45,
+    45
+   ],
+   "flops": 570,
+   "on_chains": 570,
+   "chain_buffers": 4,
+   "problems": [],
+   "patterns": 2030,
+   "unload_mismatch_cycles": 0,
+   "po_mismatch_patterns": 0,
+   "sim_s": 87.5,
+   "flush": {
+    "cycles": 94,
+    "mismatches": 0
+   }
+  },
+  "pnr_scan_16": {
+   "chains": 27,
+   "lengths": [
+    21,
+    21,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    21,
+    23,
+    23,
+    23,
+    23,
+    23,
+    15,
+    1,
+    21,
+    21,
+    21,
+    21,
+    21,
+    21,
+    20
+   ],
+   "flops": 570,
+   "on_chains": 570,
+   "chain_buffers": 3,
+   "problems": [],
+   "patterns": 2030,
+   "unload_mismatch_cycles": 0,
+   "po_mismatch_patterns": 0,
+   "sim_s": 45.6,
+   "flush": {
+    "cycles": 50,
+    "mismatches": 0
+   }
+  }
+ },
+ "inject": {
+  "patterns": 100,
+  "fault_free": [
+   0,
+   0
+  ],
+  "sampled": 40,
+  "seed": 1,
+  "agree": 40,
+  "cellsim_detected": 24,
+  "run": "pnr_scan_1"
+ },
+ "mission": {
+  "pnr_scan_1": {
+   "changes": 20000,
+   "outputs": 31,
+   "mismatches": 0,
+   "first_mismatch_ns": -1,
+   "active_points": 409,
+   "x_points": 0,
+   "clocks": {
+    "clk": 10,
+    "tck": 14
+   },
+   "resets": {
+    "ext_rst_n": "0",
+    "rst_n": "0",
+    "trst_n": "0"
+   },
+   "tied_to_0": [
+    "test_mode",
+    "scan_enable_0",
+    "scan_in_0",
+    "scan_in_1",
+    "scan_in_2"
+   ],
+   "seed": 1,
+   "sim_s": 32.5,
+   "negative": {
+    "test_mode=1": 19263,
+    "scan_enable_0=1": 19847
+   }
+  },
+  "pnr_scan_4": {
+   "changes": 20000,
+   "outputs": 31,
+   "mismatches": 0,
+   "first_mismatch_ns": -1,
+   "active_points": 409,
+   "x_points": 0,
+   "clocks": {
+    "clk": 10,
+    "tck": 14
+   },
+   "resets": {
+    "ext_rst_n": "0",
+    "rst_n": "0",
+    "trst_n": "0"
+   },
+   "tied_to_0": [
+    "test_mode",
+    "scan_enable_0",
+    "scan_in_0",
+    "scan_in_1",
+    "scan_in_2",
+    "scan_in_3",
+    "scan_in_4",
+    "scan_in_5",
+    "scan_in_6",
+    "scan_in_7"
+   ],
+   "seed": 1,
+   "sim_s": 24.0
+  },
+  "pnr_scan_8": {
+   "changes": 20000,
+   "outputs": 31,
+   "mismatches": 0,
+   "first_mismatch_ns": -1,
+   "active_points": 409,
+   "x_points": 0,
+   "clocks": {
+    "clk": 10,
+    "tck": 14
+   },
+   "resets": {
+    "ext_rst_n": "0",
+    "rst_n": "0",
+    "trst_n": "0"
+   },
+   "tied_to_0": [
+    "test_mode",
+    "scan_enable_0",
+    "scan_in_0",
+    "scan_in_1",
+    "scan_in_2",
+    "scan_in_3",
+    "scan_in_4",
+    "scan_in_5",
+    "scan_in_6",
+    "scan_in_7",
+    "scan_in_8",
+    "scan_in_9",
+    "scan_in_10",
+    "scan_in_11",
+    "scan_in_12",
+    "scan_in_13"
+   ],
+   "seed": 1,
+   "sim_s": 32.0
+  },
+  "pnr_scan_16": {
+   "changes": 20000,
+   "outputs": 31,
+   "mismatches": 0,
+   "first_mismatch_ns": -1,
+   "active_points": 409,
+   "x_points": 0,
+   "clocks": {
+    "clk": 10,
+    "tck": 14
+   },
+   "resets": {
+    "ext_rst_n": "0",
+    "rst_n": "0",
+    "trst_n": "0"
+   },
+   "tied_to_0": [
+    "test_mode",
+    "scan_enable_0",
+    "scan_in_0",
+    "scan_in_1",
+    "scan_in_2",
+    "scan_in_3",
+    "scan_in_4",
+    "scan_in_5",
+    "scan_in_6",
+    "scan_in_7",
+    "scan_in_8",
+    "scan_in_9",
+    "scan_in_10",
+    "scan_in_11",
+    "scan_in_12",
+    "scan_in_13",
+    "scan_in_14",
+    "scan_in_15",
+    "scan_in_16",
+    "scan_in_17",
+    "scan_in_18",
+    "scan_in_19",
+    "scan_in_20",
+    "scan_in_21",
+    "scan_in_22",
+    "scan_in_23",
+    "scan_in_24",
+    "scan_in_25",
+    "scan_in_26"
+   ],
+   "seed": 1,
+   "sim_s": 36.7
+  }
+ }
+}

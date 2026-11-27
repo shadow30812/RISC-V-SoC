@@ -1,0 +1,30 @@
+fft pnr_scan_16: {'chains': 16, 'lengths': [588, 588, 588, 588, 588, 588, 588, 580, 588, 588, 588, 588, 588, 588, 588, 588], 'flops': 9400, 'on_chains': 9400, 'chain_buffers': 120, 'problems': [], 'patterns': 200, 'unload_mismatch_cycles': 0, 'po_mismatch_patterns': 0, 'sim_s': 1525.3, 'sim_netlist_renamed_nets': {'renamed': 16, 'connected': 0}, 'clock_outputs_not_compared': 2, 'flush': {'cycles': 1180, 'mismatches': 0}}
+fft: fault-free replay (0, 0); 40 injected faults, cellsim says 14 detected by the first 50 patterns; replay agrees on 40/40
+fft pnr_scan_16 mission: {'changes': 5000, 'outputs': 23, 'mismatches': 0, 'first_mismatch_ns': -1, 'active_points': 3330, 'x_points': 5000, 'clocks': {'clk': 10}, 'resets': {}, 'tied_to_0': ['scan_in_0', 'scan_enable_0', 'scan_in_1', 'scan_in_2', 'scan_in_3', 'scan_in_4', 'scan_in_5', 'scan_in_6', 'scan_in_7', 'scan_in_8', 'scan_in_9', 'scan_in_10', 'scan_in_11', 'scan_in_12', 'scan_in_13', 'scan_in_14', 'scan_in_15'], 'seed': 1, 'sim_s': 38.4, 'negative': {'scan_enable_0=1': 4998}}
+{
+ "atalanta": {
+  "patterns_before_compaction": 36673,
+  "patterns": 26725,
+  "fault_coverage_pct": 99.947,
+  "collapsed_faults": 366874,
+  "redundant": 53,
+  "aborted": 143,
+  "cpu_s": 4983.883,
+  "wall_s": 4404.2,
+  "to_gates_s": 142.6,
+  "binary": "third_party/atalanta_big/atalanta"
+ },
+ "sat": null,
+ "inject": {
+  "patterns": 50,
+  "fault_free": [
+   0,
+   0
+  ],
+  "sampled": 40,
+  "seed": 1,
+  "agree": 40,
+  "cellsim_detected": 14,
+  "run": "pnr_scan_16"
+ }
+}

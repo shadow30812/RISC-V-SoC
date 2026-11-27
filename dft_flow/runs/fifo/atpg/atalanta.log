@@ -1,0 +1,43 @@
+	*******************************************************
+	*                                                     *
+	*          Welcome to atalanta (version 2.0)          *
+	*                                                     *
+	*               Dong S. Ha (ha@vt.edu)                *
+	*            Web: http://www.ee.vt.edu/ha             *
+	*  Virginia Polytechnic Institute & State University  *
+	*                                                     *
+	*******************************************************
+
+******   SUMMARY OF TEST PATTERN GENERATION RESULTS   ******
+1. Circuit structure
+   Name of the circuit                       : async_fifo:_full-scan_capture_model,_552_scan_cells
+   Number of primary inputs                  : 586
+   Number of primary outputs                 : 586
+   Number of gates                           : 3602
+   Level of the circuit                      : 11
+
+2. ATPG parameters
+   Test pattern generation Mode              : RPT + DTPG + TC
+   Limit of random patterns (packets)        : 16
+   Backtrack limit                           : 10
+   Initial random number generator seed      : 7
+   Test pattern compaction Mode              : REVERSE + SHUFFLE 
+   Limit of shuffling compaction             : 2
+   Number of shuffles                        : 5
+
+3. Test pattern generation results
+   Number of test patterns before compaction : 2585
+   Number of test patterns after compaction  : 2061
+   Fault coverage                            : 100.000 %
+   Number of collapsed faults                : 8494
+   Number of identified redundant faults     : 0
+   Number of aborted faults                  : 0
+   Total number of backtrackings             : 0
+
+4. Memory used                               : 0.000 MB
+
+5. CPU time
+   Initialization                            : 0.000 Secs
+   Fault simulation                          : 0.533 Secs
+   FAN                                       : 0.267 Secs
+   Total                                     : 0.800 Secs

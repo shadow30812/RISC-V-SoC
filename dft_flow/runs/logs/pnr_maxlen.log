@@ -1,0 +1,50 @@
+fifo scan 1 chains: 165 s, exit 0
+fifo scan 4 chains: 213 s, exit 0
+fifo scan 8 chains: 234 s, exit 0
+fifo scan 16 chains: 277 s, exit 0
+dbg scan 1 chains: 338 s, exit 0
+dbg scan 4 chains: 298 s, exit 0
+dbg scan 8 chains: 250 s, exit 0
+dbg scan 16 chains: 183 s, exit 0
+fifo pnr_scan_1: {'chains': 2, 'lengths': [532, 20], 'flops': 552, 'on_chains': 552, 'chain_buffers': 4, 'problems': [], 'patterns': 2076, 'unload_mismatch_cycles': 0, 'po_mismatch_patterns': 0, 'sim_s': 96.8, 'flush': {'cycles': 1068, 'mismatches': 0}}
+fifo pnr_scan_4: {'chains': 5, 'lengths': [133, 133, 133, 133, 20], 'flops': 552, 'on_chains': 552, 'chain_buffers': 3, 'problems': [], 'patterns': 2076, 'unload_mismatch_cycles': 0, 'po_mismatch_patterns': 0, 'sim_s': 22.0, 'flush': {'cycles': 270, 'mismatches': 0}}
+fifo pnr_scan_8: {'chains': 9, 'lengths': [67, 67, 67, 67, 67, 67, 67, 63, 20], 'flops': 552, 'on_chains': 552, 'chain_buffers': 2, 'problems': [], 'patterns': 2076, 'unload_mismatch_cycles': 0, 'po_mismatch_patterns': 0, 'sim_s': 10.9, 'flush': {'cycles': 138, 'mismatches': 0}}
+fifo pnr_scan_16: {'chains': 17, 'lengths': [34, 34, 34, 34, 34, 34, 34, 22, 20, 34, 34, 34, 34, 34, 34, 34, 34], 'flops': 552, 'on_chains': 552, 'chain_buffers': 2, 'problems': [], 'patterns': 2076, 'unload_mismatch_cycles': 0, 'po_mismatch_patterns': 0, 'sim_s': 5.8, 'flush': {'cycles': 72, 'mismatches': 0}}
+fifo: fault-free replay (0, 0); 40 injected faults, cellsim says 20 detected by the first 100 patterns; replay agrees on 40/40
+{
+ "atalanta": {
+  "patterns_before_compaction": 2585,
+  "patterns": 2061,
+  "fault_coverage_pct": 100.0,
+  "collapsed_faults": 8494,
+  "redundant": 0,
+  "aborted": 0,
+  "cpu_s": 0.8,
+  "wall_s": 0.5,
+  "to_gates_s": 0.6
+ },
+ "sat": {
+  "checked": 0,
+  "redundant": 0,
+  "testable": 0,
+  "witness_confirmed": 0,
+  "errors": 0,
+  "sat_patterns_added": 0
+ },
+ "inject": {
+  "patterns": 100,
+  "fault_free": [
+   0,
+   0
+  ],
+  "sampled": 40,
+  "seed": 1,
+  "agree": 40,
+  "cellsim_detected": 20,
+  "run": "pnr_scan_1"
+ }
+}
+dbg pnr_scan_1: {'chains': 3, 'lengths': [209, 360, 1], 'flops': 570, 'on_chains': 570, 'chain_buffers': 5, 'problems': [], 'patterns': 2030, 'unload_mismatch_cycles': 32, 'po_mismatch_patterns': 55, 'sim_s': 170.7, 'flush': {'cycles': 724, 'mismatches': 361}}
+dbg pnr_scan_4: {'chains': 8, 'lengths': [70, 70, 69, 90, 90, 90, 90, 1], 'flops': 570, 'on_chains': 570, 'chain_buffers': 2, 'problems': [], 'patterns': 2030, 'unload_mismatch_cycles': 32, 'po_mismatch_patterns': 55, 'sim_s': 42.4, 'flush': {'cycles': 184, 'mismatches': 92}}
+Terminated
+=== done 2026-11-26 13:45:51

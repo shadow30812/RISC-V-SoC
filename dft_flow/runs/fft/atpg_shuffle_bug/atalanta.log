@@ -1,0 +1,44 @@
+Error in test compaction:iNoPatterns=36673, iNoDetected=366678, iNoDetectedAfterCompact=115692
+	*******************************************************
+	*                                                     *
+	*          Welcome to atalanta (version 2.0)          *
+	*                                                     *
+	*               Dong S. Ha (ha@vt.edu)                *
+	*            Web: http://www.ee.vt.edu/ha             *
+	*  Virginia Polytechnic Institute & State University  *
+	*                                                     *
+	*******************************************************
+
+******   SUMMARY OF TEST PATTERN GENERATION RESULTS   ******
+1. Circuit structure
+   Name of the circuit                       : fft_top:_full-scan_capture_model,_9400_scan_cells
+   Number of primary inputs                  : 9541
+   Number of primary outputs                 : 9667
+   Number of gates                           : 119995
+   Level of the circuit                      : 84
+
+2. ATPG parameters
+   Test pattern generation Mode              : RPT + DTPG + TC
+   Limit of random patterns (packets)        : 16
+   Backtrack limit                           : 10
+   Initial random number generator seed      : 7
+   Test pattern compaction Mode              : REVERSE + SHUFFLE 
+   Limit of shuffling compaction             : 2
+   Number of shuffles                        : 18
+
+3. Test pattern generation results
+   Number of test patterns before compaction : 36673
+   Number of test patterns after compaction  : 2744
+   Fault coverage                            : 99.947 %
+   Number of collapsed faults                : 366874
+   Number of identified redundant faults     : 53
+   Number of aborted faults                  : 143
+   Total number of backtrackings             : 4982
+
+4. Memory used                               : 0.000 MB
+
+5. CPU time
+   Initialization                            : 1.100 Secs
+   Fault simulation                          : 1407.217 Secs
+   FAN                                       : 769.033 Secs
+   Total                                     : 2177.350 Secs

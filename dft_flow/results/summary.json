@@ -1,0 +1,1985 @@
+{
+ "designs": {
+  "fifo": {
+   "test_time": {
+    "1": {
+     "chains": 2,
+     "longest": 532,
+     "patterns": 2076,
+     "cycles": 1107040
+    },
+    "4": {
+     "chains": 5,
+     "longest": 133,
+     "patterns": 2076,
+     "cycles": 278317
+    },
+    "8": {
+     "chains": 9,
+     "longest": 67,
+     "patterns": 2076,
+     "cycles": 141235
+    },
+    "16": {
+     "chains": 17,
+     "longest": 34,
+     "patterns": 2076,
+     "cycles": 72694
+    }
+   },
+   "drc_synth": {
+    "cells": 838,
+    "flops": 552,
+    "flops_by_type": {
+     "sky130_fd_sc_hd__dfrtp_1": 39,
+     "sky130_fd_sc_hd__dfstp_1": 1,
+     "sky130_fd_sc_hd__edfxtp_1": 512
+    },
+    "latches": 0,
+    "clock_edges": {
+     "rclk rising": 20,
+     "wclk rising": 532
+    },
+    "async_roots": {
+     "port:rrst_n": 20,
+     "port:wrst_n": 20
+    },
+    "violations": 0,
+    "violation_groups": []
+   },
+   "atalanta": {
+    "patterns_before_compaction": 2585,
+    "patterns": 2061,
+    "fault_coverage_pct": 100.0,
+    "collapsed_faults": 8494,
+    "redundant": 0,
+    "aborted": 0,
+    "cpu_s": 0.8,
+    "wall_s": 0.5,
+    "to_gates_s": 0.6
+   },
+   "cellsim_final": {
+    "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/fifo/atpg/atpg_netlist.v",
+    "top": "async_fifo",
+    "patterns": 2076,
+    "cells": 838,
+    "mode": "all",
+    "faults": 7420,
+    "classes": {
+     "sim": 5104,
+     "clock / reset": 1212,
+     "scan path": 1104
+    },
+    "detected_by_patterns": 5083,
+    "scan_path": 1104,
+    "redundant_constant": 21,
+    "undetected": 0,
+    "coverage": 0.9966172680412371,
+    "test_coverage": 1.0,
+    "undetected_list": [],
+    "redundant_list": [
+     "_1037_/LO sa0 (conb_1)",
+     "_1045_/A sa0 (buf_2)",
+     "_1045_/X sa0 (buf_2)",
+     "_1046_/A sa0 (buf_2)",
+     "_1046_/X sa0 (buf_2)",
+     "_1047_/A sa0 (buf_2)",
+     "_1047_/X sa0 (buf_2)",
+     "_1048_/A sa0 (buf_2)",
+     "_1048_/X sa0 (buf_2)",
+     "_1049_/A sa0 (buf_2)",
+     "_1049_/X sa0 (buf_2)",
+     "_1050_/A sa0 (buf_2)",
+     "_1050_/X sa0 (buf_2)",
+     "_1051_/A sa0 (buf_2)",
+     "_1051_/X sa0 (buf_2)",
+     "_1052_/A sa0 (buf_2)",
+     "_1052_/X sa0 (buf_2)",
+     "_1053_/A sa0 (buf_2)",
+     "_1053_/X sa0 (buf_2)",
+     "_1054_/A sa0 (buf_2)",
+     "_1054_/X sa0 (buf_2)"
+    ],
+    "wall_s": 0.4,
+    "sat_redundant": 0,
+    "unresolved": 0,
+    "test_coverage_sat": 1.0
+   },
+   "replay": {
+    "pnr_scan_1": {
+     "chains": 2,
+     "lengths": [
+      532,
+      20
+     ],
+     "flops": 552,
+     "on_chains": 552,
+     "chain_buffers": 4,
+     "problems": [],
+     "patterns": 2076,
+     "unload_mismatch_cycles": 0,
+     "po_mismatch_patterns": 0,
+     "sim_s": 222.3,
+     "sim_netlist_renamed_nets": {
+      "renamed": 2,
+      "connected": 0
+     },
+     "clock_outputs_not_compared": 0,
+     "flush": {
+      "cycles": 1068,
+      "mismatches": 0
+     }
+    },
+    "pnr_scan_4": {
+     "chains": 5,
+     "lengths": [
+      133,
+      133,
+      133,
+      133,
+      20
+     ],
+     "flops": 552,
+     "on_chains": 552,
+     "chain_buffers": 3,
+     "problems": [],
+     "patterns": 2076,
+     "unload_mismatch_cycles": 0,
+     "po_mismatch_patterns": 0,
+     "sim_s": 51.6,
+     "sim_netlist_renamed_nets": {
+      "renamed": 5,
+      "connected": 0
+     },
+     "clock_outputs_not_compared": 0,
+     "flush": {
+      "cycles": 270,
+      "mismatches": 0
+     }
+    },
+    "pnr_scan_8": {
+     "chains": 9,
+     "lengths": [
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      63,
+      20
+     ],
+     "flops": 552,
+     "on_chains": 552,
+     "chain_buffers": 2,
+     "problems": [],
+     "patterns": 2076,
+     "unload_mismatch_cycles": 0,
+     "po_mismatch_patterns": 0,
+     "sim_s": 27.3,
+     "sim_netlist_renamed_nets": {
+      "renamed": 9,
+      "connected": 0
+     },
+     "clock_outputs_not_compared": 0,
+     "flush": {
+      "cycles": 138,
+      "mismatches": 0
+     }
+    },
+    "pnr_scan_16": {
+     "chains": 17,
+     "lengths": [
+      34,
+      34,
+      34,
+      34,
+      34,
+      34,
+      34,
+      22,
+      20,
+      34,
+      34,
+      34,
+      34,
+      34,
+      34,
+      34,
+      34
+     ],
+     "flops": 552,
+     "on_chains": 552,
+     "chain_buffers": 2,
+     "problems": [],
+     "patterns": 2076,
+     "unload_mismatch_cycles": 0,
+     "po_mismatch_patterns": 0,
+     "sim_s": 15.3,
+     "sim_netlist_renamed_nets": {
+      "renamed": 17,
+      "connected": 0
+     },
+     "clock_outputs_not_compared": 0,
+     "flush": {
+      "cycles": 72,
+      "mismatches": 0
+     }
+    }
+   },
+   "inject": {
+    "patterns": 100,
+    "fault_free": [
+     0,
+     0
+    ],
+    "sampled": 40,
+    "seed": 1,
+    "agree": 40,
+    "cellsim_detected": 20,
+    "run": "pnr_scan_1"
+   }
+  },
+  "dbg": {
+   "test_time": {
+    "1": {
+     "chains": 3,
+     "longest": 360,
+     "patterns": 2030,
+     "cycles": 733190
+    },
+    "4": {
+     "chains": 8,
+     "longest": 90,
+     "patterns": 2030,
+     "cycles": 184820
+    },
+    "8": {
+     "chains": 14,
+     "longest": 45,
+     "patterns": 2030,
+     "cycles": 93425
+    },
+    "16": {
+     "chains": 27,
+     "longest": 23,
+     "patterns": 2030,
+     "cycles": 48743
+    }
+   },
+   "drc_synth": {
+    "cells": 2551,
+    "flops": 570,
+    "flops_by_type": {
+     "sky130_fd_sc_hd__dfrtn_1": 1,
+     "sky130_fd_sc_hd__dfrtp_1": 415,
+     "sky130_fd_sc_hd__dfstp_1": 8,
+     "sky130_fd_sc_hd__edfxtp_1": 146
+    },
+    "latches": 0,
+    "clock_edges": {
+     "tck rising": 209,
+     "clk rising": 360,
+     "tck falling": 1
+    },
+    "async_roots": {
+     "port:rst_n": 296,
+     "logic:sky130_fd_sc_hd__dfrtp_1 _3729_": 99,
+     "logic:sky130_fd_sc_hd__and2_0 _2484_": 27,
+     "port:ext_rst_n": 2
+    },
+    "violations": 126,
+    "violation_groups": [
+     {
+      "pin": "RESET_B",
+      "root": "logic",
+      "driver": "sky130_fd_sc_hd__dfrtp_1 _3729_",
+      "flops": 98
+     },
+     {
+      "pin": "RESET_B",
+      "root": "logic",
+      "driver": "sky130_fd_sc_hd__and2_0 _2484_",
+      "flops": 25
+     },
+     {
+      "pin": "SET_B",
+      "root": "logic",
+      "driver": "sky130_fd_sc_hd__and2_0 _2484_",
+      "flops": 2
+     },
+     {
+      "pin": "SET_B",
+      "root": "logic",
+      "driver": "sky130_fd_sc_hd__dfrtp_1 _3729_",
+      "flops": 1
+     }
+    ]
+   },
+   "atalanta": {
+    "patterns_before_compaction": 2505,
+    "patterns": 1940,
+    "fault_coverage_pct": 99.787,
+    "collapsed_faults": 10794,
+    "redundant": 23,
+    "aborted": 0,
+    "cpu_s": 1.567,
+    "wall_s": 1.0,
+    "to_gates_s": 1.3
+   },
+   "cellsim_final": {
+    "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/dbg/atpg/atpg_netlist.v",
+    "top": "rv_debug_top",
+    "patterns": 2030,
+    "cells": 2553,
+    "mode": "all",
+    "faults": 18336,
+    "classes": {
+     "sim": 14678,
+     "clock / reset": 2518,
+     "scan path": 1140
+    },
+    "detected_by_patterns": 14650,
+    "scan_path": 1140,
+    "redundant_constant": 19,
+    "undetected": 9,
+    "coverage": 0.9982298647110887,
+    "test_coverage": 0.9994303436926387,
+    "undetected_list": [
+     "_1898_/A sa0 (nor2b_1)",
+     "_1907_/A1 sa0 (o22ai_1)",
+     "_1909_/A sa1 (nand2_1)",
+     "_2358_/A2 sa1 (a2111o_1)",
+     "_2464_/C sa1 (nand3_1)",
+     "_2465_/A sa1 (nand2_1)",
+     "_2472_/A3 sa0 (o31ai_1)",
+     "_2473_/A sa1 (nand2_1)",
+     "_2987_/A2 sa0 (o311a_1)"
+    ],
+    "redundant_list": [
+     "_3878_/HI sa1 (conb_1)",
+     "_3879_/LO sa0 (conb_1)",
+     "_4038_/A sa1 (buf_2)",
+     "_4038_/X sa1 (buf_2)",
+     "_4039_/A sa1 (buf_2)",
+     "_4039_/X sa1 (buf_2)",
+     "_4040_/A sa1 (buf_2)",
+     "_4040_/X sa1 (buf_2)",
+     "_4041_/A sa1 (buf_2)",
+     "_4041_/X sa1 (buf_2)",
+     "_4082_/A sa0 (buf_2)",
+     "_4082_/X sa0 (buf_2)",
+     "_4083_/A sa0 (buf_2)",
+     "_4083_/X sa0 (buf_2)",
+     "_4132_/A sa0 (buf_2)",
+     "_4132_/X sa0 (buf_2)",
+     "_4133_/A sa0 (buf_2)",
+     "_4133_/X sa0 (buf_2)",
+     "_3728_/D sa1 (dfrtp_1)"
+    ],
+    "wall_s": 1.5,
+    "sat_redundant": 9,
+    "unresolved": 0,
+    "test_coverage_sat": 1.0
+   },
+   "replay": {
+    "pnr_scan_1": {
+     "chains": 3,
+     "lengths": [
+      209,
+      360,
+      1
+     ],
+     "flops": 570,
+     "on_chains": 570,
+     "chain_buffers": 5,
+     "problems": [],
+     "patterns": 2030,
+     "unload_mismatch_cycles": 0,
+     "po_mismatch_patterns": 0,
+     "sim_s": 672.5,
+     "flush": {
+      "cycles": 724,
+      "mismatches": 0
+     }
+    },
+    "pnr_scan_4": {
+     "chains": 8,
+     "lengths": [
+      70,
+      70,
+      69,
+      90,
+      90,
+      90,
+      90,
+      1
+     ],
+     "flops": 570,
+     "on_chains": 570,
+     "chain_buffers": 2,
+     "problems": [],
+     "patterns": 2030,
+     "unload_mismatch_cycles": 0,
+     "po_mismatch_patterns": 0,
+     "sim_s": 183.8,
+     "flush": {
+      "cycles": 184,
+      "mismatches": 0
+     }
+    },
+    "pnr_scan_8": {
+     "chains": 14,
+     "lengths": [
+      42,
+      42,
+      45,
+      45,
+      45,
+      1,
+      42,
+      42,
+      41,
+      45,
+      45,
+      45,
+      45,
+      45
+     ],
+     "flops": 570,
+     "on_chains": 570,
+     "chain_buffers": 4,
+     "problems": [],
+     "patterns": 2030,
+     "unload_mismatch_cycles": 0,
+     "po_mismatch_patterns": 0,
+     "sim_s": 87.5,
+     "flush": {
+      "cycles": 94,
+      "mismatches": 0
+     }
+    },
+    "pnr_scan_16": {
+     "chains": 27,
+     "lengths": [
+      21,
+      21,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      21,
+      23,
+      23,
+      23,
+      23,
+      23,
+      15,
+      1,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      20
+     ],
+     "flops": 570,
+     "on_chains": 570,
+     "chain_buffers": 3,
+     "problems": [],
+     "patterns": 2030,
+     "unload_mismatch_cycles": 0,
+     "po_mismatch_patterns": 0,
+     "sim_s": 45.6,
+     "flush": {
+      "cycles": 50,
+      "mismatches": 0
+     }
+    }
+   },
+   "inject": {
+    "patterns": 100,
+    "fault_free": [
+     0,
+     0
+    ],
+    "sampled": 40,
+    "seed": 1,
+    "agree": 40,
+    "cellsim_detected": 24,
+    "run": "pnr_scan_1"
+   }
+  },
+  "fft": {
+   "test_time": {
+    "16": {
+     "chains": 16,
+     "longest": 588,
+     "patterns": 27318,
+     "cycles": 16090890
+    }
+   },
+   "drc_synth": {
+    "cells": 69404,
+    "flops": 9400,
+    "flops_by_type": {
+     "sky130_fd_sc_hd__dfxtp_1": 766,
+     "sky130_fd_sc_hd__edfxtp_1": 8634
+    },
+    "latches": 0,
+    "clock_edges": {
+     "clk rising": 9400
+    },
+    "async_roots": {},
+    "violations": 0,
+    "violation_groups": []
+   },
+   "atalanta": {
+    "patterns_before_compaction": 36673,
+    "patterns": 26725,
+    "fault_coverage_pct": 99.947,
+    "collapsed_faults": 366874,
+    "redundant": 53,
+    "aborted": 143,
+    "cpu_s": 4983.883,
+    "wall_s": 4404.2,
+    "to_gates_s": 142.6,
+    "binary": "third_party/atalanta_big/atalanta"
+   },
+   "cellsim_final": {
+    "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/fft/atpg/atpg_netlist.v",
+    "top": "fft_top",
+    "patterns": 27318,
+    "cells": 69404,
+    "mode": "sample",
+    "seed": 1,
+    "sampled": 2000,
+    "detected": 1999,
+    "coverage": 0.9995,
+    "ci95": [
+     0.9971730649772385,
+     0.9999117345398496
+    ],
+    "population": 461364,
+    "classes": {
+     "sim": 442564,
+     "clock / reset": 22912,
+     "scan path": 18800
+    },
+    "wall_s": 212.0
+   },
+   "replay": {
+    "pnr_scan_16": {
+     "chains": 16,
+     "lengths": [
+      588,
+      588,
+      588,
+      588,
+      588,
+      588,
+      588,
+      580,
+      588,
+      588,
+      588,
+      588,
+      588,
+      588,
+      588,
+      588
+     ],
+     "flops": 9400,
+     "on_chains": 9400,
+     "chain_buffers": 120,
+     "problems": [],
+     "patterns": 200,
+     "unload_mismatch_cycles": 0,
+     "po_mismatch_patterns": 0,
+     "sim_s": 1525.3,
+     "sim_netlist_renamed_nets": {
+      "renamed": 16,
+      "connected": 0
+     },
+     "clock_outputs_not_compared": 2,
+     "flush": {
+      "cycles": 1180,
+      "mismatches": 0
+     }
+    }
+   },
+   "inject": {
+    "patterns": 50,
+    "fault_free": [
+     0,
+     0
+    ],
+    "sampled": 40,
+    "seed": 1,
+    "agree": 40,
+    "cellsim_detected": 14,
+    "run": "pnr_scan_16"
+   }
+  },
+  "kf": {
+   "test_time": {
+    "16": {
+     "chains": 16,
+     "longest": 533,
+     "patterns": 42726,
+     "cycles": 22816217
+    }
+   },
+   "drc_synth": {
+    "cells": 51194,
+    "flops": 8513,
+    "flops_by_type": {
+     "sky130_fd_sc_hd__dfxtp_1": 1745,
+     "sky130_fd_sc_hd__edfxtp_1": 6768
+    },
+    "latches": 0,
+    "clock_edges": {
+     "clk rising": 8513
+    },
+    "async_roots": {},
+    "violations": 0,
+    "violation_groups": []
+   },
+   "atalanta": {
+    "patterns_before_compaction": 54016,
+    "patterns": 41580,
+    "fault_coverage_pct": 99.247,
+    "collapsed_faults": 260628,
+    "redundant": 1007,
+    "aborted": 956,
+    "cpu_s": 7754.983,
+    "wall_s": 8099.4,
+    "to_gates_s": 123.9,
+    "binary": "third_party/atalanta_big/atalanta"
+   },
+   "cellsim_final": {
+    "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/kf/atpg/atpg_netlist.v",
+    "top": "kf_top",
+    "patterns": 42726,
+    "cells": 51194,
+    "mode": "sample",
+    "seed": 1,
+    "sampled": 2000,
+    "detected": 1974,
+    "coverage": 0.987,
+    "ci95": [
+     0.981019561511349,
+     0.9911131659457515
+    ],
+    "population": 358804,
+    "classes": {
+     "sim": 341778,
+     "clock / reset": 20898,
+     "scan path": 17026
+    },
+    "wall_s": 197.9
+   },
+   "replay": {
+    "pnr_scan_16": {
+     "chains": 16,
+     "lengths": [
+      533,
+      533,
+      533,
+      533,
+      533,
+      533,
+      533,
+      518,
+      533,
+      533,
+      533,
+      533,
+      533,
+      533,
+      533,
+      533
+     ],
+     "flops": 8513,
+     "on_chains": 8513,
+     "chain_buffers": 36,
+     "problems": [],
+     "patterns": 200,
+     "unload_mismatch_cycles": 0,
+     "po_mismatch_patterns": 0,
+     "sim_s": 3621.8,
+     "sim_netlist_renamed_nets": {
+      "renamed": 22,
+      "connected": 6
+     },
+     "clock_outputs_not_compared": 12,
+     "flush": {
+      "cycles": 1070,
+      "mismatches": 0
+     }
+    }
+   },
+   "inject": {
+    "patterns": 50,
+    "fault_free": [
+     0,
+     0
+    ],
+    "sampled": 40,
+    "seed": 1,
+    "agree": 40,
+    "cellsim_detected": 9,
+    "run": "pnr_scan_16"
+   }
+  },
+  "rv32": {
+   "test_time": {
+    "16": {
+     "chains": 16,
+     "longest": 1572,
+     "patterns": 83112,
+     "cycles": 130736748
+    }
+   },
+   "drc_synth": {
+    "cells": 68785,
+    "flops": 25141,
+    "flops_by_type": {
+     "sky130_fd_sc_hd__dfrtp_1": 2374,
+     "sky130_fd_sc_hd__dfstp_1": 15,
+     "sky130_fd_sc_hd__edfxtp_1": 22752
+    },
+    "latches": 0,
+    "clock_edges": {
+     "clk rising": 25141
+    },
+    "async_roots": {
+     "port:rst_n": 2389
+    },
+    "violations": 0,
+    "violation_groups": []
+   },
+   "atalanta": {
+    "patterns_before_compaction": 114897,
+    "patterns": 82711,
+    "fault_coverage_pct": 99.842,
+    "collapsed_faults": 468646,
+    "redundant": 513,
+    "aborted": 229,
+    "cpu_s": 50272.1,
+    "wall_s": 41334.3,
+    "to_gates_s": 1326.8,
+    "binary": "third_party/atalanta_big/atalanta"
+   },
+   "cellsim_final": {
+    "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/rv32/atpg/atpg_netlist.v",
+    "top": "rv32i_core",
+    "patterns": 83112,
+    "cells": 68785,
+    "mode": "sample",
+    "seed": 1,
+    "sampled": 2000,
+    "detected": 1976,
+    "coverage": 0.988,
+    "ci95": [
+     0.9822059894056792,
+     0.9919229038162203
+    ],
+    "population": 519120,
+    "classes": {
+     "sim": 468838,
+     "clock / reset": 55092,
+     "scan path": 50282
+    },
+    "wall_s": 353.7
+   },
+   "replay": {
+    "pnr_scan_16": {
+     "chains": 16,
+     "lengths": [
+      1572,
+      1572,
+      1572,
+      1572,
+      1572,
+      1572,
+      1572,
+      1561,
+      1572,
+      1572,
+      1572,
+      1572,
+      1572,
+      1572,
+      1572,
+      1572
+     ],
+     "flops": 25141,
+     "on_chains": 25141,
+     "chain_buffers": 26,
+     "problems": [],
+     "patterns": 200,
+     "unload_mismatch_cycles": 0,
+     "po_mismatch_patterns": 0,
+     "sim_s": 13325.8,
+     "sim_netlist_renamed_nets": {
+      "renamed": 16,
+      "connected": 0
+     },
+     "clock_outputs_not_compared": 1,
+     "flush": {
+      "cycles": 3148,
+      "mismatches": 0
+     }
+    }
+   },
+   "inject": {
+    "patterns": 50,
+    "fault_free": [
+     0,
+     0
+    ],
+    "sampled": 40,
+    "seed": 1,
+    "agree": 40,
+    "cellsim_detected": 12,
+    "run": "pnr_scan_16"
+   }
+  }
+ },
+ "mbist": {
+  "memory_model": "64 words x 8 bits, one fault per run, solid background",
+  "rows": [
+   {
+    "alg": "MATS+",
+    "class": "SAF",
+    "sub": "sa0",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "SAF",
+    "sub": "sa1",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "TF",
+    "sub": "up",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "TF",
+    "sub": "down",
+    "injected": 50,
+    "detected": 0,
+    "addr_ok": 0,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "AF",
+    "sub": "none",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "AF",
+    "sub": "alias_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "AF",
+    "sub": "alias_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "AF",
+    "sub": "multi_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "AF",
+    "sub": "multi_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFin",
+    "sub": "up_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFin",
+    "sub": "down_lo",
+    "injected": 50,
+    "detected": 0,
+    "addr_ok": 0,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFid",
+    "sub": "up0_lo",
+    "injected": 50,
+    "detected": 0,
+    "addr_ok": 0,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFid",
+    "sub": "up1_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFid",
+    "sub": "down0_lo",
+    "injected": 50,
+    "detected": 0,
+    "addr_ok": 0,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFid",
+    "sub": "down1_lo",
+    "injected": 50,
+    "detected": 0,
+    "addr_ok": 0,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFst",
+    "sub": "a0v0_lo",
+    "injected": 50,
+    "detected": 0,
+    "addr_ok": 0,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFst",
+    "sub": "a0v1_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFst",
+    "sub": "a1v0_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFst",
+    "sub": "a1v1_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFin",
+    "sub": "up_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFin",
+    "sub": "down_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFid",
+    "sub": "up0_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFid",
+    "sub": "up1_hi",
+    "injected": 50,
+    "detected": 0,
+    "addr_ok": 0,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFid",
+    "sub": "down0_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFid",
+    "sub": "down1_hi",
+    "injected": 50,
+    "detected": 0,
+    "addr_ok": 0,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFst",
+    "sub": "a0v0_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFst",
+    "sub": "a0v1_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFst",
+    "sub": "a1v0_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "CFst",
+    "sub": "a1v1_hi",
+    "injected": 50,
+    "detected": 0,
+    "addr_ok": 0,
+    "cycles": 321
+   },
+   {
+    "alg": "MATS+",
+    "class": "SOF",
+    "sub": "open",
+    "injected": 50,
+    "detected": 0,
+    "addr_ok": 0,
+    "cycles": 321
+   },
+   {
+    "alg": "March C-",
+    "class": "SAF",
+    "sub": "sa0",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "SAF",
+    "sub": "sa1",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "TF",
+    "sub": "up",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "TF",
+    "sub": "down",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "AF",
+    "sub": "none",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "AF",
+    "sub": "alias_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "AF",
+    "sub": "alias_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "AF",
+    "sub": "multi_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "AF",
+    "sub": "multi_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFin",
+    "sub": "up_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFin",
+    "sub": "down_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFid",
+    "sub": "up0_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFid",
+    "sub": "up1_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFid",
+    "sub": "down0_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFid",
+    "sub": "down1_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFst",
+    "sub": "a0v0_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFst",
+    "sub": "a0v1_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFst",
+    "sub": "a1v0_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFst",
+    "sub": "a1v1_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFin",
+    "sub": "up_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFin",
+    "sub": "down_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFid",
+    "sub": "up0_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFid",
+    "sub": "up1_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFid",
+    "sub": "down0_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFid",
+    "sub": "down1_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFst",
+    "sub": "a0v0_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFst",
+    "sub": "a0v1_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFst",
+    "sub": "a1v0_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "CFst",
+    "sub": "a1v1_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 642
+   },
+   {
+    "alg": "March C-",
+    "class": "SOF",
+    "sub": "open",
+    "injected": 50,
+    "detected": 1,
+    "addr_ok": 1,
+    "cycles": 642
+   },
+   {
+    "alg": "March B",
+    "class": "SAF",
+    "sub": "sa0",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "SAF",
+    "sub": "sa1",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "TF",
+    "sub": "up",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "TF",
+    "sub": "down",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "AF",
+    "sub": "none",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "AF",
+    "sub": "alias_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "AF",
+    "sub": "alias_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "AF",
+    "sub": "multi_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "AF",
+    "sub": "multi_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFin",
+    "sub": "up_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFin",
+    "sub": "down_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFid",
+    "sub": "up0_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFid",
+    "sub": "up1_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFid",
+    "sub": "down0_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFid",
+    "sub": "down1_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFst",
+    "sub": "a0v0_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFst",
+    "sub": "a0v1_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFst",
+    "sub": "a1v0_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFst",
+    "sub": "a1v1_lo",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFin",
+    "sub": "up_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFin",
+    "sub": "down_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFid",
+    "sub": "up0_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFid",
+    "sub": "up1_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFid",
+    "sub": "down0_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFid",
+    "sub": "down1_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFst",
+    "sub": "a0v0_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFst",
+    "sub": "a0v1_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFst",
+    "sub": "a1v0_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "CFst",
+    "sub": "a1v1_hi",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   },
+   {
+    "alg": "March B",
+    "class": "SOF",
+    "sub": "open",
+    "injected": 50,
+    "detected": 50,
+    "addr_ok": 50,
+    "cycles": 1089
+   }
+  ],
+  "clean": {
+   "MATS+": {
+    "fail": 0,
+    "cycles": 321
+   },
+   "MATS+ (2 backgrounds)": {
+    "fail": 0,
+    "cycles": 641
+   },
+   "March C-": {
+    "fail": 0,
+    "cycles": 642
+   },
+   "March C- (2 backgrounds)": {
+    "fail": 0,
+    "cycles": 1282
+   },
+   "March B": {
+    "fail": 0,
+    "cycles": 1089
+   },
+   "March B (2 backgrounds)": {
+    "fail": 0,
+    "cycles": 2177
+   },
+   "MATS+ port sequence, solid": {
+    "fail": 0,
+    "ops": 320,
+    "mismatches": 0
+   },
+   "MATS+ port sequence, checkerboard": {
+    "fail": 0,
+    "ops": 320,
+    "mismatches": 0
+   },
+   "MATS+ port sequence, both": {
+    "fail": 0,
+    "ops": 640,
+    "mismatches": 0
+   },
+   "March C- port sequence, solid": {
+    "fail": 0,
+    "ops": 640,
+    "mismatches": 0
+   },
+   "March C- port sequence, checkerboard": {
+    "fail": 0,
+    "ops": 640,
+    "mismatches": 0
+   },
+   "March C- port sequence, both": {
+    "fail": 0,
+    "ops": 1280,
+    "mismatches": 0
+   },
+   "March B port sequence, solid": {
+    "fail": 0,
+    "ops": 1088,
+    "mismatches": 0
+   },
+   "March B port sequence, checkerboard": {
+    "fail": 0,
+    "ops": 1088,
+    "mismatches": 0
+   },
+   "March B port sequence, both": {
+    "fail": 0,
+    "ops": 2176,
+    "mismatches": 0
+   }
+  },
+  "matrix": {
+   "MATS+": {
+    "SAF": {
+     "injected": 100,
+     "detected": 100,
+     "addr_ok": 100,
+     "missed_subtypes": []
+    },
+    "TF": {
+     "injected": 100,
+     "detected": 50,
+     "addr_ok": 50,
+     "missed_subtypes": [
+      "down"
+     ]
+    },
+    "AF": {
+     "injected": 250,
+     "detected": 250,
+     "addr_ok": 250,
+     "missed_subtypes": []
+    },
+    "CFin": {
+     "injected": 200,
+     "detected": 150,
+     "addr_ok": 150,
+     "missed_subtypes": [
+      "down_lo"
+     ]
+    },
+    "CFid": {
+     "injected": 400,
+     "detected": 150,
+     "addr_ok": 150,
+     "missed_subtypes": [
+      "up0_lo",
+      "down0_lo",
+      "down1_lo",
+      "up1_hi",
+      "down1_hi"
+     ]
+    },
+    "CFst": {
+     "injected": 400,
+     "detected": 300,
+     "addr_ok": 300,
+     "missed_subtypes": [
+      "a0v0_lo",
+      "a1v1_hi"
+     ]
+    },
+    "SOF": {
+     "injected": 50,
+     "detected": 0,
+     "addr_ok": 0,
+     "missed_subtypes": [
+      "open"
+     ]
+    }
+   },
+   "March C-": {
+    "SAF": {
+     "injected": 100,
+     "detected": 100,
+     "addr_ok": 100,
+     "missed_subtypes": []
+    },
+    "TF": {
+     "injected": 100,
+     "detected": 100,
+     "addr_ok": 100,
+     "missed_subtypes": []
+    },
+    "AF": {
+     "injected": 250,
+     "detected": 250,
+     "addr_ok": 250,
+     "missed_subtypes": []
+    },
+    "CFin": {
+     "injected": 200,
+     "detected": 200,
+     "addr_ok": 200,
+     "missed_subtypes": []
+    },
+    "CFid": {
+     "injected": 400,
+     "detected": 400,
+     "addr_ok": 400,
+     "missed_subtypes": []
+    },
+    "CFst": {
+     "injected": 400,
+     "detected": 400,
+     "addr_ok": 400,
+     "missed_subtypes": []
+    },
+    "SOF": {
+     "injected": 50,
+     "detected": 1,
+     "addr_ok": 1,
+     "missed_subtypes": [
+      "open"
+     ]
+    }
+   },
+   "March B": {
+    "SAF": {
+     "injected": 100,
+     "detected": 100,
+     "addr_ok": 100,
+     "missed_subtypes": []
+    },
+    "TF": {
+     "injected": 100,
+     "detected": 100,
+     "addr_ok": 100,
+     "missed_subtypes": []
+    },
+    "AF": {
+     "injected": 250,
+     "detected": 250,
+     "addr_ok": 250,
+     "missed_subtypes": []
+    },
+    "CFin": {
+     "injected": 200,
+     "detected": 200,
+     "addr_ok": 200,
+     "missed_subtypes": []
+    },
+    "CFid": {
+     "injected": 400,
+     "detected": 400,
+     "addr_ok": 400,
+     "missed_subtypes": []
+    },
+    "CFst": {
+     "injected": 400,
+     "detected": 400,
+     "addr_ok": 400,
+     "missed_subtypes": []
+    },
+    "SOF": {
+     "injected": 50,
+     "detected": 50,
+     "addr_ok": 50,
+     "missed_subtypes": []
+    }
+   }
+  },
+  "differences_from_textbook": [
+   "March B CFst: expected partial / none, measured 400/400"
+  ],
+  "mutation": {
+   "order_always_up": {
+    "breaks": "every element runs upward",
+    "detected": true,
+    "clean_runs_failing": [
+     "MATS+ port sequence, solid",
+     "MATS+ port sequence, checkerboard",
+     "MATS+ port sequence, both",
+     "March C- port sequence, solid",
+     "March C- port sequence, checkerboard",
+     "March C- port sequence, both",
+     "March B port sequence, solid",
+     "March B port sequence, checkerboard",
+     "March B port sequence, both"
+    ],
+    "matrix_entries_changed": 21,
+    "examples": [
+     "MATS+ SAF sa0: 50 -> 2",
+     "MATS+ TF up: 50 -> 2",
+     "MATS+ AF none: 50 -> 4",
+     "MATS+ AF multi_hi: 50 -> 0"
+    ]
+   },
+   "read_not_compared": {
+    "breaks": "the first read of each element is not compared",
+    "detected": true,
+    "clean_runs_failing": [],
+    "matrix_entries_changed": 70,
+    "examples": [
+     "MATS+ SAF sa0: 50 -> 0",
+     "MATS+ SAF sa1: 50 -> 0",
+     "MATS+ TF up: 50 -> 0",
+     "MATS+ AF none: 50 -> 0"
+    ]
+   },
+   "checkerboard_not_inverted": {
+    "breaks": "the checkerboard background is the same on every address",
+    "detected": true,
+    "clean_runs_failing": [
+     "MATS+ port sequence, checkerboard",
+     "MATS+ port sequence, both",
+     "March C- port sequence, checkerboard",
+     "March C- port sequence, both",
+     "March B port sequence, checkerboard",
+     "March B port sequence, both"
+    ],
+    "matrix_entries_changed": 0,
+    "examples": []
+   },
+   "expect_ignores_value": {
+    "breaks": "a read expects the background whatever the operation says",
+    "detected": true,
+    "clean_runs_failing": [
+     "MATS+",
+     "MATS+ (2 backgrounds)",
+     "March C-",
+     "March C- (2 backgrounds)",
+     "March B",
+     "March B (2 backgrounds)"
+    ],
+    "matrix_entries_changed": 11,
+    "examples": [
+     "MATS+ TF down: 0 -> 50",
+     "MATS+ CFin down_lo: 0 -> 50",
+     "MATS+ CFid up0_lo: 0 -> 50",
+     "MATS+ CFid down0_lo: 0 -> 50"
+    ]
+   }
+  },
+  "cost": {
+   "fft_sram0": {
+    "area_um2": 4016.4,
+    "cells": 404
+   },
+   "fft_sram1": {
+    "area_um2": 3844.9,
+    "cells": 388
+   },
+   "kf_bank": {
+    "area_um2": 3891.2,
+    "cells": 375
+   },
+   "rv32_ram": {
+    "area_um2": 4513.1,
+    "cells": 442
+   }
+  }
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "design": "rv32",
+ "top": "rv32i_core",
+ "clocks": [
+  "clk"
+ ],
+ "drc_synth": {
+  "cells": 68785,
+  "flops": 25141,
+  "flops_by_type": {
+   "sky130_fd_sc_hd__dfrtp_1": 2374,
+   "sky130_fd_sc_hd__dfstp_1": 15,
+   "sky130_fd_sc_hd__edfxtp_1": 22752
+  },
+  "latches": 0,
+  "clock_edges": {
+   "clk rising": 25141
+  },
+  "async_roots": {
+   "port:rst_n": 2389
+  },
+  "violations": 0,
+  "violation_groups": []
+ },
+ "pnr_netlist": "asic_flow/runs/rv32/synth/netlist.v",
+ "held_in_test": {
+  "rst_n": 1
+ },
+ "tie_ports": "rv32i_core: rst_n tied to 1 on 2389 pins",
+ "bench": "rv32i_core: 336 PI (168 read by no gate: clocks / resets / unused), 25141 PPI (0 read by no gate), 295 PO + 25141 PPO, 171496 gates, 0 unread gates removed, 165 outputs tied to a constant (left out)",
+ "atalanta": {
+  "patterns_before_compaction": 114897,
+  "patterns": 82711,
+  "fault_coverage_pct": 99.842,
+  "collapsed_faults": 468646,
+  "redundant": 513,
+  "aborted": 229,
+  "cpu_s": 50272.1,
+  "wall_s": 41334.3,
+  "to_gates_s": 1326.8,
+  "binary": "third_party/atalanta_big/atalanta"
+ },
+ "cellsim_atpg": {
+  "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/rv32/atpg/atpg_netlist.v",
+  "top": "rv32i_core",
+  "patterns": 82711,
+  "cells": 68785,
+  "response_check": {
+   "outputs": 25271,
+   "patterns": 82711,
+   "mismatching_bits": 0
+  },
+  "mode": "sample",
+  "seed": 1,
+  "sampled": 2000,
+  "detected": 1971,
+  "coverage": 0.9855,
+  "ci95": [
+   0.9792530898098751,
+   0.9898853890000269
+  ],
+  "population": 519120,
+  "classes": {
+   "sim": 468838,
+   "clock / reset": 55092,
+   "scan path": 50282
+  },
+  "wall_s": 1931.0
+ },
+ "topup": {
+  "atpg_patterns": 82711,
+  "topup_patterns": 401,
+  "undetected_before": 7121,
+  "undetected_after": 5671,
+  "batches": 50,
+  "batch": 4096,
+  "seed": 1,
+  "wall_s": 1702.1
+ },
+ "cellsim_topup": {
+  "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/rv32/atpg/atpg_netlist.v",
+  "top": "rv32i_core",
+  "patterns": 83112,
+  "cells": 68785,
+  "mode": "sample",
+  "seed": 1,
+  "sampled": 2000,
+  "detected": 1976,
+  "coverage": 0.988,
+  "ci95": [
+   0.9822059894056792,
+   0.9919229038162203
+  ],
+  "population": 519120,
+  "classes": {
+   "sim": 468838,
+   "clock / reset": 55092,
+   "scan path": 50282
+  },
+  "wall_s": 356.7
+ },
+ "cellsim_final": {
+  "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/rv32/atpg/atpg_netlist.v",
+  "top": "rv32i_core",
+  "patterns": 83112,
+  "cells": 68785,
+  "mode": "sample",
+  "seed": 1,
+  "sampled": 2000,
+  "detected": 1976,
+  "coverage": 0.988,
+  "ci95": [
+   0.9822059894056792,
+   0.9919229038162203
+  ],
+  "population": 519120,
+  "classes": {
+   "sim": 468838,
+   "clock / reset": 55092,
+   "scan path": 50282
+  },
+  "wall_s": 353.7
+ },
+ "replay": {
+  "pnr_scan_16": {
+   "chains": 16,
+   "lengths": [
+    1572,
+    1572,
+    1572,
+    1572,
+    1572,
+    1572,
+    1572,
+    1561,
+    1572,
+    1572,
+    1572,
+    1572,
+    1572,
+    1572,
+    1572,
+    1572
+   ],
+   "flops": 25141,
+   "on_chains": 25141,
+   "chain_buffers": 26,
+   "problems": [],
+   "patterns": 200,
+   "unload_mismatch_cycles": 0,
+   "po_mismatch_patterns": 0,
+   "sim_s": 13325.8,
+   "sim_netlist_renamed_nets": {
+    "renamed": 16,
+    "connected": 0
+   },
+   "clock_outputs_not_compared": 1,
+   "flush": {
+    "cycles": 3148,
+    "mismatches": 0
+   }
+  }
+ },
+ "mission": {
+  "pnr_scan_16": {
+   "changes": 5000,
+   "outputs": 32,
+   "mismatches": 0,
+   "first_mismatch_ns": -1,
+   "active_points": 3003,
+   "x_points": 2759,
+   "clocks": {
+    "clk": 10
+   },
+   "resets": {
+    "rst_n": "0"
+   },
+   "tied_to_0": [
+    "scan_in_0",
+    "scan_enable_0",
+    "scan_in_1",
+    "scan_in_2",
+    "scan_in_3",
+    "scan_in_4",
+    "scan_in_5",
+    "scan_in_6",
+    "scan_in_7",
+    "scan_in_8",
+    "scan_in_9",
+    "scan_in_10",
+    "scan_in_11",
+    "scan_in_12",
+    "scan_in_13",
+    "scan_in_14",
+    "scan_in_15"
+   ],
+   "seed": 1,
+   "sim_s": 186.3,
+   "negative": {
+    "scan_enable_0=1": 4803
+   }
+  }
+ },
+ "inject": {
+  "patterns": 50,
+  "fault_free": [
+   0,
+   0
+  ],
+  "sampled": 40,
+  "seed": 1,
+  "agree": 40,
+  "cellsim_detected": 12,
+  "run": "pnr_scan_16"
+ }
+}

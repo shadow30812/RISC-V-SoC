@@ -1,0 +1,27 @@
+{
+ "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/rv32/atpg/atpg_netlist.v",
+ "top": "rv32i_core",
+ "patterns": 82711,
+ "cells": 68785,
+ "response_check": {
+  "outputs": 25271,
+  "patterns": 82711,
+  "mismatching_bits": 0
+ },
+ "mode": "sample",
+ "seed": 1,
+ "sampled": 2000,
+ "detected": 1971,
+ "coverage": 0.9855,
+ "ci95": [
+  0.9792530898098751,
+  0.9898853890000269
+ ],
+ "population": 519120,
+ "classes": {
+  "sim": 468838,
+  "clock / reset": 55092,
+  "scan path": 50282
+ },
+ "wall_s": 1931.0
+}

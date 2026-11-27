@@ -1,0 +1,30 @@
+{
+ "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/dft_flow/runs/dbg/fix/netlist_tm.v",
+ "top": "rv_debug_top",
+ "cells": 2553,
+ "flops": 570,
+ "flops_by_type": {
+  "sky130_fd_sc_hd__dfrtn_1": 1,
+  "sky130_fd_sc_hd__dfrtp_1": 415,
+  "sky130_fd_sc_hd__dfstp_1": 8,
+  "sky130_fd_sc_hd__edfxtp_1": 146
+ },
+ "latches": 0,
+ "clock_edges": {
+  "tck rising": 209,
+  "clk rising": 360,
+  "tck falling": 1
+ },
+ "clock_roots": {
+  "port:tck": 210,
+  "port:clk": 360
+ },
+ "async_roots": {
+  "port:rst_n": 296,
+  "test_mode:sky130_fd_sc_hd__or2_1 dft_tm_or_1": 99,
+  "test_mode:sky130_fd_sc_hd__or2_1 dft_tm_or_0": 27,
+  "port:ext_rst_n": 2
+ },
+ "violations": 0,
+ "violation_groups": []
+}

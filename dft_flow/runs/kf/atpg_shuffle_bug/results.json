@@ -1,0 +1,38 @@
+{
+ "design": "kf",
+ "top": "kf_top",
+ "clocks": [
+  "clk"
+ ],
+ "drc_synth": {
+  "cells": 51194,
+  "flops": 8513,
+  "flops_by_type": {
+   "sky130_fd_sc_hd__dfxtp_1": 1745,
+   "sky130_fd_sc_hd__edfxtp_1": 6768
+  },
+  "latches": 0,
+  "clock_edges": {
+   "clk rising": 8513
+  },
+  "async_roots": {},
+  "violations": 0,
+  "violation_groups": []
+ },
+ "pnr_netlist": "asic_flow/runs/kf/synth/netlist.v",
+ "held_in_test": {},
+ "tie_ports": "",
+ "bench": "kf_top: 328 PI (28 read by no gate: clocks / resets / unused), 8513 PPI (0 read by no gate), 2353 PO + 8513 PPO, 90770 gates, 0 unread gates removed, 2 outputs tied to a constant (left out)",
+ "atalanta": {
+  "patterns_before_compaction": 54016,
+  "patterns": 3287,
+  "fault_coverage_pct": 99.247,
+  "collapsed_faults": 260628,
+  "redundant": 1007,
+  "aborted": 956,
+  "cpu_s": 2755.433,
+  "wall_s": 1681.1,
+  "to_gates_s": 47.4,
+  "binary": "third_party/atalanta_big/atalanta"
+ }
+}

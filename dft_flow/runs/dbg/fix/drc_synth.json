@@ -1,0 +1,55 @@
+{
+ "netlist": "/mnt/Windows/Well/Projects/EE Core/tmp/asic_flow/runs/dbg/synth/netlist.v",
+ "top": "rv_debug_top",
+ "cells": 2551,
+ "flops": 570,
+ "flops_by_type": {
+  "sky130_fd_sc_hd__dfrtn_1": 1,
+  "sky130_fd_sc_hd__dfrtp_1": 415,
+  "sky130_fd_sc_hd__dfstp_1": 8,
+  "sky130_fd_sc_hd__edfxtp_1": 146
+ },
+ "latches": 0,
+ "clock_edges": {
+  "tck rising": 209,
+  "clk rising": 360,
+  "tck falling": 1
+ },
+ "clock_roots": {
+  "port:tck": 210,
+  "port:clk": 360
+ },
+ "async_roots": {
+  "port:rst_n": 296,
+  "logic:sky130_fd_sc_hd__dfrtp_1 _3729_": 99,
+  "logic:sky130_fd_sc_hd__and2_0 _2484_": 27,
+  "port:ext_rst_n": 2
+ },
+ "violations": 126,
+ "violation_groups": [
+  {
+   "pin": "RESET_B",
+   "root": "logic",
+   "driver": "sky130_fd_sc_hd__dfrtp_1 _3729_",
+   "flops": 98
+  },
+  {
+   "pin": "RESET_B",
+   "root": "logic",
+   "driver": "sky130_fd_sc_hd__and2_0 _2484_",
+   "flops": 25
+  },
+  {
+   "pin": "SET_B",
+   "root": "logic",
+   "driver": "sky130_fd_sc_hd__and2_0 _2484_",
+   "flops": 2
+  },
+  {
+   "pin": "SET_B",
+   "root": "logic",
+   "driver": "sky130_fd_sc_hd__dfrtp_1 _3729_",
+   "flops": 1
+  }
+ ]
+}

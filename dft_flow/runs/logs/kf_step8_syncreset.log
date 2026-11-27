@@ -1,0 +1,28 @@
+kf pnr_scan_16 mission: {'changes': 5000, 'outputs': 73, 'mismatches': 0, 'first_mismatch_ns': -1, 'active_points': 3000, 'x_points': 5000, 'clocks': {'clk': 10}, 'resets': {'rst_n': '0'}, 'tied_to_0': ['scan_in_0', 'scan_enable_0', 'scan_in_1', 'scan_in_2', 'scan_in_3', 'scan_in_4', 'scan_in_5', 'scan_in_6', 'scan_in_7', 'scan_in_8', 'scan_in_9', 'scan_in_10', 'scan_in_11', 'scan_in_12', 'scan_in_13', 'scan_in_14', 'scan_in_15'], 'seed': 1, 'sim_s': 101.1, 'negative': {'scan_enable_0=1': 4998}}
+{
+ "atalanta": {
+  "patterns_before_compaction": 54016,
+  "patterns": 41580,
+  "fault_coverage_pct": 99.247,
+  "collapsed_faults": 260628,
+  "redundant": 1007,
+  "aborted": 956,
+  "cpu_s": 7754.983,
+  "wall_s": 8099.4,
+  "to_gates_s": 123.9,
+  "binary": "third_party/atalanta_big/atalanta"
+ },
+ "sat": null,
+ "inject": {
+  "patterns": 50,
+  "fault_free": [
+   0,
+   0
+  ],
+  "sampled": 40,
+  "seed": 1,
+  "agree": 40,
+  "cellsim_detected": 9,
+  "run": "pnr_scan_16"
+ }
+}

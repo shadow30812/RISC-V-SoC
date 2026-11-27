@@ -1,0 +1,38 @@
+fifo pnr_scan_1: {'chains': 2, 'lengths': [532, 20], 'flops': 552, 'on_chains': 552, 'chain_buffers': 4, 'problems': [], 'patterns': 2076, 'unload_mismatch_cycles': 0, 'po_mismatch_patterns': 0, 'sim_s': 193.8}
+fifo pnr_scan_4: {'chains': 4, 'lengths': [178, 178, 176, 20], 'flops': 552, 'on_chains': 552, 'chain_buffers': 4, 'problems': [], 'patterns': 2076, 'unload_mismatch_cycles': 0, 'po_mismatch_patterns': 0, 'sim_s': 72.0}
+fifo pnr_scan_8: {'chains': 4, 'lengths': [178, 178, 176, 20], 'flops': 552, 'on_chains': 552, 'chain_buffers': 4, 'problems': [], 'patterns': 2076, 'unload_mismatch_cycles': 0, 'po_mismatch_patterns': 0, 'sim_s': 83.4}
+fifo pnr_scan_16: {'chains': 4, 'lengths': [178, 178, 176, 20], 'flops': 552, 'on_chains': 552, 'chain_buffers': 4, 'problems': [], 'patterns': 2076, 'unload_mismatch_cycles': 0, 'po_mismatch_patterns': 0, 'sim_s': 92.4}
+fifo: fault-free replay (0, 0); 40 injected faults, cellsim says 20 detected by the first 100 patterns; replay agrees on 40/40
+{
+ "atalanta": {
+  "patterns_before_compaction": 2585,
+  "patterns": 2061,
+  "fault_coverage_pct": 100.0,
+  "collapsed_faults": 8494,
+  "redundant": 0,
+  "aborted": 0,
+  "cpu_s": 0.8,
+  "wall_s": 0.5,
+  "to_gates_s": 0.6
+ },
+ "sat": {
+  "checked": 0,
+  "redundant": 0,
+  "testable": 0,
+  "witness_confirmed": 0,
+  "errors": 0,
+  "sat_patterns_added": 0
+ },
+ "inject": {
+  "patterns": 100,
+  "fault_free": [
+   0,
+   0
+  ],
+  "sampled": 40,
+  "seed": 1,
+  "agree": 40,
+  "cellsim_detected": 20,
+  "run": "pnr_scan_1"
+ }
+}
