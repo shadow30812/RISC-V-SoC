@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Runs bp_misaligned_wrong_path.s on RV32I tb_core (zicsr: precise traps, no C) in lockstep with the ISS.
 
-    python3 run_repro.py [--rtl-dir DIR]     (default: RV32I/src, the v2.2 sources)
+    python3 run_repro.py [--rtl-dir DIR]     (default: RV32IMC_Zicsr/src, the v2.2 sources)
 
 Prints the AUIPC result (x6) and the lockstep verdict; results/rv32i_findings/<tag>.json.
 """
@@ -12,7 +12,7 @@ import subprocess
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-RV = HERE.parents[2] / "RV32I"
+RV = HERE.parents[2] / "RV32IMC_Zicsr"
 sys.path.insert(0, str(RV / "tests"))
 import lockstep  # noqa: E402
 import run_tests as rt  # noqa: E402

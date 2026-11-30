@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Full RV32I v2.0 regression: every suite in every configuration, one after
+# Full RV32IMC_Zicsr v2.0 regression: every suite in every configuration, one after
 # another, each with at most JOBS parallel simulations (default 4) at low CPU
 # priority, so a laptop stays usable and cool.
 #

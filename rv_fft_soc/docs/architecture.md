@@ -72,7 +72,7 @@ write side) → clk_cpu read side → `axis2axil_rx` → interconnect →
 
 ## 4. The RV32I MMIO contract
 
-Measured from the v1.1 RTL (`deps/rv32i/src/memory.v`, `hazard.v`). These
+Measured from the v1.1 RTL (`deps/rv32imc_zicsr/src/memory.v`, `hazard.v`). These
 properties are what the bridge relies on, and Phase 2 asserts every one of
 them in the unit bench and Phase 7 in the SoC bench:
 
@@ -208,13 +208,13 @@ ERR_COUNT, the two high-water marks, TEST.
 **Purpose.** The legacy SPI master behind AXI4-Lite at its old addresses
 (`memory_map.md` §4).
 
-**Structure.** The register logic of RV32I's legacy `system.v` (the CPHA/CPOL
+**Structure.** The register logic of RV32IMC_Zicsr's legacy `system.v` (the CPHA/CPOL
 register, status assembly, push on DATA write) behind an `axi_lite_slave` bank
 that acknowledges in the request cycle. The SPI master itself is
-`core.v`/`fifo.v`/`top.v`, from the copies imported into the RV32I Vivado
-project (the same sources RV32I's own regressions compile).
+`core.v`/`fifo.v`/`top.v`, from the copies imported into the RV32IMC_Zicsr Vivado
+project (the same sources RV32IMC_Zicsr's own regressions compile).
 
-**Test.** RV32I's `spi_loopback` program, unchanged, on core + bridge +
+**Test.** RV32IMC_Zicsr's `spi_loopback` program, unchanged, on core + bridge +
 interconnect + `axil_spi`, with MISO looped to MOSI.
 
 ### 5.5 `axil2axis_tx`, `axis2axil_rx` (Phase 5)

@@ -1,6 +1,6 @@
 # rv_fft_soc: two-clock RV32I + FFT SoC over AXI4-Lite
 
-Joins the RV32I core (v1.1 by default; any RV32I v2.0 configuration with
+Joins the RV32I core (v1.1 by default; any RV32IMC_Zicsr v2.0 configuration with
 `SOC_CORE`, `docs/phase_g.md`), the Project 2 streaming FFT accelerator and the
 Project 1 asynchronous FIFOs into one SoC with two clock domains:
 - an MMIO-to-AXI4-Lite bridge with an exactly-once guarantee;
@@ -22,7 +22,7 @@ clk_cpu: rv32i_core -> mmio2axil -> axil_interconnect -+-> [0] axil_spi
 
 Upstream projects: `deps/` (see `deps/README.md`).
 
-**Versions.** This top part and the Results table are **v1.0** (Project 3b). Two later versions build on it, each
+**Versions.** This top part and the Results table are **v1.0** (Project 3b). Four later versions build on it, each
 selected by `SOC_CORE` and leaving v1.0 cycle for cycle unchanged when its blocks are off:
 **v2.0** adds an AXI4 burst DMA, an interrupt controller and cache snooping (Project 5, `SOC_CORE=v2m_dma`, section
 "v2.0" below); **v2.1** adds the Kalman filter accelerator `kf_accel` and a closed cart-pole control loop
@@ -44,7 +44,7 @@ tables in `docs/results.md`.
 | Speedup over software on RV32IM (v2m core), N = 256 | 47.6x (348248 vs 7316 clk_cpu cycles); the 370x above is against RV32I software | `results/core_v2m/bench/speedup.json` |
 | Speedup range, N = 64 / 256 / 1024, five clock ratios | 169.2-234.5x / 274.6-370.6x / 372.2-500.4x | `results/bench/speedup.json` |
 | Frame at the implemented clocks, N = 256 | 58.768 us, 17016.1 frames/s; energy 28.326 uJ vs 6825.0 uJ in software (240.9x, vectorless power) | `results/bench/energy.md` |
-| RV32I v1.1 | 40/40 instructions, rv32ui 40/40 | `deps/rv32i/docs/README.md` |
+| RV32I v1.1 | 40/40 instructions, rv32ui 40/40 | `deps/rv32imc_zicsr/docs/README.md` |
 | Unit regression | 299/299 runs as expected, 20/20 injected faults detected | `results/unit_summary.json` |
 | System regression | 149/149 runs as expected over 7 clock ratios; 303 FFT frames (81960 samples) checked bit-exactly by firmware | `results/system_*_summary.json` |
 | Fault campaign | 32/74 injected-fault runs flagged, 0/36 control runs | `results/fault_campaign.md` |
@@ -56,7 +56,7 @@ tables in `docs/results.md`.
 
 | Phase | Deliverable | State |
 | --- | --- | --- |
-| 0 | RV32I v1.1 (full ISA, rv32ui, GCC flow, RAM, Kintex-7) | done in `deps/rv32i` (its `docs/README.md`) |
+| 0 | RV32I v1.1 (full ISA, rv32ui, GCC flow, RAM, Kintex-7) | done in `deps/rv32imc_zicsr` (its `docs/README.md`) |
 | 1 | Specification: memory map, block diagram, CDC inventory, deadlock rule, register specs | done: `docs/` |
 | 2 | `mmio2axil` + unit bench | done |
 | 3 | `axil_interconnect` + unit bench | done |
@@ -67,7 +67,7 @@ tables in `docs/results.md`.
 | 8 | System regression (7 clock ratios including the implemented 125 / 200 MHz, N = 64 / 256 / 1024, both reset orders), negative tests, fault campaign | done |
 | 9 | Benchmarks: speedup, cycle breakdown, MMIO latency, energy | done |
 | 10 | FPGA: two-clock XDC, timing closure, `report_cdc`, utilization, power | done (implementation; no board) |
-| P4-G | The SoC on RV32I v2.0 (`SOC_CORE=v2/v2m/v2mc`): bus errors trap, `axil_clint` at 0x8006_0000, interrupt test, speedup against RV32IM(C) software | done: `docs/phase_g.md`, per-core table in `docs/results.md` |
+| P4-G | The SoC on RV32IMC_Zicsr v2.0 (`SOC_CORE=v2/v2m/v2mc`): bus errors trap, `axil_clint` at 0x8006_0000, interrupt test, speedup against RV32IM(C) software | done: `docs/phase_g.md`, per-core table in `docs/results.md` |
 | P4-H | Timing closure at 125 / 200 MHz on the v2m and v2mc cores (`fpga/run_cores.sh`) | done: timing met; numbers in the per-core table of `docs/results.md` |
 | P5 | AXI4 burst DMA, interrupt controller, coherent buffers (rv_fft_soc v2.0, `SOC_CORE=v2m_dma`) | done: `docs/dma_results.md` (results and every design choice), `docs/dma_design.md` (specification, as built), `docs/v2_findings.md` (P1–P16) |
 | P6 | kf_accel in the SoC, the closed cart-pole loop, software baselines, DMA batch mode (rv_fft_soc v2.1, `SOC_CORE=v2m_kf`) | done: `docs/kf_results.md` (results and every design choice), `docs/kf_integration.md` (specification, as built), `docs/kf_findings.md` (K1–K5) |
@@ -77,15 +77,15 @@ tables in `docs/results.md`.
 
 ### Not done (and why)
 
-- **Release tags and submodules.** `deps/` are symlinks to the working trees; the upstream `v1.0` / `v1.1` tags do not exist yet (`docs/upstream_notes.md` N8).
-- **CI** (`.github/workflows/ci.yml`) is written but has not run: there is no remote. Every step it runs passes locally.
+- **Release tags and submodules.** `deps/` are symlinks to the sibling project folders; the upstream `v1.0` / `v1.1` tags do not exist (`docs/upstream_notes.md` N8). The workspace is now one git repository (github.com/shadow30812/RISC-V-SoC) that holds every project, and git stores the links as links, so submodules are not needed.
+- **CI** (`.github/workflows/ci.yml`) is written but has not run: GitHub runs only the workflows in the repository's top-level `.github/workflows`, and this one sits inside `rv_fft_soc/`. Every step it runs passes locally.
 - **Waveform images** (plan §10) are not generated. Any bench can dump a trace (Verilator `--trace`), but no rendering script exists.
 - **Board run.** Timing closure and power come from Vivado implementation; there is no pinout and the design has not run on hardware.
 - **SoC-level MTBF** is not computed (Project 1's covers the same synchronizer cells).
 
 ## v2.0: AXI4 burst DMA (Project 5)
 
-`SOC_CORE=v2m_dma` builds the SoC with RV32I v2.1 (RV32IM, precise traps), an AXI4
+`SOC_CORE=v2m_dma` builds the SoC with RV32IMC_Zicsr v2.1 (RV32IM, precise traps), an AXI4
 burst DMA on the core's free data-RAM port, a small interrupt controller and stream
 routers. Without it (`EN_DMA = 0`) the SoC is the v1.0 / Phase G SoC, cycle for cycle.
 
@@ -166,7 +166,7 @@ axil_interconnect 1 x 14: [0]-[11] as in v2.1, [12] sdram_ctrl CSR 0x800A_0000, 
 ## v2.3: RISC-V debug over JTAG (Project 8)
 
 `SOC_CORE=v2m_sdram_dbg` is v2m_sdram with `EN_DEBUG = 1`. It adds five JTAG pins (`tck`, `tms`, `tdi`, `trst_n`, `tdo`) and
-`rv_debug_top` (`deps/rv_debug`), and builds the core with its debug mode (RV32I v2.2). Stock OpenOCD 0.12 and GDB can
+`rv_debug_top` (`deps/rv_debug`), and builds the core with its debug mode (RV32IMC_Zicsr v2.2). Stock OpenOCD 0.12 and GDB can
 then halt, step, set breakpoints and watchpoints, read and write registers, load programs, and access memory while the
 firmware runs. The debugger's memory accesses reach three places:
 - the instruction RAM, through its second port;

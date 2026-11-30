@@ -1,0 +1,1 @@
+cd "/mnt/Windows/Well/Projects/EE Core" && iverilog -o RV32IMC_Zicsr/sim.out RV32IMC_Zicsr/src/*.v SPI/src/*.v RV32IMC_Zicsr/test_risc.v && vvp RV32IMC_Zicsr/sim.out && gtkwave RV32IMC_Zicsr/dump_risc.vcd && cd RV32IMC_Zicsr

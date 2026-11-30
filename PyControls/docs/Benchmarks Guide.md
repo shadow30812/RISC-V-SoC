@@ -202,6 +202,10 @@ This document provides a detailed breakdown of all 13 profiling and benchmarking
   * EKF Mean State RMSE: **$0.0215$**
   * UKF Mean State RMSE: **$0.0133$**
   * **UKF achieves $37.9\%$ lower state RMSE** across nonlinear stiction transitions.
+* **After the UKF fix** (`core/ukf.py`: sigma points from the columns of the Cholesky factor, and R no longer added
+  twice), the same script with `np.random.seed(0..4)`: EKF RMSE 0.0214–0.0215, UKF RMSE **0.0151–0.0152**, **UKF
+  29.3–29.4 % lower**. The 37.9 % above came from the UKF before the fix. The EKF is given a motor model without
+  stiction and the UKF the true one, so part of the gap is model mismatch, not the filter type.
 
 ---
 
@@ -212,6 +216,8 @@ This document provides a detailed breakdown of all 13 profiling and benchmarking
   * Raw sensor measurement SNR: **$12.1\text{ dB}$** (Measurement noise $\sigma = 0.2$)
   * Filtered state estimate SNR: **$30.6\text{ dB}$**
   * Noise attenuation ratio: **$18.5\text{ dB}$** (reduces measurement noise variance by $>98\%$)
+* **After the UKF fix** (see 4.2; this test's filter is the UKF), seeds 0–19: **15.3–17.6 dB, median 16.1 dB**. The
+  18.5 dB above was one unseeded run of the UKF before the fix.
 
 ---
 
@@ -241,6 +247,10 @@ This document provides a detailed breakdown of all 13 profiling and benchmarking
 ---
 
 ## Data-Driven CV Bullet Points
+
+*These were written before the UKF fix and the re-check of the benchmarks: the 37.9 % and 18.5 dB lines are
+superseded by the fixed values in 4.2 and 4.3, and the 25.4 % disturbance figure compares MPC with a P controller
+while every controller saturates, so it does not support a claim against PID baselines.*
 
 Select the bullet points best aligned with your target job role:
 

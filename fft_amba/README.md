@@ -118,11 +118,31 @@ saturation, soft reset). See [docs/verification.md](docs/verification.md).
 | `fxp_round`, `fft_control` (`is_reg`, `wr_data[31:6]`, `wr_strb[3:1]`), `axi_lite_slave` (`*prot`), `fft_stage` (`addr_in` when D = 1, `dbg_ovf`), `fft_top` (FIFO flags) | UNUSEDSIGNAL | bits that are intentionally ignored, or signals observed only by the bound assertions |
 | `output_scaler.sv` | CMPCONST | the OUT_SHIFT clamp is constant-false when S_MAX + 1 is a power of two |
 
+## Design choices
+
+Each major choice, what else could have been done, why this one, and what it costs (the reasoning in full: `docs/architecture.md`, `docs/fixed_point.md`).
+
+| Choice | Alternatives | Why | Cost |
+| --- | --- | --- | --- |
+| Radix-2 single-path delay feedback (SDF) pipeline | Radix-2² SDF, multi-path delay commutator, memory-based | One sample per clock with the simplest control: every stage is the same module with a different D | log_2N − 1 complex multipliers (radix-2² needs about half), each busy half of the time |
+| Four-product complex multiplier on DSP48E1 slices | The three-product ("Gauss") form | Each product and its pipeline registers fit one DSP slice; DSP slices are plentiful | 4 DSPs per stage: 28 at N = 256 |
+| A full twiddle ROM per stage (N − 1 words in all), W = 1 bypassed | A quarter-wave table using sine / cosine symmetry | No index logic; +1.0 is not representable in Q1.15, so index 0 skips the multiplier | Four times the twiddle storage of a quarter-wave table, small next to the delay memory |
+| Valid tokens: positions count only valid samples, and stored differences drain every slot | Assume gap-free input; push a flush frame to empty the pipeline | A lone frame drains by itself, and a new frame may start while the last one drains: no padding, no lost throughput | Two invariants per stage, asserted in every run |
+| A registered global enable `adv` with a 4-entry FIFO behind the core | `adv` computed from `m_axis_tready` | `adv` fans out to thousands of registers; a flip-flop keeps the output's ready off that path | A small FIFO to absorb the one-cycle lag |
+| One in-place reorder buffer whose address map alternates | Two N-word buffers (ping-pong) | Half the reorder memory, with one bit of state | Reader and writer must be interlocked so no address is read and written on the same edge |
+| Grow-then-scale with W_INT = 22, chosen by a rule fixed in advance | Fixed width (divide by 2 each stage); full growth (25 bits at N = 256) | 92.40 dB against 93.53 dB for full growth, and every real product still fits one DSP48E1 | 1.1 dB of SNR against full growth; 3 bits narrower memories than full growth |
+| One guard bit at the input | No guard bit; saturating arithmetic in every stage | No stage can overflow for any Q1.15 input | One extra bit through the first stages |
+| Round half to even by default (four modes available) | Truncate, half up, half away from zero | Unbiased: half up adds a +¼ LSB bias per step that accumulates in bin 0 | A slightly longer rounding expression |
+| Software chooses OUT_SHIFT per frame from PEAK_EXP and SAT_COUNT | One fixed output shift | 40 dB SNR kept over a 60 dB input range, against 52 dB for the best fixed shift | Firmware must apply the rule; the shift lags one frame behind the signal |
+| A short frame is padded to N; settings travel with each frame | Pass short frames through; apply a setting at once | Every frame gives N outputs, so a consumer waiting for N can never hang; a mid-frame SCALE write cannot corrupt a frame | A small per-frame FIFO for the settings; the input stalls while padding |
+
+
 ## Deviations from the implementation plan, and why
 
 * **Workspace, git and tag.** Built in a scratch workspace; no git repository
-  or `v1.0` tag was created. VERSION reads 1.0.0 (0x4601_0000); tag and commit
-  are left to the owner.
+  or `v1.0` tag was created. VERSION reads 1.0.0 (0x4601_0000). The workspace
+  was later published as one git repository (github.com/shadow30812/RISC-V-SoC),
+  which holds this folder; no release tag exists.
 * **Project 1 dependencies.** When this project was built, `axis_protocol_sva.sv`
   was not yet available from Project 1, so it was implemented in `tb/assertions/`
   to Project 1's published specification. Project 1 now ships the master copy

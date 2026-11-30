@@ -91,7 +91,7 @@ against Micron's model at both widths and both grades.
 
 Differences from the design above, each found while building it:
 
-- **The CPU's window is word-only.** RV32I's MMIO contract has no byte strobes (`deps/rv32i/src/memory.v`:
+- **The CPU's window is word-only.** RV32IMC_Zicsr's MMIO contract has no byte strobes (`deps/rv32imc_zicsr/src/memory.v`:
   word accesses only), so `sdram_basic` writes and reads words; byte strobes and narrow transfers are
   covered by the controller's block regression (`deps/sdram_ctrl`, `ctrl_full`), not at system level.
 - **No memory-to-memory DMA.** `axi4_dma` moves memory to a stream and a stream to memory, so "RAM → SDRAM

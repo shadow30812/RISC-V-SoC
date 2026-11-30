@@ -1,4 +1,4 @@
-# Phase G: the SoC on the RV32I v2.0 core
+# Phase G: the SoC on the RV32IMC_Zicsr v2.0 core
 
 Project 4 (the RV32IMC + Zicsr core) ends by moving this SoC onto the new
 core. This file records what changed, why, the alternatives, how to
@@ -23,7 +23,7 @@ file named next to it.
 The published v1.0 numbers (370× at N = 256, 149/149 system runs, the FPGA
 results) were measured on the v1.1 core. The defaults of every new parameter
 reproduce that SoC exactly: the v2.0 core in `TRAP_MODE "halt"` is
-cycle-identical to v1.1 (RV32I regression), the CLINT is not instantiated,
+cycle-identical to v1.1 (RV32IMC_Zicsr regression), the CLINT is not instantiated,
 and every v1 firmware image is byte-identical to the one before this phase
 (checked with `cmp` for `bus_test` and the three negative tests, whose
 sources changed). *Alternative:* switch the SoC to the new core outright.
@@ -69,7 +69,7 @@ test-only purpose.
 **End of run on a precise core: TEST signature, then `j .`.** ECALL traps
 on a precise core instead of halting, so `crt0.S` writes the signature
 (which is what both benches end on), disables interrupts and spins. This
-is the same convention as RV32I's own firmware.
+is the same convention as RV32IMC_Zicsr's own firmware.
 
 ## 3. How to reproduce
 
@@ -129,7 +129,7 @@ What it means:
    instruction that straddles two words costs the fetch unit a fill cycle,
    and the push / pop loop is short and MMIO-bound, so there are no I-cache
    misses for denser code to save. The RV32I I-cache study
-   (`deps/rv32i/docs/icache_study.md` §4) found the same effect at large
+   (`deps/rv32imc_zicsr/docs/icache_study.md` §4) found the same effect at large
    cache sizes.
 
 ## 5. Timing closure on the new cores (Project 4 Phase H)

@@ -231,7 +231,7 @@ Decode coverage: each instruction is exercised by a directed test (`tests/progra
 
 ### **5.2. Execution Environment**
 
-The core has no CSRs, traps or privilege modes (Zicsr is future work), so the execution environment is defined as follows:
+In v1.1 the core has no CSRs, traps or privilege modes (v2.0 adds Zicsr and precise traps, §10), so the execution environment of v1.1 is defined as follows:
 
 * **Reset**: PC = 0. All registers are 0, and data RAM holds the `DINIT_HEX` image or zeros.
 * **FENCE is a no-op.** One in-order hart issues every load, store and MMIO access in program order and blocks until it completes; MMIO stalls the pipeline until `mmio_ready`. The D-cache is write-through, with no store buffer or write combining. No memory operation can be observed out of order, so there is nothing for FENCE to order. The `pred`/`succ` fields are ignored (all are legal).
@@ -389,7 +389,7 @@ Cycle counts are at `wait0`. The FFT figure (786k cycles per 256-point frame, in
 Tools: Icarus Verilog and Python 3. The C and compliance flows also need the RISC-V GCC, expected at `../toolchains/xpack-riscv-none-elf-gcc-15.2.0-1` (`riscv-none-elf-gcc`), and riscv-tests at `../third_party/riscv-tests`. Vivado 2026.1 and Verilator are optional.
 
 ```bash
-# from RV32I/
+# from RV32IMC_Zicsr/
 python3 tests/run_tests.py              # directed suite (72 runs)
 python3 tests/random_test.py --count 200
 python3 tests/run_riscv_tests.py        # rv32ui compliance
@@ -403,11 +403,11 @@ python3 scripts/fpga_compare.py
 
 `run_tests.py`, `run_riscv_tests.py` and `run_c_tests.py` accept `--only name,...`; a filtered run writes its roll-up to `tests/results/<suite>_only_summary.json`, so it never replaces the full suite's summary.
 
-The legacy benchmark (from the directory that contains `RV32I/`; the SPI sources are the copies imported into the Vivado project):
+The legacy benchmark (from the directory that contains `RV32IMC_Zicsr/`; the SPI sources are the copies imported into the Vivado project):
 
 ```bash
-I=RV32I/RV32I.srcs/sources_1/imports/src
-iverilog -o RV32I/sim.out RV32I/src/*.v $I/core.v $I/fifo.v $I/top.v RV32I/test_risc.v && vvp RV32I/sim.out
+I=RV32IMC_Zicsr/RV32I.srcs/sources_1/imports/src
+iverilog -o RV32IMC_Zicsr/sim.out RV32IMC_Zicsr/src/*.v $I/core.v $I/fifo.v $I/top.v RV32IMC_Zicsr/test_risc.v && vvp RV32IMC_Zicsr/sim.out
 ```
 
 ## **10\. v2.0: Privileged Architecture, M, C, CoreMark**
@@ -499,7 +499,7 @@ fpga/phase_h.sh && python3 scripts/fpga_compare.py    # FPGA cost per configurat
 
 ### **10.7. Not in v2.0**
 
-User mode and PMP; debug mode and triggers; the A, F, D and B extensions; misaligned-access hardware (misaligned accesses trap); an EEMBC-certified CoreMark run; a re-check of interrupts at MEM (a tagged interrupt is taken even if its source drops two cycles later; `docs/trap_design.md` §4).
+User mode and PMP; debug mode and triggers (added in v2.2, §13); the A, F, D and B extensions; misaligned-access hardware (misaligned accesses trap); an EEMBC-certified CoreMark run; a re-check of interrupts at MEM (a tagged interrupt is taken even if its source drops two cycles later; `docs/trap_design.md` §4).
 
 ## **11\. v2.1: a DMA port on the data RAM (for rv_fft_soc v2.0)**
 
@@ -583,4 +583,6 @@ Verification:
 Cost on the Kintex-7 SoC build: the core grows by 413 LUTs and 198 FFs (`../rv_fft_soc/fpga/out/d_125_200_v2m_sdram_dbg/utilization_hier.txt`). All numbers: `../rv_debug/docs/results.md`.
 
 A deeper riscv-formal run made for this project found **F9**, a bug that v2.1 already had (`docs/v2_findings.md`). It is
-not fixed in v2.2, so that the `EN_DEBUG = 0` non-regression stays exact; it is the first item for the next version.
+not fixed in v2.2, so that the `EN_DEBUG = 0` non-regression stays exact; it is the first item for the next version. The
+same project's liveness rework found **F10** (a waiting WFI can miss an interrupt raised for a single cycle), also open
+(`docs/v2_findings.md`, §10.5).

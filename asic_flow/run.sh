@@ -2,21 +2,24 @@
 # run.sh -- the Sky130 ASIC flow for one or more designs, one after another.
 #
 #   asic_flow/run.sh [synth|pnr|all] design...      (designs: fifo fft rv32 kf dbg)
-#   THREADS=12 CPUS=0-11 asic_flow/run.sh all fifo fft
+#   THREADS=4 CPUS=0-3 asic_flow/run.sh all fifo fft
 #
 # synth: Yosys -> Sky130 HD netlist (asic_flow/synth.tcl)
 # pnr:   OpenROAD floorplan, power grid, placement, clock tree, routing,
 #        parasitic extraction and signoff-style timing / power reports
 #        (asic_flow/pnr.tcl)
 # Each stage writes its log and wall time into asic_flow/runs/<design>/.
-# Runs at nice 19 pinned to CPUS (default 0-11); THREADS is OpenROAD's
-# thread count (default 12).
+# Runs at nice 19 pinned to CPUS (default: cores 0 to min(cores, 12) - 1; the
+# development laptop kept its last 4 free); THREADS is OpenROAD's thread count
+# (default: as many as CPUS has). OPENROAD names the binary (default: OPENROAD_BIN
+# from tools_env.sh).
 set -u
 cd "$(dirname "${BASH_SOURCE[0]}")/.." || exit 2
 . ./tools_env.sh
-OPENROAD="${OPENROAD:-$HOME/eda/install/OpenROAD/bin/openroad}"
-CPUS="${CPUS:-0-11}"
-export ASIC_THREADS="${THREADS:-12}"
+OPENROAD="${OPENROAD:-$OPENROAD_BIN}"
+n_cpu=$(nproc); [ "$n_cpu" -gt 12 ] && n_cpu=12
+CPUS="${CPUS:-0-$((n_cpu - 1))}"
+export ASIC_THREADS="${THREADS:-$n_cpu}"
 stage="${1:-all}"; shift
 fail=0
 for d in "$@"; do

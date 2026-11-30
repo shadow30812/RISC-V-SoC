@@ -2,7 +2,7 @@
 
 Builds run with cwd = rv_debug and relative paths only, and make's CURDIR is overridden, because make
 cannot handle the space in ".../EE Core/..." (Phase 0 note, rv_fft_soc/scripts/soclib.py does the same).
-Every heavy process runs at nice 19 on cores 0-11 inside a memory-capped systemd scope.
+Every heavy process runs at nice 19 on at most 12 cores (CPUS; 0-11 here, DBG_CPUS overrides) inside a memory-capped systemd scope.
 """
 
 import os
@@ -32,7 +32,8 @@ BENCHES = {
     "tb_dm": {"files": DEBUG_RTL + ["tb/hart_stub.sv", "tb/tb_dm_rbb.sv", "tb/tb_dm.sv"]},
 }
 
-PREFIX = ["nice", "-n", "19", "taskset", "-c", "0-11"]
+CPUS = os.environ.get("DBG_CPUS") or f"0-{min(os.cpu_count() or 1, 12) - 1}"   # at most 12 cores, numbered from 0
+PREFIX = ["nice", "-n", "19", "taskset", "-c", CPUS]
 
 
 def scope(mem_gb):

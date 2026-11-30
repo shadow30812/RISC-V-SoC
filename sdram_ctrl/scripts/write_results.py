@@ -79,7 +79,7 @@ def build():
            "placement mismatches.", "",
            "| Suite | What | Runs | Passed | Wall time |", "| --- | --- | --- | --- | --- |"]
     what = {"checker_selftest": "the timing checker on legal and illegal command streams",
-            "ram_port": "the VIP on RV32I's RAM port: 3 clean seeds, 3 planted bugs to catch",
+            "ram_port": "the VIP on RV32IMC_Zicsr's RAM port: 3 clean seeds, 3 planted bugs to catch",
             "backend": "Phase 4: the back end alone", "ctrl_full": "the block regression",
             "ctrl_micron": "with Micron's device model as a second timing checker",
             "ctrl_soak": "72 dense short runs for the scale target", "ctrl_mut": "the mutation campaign (13 x 12 runs)"}

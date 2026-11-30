@@ -244,7 +244,7 @@ PyControls includes a comprehensive 13-suite automated benchmarking harness eval
 | **ZOH Discretization ($4\times4$)** | **$6.38\mu\text{s}$** | **$3.1\times$ faster** than SciPy ($19.82\mu\text{s}$) | Exact block matrix exponential with zero wrapper overhead |
 | **Numba JIT Acceleration ($8\times8$)** | **$6.59\mu\text{s}$** | **$327.8\times$ speedup** over pure Python | LLVM compilation to native x86 machine instructions |
 | **Linear MPC (ADMM, $H=10$)** | **$0.53\text{ ms}$** | Real-time capable up to **$1.9\text{ kHz}$** | Condensed pre-factored QP matrices with vector clipping |
-| **Nonlinear Estimation (UKF)** | **$0.0133\text{ RMSE}$** | **$37.9\%$ lower RMSE** than EKF | Superior sigma-point tracking through Coulomb stiction |
+| **Nonlinear Estimation (UKF)** | **$0.0151\text{ RMSE}$** | **$29.3\%$ lower RMSE** than EKF (seeds 0–4: 29.3–29.4 %; 37.9 % before the UKF fix) | Sigma-point tracking through Coulomb stiction (the EKF's model has no stiction) |
 
 *For complete derivations, mathematical concepts, and metrics, see [`docs/Benchmarks Guide.md`](Benchmarks%20Guide.md).*
 

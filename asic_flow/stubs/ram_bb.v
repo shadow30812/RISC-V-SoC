@@ -1,4 +1,4 @@
-// ram_bb.v -- black-box view of RV32I/src/ram.v for the ASIC flow: the same
+// ram_bb.v -- black-box view of RV32IMC_Zicsr/src/ram.v for the ASIC flow: the same
 // module name, parameters and ports with no body, read with read_slang
 // --empty-blackboxes so that the 16 KB instruction RAM and 16 KB data RAM stay
 // one instance, which synth.tcl then cuts out of the block as SRAM macros.

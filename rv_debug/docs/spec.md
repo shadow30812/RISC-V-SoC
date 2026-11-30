@@ -14,7 +14,7 @@ Where this specification decides differently from the project's original plan, �
 | RISC-V External Debug Support, version 0.13.2 | the behaviour. The design reports `dtmcs.version = 1` and `dmstatus.version = 2` (0.13). Fields added in 1.0 (`ackunavail`, `setkeepalive`, `ndmresetpending`, `stickyunavail`, `relaxedpriv`, `dcsr.v`, `ebreakvs/vu`, `sizehi`) read 0 and ignore writes |
 | OpenOCD v0.12.0 `src/target/riscv/debug_defines.h` (the header OpenOCD generates from the spec's XML) | every bit position in this document. Checked field by field on 2026-11-15 (§13) |
 | OpenOCD v0.12.0 `riscv-013.c`, `riscv.c` (read at the v0.12.0 tag; the installed binary is xPack 0.12.0-7) | what the stock tool does with a DM that has no program buffer (§2) |
-| `RV32I/docs/trap_design.md`, `RV32I/src/*.v`, `RV32I/sw/link.ld` | the core facts in §9–§10 |
+| `RV32IMC_Zicsr/docs/trap_design.md`, `RV32IMC_Zicsr/src/*.v`, `RV32IMC_Zicsr/sw/link.ld` | the core facts in §9–§10 |
 | `rv_fft_soc/docs/memory_map.md`, `rv_fft_soc/rtl/soc_top.sv`, `axil_interconnect.sv`, `axi4_xbar.sv` | the SoC facts in §8 and §11 |
 | `async_fifo/docs/interface.md` | the FIFO's latency and reset rules (§5) |
 
@@ -450,7 +450,7 @@ effects a CSR instruction's write has. No new register-file port is added.
 form as the data RAM's port C. On a 7-series BRAM it is the second port of the same RAMB36 that the I-cache
 uses through port A, so it costs no BRAM. It exists only with `EN_DEBUG`.
 
-## 10. Core debug mode (RV32I v2.2, `EN_DEBUG`)
+## 10. Core debug mode (RV32IMC_Zicsr v2.2, `EN_DEBUG`)
 
 ### 10.1 Parameter
 

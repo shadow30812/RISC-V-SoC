@@ -30,6 +30,12 @@ slave holds the control, status, timing and policy registers and 16 performance 
  s_axil   ─► sdram_csr (registers, counters) ◄─── perf_counters
 ```
 
+*As built:* the blocks map onto the RTL files as follows. `axi_front` with both splitters is
+`rtl/sdram_front.sv`, which also holds the two `rtl/addr_map.sv` instances; the scheduler and its queues are
+`rtl/sdram_sched.sv`; the command pipeline (`cmd_issue` in §7) and the read capture are `rtl/sdram_backend.sv`,
+which contains `rtl/sdram_timing.sv` (the per-bank state and timing counters), `init_seq`, `refresh_ctrl` and
+`sdram_phy`; `sdram_csr` and `perf_counters` keep their names, and `rtl/sdram_ctrl_top.sv` joins them.
+
 ## 2. Parameters
 
 | Parameter | Default | Range | Meaning |

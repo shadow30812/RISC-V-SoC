@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# RV32I regression suite: assembles every tests/programs/*.s with asm.py, runs it on
+# RV32IMC_Zicsr regression suite: assembles every tests/programs/*.s with asm.py, runs it on
 # tests/tb_regress.v and checks the final state listed in the matching .exp file.
 #
 # Needs python3, iverilog and vvp. The SPI master sources (core.v, fifo.v, top.v) are taken

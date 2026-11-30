@@ -179,7 +179,7 @@ m_axis (x estimate) <-- output staging +--> STATUS / step_done interrupt
 | Lane mapping | lane j computes output row j; the other operand is broadcast | lanes split one dot product, then an adder tree | Row-per-lane needs no reduction tree, and every lane writes its own result. A matrix product takes ≈ n³ / LANES cycles |
 | Scratchpad | row-interleaved across LANES LUT-RAM banks; transpose by addressing | one BRAM; copies for transposes | The banks give LANES rows per cycle, and there is no transpose copy (AᵀP, PAᵀ, the upper-triangle P of §1.3). The cost is address generation logic, specified in Phase 2 before RTL |
 | Control | microcode (GEMM/GEMV with transpose flags, ADD, SUB, AXPY, SCALE, RECIP, SYMM, COPY, WAIT_INPUT, EMIT_OUTPUT, LOOP) | a hard-wired FSM per update form | The same RTL runs the standard, Joseph and steady-state filters, and later an ADMM MPC program. One assembler (`uasm.py`) emits the program for both the RTL and the Python model, so they cannot disagree on the schedule |
-| Reciprocal | normalise s to [1, 2), then divide with the RV32I v2.0 iterative divider (`RV32I/src/muldiv.v` `div_unit`, verified by riscv-tests, random lockstep and mutants) | Newton–Raphson on the MAC lanes; a lookup table plus one iteration | Reuses verified arithmetic. ≈ 34 cycles per reciprocal, m per step, small against ≈ 150 MAC cycles. Newton–Raphson is costed in the Phase 1 model only |
+| Reciprocal | normalise s to [1, 2), then divide with the RV32IMC_Zicsr v2.0 iterative divider (`RV32IMC_Zicsr/src/muldiv.v` `div_unit`, verified by riscv-tests, random lockstep and mutants) | Newton–Raphson on the MAC lanes; a lookup table plus one iteration | Reuses verified arithmetic. ≈ 34 cycles per reciprocal, m per step, small against ≈ 150 MAC cycles. Newton–Raphson is costed in the Phase 1 model only |
 | Number format | decided by the study (§3) | — | — |
 | Clock domain in the SoC | clk_cpu, as a local slave at 0x8008_0000 | clk_dsp behind `axil_cdc` | A control loop is latency-bound: a local MMIO access is 8 cycles, a CDC'd one 12–69 (v1.0 measurement). This is argued with numbers in Phase 8 |
 | Interfaces | AXI4-Lite registers + matrix/microcode windows; AXI4-Stream in/out (u, z → x̂) | AXI4-Lite only | The stream lets Project 5's DMA run a batch of logged measurements (throughput mode). In closed loop the CPU writes the same stream through MMIO |
@@ -212,6 +212,12 @@ The fixed-point C version on RV32IM needs about 10 cycles per 64-bit-accumulate 
 several thousand cycles per step. So the speedup over fair software should be tens of times,
 not hundreds. The stronger results are likely the numerics (float accuracy at W bits) and the
 closed-loop rate, and the README will say so.
+
+**Outcome.** The built filter uses the standard form (the numerics study's choice), and a cart-pole step takes
+325 cycles at 4 lanes, not 150–250, because the estimate counted MACs and not the per-operation overhead
+(`docs/findings.md` N14, `docs/results.md`). The bit-exact C version on the RV32IM core takes 69,630 cycles, so
+the speedup is 146× (60× against the same C with a perfect I-cache), more than the "tens" expected
+(`../rv_fft_soc/docs/kf_results.md`).
 
 ## 6. What Phase 1 must deliver before any RTL
 

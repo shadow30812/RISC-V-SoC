@@ -193,7 +193,16 @@ def main():
         res["cellsim_final"] = fin
         save()
     resets = ",".join(f"{p}={v}" for p, v in res["held_in_test"].items() if p != "test_mode")
-    runs = sorted((p for p in R.glob("pnr_scan_*") if (p / "final.v").exists()), key=lambda p: int(p.name.split("_")[-1]))
+    runs = sorted(R.glob("pnr_scan_*"), key=lambda p: int(p.name.split("_")[-1]))
+    if steps & {6, 7, 8}:
+        # a layout without final.v is unfinished or was cleaned up (*.v is git-ignored): stop rather than leave its
+        # earlier replay / injection / mission results in results.json as if they had been checked again
+        missing = [p.name for p in runs if not (p / "final.v").exists() or not (p / "routed.odb").exists()]
+        if missing:
+            sys.exit(f"{d}: steps 6-8 need final.v and routed.odb in runs/{d}/{{{','.join(missing)}}}; "
+                     f"run scripts/run_pnr_scan.sh for those chain counts first (or remove the folders)")
+        if not runs:
+            sys.exit(f"{d}: steps 6-8 need runs/{d}/pnr_scan_<N>; run scripts/run_pnr_scan.sh first")
 
     def sim_netlist(run):
         """final_sim.v: the routed netlist written again from routed.odb with the nets renamed that OpenROAD named

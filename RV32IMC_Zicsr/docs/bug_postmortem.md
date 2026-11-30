@@ -66,7 +66,7 @@ Run all of them with `tests/run_regression.sh`.
 ## Repository fixes
 
 - **`ram.v`:** `INIT_HEX` defaulted to an absolute path that no longer existed after the project moved under `EE Core`. It now defaults to `imem.hex`, which Vivado resolves from the imported source.
-- **`test_risc.v`:** overrides the hex path to `RV32I/imem.hex` for the documented flow.
+- **`test_risc.v`:** overrides the hex path to `RV32IMC_Zicsr/imem.hex` for the documented flow.
 - **`cmd.txt`:** now runs from `Projects/EE Core`.
 
 ---

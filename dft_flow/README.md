@@ -57,10 +57,10 @@ The large designs take most of a day each and need `DFT_ATALANTA=big` (the corre
 
 | Folder | Contents |
 | --- | --- |
-| `docs/` | `spec.md` (the design of the flow), `findings.md` (T0–T18: every bug, tool problem and wrong first result), `results.md` (generated) |
+| `docs/` | `spec.md` (the design of the flow, with a table of every major choice: alternatives, why, cost), `findings.md` (T0–T18: every bug, tool problem and wrong first result), `results.md` (generated) |
 | `scripts/` | the flow: `run_design.py` (steps 1–8), `run_pnr_scan.sh`, the rule check, the netlist and bench tools, the cell-level simulator, replay, injection and mission-mode checks, `summarize.py` |
 | `mbist/` | the BIST controller, the memory fault model and its bench |
 | `qual/` | the tool qualification done before the project (`QUAL.md`) |
-| `runs/` | every run, per design (24 GB); `runs/logs/` the logs of the long runs |
+| `runs/` | every run, per design; `runs/logs/` the logs of the long runs. A full set of runs is about 24 GB; the repository keeps only the JSON results, `summary.txt`, `chains.json`, `stat.txt` and the logs (the patterns, netlists and layout databases are git-ignored and made again by the steps above) |
 | `results/` | `summary.json` (generated) |
 | `build/` | simulation build files (regenerated on demand, safe to delete) |

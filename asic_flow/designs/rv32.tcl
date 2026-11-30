@@ -1,5 +1,5 @@
 # Projects 3a / 4: rv32i_core v2.0 zicsr_mc (precise traps, M, C; default caches: the CoreMark 1.810 build)
-set files     [lmap f {rv32i_core fetch decode execute memory writeback hazard regfile icache dcache csr muldiv rvc_expand axi4_ram_port} {string cat RV32I/src/$f.v}]
+set files     [lmap f {rv32i_core fetch decode execute memory writeback hazard regfile icache dcache csr muldiv rvc_expand axi4_ram_port} {string cat RV32IMC_Zicsr/src/$f.v}]
 lappend files asic_flow/stubs/ram_bb.v   ;# ram.v as a black box (see the stub)
 set top       rv32i_core
 set generics  {-G RAM_ADDR_WIDTH=12 -G TRAP_MODE="precise" -G EN_M=1 -G EN_C=1 -G INIT_HEX="none"}

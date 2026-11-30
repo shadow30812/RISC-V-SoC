@@ -62,7 +62,7 @@ RTL ──Yosys──▶ gate netlist ──OpenROAD──▶ floorplan ▶ powe
 
 ```bash
 . ./tools_env.sh
-THREADS=12 CPUS=0-11 asic_flow/run.sh all fifo fft rv32 kf dbg   # synth + place and route, one design after another
+asic_flow/run.sh all fifo fft rv32 kf dbg                        # synth + place and route, one design after another
 ASIC_STOP_AT_DR=1 ASIC_DESIGN=rv32 ASIC_OUT=asic_flow/runs/rv32/precheck openroad -no_init -exit asic_flow/pnr.tcl
                                                             # quick check: stop before detailed routing (the slow step:
                                                             # 34 / 48 / 75 min for fft / kf / rv32, times.txt)
@@ -75,9 +75,16 @@ for d in fifo fft rv32 kf; do ASIC_DESIGN=$d openroad -no_init -exit asic_flow/l
 asic_flow/asicpy/bin/python asic_flow/compose_images.py      # img/: the layout pictures (Pillow; ../setup_python.sh)
 ```
 
+`run.sh` runs each tool at nice 19, pinned to the cores in `CPUS` (default: cores 0 to min(cores, 12) − 1, so `0-11`
+on the 16-thread machine used here), with `THREADS` OpenROAD threads (default: that many cores). Set both to choose
+other cores, for example `CPUS=4-7 THREADS=4`. It runs the OpenROAD named by `OPENROAD`, by default `OPENROAD_BIN` from
+`tools_env.sh`. The commands after it call `openroad` from `PATH`; `tools_env.sh` does not put it there (here `/usr/local/bin/openroad`
+links to it), so elsewhere write `"$OPENROAD_BIN"` in their place.
+
 Each run writes `asic_flow/runs/<design>/synth/` (netlist, cell statistics, memory lists, Yosys log) and
 `asic_flow/runs/<design>/pnr/` (`summary.txt`, timing, power and skew reports, the routed `routed.odb` / `final.def`,
-`final.spef`, OpenROAD log). The kit is read in place from `~/eda` (read-only): the liberty that `tools_env.sh` names, and
+`final.spef`, OpenROAD log; the repository keeps the netlists and reports, not `routed.odb`, `final.def` and
+`final.spef`, which a run makes again). The kit is read in place from `~/eda` (read-only): the liberty that `tools_env.sh` names, and
 the LEF, tracks, power-grid, RC and extraction-rule files of OpenROAD's own `sky130hd` regression.
 
 **Hooks for Project 9.** `pnr.tcl` has optional environment variables that `dft_flow` uses, all off by default, so the

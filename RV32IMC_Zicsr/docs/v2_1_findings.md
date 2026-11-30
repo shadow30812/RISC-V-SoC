@@ -1,4 +1,4 @@
-# RV32I v2.1 findings log (DMA port, Project 5 Phase 0)
+# RV32IMC_Zicsr v2.1 findings log (DMA port, Project 5 Phase 0)
 
 Bugs, surprises and design corrections found while adding the DMA port, in
 the order found. The v2.0 log is `v2_findings.md`, and `bug_postmortem.md`

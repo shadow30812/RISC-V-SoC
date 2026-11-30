@@ -1,11 +1,11 @@
 `timescale 1ns / 1ps
 
-// File paths: the documented iverilog flow runs from the parent of RV32I/ (see cmd.txt);
-// Vivado xsim runs in RV32I.sim/sim_1/behav/xsim, four levels below RV32I/.
+// File paths: the documented iverilog flow runs from the parent of RV32IMC_Zicsr/ (see cmd.txt);
+// Vivado xsim runs in RV32I.sim/sim_1/behav/xsim, four levels below RV32IMC_Zicsr/.
 `ifdef XILINX_SIMULATOR
 `define TB_ROOT "../../../../"
 `else
-`define TB_ROOT "RV32I/"
+`define TB_ROOT "RV32IMC_Zicsr/"
 `endif
 
 module tb_risc;

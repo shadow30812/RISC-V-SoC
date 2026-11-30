@@ -26,7 +26,7 @@ static inline void irq_enable_kf(void) {
   __asm__ volatile("csrs mstatus, 8");                // MIE
 }
 
-// the core's counters (deps/rv32i/src/csr.v): mcycle = minstret + the stall causes in mhpmcounter3..11
+// the core's counters (deps/rv32imc_zicsr/src/csr.v): mcycle = minstret + the stall causes in mhpmcounter3..11
 // (3 I-cache miss, 4 D-cache miss, 5 MMIO wait, 6 interlock, 7 mispredict, 8 divider, 9 trap/squash,
 // 10 WFI, 11 other)
 typedef struct { uint32_t c[11]; } kf_perf_t;   // mcycle, minstret, hpm3..11

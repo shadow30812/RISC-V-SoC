@@ -23,7 +23,7 @@ NM and NS and was verified at 2 x 2.
 
 **ID widths.** The DMA drives constant IDs (reads 0, writes 1), so one ID bit carries all its
 information, and the crossbar's masters have 1-bit IDs. With the master index prepended, the slaves see
-2 bits: exactly the fixed 2-bit ID of RV32I's `axi4_ram_port`, which v2.2 must not change. (The plan
+2 bits: exactly the fixed 2-bit ID of RV32IMC_Zicsr's `axi4_ram_port`, which v2.2 must not change. (The plan
 said 3 bits, assuming the DMA's 2-bit ID port passes through whole; its upper bit is always 0.)
 
 ## 2. axi4_xbar: what it does
@@ -59,7 +59,7 @@ bridge has one access in flight, so the stall costs almost nothing in practice a
 
 **ID width + 1, not a remapping table.** Prepending the master index is the standard approach and needs
 no state. It is why sdram_ctrl's `ID_W` is 2 in the SoC (`deps/sdram_ctrl/docs/design.md`), which also
-matches RV32I's `axi4_ram_port`, whose ID is fixed at 2 bits.
+matches RV32IMC_Zicsr's `axi4_ram_port`, whose ID is fixed at 2 bits.
 
 **R grant held until RLAST.** AXI allows R bursts with different IDs to interleave, but the DMA was
 verified only against the RAM port, which never interleaves (and the bridge makes single beats). Holding

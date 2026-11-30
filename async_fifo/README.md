@@ -243,6 +243,22 @@ PrimeTime (synthesis/STA).
 | `rtl/async_fifo.sv` | `UNUSEDSIGNAL` on `wptr_bin`, `rptr_bin` | with `EN_LEVEL = 0` only the bound assertions read them |
 | `rtl/axis_async_fifo.sv` | `UNUSEDSIGNAL` on `s_axis_tlast` | ignored by design when `HAS_TLAST = 0` |
 
+## Design choices
+
+Each major choice, what else could have been done, why this one, and what it costs.
+
+| Choice | Alternatives | Why | Cost |
+| --- | --- | --- | --- |
+| Gray-coded pointers through synchronizers (Cummings' structure) | Binary pointers with a handshake; a pulse synchronizer per word | Only one bit changes per step, so a stale pointer is always a real value, and the FIFO still moves one word per cycle of the slower clock | The depth must be a power of two; a word is seen SYNC_STAGES + 1 read edges late |
+| N+1-bit pointers | N-bit pointers plus a separate full / empty state bit or an occupancy counter | Full and empty follow from comparing the two pointers alone, with nothing else to keep consistent across the clocks | One extra bit per pointer and per synchronizer |
+| Registered look-ahead flags (from the *next* pointer) | Flags computed combinationally from the current pointers | No glitch, and correct on the very edge where the pointer moves (mutant M3 shows the current-pointer version reads one word too many) | The flag logic sits on the next-pointer path |
+| Combinational read of the memory (first-word fall-through) | A registered read port | The head word is on the output as soon as `rempty` falls, which the AXI4-Stream wrapper needs for TVALID / TDATA | A combinational path from the read address to the data output, which rules out block RAM for deep FIFOs (a registered-read option is listed under Future work) |
+| SYNC_STAGES = 2 by default, 3 available | Always 3 or more | Two stages are the standard minimum; each extra stage adds about one period of resolution time | One more read edge of latency per stage (3 → 4 edges, measured); MTBF stays symbolic because τ is not published |
+| Combinational occupancy levels | Registered levels | A registered level would be one edge older than the local pointer, in the unsafe direction | For one cycle a level and a flag can disagree, which a status register must reconcile (`rv_fft_soc` postmortem S1) |
+| `set_max_delay -datapath_only` + `set_bus_skew` on every pointer bit | `set_false_path`; `set_clock_groups -asynchronous` | Gray coding is safe only while the skew stays below one source period; a false path allows any skew, and clock groups override the max-delay in Vivado | Per-bit constraints, with the launch cells derived by `all_fanin` (bug B3) |
+| Both sides reset together from one source | Resetting each side on its own | The pointers can never disagree after a reset | Resetting one side alone is not supported (interface contract §3) |
+
+
 ## Lessons learned
 
 * A zero-delay simulation cannot tell a safe crossing from an unsafe one; the

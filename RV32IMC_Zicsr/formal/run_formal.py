@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""riscv-formal checks of the RV32I v2.0 core.
+"""riscv-formal checks of the RV32IMC_Zicsr v2.0 core.
 
     python3 formal/run_formal.py [--config zicsr_mc] [--only PATTERN] [--jobs N]
                                  [--rtl-dir DIR] [--timeout S] [--depth-scale F] [--bp-bits B]

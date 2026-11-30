@@ -4,7 +4,7 @@
     python3 scripts/run_uvm.py --suite <suite> [--jobs 4] [--only substr] [--scale N]
 
 Suites (each run is bench x test x seed [x mutant]):
-  ram_port      VIP validation on RV32I v2.1's axi4_ram_port (plan rule 3): 3 seeds must pass with 0
+  ram_port      VIP validation on RV32IMC_Zicsr v2.1's axi4_ram_port (plan rule 3): 3 seeds must pass with 0
                 scoreboard, order, response and protocol-checker failures; each RAM-port mutant must be
                 caught ("detect" runs pass when the bench fails)
   checker_selftest  the SDRAM timing checker on ~50 directed legal / illegal command streams (each rule
@@ -32,7 +32,7 @@ Each run writes results/uvm/<run_id>.json in the portfolio's rtl-regression-v1 s
 coverage-bin dump (results/uvm/cov/<run_id>.txt) for scripts/coverage_report.py, and the suite a
 summary results/uvm_<suite>_summary.json. A run passes when it reaches its end with 0 UVM_ERROR and
 UVM_FATAL, 0 scoreboard mismatches, order and response errors, and 0 SVA failures.
-Runs at nice 19 on cores 0-11 (SDRAM_CPUS); xsim uses the normal HOME (its licence check needs it).
+Runs at nice 19 on at most 12 cores, 0-11 here (SDRAM_CPUS); xsim uses the normal HOME (its licence check needs it).
 """
 
 import argparse
@@ -92,7 +92,7 @@ BENCHES = {
     "ram_port": {"top": "tb_ram_port",
                  "sv": COMMON + [DV / "ram_port_env/ram_port_pkg.sv", TMP / "rv_fft_soc/tb/sva/axi4_protocol_sva.sv",
                                  DV / "ram_port_env/tb_ram_port.sv"],
-                 "v": [TMP / "RV32I/src/axi4_ram_port.v"]},
+                 "v": [TMP / "RV32IMC_Zicsr/src/axi4_ram_port.v"]},
 }
 
 # mutants: name -> (file, [(old, new)]); each substitution must apply exactly once
@@ -140,11 +140,11 @@ MUTANTS = {
     "map_bank_swap": (RTLD / "addr_map.sv", [("default: begin bank = b[10:9]; row = b[23:11]; end",
                                               "default: begin bank = {b[9], b[10]}; row = b[23:11]; end")]),  # placement
 
-    "rp_strb_ignored": (TMP / "RV32I/src/axi4_ram_port.v", [("assign ram_be      = s_axi_wstrb;",
+    "rp_strb_ignored": (TMP / "RV32IMC_Zicsr/src/axi4_ram_port.v", [("assign ram_be      = s_axi_wstrb;",
                                                                "assign ram_be      = 4'hF;")]),
-    "rp_read_addr_step": (TMP / "RV32I/src/axi4_ram_port.v", [("r_addr  <= r_addr + 32'd4;",
+    "rp_read_addr_step": (TMP / "RV32IMC_Zicsr/src/axi4_ram_port.v", [("r_addr  <= r_addr + 32'd4;",
                                                                  "r_addr  <= r_addr + 32'd8;")]),
-    "rp_write_addr_stuck": (TMP / "RV32I/src/axi4_ram_port.v", [("w_addr <= w_addr + 32'd4;",
+    "rp_write_addr_stuck": (TMP / "RV32IMC_Zicsr/src/axi4_ram_port.v", [("w_addr <= w_addr + 32'd4;",
                                                                    "w_addr <= w_addr;")]),
 }
 

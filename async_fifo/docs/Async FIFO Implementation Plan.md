@@ -34,7 +34,7 @@ Defined here and reused unchanged by Projects 2 and 3; write them into `docs/int
 - **Lint gate:** `verilator --lint-only -Wall` clean, with any waivers listed in the README.
 - **Regression output:** one JSON summary per run (seed, configuration, counts, PASS/FAIL) in the same schema across all three repositories. This project defines the schema and documents it in `docs/interface.md`.
 - **Continuous integration:** a GitHub Actions workflow per repository running lint, a short smoke regression and Yosys synthesis on every push.
-- **One FPGA part:** Kintex-7 xc7k325t for every Vivado result, so numbers line up with the existing RV32I results.
+- **One FPGA part:** Kintex-7 xc7k325t for every Vivado result, so numbers line up with the existing RV32IMC_Zicsr results.
 - **Integrity rule:** never fabricate or round up a number. Every reported number must trace to a script output in the repository.
 
 ### 0.4 Working rules

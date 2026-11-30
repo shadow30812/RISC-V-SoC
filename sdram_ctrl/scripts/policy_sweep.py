@@ -10,7 +10,7 @@ as written in section 4, and writes:
   results/policy_sweep.json       every run's metrics
   docs/policy_study.md            the generated section between the sweep:begin / sweep:end markers
   docs/img/policy_*.png           the plots
-Runs at nice 19 on cores 0-11 (SDRAM_CPUS).
+Runs at nice 19 on at most 12 cores, 0-11 here (SDRAM_CPUS).
 """
 
 import argparse
@@ -28,6 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "model"))
 import check_cmds  # noqa: E402
 import mc_model as M  # noqa: E402
+from xsimlib import cpu_set  # noqa: E402
 
 TRACES = ROOT / "model" / "traces"
 DOC = ROOT / "docs" / "policy_study.md"
@@ -495,7 +496,7 @@ def main():
     else:
         jobs = make_jobs() + stage1_tail_jobs()
         print(f"stage 1: {len(jobs)} runs on {a.jobs} processes")
-        os.sched_setaffinity(0, set(range(12)))
+        os.sched_setaffinity(0, cpu_set())
         os.nice(19)
         with cf.ProcessPoolExecutor(a.jobs) as ex:
             runs = list(ex.map(run_job, jobs, chunksize=8))

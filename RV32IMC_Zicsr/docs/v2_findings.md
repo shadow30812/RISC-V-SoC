@@ -1,4 +1,4 @@
-# RV32I v2.0: findings log
+# RV32IMC_Zicsr v2.0: findings log
 
 Defects and specification decisions found while verifying the v2.0 core
 (TRAP_MODE "precise", Zicsr, M). Each entry: how it was found, what was wrong

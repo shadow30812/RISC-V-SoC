@@ -1,4 +1,4 @@
-# RV32I v2.0: precise traps, interrupts, CSRs and counters
+# RV32IMC_Zicsr v2.0: precise traps, interrupts, CSRs and counters
 
 This document explains how the v2.0 core (`TRAP_MODE = "precise"`) takes
 exceptions and interrupts, why it was built this way, what it costs, where

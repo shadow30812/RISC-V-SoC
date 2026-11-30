@@ -1,6 +1,6 @@
 # UVM environment architecture
 
-The environment verifies `sdram_ctrl` (and later the SoC crossbar) in UVM 1.2 on Vivado xsim 2026.1.
+The environment verifies `sdram_ctrl` (and, from Phase 9, the SoC's crossbar and bridge: `../rv_fft_soc/docs/xbar.md`) in UVM 1.2 on Vivado xsim 2026.1.
 It is written from the AXI4 specification, the Micron SDR data sheet and `docs/interface.md`, never
 from the RTL (plan rule 1). Every component below says what problem it solves here (plan rule 2); none
 exists because tutorials have one.
@@ -41,10 +41,10 @@ Phase 0 (`docs/uvm_qualification.md`) found these, and the environment is built 
 
 ## 3. Validation before trust
 
-1. `tests/checker_selftest` — the timing checker on 50 directed streams (each rule silent on its legal
-   case, firing alone on its illegal one) and the monitor decoding real pins. Result: 50 / 50
-   (`results/uvm_checker_selftest_summary.json`).
-2. `ram_port_env` — the AXI4 agent and the scoreboard against RV32I v2.1's `axi4_ram_port`: 3 seeds
+1. `tests/checker_selftest` — the timing checker on 57 directed streams (50 in Phase 9, 57 now; T19 added four) (each rule silent on its legal
+   case, firing alone on its illegal one) and the monitor decoding real pins. Result: 57 / 57
+   (`results/uvm/checker_selftest__selftest__s1.json`, `selftest_cases`).
+2. `ram_port_env` — the AXI4 agent and the scoreboard against RV32IMC_Zicsr v2.1's `axi4_ram_port`: 3 seeds
    clean (about 95,000 beats, 0 mismatches, 0 protocol-checker failures) and 3 RAM-port mutants (strobes
    ignored, read address step, write address stuck) all caught by the scoreboard
    (`results/uvm_ram_port_summary.json`).

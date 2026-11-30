@@ -37,7 +37,19 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 VIVADO_BIN = Path(os.environ.get("VIVADO_BIN", os.path.expanduser("~/Vivado/2026.1/Vivado/bin")))
-CPUS = os.environ.get("SDRAM_CPUS", "0-11")
+# at most 12 cores, numbered from 0 (the development laptop kept its last 4 free); SDRAM_CPUS overrides
+CPUS = os.environ.get("SDRAM_CPUS") or f"0-{min(os.cpu_count() or 1, 12) - 1}"
+
+
+def cpu_set(spec=None):
+    """A taskset list such as "0-3,8" as a set of core numbers (for os.sched_setaffinity)."""
+    out = set()
+    for part in (spec or CPUS).split(","):
+        lo, _, hi = part.partition("-")
+        out.update(range(int(lo), int(hi or lo) + 1))
+    return out
+
+
 MEM_GB = os.environ.get("SDRAM_MEM_GB", "3")
 TIMEOUT_S = os.environ.get("SDRAM_TIMEOUT_S", "1800")
 TOTAL_GB = os.environ.get("SDRAM_TOTAL_GB", "5")

@@ -27,7 +27,7 @@ import dbglib  # noqa: E402
 
 ROOT = dbglib.ROOT
 SOC = dbglib.TMP / "rv_fft_soc"
-CORE_SRC = dbglib.TMP / "RV32I" / "src"
+CORE_SRC = dbglib.TMP / "RV32IMC_Zicsr" / "src"
 MUT = ROOT / "build" / "mutants"
 
 # name: (file, old, new, check, what it breaks)
@@ -129,7 +129,7 @@ def run_soc(name, fname, old, new):
     fi = SOC / "fault_injection" / f"dbg_{name}_{fname}"
     fi.write_text(mutate((CORE_SRC / fname).read_text(), old, new, name))
     r = subprocess.run([sys.executable, str(ROOT / "scripts/run_soc_session.py"), f"mut_{name}", "--cfg",
-                        str(ROOT / "openocd/soc_session.cfg"), "--override", f"deps/rv32i/src/{fname}={fi}",
+                        str(ROOT / "openocd/soc_session.cfg"), "--override", f"deps/rv32imc_zicsr/src/{fname}={fi}",
                         "--tag", f"mut_{name}"], capture_output=True, text=True, timeout=3600, cwd=ROOT)
     log = r.stdout + r.stderr
     (MUT / name).mkdir(parents=True, exist_ok=True)

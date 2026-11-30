@@ -380,7 +380,7 @@ Two consequences of the rule are worth stating plainly, because the rule was fix
   banks and tFAW change which mapping spreads the thrash best. So the policy conclusions carry over for
   the SoC's real traffic, not for every pattern.
 
-### 6.4 What Phase 11 will compare
+### 6.4 What Phase 11 compares, and the outcome
 
 The model predicts, for the chosen defaults on `fft_stream`: **104,926 frames/s on ×16** and
 **178,333 on ×32** (trace-span definition), with the row-hit shares, REF and turnaround counts of

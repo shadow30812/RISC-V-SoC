@@ -321,9 +321,9 @@ def program(spec):
         return {"hex": s["hex"], "dhex": s["data_hex"]}
     out = ROOT / "sw" / "build" / "legacy"
     out.mkdir(parents=True, exist_ok=True)
-    src = ROOT / "deps" / "rv32i" / "tests" / "programs" / f"{name}.s"
+    src = ROOT / "deps" / "rv32imc_zicsr" / "tests" / "programs" / f"{name}.s"
     hexf, chk = out / f"{name}.hex", out / f"{name}.chk"
-    subprocess.run([sys.executable, str(ROOT / "deps" / "rv32i" / "asm.py"), str(src), str(hexf)],
+    subprocess.run([sys.executable, str(ROOT / "deps" / "rv32imc_zicsr" / "asm.py"), str(src), str(hexf)],
                    check=True, capture_output=True, stdin=subprocess.DEVNULL)
     lines = []
     for ln in src.with_suffix(".exp").read_text().splitlines():

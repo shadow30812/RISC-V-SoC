@@ -1,7 +1,7 @@
 # rv_fft_soc v2.0 findings log (Project 5: DMA)
 
 Bugs, surprises and design corrections found while building the DMA, in the
-order found. Core-side entries (RV32I v2.1) are in `../RV32I/docs/v2_1_findings.md`.
+order found. Core-side entries (RV32IMC_Zicsr v2.1) are in `../RV32IMC_Zicsr/docs/v2_1_findings.md`.
 At v2.0 this log feeds the postmortem section of `bug_postmortem.md`.
 
 ## Phase 0 / 2 (DMA port bench, AXI4 checker)

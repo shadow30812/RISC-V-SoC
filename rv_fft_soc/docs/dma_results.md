@@ -226,7 +226,7 @@ spare a tag read port.
 
 With `EN_DMA = 0` the SoC must be the v1.0 SoC, cycle for cycle. That build is what the
 v1.0 results, documents and FPGA numbers describe. `scripts/run_nonreg.sh` reruns every v1.0
-system suite on the new RTL (RV32I v2.1 core, new `soc_top`, new testbench):
+system suite on the new RTL (RV32IMC_Zicsr v2.1 core, new `soc_top`, new testbench):
 
 | suite | runs as expected | v1.0 |
 | --- | ---: | ---: |
@@ -251,7 +251,7 @@ Three edits did change v1.0 files, and none of them changes a v1.0 number:
   controller) to 0x800F_0000 (`dma_design.md` §2);
 - `tb_soc` taps the FIFOs' clk_cpu ports instead of the PIO ports (P11; the same wires
   without the DMA);
-- the RV32I core gained the DMA port as a parameter, tied off when unused (P9). RV32I's own
+- the RV32I core gained the DMA port as a parameter, tied off when unused (P9). RV32IMC_Zicsr's own
   regression gives the same counts as v2.0.
 
 ## 9. FPGA: cost, timing, clock crossings, energy
@@ -319,7 +319,7 @@ paths with each other. They are not a measurement of a board.
 | deadlock pair (P10) | RX FIFO 16 deep: the DMA streams 16 frames and passes; PIO pushing without popping stalls on the watchdog after 531–552 beats; the DMA armed in the wrong order stalls, loses nothing and recovers | `system_soc_dma_pair_summary.json` |
 | DMA fault campaign | `dma_drop_wlast` and `dma_reissue` caught in 8/8 runs (assertions and firmware); the RX FIFO CDC faults behave as in v1.0; 0/9 control runs flagged | `results/core_v2m_dma/fault_campaign.md` |
 | mutants | 55/55 detected: 32 in the Project 5 RTL (after 3 bench gaps were closed, P15) and the 23 of v1.0 | `results/mutation.json` |
-| bugs found and fixed | 3 in the DMA RTL (P5, P6, P7), 1 CDC structure (P16), 1 in the core edit (RV32I D1) | `docs/v2_findings.md`, `RV32I/docs/v2_1_findings.md` |
+| bugs found and fixed | 3 in the DMA RTL (P5, P6, P7), 1 CDC structure (P16), 1 in the core edit (RV32IMC_Zicsr D1) | `docs/v2_findings.md`, `RV32IMC_Zicsr/docs/v2_1_findings.md` |
 
 **The deadlock pair had to be redefined (P10).** The plan expected PIO to deadlock with a
 16-deep RX FIFO at N = 1024, and the DMA to pass. PIO passed. v1.0 had already measured

@@ -50,7 +50,7 @@ CORES = {
     "v2m_sdram": {"params": {"PRECISE": 1, "EN_M": 1, "EN_DMA": 1, "EN_KF": 1, "EN_SDRAM": 1},
                   "march": "rv32im_zicsr", "traps": True, "dma": True, "kf": True, "sdram": True},
     # Project 8 (rv_fft_soc v2.3): v2m_sdram plus JTAG debug (deps/rv_debug: TAP, DTM, DMI crossing, debug
-    # module, system bus access; RV32I v2.2 debug mode)
+    # module, system bus access; RV32IMC_Zicsr v2.2 debug mode)
     "v2m_sdram_dbg": {"params": {"PRECISE": 1, "EN_M": 1, "EN_DMA": 1, "EN_KF": 1, "EN_SDRAM": 1, "EN_DEBUG": 1},
                       "march": "rv32im_zicsr", "traps": True, "dma": True, "kf": True, "sdram": True,
                       "debug": True},
@@ -71,8 +71,8 @@ if CORE != "v1":
 SVA_COMMON = ["deps/async_fifo/tb/sva/sva_pkg.sv", "deps/fft_amba/tb/assertions/axil_protocol_sva.sv"]
 
 # RV32I v1.1 core (Verilog-2001) without the legacy top, and the legacy SPI master
-RV32I_CORE = sorted(f"deps/rv32i/src/{p.name}" for p in (DEPS / "rv32i" / "src").glob("*.v") if p.name != "system.v")
-SPI_MASTER = [f"deps/rv32i/RV32I.srcs/sources_1/imports/src/{f}" for f in ("core.v", "fifo.v", "top.v")]
+RV32I_CORE = sorted(f"deps/rv32imc_zicsr/src/{p.name}" for p in (DEPS / "rv32imc_zicsr" / "src").glob("*.v") if p.name != "system.v")
+SPI_MASTER = [f"deps/rv32imc_zicsr/RV32I.srcs/sources_1/imports/src/{f}" for f in ("core.v", "fifo.v", "top.v")]
 
 # Project 1 FIFO RTL (package first) and its checkers with their binds
 AFIFO_RTL = [f"deps/async_fifo/rtl/{f}" for f in ("gray_pkg.sv", "cdc_sync.sv", "fifo_mem.sv", "wptr_full.sv",
@@ -251,7 +251,7 @@ def run(exe, run_id, bench, plusargs, config, seed, outdir, expect="pass", timeo
     (outdir / "logs").mkdir(parents=True, exist_ok=True)
     (outdir / "logs" / f"{run_id}.log").write_text(log)
     stats = parse_stats(log)
-    # RTL simulation assertions (RV32I's memory.v / ram.v, the stream routers) print "[ASSERT]"
+    # RTL simulation assertions (RV32IMC_Zicsr's memory.v / ram.v, the stream routers) print "[ASSERT]"
     fails = [ln for ln in log.splitlines() if "[FAIL]" in ln or "SVA FAIL" in ln or ln.startswith("[ASSERT]")]
     bench_pass = "RESULT: PASS" in log and rc == 0 and not fails
     detected = not bench_pass

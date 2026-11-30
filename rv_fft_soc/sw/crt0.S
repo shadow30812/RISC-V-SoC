@@ -1,6 +1,6 @@
 // Start-up code for rv_fft_soc firmware (RV32I v1.1 core).
 //
-// As deps/rv32i/sw/crt0.S (gp, sp, .bss clear, main), but the result goes to
+// As deps/rv32imc_zicsr/sw/crt0.S (gp, sp, .bss clear, main), but the result goes to
 // TIMER.TEST, the SoC's test-signature register (docs/memory_map.md 8.1):
 //   main returns 0                         -> TEST = 0x600D_C0DE (PASS)
 //   main returns (code << 16) | index != 0 -> TEST = 0xFA00_0000 | that (FAIL)
@@ -10,7 +10,7 @@
 // CORES): mtvec points at trap_entry, which saves the 16 caller-saved
 // registers, calls
 //     uint32_t trap_handler(uint32_t mcause, uint32_t mepc, uint32_t mtval)
-// and resumes at its return value (as deps/rv32i/sw/crt0.S). The default
+// and resumes at its return value (as deps/rv32imc_zicsr/sw/crt0.S). The default
 // handler (weak, sw/lib/soc_rt.c) ends the run with a FAIL signature for any
 // trap. After the signature _exit disables interrupts and spins on "j .":
 // an ECALL there would trap, not halt.

@@ -40,7 +40,7 @@ is patched in OpenOCD or GDB.
 | `rtl/dm_top.sv` | 257 | Debug Module registers: `dmcontrol`, `dmstatus`, abstract commands, system bus access |
 | `rtl/sba_router.sv` | 179 | System bus access to the three memory paths, 8/16/32-bit |
 | `rtl/rv_debug_top.sv` | 140 | Wires the above; TCK-domain reset synchronizer |
-| `RV32I/src/debug.v` | 245 | Core v2.2: debug mode, `dcsr` / `dpc`, triggers, the register-access port |
+| `RV32IMC_Zicsr/src/debug.v` | 245 | Core v2.2: debug mode, `dcsr` / `dpc`, triggers, the register-access port |
 | `rv_fft_soc/rtl/axil_arb2.sv`, `axi4_arb2.sv` | 103, 164 | SoC v2.3: two-master arbiters in front of MMIO and the data RAM |
 
 ## 3. JTAG and the DTM
@@ -152,7 +152,7 @@ debugger. The SoC non-regression checks this: 171 identical system runs.
 resume and step flushes both caches. A flush loses nothing, and stale code after a software breakpoint is
 impossible. The mutant `core_no_icache_flush` shows the failure when the flush is removed.
 
-## 7. The core's debug mode (RV32I v2.2, `debug.v`)
+## 7. The core's debug mode (RV32IMC_Zicsr v2.2, `debug.v`)
 
 **Entering debug mode uses the interrupt path.** Decode already tags an instruction "take an interrupt
 before this one" and turns the tag into a precise trap at the commit point (MEM). A debug halt uses the
@@ -188,7 +188,7 @@ They give GDB `hbreak` and hardware `watch`. Trigger CSRs are reachable only by 
 so firmware cannot move a debugger's breakpoint.
 
 **`EN_DEBUG` parameter.** With 0 (the default) every debug signal is a constant and synthesis removes the
-logic. The proof that nothing else changed is 3,077 RV32I regression runs identical to the published
+logic. The proof that nothing else changed is 3,077 RV32IMC_Zicsr regression runs identical to the published
 records.
 
 ## 8. Reset

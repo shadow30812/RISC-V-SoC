@@ -1,6 +1,6 @@
 # kf_accel microcode (Phase 2 specification)
 
-Status: **specification, written before the sequencer RTL (Phase 4).** The datapath that
+Status: **specification, written before the sequencer RTL (Phase 4)**; the sequencer is built (v1.0) and runs exactly these words. The datapath that
 executes these words is in `docs/architecture.md`. The model already runs exactly these
 operations: `python/kf_program.py` `step_program` produces the operation list that
 `python/kf_fixed.py` interprets. The microassembler (`python/uasm.py`, Phase 4) encodes that same

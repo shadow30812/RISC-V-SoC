@@ -74,7 +74,7 @@ The numbers quoted are in `docs/results.md`.
 
 - **Found by:** reading `results/mutation.json` from the first campaign. `core_step_never_halts` and
   `core_irq_over_halt` were recorded as detected, but the reason given was `IndexError`.
-- **Cause:** a run that hits its cycle limit can end in the middle of a trace line, and RV32I's
+- **Cause:** a run that hits its cycle limit can end in the middle of a trace line, and RV32IMC_Zicsr's
   `lockstep.read_trace` indexes the fields of every line.
 - **Fix:** `tests/debug_lockstep.py` reads only complete lines (`read_trace_whole`). A cut-off trace is
   then a trace-length mismatch, which is a named failure. With the crash gone, the rerun showed that
@@ -133,7 +133,7 @@ Three things were wrong on my side or in the suite:
 - The suite and the target write their temporary files with Python's `tempfile`, which writes to
   `/tmp`. `scripts/run_debug_suite.py` now sets `TMPDIR` inside the project.
 
-## D11. A pre-existing core bug, found by a deeper formal run (RTL in RV32I v2.1: RV32I F9)
+## D11. A pre-existing core bug, found by a deeper formal run (RTL in RV32IMC_Zicsr v2.1: RV32IMC_Zicsr F9)
 
 - **Found by:** riscv-formal `pc_fwd` at depth 18 on `zicsr`. The published v2.1 runs stopped at
   depth 12, where it passes.
@@ -173,7 +173,7 @@ Three things were wrong on my side or in the suite:
 - **`core_step_never_halts` (test gap):** with the mutant, a single step lets the core run freely. The
   lockstep driver then waited for a halt that never came, the program reached its end inside that wait,
   and the run ended without an error, because the 100,000-cycle halt timeout was never reached.
-  - **Fix (test):** `RV32I/tests/tb_core.v` remembers that a step is outstanding and the retired count
+  - **Fix (test):** `RV32IMC_Zicsr/tests/tb_core.v` remembers that a step is outstanding and the retired count
     when it was resumed. At the end of the run, a step still outstanding after more than one retired
     instruction is a failure ("single step did not halt"). The mutant is now detected.
 - **`core_irq_over_halt` (equivalent mutant):** it removes `!dbg_tag` from decode's interrupt tag, so an
@@ -190,7 +190,7 @@ Three things were wrong on my side or in the suite:
 - **Lesson:** a mutant that survives is either a test gap or an equivalent mutant. Deciding which takes
   a test that really makes the event happen, plus an argument from the RTL. Neither alone is enough.
 
-## D14. The liveness fairness assumptions say less than their comment (Test, in RV32I v2.1's wrapper; copied for halts)
+## D14. The liveness fairness assumptions say less than their comment (Test, in RV32IMC_Zicsr v2.1's wrapper; copied for halts)
 
 - **Found by:** writing the halt fairness for `--debug` (a copy of the v2.1 port fairness), and checking why
   liveness gave ERROR at depth scale 0.4 (`scripts/run_formal_followup2.sh`).
@@ -198,7 +198,7 @@ Three things were wrong on my side or in the suite:
   says nothing (`results/rv32i_formal/fairness_x0.4_vacuous/`). Everything below uses 0.6 (trigger at
   cycle 6), the depth of the published liveness runs.
 - **The published encoding is stronger than its comment.**
-  - `RV32I/formal/wrapper.sv` says "no port waits more than 3 cycles and no WFI waits more than 3
+  - `RV32IMC_Zicsr/formal/wrapper.sv` says "no port waits more than 3 cycles and no WFI waits more than 3
     cycles".
   - The code shifts the wait condition through a 3-bit register and assumes its top bit is 0. That bit is
     the condition three cycles ago. So the assumption forbids **every** wait (fetch miss, load miss, MMIO
@@ -227,7 +227,7 @@ Three things were wrong on my side or in the suite:
        in ID. The next instruction crosses a word boundary, so every other cycle fetch is not ready and ID
        cannot advance. The solver raises the interrupt in exactly those cycles and drops it in the others.
        The WFI wakes only in cycles in which it cannot leave ID, so it never completes. This is a property
-       of the core, not of the check: the wake is not latched. It is RV32I finding F10.
+       of the core, not of the check: the wake is not latched. It is RV32IMC_Zicsr finding F10.
   3. **Plus held interrupts** (`--irq-hold`): an interrupt line, once raised, stays raised at least 4
      cycles. That is true of every source in the SoC (CLINT `msip`, the timer compare, the
      level-sensitive `axil_intc`), which hold their line until firmware clears it. With it, `zicsr_m`
@@ -254,7 +254,7 @@ Three things were wrong on my side or in the suite:
 - **Done:**
   - The default encoding is unchanged and commented "as published", so every published result
     reproduces.
-  - `RV32I/formal/run_formal.py` gained `--fair-runs`, `--irq-hold` and `--live-window` (a minimum window,
+  - `RV32IMC_Zicsr/formal/run_formal.py` gained `--fair-runs`, `--irq-hold` and `--live-window` (a minimum window,
     recorded in the result file). Each combination has its own work directory and result file name.
   - The file versions before each step are in `ref/`.
 - **What it means for the claims:**

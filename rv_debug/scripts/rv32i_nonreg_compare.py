@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Non-regression of RV32I v2.2 (EN_DEBUG = 0) against the published v2.1 results.
+"""Non-regression of RV32IMC_Zicsr v2.2 (EN_DEBUG = 0) against the published v2.1 results.
 
     python3 scripts/rv32i_nonreg_compare.py
 
-Compares every per-run JSON record under RV32I/tests/results/ (published) with the record of the same
+Compares every per-run JSON record under RV32IMC_Zicsr/tests/results/ (published) with the record of the same
 name under rv_debug/results/rv32i_nonreg/ (the same suites rerun on the v2.2 sources by
-RV32I/tests/regress_all.sh with RV32I_RESULTS set): the result, every counter, the cycle count and the
+RV32IMC_Zicsr/tests/regress_all.sh with RV32I_RESULTS set): the result, every counter, the cycle count and the
 per-cause cycle breakdown must be equal. Wall-clock time, paths and tool strings are not compared.
 Writes results/rv32i_nonreg_compare.json; exit status 0 only if nothing differs.
 """
@@ -14,7 +14,7 @@ import pathlib
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-PUB = ROOT.parent / "RV32I" / "tests" / "results"
+PUB = ROOT.parent / "RV32IMC_Zicsr" / "tests" / "results"
 NEW = ROOT / "results" / "rv32i_nonreg"
 SKIP_KEYS = {"wall_s", "tools", "run_id"}
 

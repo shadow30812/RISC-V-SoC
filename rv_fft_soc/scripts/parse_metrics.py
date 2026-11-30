@@ -7,7 +7,7 @@ Inputs (each produced by the script named in it): results/unit_summary.json,
 results/system_<suite>_summary.json, results/fault_campaign.json,
 results/mutation.json, results/lint.json, results/fpga.json, results/cdc.json,
 results/bench/{speedup,cycle_breakdown,mmio_latency,energy}.json, and the
-RV32I v1.1 results under deps/rv32i/tests/results/. Nothing is typed in by
+RV32I v1.1 results under deps/rv32imc_zicsr/tests/results/. Nothing is typed in by
 hand: every number in the generated text comes from one of these files. The
 README block between <!-- GEN:headline --> markers is replaced.
 """
@@ -30,7 +30,7 @@ SYS_SUITES = ("cpu_bus", "soc", "soc_sizes", "soc_reset", "soc_neg")
 
 
 def core_rows():
-    """Project 4 Phase G/H: the SoC on each RV32I v2.0 core. System runs, speedup at N = 256 (dsp_faster) and
+    """Project 4 Phase G/H: the SoC on each RV32IMC_Zicsr v2.0 core. System runs, speedup at N = 256 (dsp_faster) and
     the d_125_200 implementation, per core; v1 is the published SoC."""
     rows = []
     for c in soclib.CORES:
@@ -83,7 +83,7 @@ def main():
     brk = load("bench/cycle_breakdown.json")
     lat = load("bench/mmio_latency.json")
     energy = load("bench/energy.json")
-    rv = soclib.DEPS / "rv32i" / "tests" / "results"
+    rv = soclib.DEPS / "rv32imc_zicsr" / "tests" / "results"
     rv32ui = json.loads((rv / "riscv_tests_summary.json").read_text())
     fpga_best = next(i for i in fpga if i["run"] == cdc["run"])
 
@@ -143,7 +143,7 @@ def main():
         f"energy {s256['e_accel_uj']} uJ vs {s256['e_sw_uj']} uJ in software ({s256['energy_ratio']}x, vectorless "
         f"power) | `results/bench/energy.md` |",
         f"| RV32I v1.1 | 40/40 instructions, rv32ui {rv32ui['tests_passed']}/{rv32ui['tests']} | "
-        f"`deps/rv32i/docs/README.md` |",
+        f"`deps/rv32imc_zicsr/docs/README.md` |",
         f"| Unit regression | {unit['totals']['pass']}/{unit['totals']['runs']} runs as expected, "
         f"{unit['totals']['faults_detected']}/{unit['totals']['faults_injected']} injected faults detected | "
         f"`results/unit_summary.json` |",
@@ -185,7 +185,7 @@ def main():
                        ("MMIO latency (`scripts/mmio_latency.py`)", "bench/mmio_latency.md")):
         if (R / rel).exists():
             parts += ["", f"## {title}", "", (R / rel).read_text().rstrip()]
-    parts += ["", "## The SoC on each RV32I v2.0 core (Project 4 Phase G / H; `docs/phase_g.md`)", "",
+    parts += ["", "## The SoC on each RV32IMC_Zicsr v2.0 core (Project 4 Phase G / H; `docs/phase_g.md`)", "",
               "System runs: the five v1.0 suites. soc_irq: the FFT under timer and software interrupts. Speedup: "
               "`SOC_CORE=<core> scripts/bench_speedup.py`. Timing: `fpga/run_cores.sh` at the d_125_200 point "
               "(LUT cells from summary.txt; the utilization tables above count Slice LUTs).", ""] + core_table(cores)

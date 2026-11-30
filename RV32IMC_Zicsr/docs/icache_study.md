@@ -1,4 +1,4 @@
-# I-cache study (RV32I v2.0, Phase E)
+# I-cache study (RV32IMC_Zicsr v2.0, Phase E)
 
 Every number here is in `tests/results/icache_study.json` / `.md`, written
 by `tests/icache_study.py`. To reproduce (about 5 minutes, 2 parallel

@@ -23,7 +23,7 @@ referenced here.
 
 Defects found in the Project 5 RTL after its first complete version. Bench bugs, tool
 limitations and plan corrections are in `docs/v2_findings.md` (P1–P4, P8–P15). The core
-edit (RV32I v2.1) is in `RV32I/docs/bug_postmortem.md`. Every defect below was found by a
+edit (RV32IMC_Zicsr v2.1) is in `RV32IMC_Zicsr/docs/bug_postmortem.md`. Every defect below was found by a
 check written before the RTL ran, not by reading the RTL.
 
 ## S2. START with a new burst length used the previous one (`axi4_dma`, finding P5)

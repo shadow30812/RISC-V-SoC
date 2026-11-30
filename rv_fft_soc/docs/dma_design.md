@@ -1,7 +1,7 @@
 # Project 5 design: AXI4 burst DMA, interrupt controller and coherent buffers (rv_fft_soc v2.0)
 
 Status: written as the Phase 1 specification before any DMA RTL; since then
-**implemented** (Phases 0, 2–6: `RV32I/src/axi4_ram_port.v`, `rtl/axi4_dma.sv`,
+**implemented** (Phases 0, 2–6: `RV32IMC_Zicsr/src/axi4_ram_port.v`, `rtl/axi4_dma.sv`,
 `rtl/axil_intc.sv`, `rtl/axis_route.sv`, `rtl/soc_top.sv` EN_DMA). Where the
 implementation changed the specification, the text below says so ("v2.0
 change"), and `docs/v2_findings.md` records why. The performance prediction
@@ -41,7 +41,7 @@ Two bounds frame the expected gain:
 
 ```text
                  clk_cpu                                                          ||  clk_dsp
-RV32I v2.1 --- dram port A <== AXI4 (point-to-point) ==+                          ||
+RV32IMC_Zicsr v2.1 --- dram port A <== AXI4 (point-to-point) ==+                          ||
   |  ^  ^         (axi4_ram_port)                       |                          ||
   |  |  +---- snoop: word address of every DMA write ---+                          ||
   |  +------- irq_external <-- axil_intc <-- mm2s_done, s2mm_done, dma_err        ||
@@ -64,7 +64,7 @@ Everything new is in clk_cpu, so **no clock crossing is added**: `report_cdc`
 must list the same crossings as v1.0, with 0 unsafe. The stream routers sit
 on the clk_cpu side of the existing async FIFOs.
 
-## 4. Core change (Phase 0, RV32I v2.1)
+## 4. Core change (Phase 0, RV32IMC_Zicsr v2.1)
 
 ### 4.1 Port A of the data RAM as an AXI4 slave
 

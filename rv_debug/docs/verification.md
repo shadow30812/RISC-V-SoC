@@ -11,10 +11,10 @@ The checks are layered, from one block alone up to the real tool chain on the wh
 | ---: | --- | --- | --- | --- |
 | 1 | Unit bench `tb/tb_dm.sv` (T1–T8) | TAP state machine and IR; DTM busy, sticky busy, `dmireset`, abort and discard; `dtmcs.idle` sweep over 5 clock ratios; `dmcontrol` / `dmstatus` rules; abstract commands and every `cmderr`; system bus 8/16/32, auto-increment, read-on-address/data, busy error, every `sberror` | `python3 -c "import sys; sys.path.insert(0,'scripts'); import dbglib, subprocess; e = dbglib.build('tb_dm'); subprocess.run([str(e)], cwd=dbglib.ROOT)"` | `results/tb_dm.log` |
 | 2 | OpenOCD on the stub hart (`tb/tb_dm_rbb.sv` + `tb/rbb_main.cpp`) | stock OpenOCD examines the DM, reads IDCODE / `dtmcs`, halts, accesses registers and memory, sets triggers | `python3 scripts/run_openocd.py openocd/stub_examine.cfg stub_examine` | `results/openocd/stub_examine.*.log` |
-| 3 | RV32I non-regression, `EN_DEBUG = 0` | the core without debug is unchanged: every regression run equal to the published v2.1 record (result, counters, cycles, cycle causes) | `RV32I_RESULTS=$PWD/results/rv32i_nonreg ../RV32I/tests/regress_all.sh`, then `python3 scripts/rv32i_nonreg_compare.py` | `results/rv32i_nonreg_compare.json` |
+| 3 | RV32I non-regression, `EN_DEBUG = 0` | the core without debug is unchanged: every regression run equal to the published v2.1 record (result, counters, cycles, cycle causes) | `RV32I_RESULTS=$PWD/results/rv32i_nonreg ../RV32IMC_Zicsr/tests/regress_all.sh`, then `python3 scripts/rv32i_nonreg_compare.py` | `results/rv32i_nonreg_compare.json` |
 | 4 | SoC non-regression | `v2m_sdram_dbg` (`EN_DEBUG = 1`, debugger idle) runs every system test identically to `v2m_sdram` | `bash scripts/run_soc_nonreg.sh` | `results/soc_nonreg_v23_vs_v22.json` |
 | 5 | Debug lockstep with the ISS | random halts and 0–3 steps on 100 random programs per config: the halts are invisible to the program (commit trace equal to the ISS's), and the state at each halt is exact (dpc, x1..x31, cause) | `python3 tests/debug_lockstep.py --config zicsr_mc --count 100` (also `zicsr`, `zicsr_m`; and each with `--irqsync`, which raises half of the halts in the cycle an interrupt becomes pending) | `results/debug_lockstep_<config>_summary.json`, `results/debug_lockstep_irqsync_<config>_summary.json` |
-| 6 | riscv-formal with free debug inputs | every riscv-formal check still holds with the debugger halting, resuming and writing debug CSRs at arbitrary times (`RV32I_FORMAL_DEBUG` in `RV32I/formal/wrapper.sv`); liveness also under corrected fairness assumptions (D14) | `bash scripts/run_formal_all.sh`, `bash scripts/run_formal_followup.sh`; `bash scripts/run_formal_fairness.sh`, `bash scripts/run_formal_window_sweep.sh`, `bash scripts/run_formal_fairness_irqhold.sh` | `results/rv32i_formal/` |
+| 6 | riscv-formal with free debug inputs | every riscv-formal check still holds with the debugger halting, resuming and writing debug CSRs at arbitrary times (`RV32I_FORMAL_DEBUG` in `RV32IMC_Zicsr/formal/wrapper.sv`); liveness also under corrected fairness assumptions (D14) | `bash scripts/run_formal_all.sh`, `bash scripts/run_formal_followup.sh`; `bash scripts/run_formal_fairness.sh`, `bash scripts/run_formal_window_sweep.sh`, `bash scripts/run_formal_fairness_irqhold.sh` | `results/rv32i_formal/` |
 | 7 | OpenOCD Tcl session on the SoC | halt, cause, IRAM / DRAM / MMIO reads, GPR and memory writes (forced read-back), hardware and software breakpoints, step, resume to the firmware's end: 14 checks | `python3 scripts/run_soc_session.py soc_tcl --cfg openocd/soc_session.cfg` | `results/sessions/soc_tcl.json` |
 | 8 | GDB session on the SoC | break, `finish`, `stepi`, hardware watchpoint, `hbreak`, register and memory writes, `monitor reset halt`, `load` + `compare-sections`, run to the end: 10 checks | `python3 scripts/run_soc_session.py soc_gdb --cfg openocd/soc.cfg --gdb openocd/gdb_session.gdb` | `results/sessions/soc_gdb.json` |
 | 9 | riscv-tests debug suite | the community's conformance tests for a debug target (78 tests), each classified | `python3 scripts/run_debug_suite.py`, then `python3 scripts/classify_debug_suite.py --rerun riscv_debug_rerun` | `results/riscv_debug_suite_classified.json` |
@@ -47,7 +47,7 @@ latencies (`DBG_HALT_STATS`).
   stalls and divides. That found D1.
 - **Formal** checks that the debug inputs cannot break the core's ISA behaviour at any time. A deeper run
   also found a pre-existing core bug (D11). Correcting the liveness assumptions found a second core
-  property (RV32I F10) and a harness weakness (D14).
+  property (RV32IMC_Zicsr F10) and a harness weakness (D14).
 - **Mutation** checks the checks themselves. That found three gaps (D4, D5, D13), one false "detected"
   (D6) and one equivalent mutant (D13).
 - **Non-regression** proves the other projects' published results still stand.
@@ -59,14 +59,14 @@ latencies (`DBG_HALT_STATS`).
 - **Not proven:** OpenOCD over a real FT2232H probe. All sessions use `remote_bitbang`, which exercises
   the same DTM protocol at a slower, simulated TCK.
 - **Bounded:** formal proofs are bounded (depths in `docs/results.md` §7). `pc_fwd` at depth 18 does not
-  pass on `zicsr` or on `zicsr_m` with `--debug`. Both counterexamples are RV32I F9 (findings D11): the
+  pass on `zicsr` or on `zicsr_m` with `--debug`. Both counterexamples are RV32IMC_Zicsr F9 (findings D11): the
   first was replayed on v2.1, and the second, read signal by signal, is the branch form of the same
   mechanism, with the debug inputs taking no part.
 - **Liveness assumes a kind environment:** the published liveness passes assume that nothing ever stalls
   the core after the first cycles (findings D14). Under the corrected fairness, liveness was rerun:
   stalls of up to 3 cycles at a time, and interrupts held at least 4 cycles once raised. Under it,
   liveness holds on all three configurations without the debugger, given a 13-cycle window on `zicsr`. With the debug inputs free, it is shown only under the published assumption (a free debugger can halt after every resume). Without held
-  interrupts, `zicsr_mc` fails because of RV32I F10 (a one-cycle interrupt can be missed by a waiting WFI;
+  interrupts, `zicsr_mc` fails because of RV32IMC_Zicsr F10 (a one-cycle interrupt can be missed by a waiting WFI;
   the SoC's interrupt sources cannot produce one). Results: `docs/results.md` §7a.
 - **Suite results:** riscv-tests results that are not passes are classified by hand, with their reasons
   recorded in `scripts/classify_debug_suite.py`.

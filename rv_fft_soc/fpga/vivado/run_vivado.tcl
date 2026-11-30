@@ -54,10 +54,10 @@ file copy -force $fwd $outdir/fw.data.hex
 proc lines {f} { set fh [open $f r]; set l [split [string trim [read $fh]] "\n"]; close $fh; return $l }
 set afifo {gray_pkg.sv cdc_sync.sv fifo_mem.sv wptr_full.sv rptr_empty.sv async_fifo.sv axis_async_fifo.sv rst_sync.sv}
 foreach f $afifo { read_verilog -sv deps/async_fifo/rtl/$f }
-foreach f [lsort [glob deps/rv32i/src/*.v]] {
+foreach f [lsort [glob deps/rv32imc_zicsr/src/*.v]] {
   if {[file tail $f] ne "system.v"} { read_verilog $f }
 }
-foreach f {core.v fifo.v top.v} { read_verilog deps/rv32i/RV32I.srcs/sources_1/imports/src/$f }
+foreach f {core.v fifo.v top.v} { read_verilog deps/rv32imc_zicsr/RV32I.srcs/sources_1/imports/src/$f }
 foreach f [lines deps/fft_amba/synth/files.f] { read_verilog -sv deps/fft_amba/$f }
 foreach f {kf_arith kf_core kf_top} { read_verilog -sv deps/kf_accel/rtl/$f.sv }
 foreach f {mmio2axil axil_interconnect axil_spi axil_timer axil_clint axil2axis_tx axis2axil_rx axil_cdc

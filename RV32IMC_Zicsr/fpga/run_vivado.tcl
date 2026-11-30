@@ -2,7 +2,7 @@
 # synth -> opt -> place -> phys_opt -> route, then the reports that the
 # v1.0 / v1.1 comparison (scripts/fpga_compare.py) reads.
 #
-#   cd RV32I && vivado -mode batch -nojournal -nolog -source fpga/run_vivado.tcl \
+#   cd RV32IMC_Zicsr && vivado -mode batch -nojournal -nolog -source fpga/run_vivado.tcl \
 #       -tclargs <outdir> [part] [period_ns] [rtl_dir] [generics]
 #
 # Run from the repository root: ram.v's $readmemh("imem.hex") resolves there.

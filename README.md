@@ -14,13 +14,13 @@ them are also placed and routed on SkyWater 130 nm, and Project 9 makes those fi
 | --- | --- | --- | --- |
 | `async_fifo/` | 1 | Dual-clock FIFO with a clock-domain-crossing verification harness | `async_fifo/README.md` |
 | `fft_amba/` | 2 | Streaming fixed-point FFT accelerator with AXI4-Stream / AXI4-Lite | `fft_amba/README.md` |
-| `RV32I/` | 3a | 5-stage pipelined RISC-V RV32I processor (v1.1: full base ISA) | `RV32I/docs/README.md` |
+| `RV32IMC_Zicsr/` | 3a | 5-stage pipelined RISC-V RV32I processor (v1.1: full base ISA) | `RV32IMC_Zicsr/docs/README.md` |
 | `rv_fft_soc/` | 3b | Two-clock SoC joining the three: firmware drives the FFT (v1.0) | `rv_fft_soc/README.md` |
-| `RV32I/` | 4 | The core grows into RV32IMC + Zicsr: precise traps, interrupts, multiply / divide, compressed code, performance counters, CoreMark (v2.0) | `RV32I/docs/README.md` §10 |
-| `rv_fft_soc/` + `RV32I/` | 5 | AXI4 burst DMA on the core's free data-RAM port, interrupt controller, cache snoop, double buffering (SoC v2.0 on core v2.1) | `rv_fft_soc/README.md` (v2.0), `rv_fft_soc/docs/dma_results.md` |
+| `RV32IMC_Zicsr/` | 4 | The core grows into RV32IMC + Zicsr: precise traps, interrupts, multiply / divide, compressed code, performance counters, CoreMark (v2.0) | `RV32IMC_Zicsr/docs/README.md` §10 |
+| `rv_fft_soc/` + `RV32IMC_Zicsr/` | 5 | AXI4 burst DMA on the core's free data-RAM port, interrupt controller, cache snoop, double buffering (SoC v2.0 on core v2.1) | `rv_fft_soc/README.md` (v2.0), `rv_fft_soc/docs/dma_results.md` |
 | `kf_accel/` + `rv_fft_soc/` | 6 | Fixed-point Kalman filter accelerator (kf_accel v1.0), then in the SoC closing a cart-pole control loop with RV32IM firmware (SoC v2.1) | `kf_accel/README.md`, `rv_fft_soc/docs/kf_results.md` |
 | `sdram_ctrl/` + `rv_fft_soc/` | 7 | AXI4 SDR SDRAM controller verified with UVM against Micron's device model (sdram_ctrl v1.0), then in the SoC behind a 2 × 2 AXI4 crossbar (SoC v2.2) | `sdram_ctrl/README.md`, `rv_fft_soc/docs/sdram_integration.md` |
-| `rv_debug/` + `RV32I/` + `rv_fft_soc/` | 8 | RISC-V external debug over JTAG: stock OpenOCD and GDB halt, step and load the core in the SoC (rv_debug v1.0, core v2.2, SoC v2.3) | `rv_debug/README.md` |
+| `rv_debug/` + `RV32IMC_Zicsr/` + `rv_fft_soc/` | 8 | RISC-V external debug over JTAG: stock OpenOCD and GDB halt, step and load the core in the SoC (rv_debug v1.0, core v2.2, SoC v2.3) | `rv_debug/README.md` |
 | `dft_flow/` | 9 | Design for test on the five Sky130 layouts: scan chains, ATPG patterns replayed on the routed netlists, memory BIST (dft_flow v1.0) | `dft_flow/README.md` |
 
 Other folders:
@@ -33,7 +33,9 @@ Other folders:
   downloaded.
 - `tools_env.sh`: puts every tool on `PATH`. `setup_python.sh`: makes each project's pinned Python environment.
 
-The SPI master that RV32I and the SoC use is a separate project; both carry byte-identical copies of its sources.
+- `SPI/`: Project 0a, the SPI master, a git submodule (its own repository, `github.com/shadow30812/SPI`). The core's
+  legacy top and the SoC's `axil_spi` use byte-identical copies of its sources, so nothing builds from `SPI/`; clone with
+  `git clone --recurse-submodules`, or run `git submodule update --init` in an existing clone, to have it.
 
 ### How they fit together
 
@@ -42,7 +44,7 @@ builds the FIFO, the FFT, the core, the Kalman accelerator, the SDRAM controller
 sources. Each block is designed and verified on its own first, then integrated. If the links were lost in copying, restore them:
 
 ```bash
-cd rv_fft_soc/deps && ln -sfn ../../async_fifo async_fifo && ln -sfn ../../fft_amba fft_amba && ln -sfn ../../RV32I rv32i \
+cd rv_fft_soc/deps && ln -sfn ../../async_fifo async_fifo && ln -sfn ../../fft_amba fft_amba && ln -sfn ../../RV32IMC_Zicsr rv32imc_zicsr \
   && ln -sfn ../../kf_accel kf_accel && ln -sfn ../../sdram_ctrl sdram_ctrl && ln -sfn ../../rv_debug rv_debug
 ```
 
@@ -72,7 +74,7 @@ The versions are the ones that produced the committed results; each suite summar
 | Tool | Version | Needed for |
 | --- | --- | --- |
 | Verilator | 5.030 | Simulation and lint, Projects 1–8 |
-| Icarus Verilog | 13.0 | Project 1's Gray-code test, the RV32I test runners, Project 9's benches on the routed netlists |
+| Icarus Verilog | 13.0 | Project 1's Gray-code test, the RV32IMC_Zicsr test runners, Project 9's benches on the routed netlists |
 | OSS CAD Suite: Yosys + yosys-slang, SymbiYosys, yices 2.7.0, bitwuzla 0.9.1, boolector | Yosys 0.68 | Synthesis, formal verification |
 | OpenSTA | 3.1.0 | Project 1's Sky130 timing |
 | OpenROAD + Sky130 HD library (open_pdks, `tt_025C_1v80`) | OpenROAD commit `024d554609` | `asic_flow`, Project 9 |
@@ -151,6 +153,10 @@ then source it in every terminal, or from `~/.bashrc`:
 which verilator yosys vivado riscv-none-elf-gcc     # each must be found
 ```
 
+Two tools are not put on `PATH`: OpenROAD (Project 9 reads `OPENROAD_BIN`; `asic_flow/run.sh` reads `OPENROAD`, with
+the same default, so set both if yours is elsewhere, and type `"$OPENROAD_BIN"` where a command says `openroad`) and
+OpenOCD (the `OPENOCD` line of `rv_debug/scripts/dbglib.py`).
+
 **6. Python environments**: one per project that needs packages beyond the standard library, from its pinned
 `requirements.txt`:
 
@@ -183,7 +189,11 @@ deactivate
 Each project's README gives its commands, what each produces, and how long the long runs take. Run them from that
 project's folder, with `tools_env.sh` sourced and the project's environment active.
 
+The long flows were run on a 16-thread laptop and pin their jobs to cores 0–11 at low priority. On a machine with fewer
+cores, set `CPUS` for `asic_flow/run.sh` and `SDRAM_CPUS` for the `sdram_ctrl` scripts, and edit the `taskset -c 0-11`
+of the `rv_debug` scripts (`rv_debug/README.md`); `dft_flow` adapts by itself.
+
 ## Versions
 
-`async_fifo` v1.0, `fft_amba` v1.0, `RV32I` v1.1 / v2.0 / v2.1 / v2.2, `rv_fft_soc` v1.0 / v2.0 / v2.1 / v2.2 / v2.3,
+`async_fifo` v1.0, `fft_amba` v1.0, `RV32IMC_Zicsr` v1.1 / v2.0 / v2.1 / v2.2, `rv_fft_soc` v1.0 / v2.0 / v2.1 / v2.2 / v2.3,
 `kf_accel` v1.0, `sdram_ctrl` v1.0, `rv_debug` v1.0, `dft_flow` v1.0.

@@ -6,9 +6,9 @@
 prog is a path stem under sw/ (e.g. tests/bus_test, bench/sw_fft); default:
 every sw/tests/*.c and sw/bench/*.c. Each is compiled with sw/crt0.S,
 sw/lib/soc_rt.c and sw/lib/fft_drv.c (riscv-none-elf-gcc -march=<core ISA> -mabi=ilp32 -O2 -nostdlib,
--lgcc), linked with RV32I v1.1's link script (deps/rv32i/sw/link.ld: .text at
+-lgcc), linked with RV32I v1.1's link script (deps/rv32imc_zicsr/sw/link.ld: .text at
 0, all data at 0x0001_0000) and split into instruction / data images by
-deps/rv32i/sw/elf2hex.py. Outputs: sw/build/<prog>.{elf,hex,data.hex,lst,map}
+deps/rv32imc_zicsr/sw/elf2hex.py. Outputs: sw/build/<prog>.{elf,hex,data.hex,lst,map}
 and sw/build/sizes.json.
 
 The core configuration ($SOC_CORE, scripts/soclib.py CORES) sets -march
@@ -25,9 +25,9 @@ import sys
 
 SW = pathlib.Path(__file__).resolve().parent
 ROOT = SW.parent
-RV_SW = ROOT / "deps" / "rv32i" / "sw"
+RV_SW = ROOT / "deps" / "rv32imc_zicsr" / "sw"
 sys.path.insert(0, str(RV_SW))
-import elf2hex  # noqa: E402  (deps/rv32i/sw/elf2hex.py)
+import elf2hex  # noqa: E402  (deps/rv32imc_zicsr/sw/elf2hex.py)
 sys.path.insert(0, str(ROOT / "scripts"))
 import soclib  # noqa: E402  (the core configuration: SOC_CORE)
 

@@ -38,6 +38,7 @@ os.environ["SOC_CORE"] = "v2m_kf"          # soclib reads it at import
 sys.path.insert(0, str(SOC / "scripts"))
 import soclib  # noqa: E402
 import run_system  # noqa: E402
+from xsimlib import CPUS  # noqa: E402
 
 PROGRAMS = {
     "fft_stream": ("fw:tests/gen_dma/dma_stream_stream_n256", {}),
@@ -82,7 +83,7 @@ def record(name):
     args = [str(exe), *[f"+{k}={v}" if v is not True else f"+{k}" for k, v in p.items()]]
     import subprocess
     t0 = time.time()
-    r = subprocess.run(["nice", "-n", "19", "taskset", "-c", "0-11", *args], capture_output=True, text=True,
+    r = subprocess.run(["nice", "-n", "19", "taskset", "-c", CPUS, *args], capture_output=True, text=True,
                        cwd=soclib.ROOT, timeout=3600)
     log = r.stdout + r.stderr
     LOGS.mkdir(parents=True, exist_ok=True)

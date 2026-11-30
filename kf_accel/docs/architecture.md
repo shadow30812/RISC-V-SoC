@@ -1,6 +1,6 @@
 # kf_accel microarchitecture (Phase 2 specification)
 
-Status: **specification, written before the RTL of Phases 4–5.** It turns
+Status: **specification, written before the RTL of Phases 4–5**; the RTL is built (v1.0), and §0 and the as-built notes record what was implemented. It turns
 `docs/design.md` §4 into what the RTL will implement: the data representation, the lane
 datapath, the scratchpad layout, the order of operations inside a GEMM, the register map and
 the stream format. The microcode format and the programs are in `docs/microcode.md`.

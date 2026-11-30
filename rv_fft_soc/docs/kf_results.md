@@ -86,7 +86,7 @@ and the firmware brackets each step with them (PERF). For the fixed-point C:
 | mcycle | 69,631 | |
 
 Most of it is instruction-cache misses. The v2m core's I-cache is 256 bytes, direct-mapped, one word per line
-(`deps/rv32i/docs/icache_study.md`, Project 4). The interpreter's step loop, its GEMM and writeback routines and the 64-bit
+(`deps/rv32imc_zicsr/docs/icache_study.md`, Project 4). The interpreter's step loop, its GEMM and writeback routines and the 64-bit
 helpers do not fit, so they evict each other on every operation. Removing the miss cycles gives the same C with a
 perfect I-cache. That is a lower bound for software on this core, and the speedup against it is 60×.
 

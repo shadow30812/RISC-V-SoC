@@ -68,5 +68,7 @@ status word must reconcile them (`rv_fft_soc/docs/bug_postmortem.md` S1).
 
 ## 5. Next Steps
 
-* Tag `v1.0` (repository owner); `rv_fft_soc/deps/async_fifo` then becomes a
-  submodule pinned at that tag.
+* Tag `v1.0` (repository owner). The folder is now part of the workspace's one
+  git repository (github.com/shadow30812/RISC-V-SoC), where
+  `rv_fft_soc/deps/async_fifo` stays a link, so no submodule is needed; no tag
+  exists yet.

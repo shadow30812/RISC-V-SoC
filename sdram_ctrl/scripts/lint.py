@@ -4,7 +4,7 @@
     python3 scripts/lint.py
 
 Waivers are in rtl/lint.vlt, each with its reason. Project 2's axi_lite_slave (the CSR block's front end) is
-compiled as a dependency. Runs at nice 19 on cores 0-11 in a memory-limited scope (scripts/xsimlib.py).
+compiled as a dependency. Runs at nice 19 on at most 12 cores (SDRAM_CPUS) in a memory-limited scope (scripts/xsimlib.py).
 Result: results/lint.json; exit status 1 on any warning.
 """
 

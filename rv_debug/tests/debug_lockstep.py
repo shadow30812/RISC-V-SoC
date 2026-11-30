@@ -3,13 +3,13 @@
 
     python3 tests/debug_lockstep.py [--config zicsr_mc] [--count N] [--seed S] [--gap G] [--jobs J]
 
-Programs are RV32I's constrained-random lockstep programs (RV32I/tests/random_v2.py: M, C, CSRs, traps,
+Programs are RV32IMC_Zicsr's constrained-random lockstep programs (RV32IMC_Zicsr/tests/random_v2.py: M, C, CSRs, traps,
 interrupts, MMIO timing modes). tb_core.v is built with RV32I_DEBUG_TB (core EN_DEBUG = 1), whose driver
 halts the hart at random cycles (mean gap G), reads dpc, dcsr and x1..x31 through the debug register
 port, takes 0-3 single steps (logging each), and resumes. Two checks per run:
 
   1. transparency: the commit trace (register writes, stores, traps) and the retired-instruction count
-     still equal the ISS's, which knows nothing about the halts (RV32I's lockstep.compare);
+     still equal the ISS's, which knows nothing about the halts (RV32IMC_Zicsr's lockstep.compare);
   2. precision: at every halt and step, the logged state (dpc, x1..x31) equals the ISS's state at the
      same number of retired instructions (one of the ISS states with that count: around a trap the
      count does not change), and dcsr.cause is 3 after a halt request and 4 after a step.
@@ -27,7 +27,7 @@ import time
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent                                   # rv_debug
-TESTS = ROOT.parent / "RV32I" / "tests"
+TESTS = ROOT.parent / "RV32IMC_Zicsr" / "tests"
 sys.path.insert(0, str(TESTS))
 import iss  # noqa: E402
 import lockstep  # noqa: E402
@@ -183,7 +183,7 @@ def main():
     ap.add_argument("--gap", type=int, default=200)
     ap.add_argument("--jobs", type=int, default=4)
     ap.add_argument("--ram-aw", type=int, default=rt.DEFAULT_RAM_AW)
-    ap.add_argument("--rtl-dir", default=None, help="a copy of RV32I/src (mutation runs)")
+    ap.add_argument("--rtl-dir", default=None, help="a copy of RV32IMC_Zicsr/src (mutation runs)")
     ap.add_argument("--out", default="debug_lockstep", help="results subdirectory and summary name")
     ap.add_argument("--irqsync", action="store_true",
                     help="raise half of the halt requests in the cycle an interrupt becomes pending")

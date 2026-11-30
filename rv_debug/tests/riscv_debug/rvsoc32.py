@@ -45,7 +45,8 @@ class RvSocSim:
         hexf = HERE / "spin.hex"
         if not hexf.exists():
             hexf.write_text("0000006f\n")
-        cmd = ["nice", "-n", "19", "taskset", "-c", "0-11", str(SIM), f"+hex={hexf}", f"+jtag_rbb={self.port}",
+        cpus = os.environ.get("DBG_CPUS") or f"0-{min(os.cpu_count() or 1, 12) - 1}"   # as scripts/dbglib.py
+        cmd = ["nice", "-n", "19", "taskset", "-c", cpus, str(SIM), f"+hex={hexf}", f"+jtag_rbb={self.port}",
                "+t_cpu=8000", "+max_cycles=2000000000"]
         self.process = subprocess.Popen(cmd, stdout=self.logfile, stderr=subprocess.STDOUT, cwd=SOC)
         t0 = time.time()

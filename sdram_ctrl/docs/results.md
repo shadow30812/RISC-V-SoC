@@ -31,7 +31,7 @@ Simulator: Vivado xsim 2026.1, UVM 1.2. A run passes only with 0 UVM errors, 0 s
 | Suite | What | Runs | Passed | Wall time |
 | --- | --- | --- | --- | --- |
 | `checker_selftest` | the timing checker on legal and illegal command streams | 1 | 1 | 6 s |
-| `ram_port` | the VIP on RV32I's RAM port: 3 clean seeds, 3 planted bugs to catch | 6 | 6 | 88 s |
+| `ram_port` | the VIP on RV32IMC_Zicsr's RAM port: 3 clean seeds, 3 planted bugs to catch | 6 | 6 | 88 s |
 | `backend` | Phase 4: the back end alone | 5 | 5 | 35 s |
 | `ctrl_full` | the block regression | 212 | 212 | 27 min |
 | `ctrl_micron` | with Micron's device model as a second timing checker | 98 | 98 | 19 min |
